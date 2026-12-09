@@ -1,0 +1,533 @@
+{
+ "answer_key": "8794cba24e96d3fc147b03ec85e3cc0b82048b6cad2f77b96f5f401b6466d640",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    69.84,
+    72.24,
+    445.44,
+    83.52
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "TECHNICAL SPECIFICATION & SPECIAL CONDITIONS OF CONTRACT (SCC)"
+  },
+  {
+   "bbox": [
+    70.08,
+    113.28,
+    231.6,
+    124.08
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "A. TECHNICAL SPECIFICATION:"
+  },
+  {
+   "bbox": [
+    70.32,
+    133.2,
+    541.2,
+    158.64
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "1. Type of Service: Managed Internet Lease Line; Full duplex (Simultaneous Uplink and Downlink throughput of specified Bandwidth); 1:1 Dedicated (Unshared Bandwidth); 100% Symmetric; RAW (No Filtering / NAT)."
+  },
+  {
+   "bbox": [
+    70.08,
+    166.32,
+    271.44,
+    178.08
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "2. License of Internet Lease Line (ILL): Class A"
+  },
+  {
+   "bbox": [
+    70.08,
+    186.72,
+    220.56,
+    198.72
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "3. Bandwidth Capacity (in Gbps): 1"
+  },
+  {
+   "bbox": [
+    69.6,
+    207.12,
+    247.68,
+    218.88
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "4. DDOS with Internet Lease Service: NO"
+  },
+  {
+   "bbox": [
+    69.84,
+    227.76,
+    239.52,
+    239.28
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "5. Latency within India: Less than 60ms"
+  },
+  {
+   "bbox": [
+    69.84,
+    248.16,
+    247.68,
+    259.92
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "6. Latency outside India: Less than 180ms"
+  },
+  {
+   "bbox": [
+    70.32,
+    268.8,
+    246.48,
+    280.8
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "7. Packet drop (in Percentage): less than 1"
+  },
+  {
+   "bbox": [
+    70.08,
+    288.96,
+    175.2,
+    300.72
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "8. Type of Media: Fiber"
+  },
+  {
+   "bbox": [
+    69.84,
+    309.12,
+    240.24,
+    321.6
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "9. Link Type (Manageability): Managed"
+  },
+  {
+   "bbox": [
+    70.08,
+    329.76,
+    541.68,
+    379.92
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "10.Static IP required (for ILL): IPv4 Address: 64(Usable:62) and IPv6 Address: 64. The Vendor must provide LAN IP (IPv4 Public Address) pool of 26-bit subnet. Additionally, the vendor must provide 64 Global Unicast IPv6 addresses. The same will be used for hosting services on-premises, and the vendor must provide the required help, such as removal from any black/grey lists, rDNS mapping, etc."
+  },
+  {
+   "bbox": [
+    70.32,
+    387.6,
+    542.16,
+    413.04
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "11.Router / Networking Accessories: Provided by seller. Must provide minimum 4 nos. of Downlink ports configured for Internet access using the allotted public IP addresses."
+  },
+  {
+   "bbox": [
+    70.56,
+    420.48,
+    540.96,
+    445.68
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "12. Proactive Outage Notification: The Service Provider will inform the customer of an outage automatically, without the customer having to open a ticket."
+  },
+  {
+   "bbox": [
+    70.56,
+    453.84,
+    541.68,
+    528.24
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "13.Router Access: The service provider shall grant the customer read-only access to the service provider's router for monitoring purposes. This includes login access to execute basic diagnostic commands such as 'ping'. Additionally, SNMP read-only (RO) access must be provided to enable monitoring of interface parameters including throughput, uptime, and other relevant metrics. For communication troubleshooting, the service provider shall furnish packet capture data from their router for a duration not exceeding 15 minutes, upon request by the customer or Engineer-In-Charge."
+  },
+  {
+   "bbox": [
+    70.08,
+    536.16,
+    540.48,
+    574.08
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "14. The vendor must have a centralized operational help desk for complaint/call logging, assigning /allocating, automated tracking etc. Information regarding helpdesk and escalation matrix should be submitted (details like name of contact person, phone no, location, the process of complaint booking and resolution, etc.)"
+  },
+  {
+   "bbox": [
+    70.08,
+    582.0,
+    541.68,
+    643.44
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "15. The vendor must have active peering arrangements with the National Internet Exchange of India (NIXI) at one or more exchange locations. This is essential to ensure that domestic internet traffic—originating from and destined to locations within India—is routed locally for optimal performance. The ISP shall provide documentary evidence of NIXI peering, including Autonomous System Number (ASN) details and active port capacities at NIXI exchange points.\n16. Router must have at least eight numbers of 1 Gbps downlink copper ports and four number downlink fiber ports. All the fiber ports must be fully populated with appropriate SFP transceiver and must provide the compatible SFP transceiver modules."
+  },
+  {
+   "bbox": [
+    69.36,
+    652.32,
+    455.28,
+    689.04
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": ""
+  },
+  {
+   "bbox": [
+    70.08,
+    697.44,
+    332.88,
+    709.68
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "17. CPE device/Router must have redundant power supply input."
+  },
+  {
+   "bbox": [
+    469.92,
+    642.96,
+    550.08,
+    703.92
+   ],
+   "id": "p020",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    452.88,
+    770.16,
+    600.0,
+    782.4
+   ],
+   "id": "p021",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012303 Page 94 of 97"
+  },
+  {
+   "bbox": [
+    10.56,
+    770.4,
+    50.64,
+    782.4
+   ],
+   "id": "p022",
+   "label": "number",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "9edfd333be6ac7fd9c4bebc098aaedaaf4c0e2bcb28ecae418b268d9b400a655",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    69.84,
+    72.24,
+    445.44,
+    83.52
+   ],
+   "label": "doc_title",
+   "score": 0.693
+  },
+  {
+   "bbox": [
+    70.08,
+    113.28,
+    231.6,
+    124.08
+   ],
+   "label": "text",
+   "score": 0.651
+  },
+  {
+   "bbox": [
+    70.32,
+    133.2,
+    541.2,
+    158.64
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    70.08,
+    166.32,
+    271.44,
+    178.08
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    70.08,
+    186.72,
+    220.56,
+    198.72
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    69.6,
+    207.12,
+    247.68,
+    218.88
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    69.84,
+    227.76,
+    239.52,
+    239.28
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    69.84,
+    248.16,
+    247.68,
+    259.92
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    70.32,
+    268.8,
+    246.48,
+    280.8
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    70.08,
+    288.96,
+    175.2,
+    300.72
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    69.84,
+    309.12,
+    240.24,
+    321.6
+   ],
+   "label": "text",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    70.08,
+    329.76,
+    541.68,
+    379.92
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    70.32,
+    387.6,
+    542.16,
+    413.04
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    70.56,
+    420.48,
+    540.96,
+    445.68
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    70.56,
+    453.84,
+    541.68,
+    528.24
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    70.08,
+    536.16,
+    540.48,
+    574.08
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    70.08,
+    582.0,
+    541.68,
+    643.44
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    69.36,
+    652.32,
+    455.28,
+    689.04
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    70.08,
+    697.44,
+    332.88,
+    709.68
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    469.92,
+    642.96,
+    550.08,
+    703.92
+   ],
+   "label": "image",
+   "score": 0.758
+  },
+  {
+   "bbox": [
+    10.56,
+    770.4,
+    50.64,
+    782.4
+   ],
+   "label": "number",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    452.88,
+    770.16,
+    600.0,
+    782.4
+   ],
+   "label": "footer",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    541.44,
+    770.4,
+    600.72,
+    782.88
+   ],
+   "label": "number",
+   "score": 0.324
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 200,
+ "page_id": "c5fbca510b61714a-p0200",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "TECHNICAL SPECIFICATION & SPECIAL CONDITIONS OF CONTRACT (SCC)\nA. TECHNICAL SPECIFICATION:\n1. Type of Service: Managed Internet Lease Line; Full duplex (Simultaneous Uplink and Downlink throughput of specified Bandwidth); 1:1 Dedicated (Unshared Bandwidth); 100% Symmetric; RAW (No Filtering / NAT).\n2. License of Internet Lease Line (ILL): Class A\n3. Bandwidth Capacity (in Gbps): 1\n4. DDOS with Internet Lease Service: NO\n5. Latency within India: Less than 60ms\n6. Latency outside India: Less than 180ms\n7. Packet drop (in Percentage): less than 1\n8. Type of Media: Fiber\n9. Link Type (Manageability): Managed\n10.Static IP required (for ILL): IPv4 Address: 64(Usable:62) and IPv6 Address: 64. The Vendor must provide LAN IP (IPv4 Public Address) pool of 26-bit subnet. Additionally, the vendor must provide 64 Global Unicast IPv6 addresses. The same will be used for hosting services on-premises, and the vendor must provide the required help, such as removal from any black/grey lists, rDNS mapping, etc.\n11.Router / Networking Accessories: Provided by seller. Must provide minimum 4 nos. of Downlink ports configured for Internet access using the allotted public IP addresses.\n12. Proactive Outage Notification: The Service Provider will inform the customer of an outage automatically, without the customer having to open a ticket.\n13.Router Access: The service provider shall grant the customer read-only access to the service provider's router for monitoring purposes. This includes login access to execute basic diagnostic commands such as 'ping'. Additionally, SNMP read-only (RO) access must be provided to enable monitoring of interface parameters including throughput, uptime, and other relevant metrics. For communication troubleshooting, the service provider shall furnish packet capture data from their router for a duration not exceeding 15 minutes, upon request by the customer or Engineer-In-Charge.\n14. The vendor must have a centralized operational help desk for complaint/call logging, assigning /allocating, automated tracking etc. Information regarding helpdesk and escalation matrix should be submitted (details like name of contact person, phone no, location, the process of complaint booking and resolution, etc.)\n15. The vendor must have active peering arrangements with the National Internet Exchange of India (NIXI) at one or more exchange locations. This is essential to ensure that domestic internet traffic—originating from and destined to locations within India—is routed locally for optimal performance. The ISP shall provide documentary evidence of NIXI peering, including Autonomous System Number (ASN) details and active port capacities at NIXI exchange points.\n16. Router must have at least eight numbers of 1 Gbps downlink copper ports and four number downlink fiber ports. All the fiber ports must be fully populated with appropriate SFP transceiver and must provide the compatible SFP transceiver modules.\n\n17. CPE device/Router must have redundant power supply input.\n\nTender: PUR1012303 Page 94 of 97\nSys. Gen."
+}

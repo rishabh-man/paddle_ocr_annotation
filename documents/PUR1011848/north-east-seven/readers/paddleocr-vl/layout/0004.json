@@ -1,0 +1,768 @@
+{
+ "answer_key": "d879ee8a59b515713b43c8e4b8bd65e45f314598d7e2a7d883a5bdb23db95e93",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    254.55,
+    116.14,
+    321.73,
+    128.38
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "FORM ST-2"
+  },
+  {
+   "bbox": [
+    224.56,
+    672.83,
+    335.17,
+    781.29
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "NORTH EAST SEVEN SISTERS CONST. CO.\nTEL688AM"
+  },
+  {
+   "bbox": [
+    50.38,
+    65.99,
+    99.57,
+    108.46
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    488.24,
+    66.47,
+    524.22,
+    113.98
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    158.83,
+    74.87,
+    428.26,
+    107.5
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "CENTRAL BOARD OF EXCISE AND CUSTOMS\nMinistry of Finance - Department of Revenue"
+  },
+  {
+   "bbox": [
+    42.71,
+    133.17,
+    546.54,
+    741.94
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Name : | North East Seven Sisters Construction Co\nAddress : | TELGARAM\nPAN No : | AAHFN5480E\nName as in PAN : | NORTH EAST SEVEN SISTERS CONSTRUCTION CO\nNature of registration : | Registration of a single premise\nService Tax Code(Registration Number) : | AAHFN5480ESD001\nTaxable services : | ERECTION,COMMISSIONING AND INSTALLATION\nADDRESS OF BUISNESS PREMISES\nName Of Premises/Building : | Tiniali | Flat / Door / Block No : | Dailybazar\nRoad / Street / Lane : | Telgaram | Village / Area / Lane : | Rongbong\nBlock / Taluk / Sub-Division / Town : | Morongsi | Post Office : | Kanaighat\nCity / District : | Golaghat | State / Union Territory : | ASSAM\nPIN : | 785699 | Phone Number-1 : | 9954382216\nPhone Number-2 : |  | Fax Number-1 : | \nFax Number 2 : |  | Email Address : | nesscco@rediffmail.com\nPremises Code : | 061306A001\nSl No | Types of Services | Accounting Codes\n |  | Tax Collection | Other Receipts (Interest / Penalty)\n1 | ERECTION,COMMISSIONING AND INSTALLATION | 00440233 | 00440234\n2 | EDUCATION CESS | 00440298 | 00440299\n3 | SECONDARY AND HIGHER EDUCATION CESS | 00440426 | 00440427"
+  },
+  {
+   "bbox": [
+    325.81,
+    786.57,
+    335.89,
+    794.73
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": " $ x_{1}=2 $"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "b5277fa62b3eee01bbd375d565345a71a5940f748223b36782dc97fa080f231b",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    50.38,
+    65.99,
+    99.57,
+    108.46
+   ],
+   "label": "header_image",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    158.83,
+    74.87,
+    428.26,
+    107.5
+   ],
+   "label": "header",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    488.24,
+    66.47,
+    524.22,
+    113.98
+   ],
+   "label": "header_image",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    254.55,
+    116.14,
+    321.73,
+    128.38
+   ],
+   "label": "paragraph_title",
+   "score": 0.676
+  },
+  {
+   "bbox": [
+    44.86,
+    132.93,
+    530.46,
+    198.68
+   ],
+   "label": "text",
+   "score": 0.862
+  },
+  {
+   "bbox": [
+    43.43,
+    199.16,
+    531.66,
+    296.1
+   ],
+   "label": "table",
+   "score": 0.644
+  },
+  {
+   "bbox": [
+    43.91,
+    292.5,
+    219.29,
+    306.18
+   ],
+   "label": "paragraph_title",
+   "score": 0.691
+  },
+  {
+   "bbox": [
+    46.78,
+    309.06,
+    528.78,
+    407.44
+   ],
+   "label": "table",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    42.71,
+    133.17,
+    546.54,
+    741.94
+   ],
+   "label": "table",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    50.14,
+    410.08,
+    529.74,
+    481.59
+   ],
+   "label": "table",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    53.74,
+    509.18,
+    79.65,
+    518.54
+   ],
+   "label": "paragraph_title",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    52.3,
+    518.3,
+    529.98,
+    539.66
+   ],
+   "label": "vision_footnote",
+   "score": 0.399
+  },
+  {
+   "bbox": [
+    51.82,
+    510.86,
+    525.42,
+    613.56
+   ],
+   "label": "vision_footnote",
+   "score": 0.499
+  },
+  {
+   "bbox": [
+    52.3,
+    538.7,
+    520.62,
+    560.53
+   ],
+   "label": "vision_footnote",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    52.78,
+    559.09,
+    518.47,
+    583.09
+   ],
+   "label": "vision_footnote",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    52.54,
+    639.72,
+    229.12,
+    652.68
+   ],
+   "label": "text",
+   "score": 0.485
+  },
+  {
+   "bbox": [
+    53.74,
+    669.47,
+    139.15,
+    680.99
+   ],
+   "label": "text",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    52.3,
+    678.83,
+    301.82,
+    701.87
+   ],
+   "label": "text",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    399.23,
+    620.76,
+    534.78,
+    646.68
+   ],
+   "label": "text",
+   "score": 0.56
+  },
+  {
+   "bbox": [
+    224.56,
+    672.83,
+    335.17,
+    781.29
+   ],
+   "label": "seal",
+   "score": 0.827
+  },
+  {
+   "bbox": [
+    451.29,
+    639.96,
+    560.93,
+    656.04
+   ],
+   "label": "text",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    336.85,
+    640.44,
+    530.94,
+    679.31
+   ],
+   "label": "text",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    463.52,
+    685.79,
+    530.7,
+    697.31
+   ],
+   "label": "footer",
+   "score": 0.409
+  },
+  {
+   "bbox": [
+    439.29,
+    690.35,
+    554.93,
+    734.02
+   ],
+   "label": "footer",
+   "score": 0.576
+  },
+  {
+   "bbox": [
+    457.29,
+    711.94,
+    538.38,
+    722.26
+   ],
+   "label": "footer",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    456.57,
+    715.06,
+    534.78,
+    734.02
+   ],
+   "label": "footer",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    325.81,
+    786.57,
+    335.89,
+    794.73
+   ],
+   "label": "number",
+   "score": 0.591
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 4,
+ "page_id": "0c73f69a697c5f2a-p0004",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    42.71,
+    133.17,
+    546.54,
+    741.94
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Name :</td><td colspan=\"3\">North East Seven Sisters Construction Co</td></tr><tr><td>Address :</td><td colspan=\"3\">TELGARAM</td></tr><tr><td>PAN No :</td><td colspan=\"3\">AAHFN5480E</td></tr><tr><td>Name as in PAN :</td><td colspan=\"3\">NORTH EAST SEVEN SISTERS CONSTRUCTION CO</td></tr><tr><td>Nature of registration :</td><td colspan=\"3\">Registration of a single premise</td></tr><tr><td>Service Tax Code(Registration Number) :</td><td colspan=\"3\">AAHFN5480ESD001</td></tr><tr><td>Taxable services :</td><td colspan=\"3\">ERECTION,COMMISSIONING AND INSTALLATION</td></tr><tr><td colspan=\"4\">ADDRESS OF BUISNESS PREMISES</td></tr><tr><td>Name Of Premises/Building :</td><td>Tiniali</td><td>Flat / Door / Block No :</td><td>Dailybazar</td></tr><tr><td>Road / Street / Lane :</td><td>Telgaram</td><td>Village / Area / Lane :</td><td>Rongbong</td></tr><tr><td>Block / Taluk / Sub-Division / Town :</td><td>Morongsi</td><td>Post Office :</td><td>Kanaighat</td></tr><tr><td>City / District :</td><td>Golaghat</td><td>State / Union Territory :</td><td>ASSAM</td></tr><tr><td>PIN :</td><td>785699</td><td>Phone Number-1 :</td><td>9954382216</td></tr><tr><td>Phone Number-2 :</td><td></td><td>Fax Number-1 :</td><td></td></tr><tr><td>Fax Number 2 :</td><td></td><td>Email Address :</td><td>nesscco@rediffmail.com</td></tr><tr><td>Premises Code :</td><td colspan=\"3\">061306A001</td></tr><tr><td>Sl No</td><td>Types of Services</td><td colspan=\"2\">Accounting Codes</td></tr><tr><td></td><td></td><td>Tax Collection</td><td>Other Receipts (Interest / Penalty)</td></tr><tr><td>1</td><td>ERECTION,COMMISSIONING AND INSTALLATION</td><td>00440233</td><td>00440234</td></tr><tr><td>2</td><td>EDUCATION CESS</td><td>00440298</td><td>00440299</td></tr><tr><td>3</td><td>SECONDARY AND HIGHER EDUCATION CESS</td><td>00440426</td><td>00440427</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "North East Seven Sisters Construction Co"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TELGARAM"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN No :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "AAHFN5480E"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name as in PAN :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "NORTH EAST SEVEN SISTERS CONSTRUCTION CO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of registration :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Registration of a single premise"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Tax Code(Registration Number) :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "AAHFN5480ESD001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Taxable services :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ERECTION,COMMISSIONING AND INSTALLATION"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "ADDRESS OF BUISNESS PREMISES"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name Of Premises/Building :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tiniali"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Flat / Door / Block No :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dailybazar"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road / Street / Lane :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Telgaram"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Village / Area / Lane :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rongbong"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block / Taluk / Sub-Division / Town :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Morongsi"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kanaighat"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City / District :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Golaghat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State / Union Territory :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "785699"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Phone Number-1 :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9954382216"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Phone Number-2 :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fax Number-1 :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fax Number 2 :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "nesscco@rediffmail.com"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Premises Code :"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "061306A001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Types of Services"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Accounting Codes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Collection"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Receipts (Interest / Penalty)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ERECTION,COMMISSIONING AND INSTALLATION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00440233"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00440234"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EDUCATION CESS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00440298"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00440299"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SECONDARY AND HIGHER EDUCATION CESS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00440426"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00440427"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "FORM ST-2\nNORTH EAST SEVEN SISTERS CONST. CO.\nTEL688AM\n\n\nCENTRAL BOARD OF EXCISE AND CUSTOMS\nMinistry of Finance - Department of Revenue\nName : | North East Seven Sisters Construction Co\nAddress : | TELGARAM\nPAN No : | AAHFN5480E\nName as in PAN : | NORTH EAST SEVEN SISTERS CONSTRUCTION CO\nNature of registration : | Registration of a single premise\nService Tax Code(Registration Number) : | AAHFN5480ESD001\nTaxable services : | ERECTION,COMMISSIONING AND INSTALLATION\nADDRESS OF BUISNESS PREMISES\nName Of Premises/Building : | Tiniali | Flat / Door / Block No : | Dailybazar\nRoad / Street / Lane : | Telgaram | Village / Area / Lane : | Rongbong\nBlock / Taluk / Sub-Division / Town : | Morongsi | Post Office : | Kanaighat\nCity / District : | Golaghat | State / Union Territory : | ASSAM\nPIN : | 785699 | Phone Number-1 : | 9954382216\nPhone Number-2 : |  | Fax Number-1 : | \nFax Number 2 : |  | Email Address : | nesscco@rediffmail.com\nPremises Code : | 061306A001\nSl No | Types of Services | Accounting Codes\n |  | Tax Collection | Other Receipts (Interest / Penalty)\n1 | ERECTION,COMMISSIONING AND INSTALLATION | 00440233 | 00440234\n2 | EDUCATION CESS | 00440298 | 00440299\n3 | SECONDARY AND HIGHER EDUCATION CESS | 00440426 | 00440427\n $ x_{1}=2 $"
+}

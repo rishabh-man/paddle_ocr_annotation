@@ -1,0 +1,641 @@
+{
+ "answer_key": "1cc9df53f01b03e9f4551ef8cc9ebcfcd137c4c9458de562f0e5501c8e74722e",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    225.12,
+    259.2,
+    362.16,
+    272.88
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "COMPLETION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    399.36,
+    281.28,
+    479.76,
+    295.2
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date: 23.12.2019"
+  },
+  {
+   "bbox": [
+    95.04,
+    302.88,
+    477.36,
+    318.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "1. Name of work : Misc. Electrical work at DHDT and Mounded bullet"
+  },
+  {
+   "bbox": [
+    94.8,
+    323.76,
+    404.88,
+    339.84
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "2. Name of Contractor : M/s – B.R.Construction"
+  },
+  {
+   "bbox": [
+    94.56,
+    345.6,
+    518.16,
+    362.4
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "3. W.O. No and Date : 4300043264 dtd 08/02/2016 ( GSTN 4300052991)"
+  },
+  {
+   "bbox": [
+    94.32,
+    368.4,
+    400.08,
+    384.48
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "4. Amended W.O. No & Date : ( GSTN 4300052991 )"
+  },
+  {
+   "bbox": [
+    94.8,
+    391.44,
+    376.08,
+    407.28
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "5. Contract Value : Rs. 6941500.00"
+  },
+  {
+   "bbox": [
+    94.8,
+    413.52,
+    375.36,
+    429.36
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "6. Revised Contract Value : Rs. 7348653.00"
+  },
+  {
+   "bbox": [
+    95.04,
+    435.36,
+    375.6,
+    451.2
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "7. Final executed value : Rs. 7348653.00"
+  },
+  {
+   "bbox": [
+    95.04,
+    457.68,
+    356.16,
+    473.52
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "8. Contractual date of Commencement : 03.03.2016"
+  },
+  {
+   "bbox": [
+    95.04,
+    480.24,
+    355.2,
+    496.32
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "9. Contractual date of Completion : 02.03.2017"
+  },
+  {
+   "bbox": [
+    93.36,
+    502.56,
+    322.32,
+    518.64
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "10. Extension if any : Nil"
+  },
+  {
+   "bbox": [
+    93.12,
+    524.4,
+    357.6,
+    541.44
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "11. Actual Completion date : 02.03.2017"
+  },
+  {
+   "bbox": [
+    92.64,
+    556.8,
+    458.16,
+    585.84
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Certified that the work has been completed in all respects as per relevant drawings, specifications, standard and instruction of Engineer-in-charge."
+  },
+  {
+   "bbox": [
+    93.36,
+    649.92,
+    165.84,
+    676.56
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "( D.C. Baruah ) CM( Project )"
+  },
+  {
+   "bbox": [
+    265.92,
+    657.12,
+    371.52,
+    690.0
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "RAJPRAKASH JAKSA\nNOTARY PUBLIC BOKAR\nReqd No BKT-01"
+  },
+  {
+   "bbox": [
+    424.08,
+    686.64,
+    523.2,
+    736.8
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    9.6,
+    46.8,
+    91.92,
+    107.04
+   ],
+   "id": "p018",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    491.28,
+    99.12,
+    500.4,
+    106.8
+   ],
+   "id": "p019",
+   "label": "number",
+   "order": null,
+   "text": "ꄉ"
+  },
+  {
+   "bbox": [
+    239.04,
+    108.72,
+    304.56,
+    120.72
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    343.44,
+    153.6,
+    399.6,
+    180.0
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH REFINERY LIMITED"
+  },
+  {
+   "bbox": [
+    417.12,
+    154.56,
+    466.8,
+    203.76
+   ],
+   "id": "p022",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    254.88,
+    184.56,
+    399.6,
+    196.32
+   ],
+   "id": "p023",
+   "label": "header",
+   "order": null,
+   "text": "A GOVERNMENT OF INDIA ENTERPRISE"
+  },
+  {
+   "bbox": [
+    13.92,
+    300.24,
+    39.36,
+    324.24
+   ],
+   "id": "p024",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    92.16,
+    609.6,
+    180.0,
+    676.8
+   ],
+   "id": "p025",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    255.6,
+    612.0,
+    405.12,
+    701.52
+   ],
+   "id": "p026",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "9741cb634f2e745721af0c9cc7249f13d28d5d1e4a52bde0d05b23e6e4bf7887",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    13.92,
+    300.24,
+    39.36,
+    324.24
+   ],
+   "label": "image",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    9.6,
+    46.8,
+    91.92,
+    107.04
+   ],
+   "label": "header_image",
+   "score": 0.54
+  },
+  {
+   "bbox": [
+    239.04,
+    108.72,
+    304.56,
+    120.72
+   ],
+   "label": "header_image",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    491.28,
+    99.12,
+    500.4,
+    106.8
+   ],
+   "label": "number",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    343.44,
+    153.6,
+    399.6,
+    180.0
+   ],
+   "label": "header",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    254.88,
+    184.56,
+    399.6,
+    196.32
+   ],
+   "label": "header",
+   "score": 0.816
+  },
+  {
+   "bbox": [
+    417.12,
+    154.56,
+    466.8,
+    203.76
+   ],
+   "label": "header_image",
+   "score": 0.852
+  },
+  {
+   "bbox": [
+    225.12,
+    259.2,
+    362.16,
+    272.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.636
+  },
+  {
+   "bbox": [
+    399.36,
+    281.28,
+    479.76,
+    295.2
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    95.04,
+    302.88,
+    477.36,
+    318.48
+   ],
+   "label": "text",
+   "score": 0.852
+  },
+  {
+   "bbox": [
+    94.8,
+    323.76,
+    404.88,
+    339.84
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    290.88,
+    323.52,
+    404.16,
+    339.84
+   ],
+   "label": "text",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    94.56,
+    345.6,
+    518.16,
+    362.4
+   ],
+   "label": "text",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    94.32,
+    368.4,
+    400.08,
+    384.48
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    94.8,
+    391.44,
+    376.08,
+    407.28
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    94.8,
+    413.52,
+    375.36,
+    429.36
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    95.04,
+    435.36,
+    375.6,
+    451.2
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    95.04,
+    457.68,
+    356.16,
+    473.52
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    95.04,
+    480.24,
+    355.2,
+    496.32
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    93.36,
+    502.56,
+    322.32,
+    518.64
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    93.12,
+    524.4,
+    357.6,
+    541.44
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    92.64,
+    556.8,
+    458.16,
+    585.84
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    97.44,
+    608.88,
+    174.48,
+    649.68
+   ],
+   "label": "image",
+   "score": 0.436
+  },
+  {
+   "bbox": [
+    92.16,
+    609.6,
+    180.0,
+    676.8
+   ],
+   "label": "image",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    93.36,
+    649.92,
+    165.84,
+    676.56
+   ],
+   "label": "text",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    275.28,
+    616.8,
+    367.92,
+    662.16
+   ],
+   "label": "image",
+   "score": 0.535
+  },
+  {
+   "bbox": [
+    255.6,
+    612.0,
+    405.12,
+    701.52
+   ],
+   "label": "image",
+   "score": 0.538
+  },
+  {
+   "bbox": [
+    265.92,
+    657.12,
+    371.52,
+    690.0
+   ],
+   "label": "text",
+   "score": 0.333
+  },
+  {
+   "bbox": [
+    424.08,
+    686.64,
+    523.2,
+    736.8
+   ],
+   "label": "text",
+   "score": 0.661
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 106,
+ "page_id": "8da967d430e3c03d-p0106",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "COMPLETION CERTIFICATE\nDate: 23.12.2019\n1. Name of work : Misc. Electrical work at DHDT and Mounded bullet\n2. Name of Contractor : M/s – B.R.Construction\n3. W.O. No and Date : 4300043264 dtd 08/02/2016 ( GSTN 4300052991)\n4. Amended W.O. No & Date : ( GSTN 4300052991 )\n5. Contract Value : Rs. 6941500.00\n6. Revised Contract Value : Rs. 7348653.00\n7. Final executed value : Rs. 7348653.00\n8. Contractual date of Commencement : 03.03.2016\n9. Contractual date of Completion : 02.03.2017\n10. Extension if any : Nil\n11. Actual Completion date : 02.03.2017\nCertified that the work has been completed in all respects as per relevant drawings, specifications, standard and instruction of Engineer-in-charge.\n( D.C. Baruah ) CM( Project )\nRAJPRAKASH JAKSA\nNOTARY PUBLIC BOKAR\nReqd No BKT-01\nPARTNER\n\nꄉ\n\nNUMALIGARH REFINERY LIMITED\n\nA GOVERNMENT OF INDIA ENTERPRISE\n\n\n"
+}

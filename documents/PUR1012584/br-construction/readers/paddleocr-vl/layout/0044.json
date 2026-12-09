@@ -1,0 +1,802 @@
+{
+ "answer_key": "7ef66550f18ed45a997baa3772655c4eb4ebf00a3ed965eab4a1d0518895fd0f",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    388.8,
+    137.52,
+    471.84,
+    149.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "SIXTY-FIVE ONLY"
+  },
+  {
+   "bbox": [
+    60.96,
+    158.4,
+    149.52,
+    168.72
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "00130 CRL06023XX"
+  },
+  {
+   "bbox": [
+    60.0,
+    168.72,
+    269.04,
+    306.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "CABLE DISMANTLING / PULL OUT AND\nRELAYINGDismantling/pulling out the\nLT/HT, PVC/XLPE, power / control\n/telephone / computer, armoured/\nunarmoured cables of various voltage\ngrades/types/ sizes / makes from the\ntrench (upto 1.5 metres deep) / pipes /\nstructures / racks or trays and\nrelaying as perdrawing and direction of\nEngineer-in charge, all complete\nwithlabour and materials. Job includes\ndeclamping, rerouting andrelaying of\ncable for reglanding etc."
+  },
+  {
+   "bbox": [
+    60.96,
+    492.72,
+    149.04,
+    503.04
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "00170 CEL03106XX"
+  },
+  {
+   "bbox": [
+    60.96,
+    504.0,
+    123.36,
+    513.84
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "ERECTION OF"
+  },
+  {
+   "bbox": [
+    60.0,
+    513.12,
+    270.0,
+    630.48
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "PANEL/MOTOR/EQUIPMENTErection, testing and commissioning of panel, motor and any other equipment on existing foundation including carriage from Stores to thesite, unpacking, placing on foundation, levelling, fixing and fitting of all components, making necessary connections, phase checking, meggering as necessary all complete with labour and materials as per the direction of Engineer-in-charge.\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1"
+  },
+  {
+   "bbox": [
+    311.04,
+    555.84,
+    495.36,
+    622.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": ""
+  },
+  {
+   "bbox": [
+    328.08,
+    652.8,
+    415.44,
+    690.24
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Gym\nFarmers"
+  },
+  {
+   "bbox": [
+    59.28,
+    32.64,
+    455.76,
+    59.76
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Version No. 11156446 | M.G. No.: 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017"
+  },
+  {
+   "bbox": [
+    60.24,
+    94.08,
+    479.52,
+    123.84
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    58.32,
+    314.16,
+    486.72,
+    486.72
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "00140 CEL0602302 | 200.000 | M | 47.69 | 9,538.00\nOverall diameter > 35 MM but upto 55 MM | Rs.FORTY-SEVEN & PAISE SIXTY-NINE ONLY | Rs.NINE THOUSAND FIVE HUNDRED THIRTY-EIGHT ONLY\n00150 CEL0602303 | 200.000 | M | 59.00 | 11,800.00\nOverall diameter >55 MM but upto 75 MM | Rs.FIFTY-NINE ONLY | Rs.ELEVEN THOUSAND EIGHT HUNDRED ONLY\n00160 CEL0602304 | 200.000 | M | 70.32 | 14,064.00\nOverall diameter > 75 MM | Rs.SEVENTY & PAISE THIRTY-TWO ONLY | Rs.FOURTEEN THOUSAND SIXTY-FOUR ONLY"
+  },
+  {
+   "bbox": [
+    363.12,
+    526.32,
+    430.08,
+    552.72
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    459.6,
+    651.36,
+    488.88,
+    660.96
+   ],
+   "id": "p013",
+   "label": "number",
+   "order": null,
+   "text": "1"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "69ca76dbeda0d13d8683ab531c97c573480659df783c1dd6fac37fa414039b55",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    60.72,
+    35.04,
+    133.92,
+    44.16
+   ],
+   "label": "header",
+   "score": 0.414
+  },
+  {
+   "bbox": [
+    60.24,
+    34.32,
+    189.12,
+    55.68
+   ],
+   "label": "header",
+   "score": 0.755
+  },
+  {
+   "bbox": [
+    59.28,
+    32.64,
+    455.76,
+    59.76
+   ],
+   "label": "table",
+   "score": 0.373
+  },
+  {
+   "bbox": [
+    342.72,
+    34.8,
+    417.36,
+    55.44
+   ],
+   "label": "header",
+   "score": 0.776
+  },
+  {
+   "bbox": [
+    340.56,
+    32.88,
+    455.76,
+    60.24
+   ],
+   "label": "header",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    60.24,
+    94.08,
+    479.52,
+    123.84
+   ],
+   "label": "table",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    440.64,
+    96.72,
+    478.56,
+    108.24
+   ],
+   "label": "text",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    388.8,
+    137.52,
+    471.84,
+    149.04
+   ],
+   "label": "text",
+   "score": 0.685
+  },
+  {
+   "bbox": [
+    60.96,
+    158.4,
+    149.52,
+    168.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    60.0,
+    168.72,
+    269.04,
+    306.72
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    61.92,
+    314.64,
+    148.8,
+    325.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.562
+  },
+  {
+   "bbox": [
+    62.64,
+    317.76,
+    273.36,
+    337.92
+   ],
+   "label": "table",
+   "score": 0.327
+  },
+  {
+   "bbox": [
+    60.0,
+    314.4,
+    483.36,
+    380.64
+   ],
+   "label": "table",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    60.96,
+    386.16,
+    268.8,
+    412.08
+   ],
+   "label": "table",
+   "score": 0.433
+  },
+  {
+   "bbox": [
+    282.48,
+    315.6,
+    293.76,
+    324.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    58.32,
+    314.16,
+    486.72,
+    486.72
+   ],
+   "label": "table",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    290.88,
+    314.16,
+    483.36,
+    378.48
+   ],
+   "label": "table",
+   "score": 0.673
+  },
+  {
+   "bbox": [
+    282.48,
+    389.04,
+    293.52,
+    397.92
+   ],
+   "label": "paragraph_title",
+   "score": 0.44
+  },
+  {
+   "bbox": [
+    60.48,
+    384.48,
+    485.04,
+    431.28
+   ],
+   "label": "table",
+   "score": 0.428
+  },
+  {
+   "bbox": [
+    61.44,
+    439.92,
+    150.0,
+    452.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    60.72,
+    438.72,
+    267.36,
+    463.2
+   ],
+   "label": "table",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    296.88,
+    385.44,
+    485.28,
+    431.76
+   ],
+   "label": "table",
+   "score": 0.488
+  },
+  {
+   "bbox": [
+    282.96,
+    441.84,
+    293.28,
+    451.2
+   ],
+   "label": "paragraph_title",
+   "score": 0.483
+  },
+  {
+   "bbox": [
+    289.44,
+    439.2,
+    484.08,
+    483.84
+   ],
+   "label": "table",
+   "score": 0.567
+  },
+  {
+   "bbox": [
+    60.96,
+    492.72,
+    149.04,
+    503.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    60.96,
+    504.0,
+    123.36,
+    513.84
+   ],
+   "label": "paragraph_title",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    60.0,
+    513.12,
+    270.0,
+    630.48
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    363.12,
+    526.32,
+    430.08,
+    552.72
+   ],
+   "label": "image",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    312.24,
+    556.56,
+    493.68,
+    590.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    311.04,
+    555.84,
+    495.36,
+    622.56
+   ],
+   "label": "text",
+   "score": 0.325
+  },
+  {
+   "bbox": [
+    328.08,
+    592.32,
+    479.04,
+    608.4
+   ],
+   "label": "text",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    373.92,
+    611.52,
+    432.24,
+    624.72
+   ],
+   "label": "text",
+   "score": 0.633
+  },
+  {
+   "bbox": [
+    330.96,
+    652.08,
+    413.52,
+    664.08
+   ],
+   "label": "text",
+   "score": 0.388
+  },
+  {
+   "bbox": [
+    328.08,
+    652.8,
+    415.44,
+    690.24
+   ],
+   "label": "text",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    459.6,
+    651.36,
+    488.88,
+    660.96
+   ],
+   "label": "number",
+   "score": 0.828
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 44,
+ "page_id": "8da967d430e3c03d-p0044",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    59.28,
+    32.64,
+    455.76,
+    59.76
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>Version No. 11156446</td><td>M.G. No.: 24976719</td></tr><tr><td>Contractor Name: B.R. CONSTRUCTION</td><td>Date: 12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Version No. 11156446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M.G. No.: 24976719"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contractor Name: B.R. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date: 12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    60.24,
+    94.08,
+    479.52,
+    123.84
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    58.32,
+    314.16,
+    486.72,
+    486.72
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>00140 CEL0602302</td><td>200.000</td><td>M</td><td>47.69</td><td>9,538.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt; 35 MM but upto 55 MM</td><td>Rs.FORTY-SEVEN &amp; PAISE SIXTY-NINE ONLY</td><td>Rs.NINE THOUSAND FIVE HUNDRED THIRTY-EIGHT ONLY</td></tr><tr><td>00150 CEL0602303</td><td>200.000</td><td>M</td><td>59.00</td><td>11,800.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt;55 MM but upto 75 MM</td><td>Rs.FIFTY-NINE ONLY</td><td>Rs.ELEVEN THOUSAND EIGHT HUNDRED ONLY</td></tr><tr><td>00160 CEL0602304</td><td>200.000</td><td>M</td><td>70.32</td><td>14,064.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt; 75 MM</td><td>Rs.SEVENTY &amp; PAISE THIRTY-TWO ONLY</td><td>Rs.FOURTEEN THOUSAND SIXTY-FOUR ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00140 CEL0602302"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47.69"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,538.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter > 35 MM but upto 55 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FORTY-SEVEN & PAISE SIXTY-NINE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.NINE THOUSAND FIVE HUNDRED THIRTY-EIGHT ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00150 CEL0602303"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "59.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,800.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter >55 MM but upto 75 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTY-NINE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ELEVEN THOUSAND EIGHT HUNDRED ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00160 CEL0602304"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70.32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14,064.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter > 75 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVENTY & PAISE THIRTY-TWO ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FOURTEEN THOUSAND SIXTY-FOUR ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "SIXTY-FIVE ONLY\n00130 CRL06023XX\nCABLE DISMANTLING / PULL OUT AND\nRELAYINGDismantling/pulling out the\nLT/HT, PVC/XLPE, power / control\n/telephone / computer, armoured/\nunarmoured cables of various voltage\ngrades/types/ sizes / makes from the\ntrench (upto 1.5 metres deep) / pipes /\nstructures / racks or trays and\nrelaying as perdrawing and direction of\nEngineer-in charge, all complete\nwithlabour and materials. Job includes\ndeclamping, rerouting andrelaying of\ncable for reglanding etc.\n00170 CEL03106XX\nERECTION OF\nPANEL/MOTOR/EQUIPMENTErection, testing and commissioning of panel, motor and any other equipment on existing foundation including carriage from Stores to thesite, unpacking, placing on foundation, levelling, fixing and fitting of all components, making necessary connections, phase checking, meggering as necessary all complete with labour and materials as per the direction of Engineer-in-charge.\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1\n\nGym\nFarmers\nVersion No. 11156446 | M.G. No.: 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n00140 CEL0602302 | 200.000 | M | 47.69 | 9,538.00\nOverall diameter > 35 MM but upto 55 MM | Rs.FORTY-SEVEN & PAISE SIXTY-NINE ONLY | Rs.NINE THOUSAND FIVE HUNDRED THIRTY-EIGHT ONLY\n00150 CEL0602303 | 200.000 | M | 59.00 | 11,800.00\nOverall diameter >55 MM but upto 75 MM | Rs.FIFTY-NINE ONLY | Rs.ELEVEN THOUSAND EIGHT HUNDRED ONLY\n00160 CEL0602304 | 200.000 | M | 70.32 | 14,064.00\nOverall diameter > 75 MM | Rs.SEVENTY & PAISE THIRTY-TWO ONLY | Rs.FOURTEEN THOUSAND SIXTY-FOUR ONLY\n\n1"
+}

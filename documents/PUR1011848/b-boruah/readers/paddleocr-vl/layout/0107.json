@@ -1,0 +1,311 @@
+{
+ "answer_key": "b1e38f3d12f744e2e2bcf5a1969cf1eacf53de6a7ab0ff68cb885126a050dfa0",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    446.25,
+    500.54,
+    522.78,
+    651.24
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "अनन्या बरगोहाई / Ananya Borgohain"
+  },
+  {
+   "bbox": [
+    460.65,
+    506.54,
+    561.89,
+    675.71
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Senior Manager (Production Planning)\nसुसतीतक सिवाइनसी सिमिटेड / Numism.in / न्यूसतीतक सिवाइनसी सिमिटेड / Numism.in\nसोतनापाट अरम-अर-फर-१९ / 5/1/2025 / 5/1/2026"
+  },
+  {
+   "bbox": [
+    350.28,
+    734.02,
+    476.72,
+    757.06
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "B. Boruah Construction"
+  },
+  {
+   "bbox": [
+    538.62,
+    549.98,
+    581.08,
+    602.05
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Gana."
+  },
+  {
+   "bbox": [
+    556.61,
+    589.33,
+    595.0,
+    658.91
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Cemetery Limited\nAssam,7856119"
+  },
+  {
+   "bbox": [
+    585.88,
+    630.36,
+    595.0,
+    649.8
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    46.3,
+    199.64,
+    505.03,
+    653.4
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    537.18,
+    549.02,
+    588.76,
+    605.17
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    348.36,
+    734.26,
+    480.8,
+    783.69
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    435.69,
+    819.92,
+    583.72,
+    832.16
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011848 Page 85 of 85"
+  },
+  {
+   "bbox": [
+    10.56,
+    820.4,
+    50.86,
+    832.16
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "18df1dabd0039973fe8982f2decd02ae047e5e1851c20e0ab0f752d471ec9ddd",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    46.3,
+    199.64,
+    505.03,
+    653.4
+   ],
+   "label": "image",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    446.25,
+    500.54,
+    522.78,
+    651.24
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    466.88,
+    527.18,
+    522.78,
+    637.32
+   ],
+   "label": "text",
+   "score": 0.354
+  },
+  {
+   "bbox": [
+    460.65,
+    506.54,
+    561.89,
+    675.71
+   ],
+   "label": "text",
+   "score": 0.598
+  },
+  {
+   "bbox": [
+    350.28,
+    734.02,
+    476.72,
+    757.06
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    538.62,
+    549.98,
+    581.08,
+    602.05
+   ],
+   "label": "text",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    537.18,
+    549.02,
+    588.76,
+    605.17
+   ],
+   "label": "image",
+   "score": 0.673
+  },
+  {
+   "bbox": [
+    348.36,
+    734.26,
+    480.8,
+    783.69
+   ],
+   "label": "image",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    402.34,
+    734.02,
+    479.84,
+    782.73
+   ],
+   "label": "image",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    556.61,
+    589.33,
+    595.0,
+    658.91
+   ],
+   "label": "text",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    566.93,
+    612.36,
+    595.0,
+    657.48
+   ],
+   "label": "text",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    585.88,
+    630.36,
+    595.0,
+    649.8
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    10.56,
+    820.4,
+    50.86,
+    832.16
+   ],
+   "label": "footer",
+   "score": 0.711
+  },
+  {
+   "bbox": [
+    435.69,
+    819.92,
+    583.72,
+    832.16
+   ],
+   "label": "footer",
+   "score": 0.91
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 107,
+ "page_id": "ce8bcfc7c4a76e97-p0107",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "अनन्या बरगोहाई / Ananya Borgohain\nSenior Manager (Production Planning)\nसुसतीतक सिवाइनसी सिमिटेड / Numism.in / न्यूसतीतक सिवाइनसी सिमिटेड / Numism.in\nसोतनापाट अरम-अर-फर-१९ / 5/1/2025 / 5/1/2026\nB. Boruah Construction\nGana.\nCemetery Limited\nAssam,7856119\n\n\n\n\nTender: PUR1011848 Page 85 of 85\nSys. Gen."
+}

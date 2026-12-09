@@ -1,0 +1,404 @@
+{
+ "answer_key": "fed16268de9f2473a47d10cb710f41319b938fb4d126533c15ad242f9434ce3d",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    39.59,
+    58.8,
+    191.24,
+    71.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "NRL Tender No. : PUR1011848"
+  },
+  {
+   "bbox": [
+    497.64,
+    74.16,
+    560.75,
+    87.6
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Annexure 2"
+  },
+  {
+   "bbox": [
+    41.75,
+    34.56,
+    541.79,
+    59.04
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Piping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)"
+  },
+  {
+   "bbox": [
+    258.9,
+    87.84,
+    335.92,
+    101.52
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bidder Details"
+  },
+  {
+   "bbox": [
+    34.79,
+    113.04,
+    552.59,
+    711.09
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Name of the Bidder | M/S North East Seven Sisters Construction Co.\nAddress- Registered Office (& website, if available) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nContact Person for bid | Name & designation: Naitik Borgohain, Partner Email ID: nessco55@yahoo.com Mobile: 9957869245\nNature of Business | Contract\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Partnership Firm\nNRL Vendor Code | (if available)\nPAN | (mandatory #) AAHFN5480E\nGSTN | (if registered #) 18AAHFN5480E1Z5\nCIN | (if available #)\nPF regn. | (if registered #) AS/Tsk/9613/ENF/COV/2448\nESIC regn. | (if registered #) 43000076990000999\nBANK A/C & IFSC | (##) 910020018869015\nUDYAM (MSME) | No. : (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: Naitik Borgohain, Partner Date: 17-06-2026 Place : Telgaram (SIGNATURE)"
+  },
+  {
+   "bbox": [
+    33.83,
+    710.61,
+    176.6,
+    736.53
+   ],
+   "id": "p006",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "# Attach copy\n## Attach cancelled cheque copy"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "45be4b1917807a0fa35776663f61ffd3ab32f59075c0423e86c0c08481a651fa",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    39.35,
+    35.76,
+    83.26,
+    47.76
+   ],
+   "label": "header",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    115.89,
+    34.56,
+    540.83,
+    52.08
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    41.75,
+    34.56,
+    541.79,
+    59.04
+   ],
+   "label": "header",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    39.59,
+    58.8,
+    191.24,
+    71.04
+   ],
+   "label": "text",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    497.64,
+    74.16,
+    560.75,
+    87.6
+   ],
+   "label": "text",
+   "score": 0.693
+  },
+  {
+   "bbox": [
+    258.9,
+    87.84,
+    335.92,
+    101.52
+   ],
+   "label": "figure_title",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    34.79,
+    113.04,
+    552.59,
+    711.09
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    34.31,
+    710.61,
+    96.46,
+    722.13
+   ],
+   "label": "vision_footnote",
+   "score": 0.538
+  },
+  {
+   "bbox": [
+    33.83,
+    710.61,
+    176.6,
+    736.53
+   ],
+   "label": "vision_footnote",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    34.55,
+    721.65,
+    176.36,
+    736.29
+   ],
+   "label": "vision_footnote",
+   "score": 0.632
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 94,
+ "page_id": "0c73f69a697c5f2a-p0094",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    34.79,
+    113.04,
+    552.59,
+    711.09
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Name of the Bidder</td><td>M/S North East Seven Sisters Construction Co.</td></tr><tr><td>Address- Registered Office (&amp; website, if available)</td><td>Telgaram,P.O-Kanaighat, Assam PIN: 785699</td></tr><tr><td>Address- Place of business (Office from where GST invoice will be raised if different from above)</td><td>Telgaram,P.O-Kanaighat, Assam PIN: 785699</td></tr><tr><td>Contact Person for bid</td><td>Name &amp; designation: Naitik Borgohain, Partner Email ID: nessco55@yahoo.com Mobile: 9957869245</td></tr><tr><td>Nature of Business</td><td>Contract</td></tr><tr><td>Constitution / Legal status</td><td>(Prop. / Co./PSU/Govt etc.) Partnership Firm</td></tr><tr><td>NRL Vendor Code</td><td>(if available)</td></tr><tr><td>PAN</td><td>(mandatory #) AAHFN5480E</td></tr><tr><td>GSTN</td><td>(if registered #) 18AAHFN5480E1Z5</td></tr><tr><td>CIN</td><td>(if available #)</td></tr><tr><td>PF regn.</td><td>(if registered #) AS/Tsk/9613/ENF/COV/2448</td></tr><tr><td>ESIC regn.</td><td>(if registered #) 43000076990000999</td></tr><tr><td>BANK A/C &amp; IFSC</td><td>(##) 910020018869015</td></tr><tr><td>UDYAM (MSME)</td><td>No. : (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐</td></tr><tr><td>Authorised Signatory / Attorney</td><td>Name &amp; designation: Naitik Borgohain, Partner Date: 17-06-2026 Place : Telgaram (SIGNATURE)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Bidder"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S North East Seven Sisters Construction Co."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Registered Office (& website, if available)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Telgaram,P.O-Kanaighat, Assam PIN: 785699"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Place of business (Office from where GST invoice will be raised if different from above)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Telgaram,P.O-Kanaighat, Assam PIN: 785699"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person for bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: Naitik Borgohain, Partner Email ID: nessco55@yahoo.com Mobile: 9957869245"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution / Legal status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Prop. / Co./PSU/Govt etc.) Partnership Firm"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL Vendor Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(mandatory #) AAHFN5480E"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) 18AAHFN5480E1Z5"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) AS/Tsk/9613/ENF/COV/2448"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESIC regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) 43000076990000999"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BANK A/C & IFSC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(##) 910020018869015"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM (MSME)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. : (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Authorised Signatory / Attorney"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: Naitik Borgohain, Partner Date: 17-06-2026 Place : Telgaram (SIGNATURE)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "NRL Tender No. : PUR1011848\nAnnexure 2\nJob Name : Piping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)\nBidder Details\nName of the Bidder | M/S North East Seven Sisters Construction Co.\nAddress- Registered Office (& website, if available) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nContact Person for bid | Name & designation: Naitik Borgohain, Partner Email ID: nessco55@yahoo.com Mobile: 9957869245\nNature of Business | Contract\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Partnership Firm\nNRL Vendor Code | (if available)\nPAN | (mandatory #) AAHFN5480E\nGSTN | (if registered #) 18AAHFN5480E1Z5\nCIN | (if available #)\nPF regn. | (if registered #) AS/Tsk/9613/ENF/COV/2448\nESIC regn. | (if registered #) 43000076990000999\nBANK A/C & IFSC | (##) 910020018869015\nUDYAM (MSME) | No. : (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: Naitik Borgohain, Partner Date: 17-06-2026 Place : Telgaram (SIGNATURE)\n# Attach copy\n## Attach cancelled cheque copy"
+}

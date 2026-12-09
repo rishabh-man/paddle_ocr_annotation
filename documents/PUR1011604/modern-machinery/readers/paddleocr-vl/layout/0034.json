@@ -1,0 +1,720 @@
+{
+ "answer_key": "ca1d7a9a461b8cd897d3adb6c705cba29f5ce83c74417f2c6fcfc6561cafb1ac",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    36.24,
+    681.98,
+    122.16,
+    720.38
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "A. K. Darmann\nName of Bidder"
+  },
+  {
+   "bbox": [
+    383.28,
+    618.15,
+    460.32,
+    692.78
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "MODERN MACHINERY MART\nKLKATA"
+  },
+  {
+   "bbox": [
+    297.6,
+    694.22,
+    541.68,
+    721.82
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "(Signature of the authorised signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    25.44,
+    74.87,
+    347.76,
+    106.78
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604"
+  },
+  {
+   "bbox": [
+    464.16,
+    101.03,
+    532.8,
+    115.42
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 2.1"
+  },
+  {
+   "bbox": [
+    163.68,
+    129.58,
+    385.92,
+    150.94
+   ],
+   "id": "p006",
+   "label": "figure_title",
+   "order": null,
+   "text": "Past Track Record (PTR)/Experience details"
+  },
+  {
+   "bbox": [
+    19.68,
+    161.74,
+    546.48,
+    510.17
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No | Description Of Supply | LOA/PO No with Date | Full postal address & phone no. of the client | Order Value | Scheduled Delivery Period | Actual Delivery Period | Remarks\n(1) | (2) | (3) | (4) | (5) | (6) | (7) | (8)\n1. | Style valve key 5116877413 73331 ct 14-1-2026 | GEMC- | 90CL Aumaha Rofin | 4,62,100 | 12-2-2025 | 7-3-2025 | \n2- | F Shape Wheel Key 5116877310 7159 | GEMC- | 90CL Panipat Rofin | 1,37,200 | 27-4-2026 | 26-3-2026 | \n3. | S type Wheel Key 51168777 5189304 | GEMC- | 90CL Mathura Rofin | 3,39,800 | 17-10-2024 | 4-11-2024 | \n |  |  | Matured |  |  |  | \n |  |  | Matured |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | "
+  },
+  {
+   "bbox": [
+    419.76,
+    807.01,
+    561.36,
+    820.2
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 19 of 76"
+  },
+  {
+   "bbox": [
+    13.2,
+    815.64,
+    52.08,
+    826.92
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "726b527225a73f44415bc5ca8d1bf6d82f80b05f4e9a1b319e62dd60ea350e7f",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    25.92,
+    79.67,
+    70.8,
+    92.15
+   ],
+   "label": "header",
+   "score": 0.411
+  },
+  {
+   "bbox": [
+    25.44,
+    74.87,
+    347.76,
+    106.78
+   ],
+   "label": "header",
+   "score": 0.699
+  },
+  {
+   "bbox": [
+    96.0,
+    74.87,
+    347.28,
+    91.91
+   ],
+   "label": "header",
+   "score": 0.333
+  },
+  {
+   "bbox": [
+    25.92,
+    92.87,
+    166.8,
+    107.5
+   ],
+   "label": "header",
+   "score": 0.485
+  },
+  {
+   "bbox": [
+    464.16,
+    101.03,
+    532.8,
+    115.42
+   ],
+   "label": "header",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    163.68,
+    129.58,
+    385.92,
+    150.94
+   ],
+   "label": "figure_title",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    19.68,
+    161.74,
+    546.48,
+    510.17
+   ],
+   "label": "table",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    230.16,
+    219.09,
+    329.28,
+    244.53
+   ],
+   "label": "inline_formula",
+   "score": 0.394
+  },
+  {
+   "bbox": [
+    36.24,
+    681.98,
+    122.16,
+    720.38
+   ],
+   "label": "text",
+   "score": 0.688
+  },
+  {
+   "bbox": [
+    35.76,
+    705.74,
+    108.0,
+    719.9
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    383.28,
+    618.15,
+    460.32,
+    692.78
+   ],
+   "label": "seal",
+   "score": 0.767
+  },
+  {
+   "bbox": [
+    297.6,
+    694.22,
+    541.68,
+    721.82
+   ],
+   "label": "text",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    13.2,
+    815.64,
+    52.08,
+    826.92
+   ],
+   "label": "footer",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    419.76,
+    807.01,
+    561.36,
+    820.2
+   ],
+   "label": "footer",
+   "score": 0.971
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 34,
+ "page_id": "7605d34cd44d7082-p0034",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    19.68,
+    161.74,
+    546.48,
+    510.17
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Sl. No</td><td>Description Of Supply</td><td>LOA/PO No with Date</td><td>Full postal address &amp; phone no. of the client</td><td>Order Value</td><td>Scheduled Delivery Period</td><td>Actual Delivery Period</td><td>Remarks</td></tr><tr><td>(1)</td><td>(2)</td><td>(3)</td><td>(4)</td><td>(5)</td><td>(6)</td><td>(7)</td><td>(8)</td></tr><tr><td>1.</td><td>Style valve key 5116877413 73331 ct 14-1-2026</td><td>GEMC-</td><td>90CL Aumaha Rofin</td><td>4,62,100</td><td>12-2-2025</td><td>7-3-2025</td><td></td></tr><tr><td>2-</td><td>F Shape Wheel Key 5116877310 7159</td><td>GEMC-</td><td>90CL Panipat Rofin</td><td>1,37,200</td><td>27-4-2026</td><td>26-3-2026</td><td></td></tr><tr><td>3.</td><td>S type Wheel Key 51168777 5189304</td><td>GEMC-</td><td>90CL Mathura Rofin</td><td>3,39,800</td><td>17-10-2024</td><td>4-11-2024</td><td></td></tr><tr><td></td><td></td><td></td><td>Matured</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Matured</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description Of Supply"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LOA/PO No with Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Full postal address & phone no. of the client"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order Value"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Scheduled Delivery Period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Actual Delivery Period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(1)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(2)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(3)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(4)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(5)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(6)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(7)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(8)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Style valve key 5116877413 73331 ct 14-1-2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GEMC-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90CL Aumaha Rofin"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,62,100"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12-2-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7-3-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F Shape Wheel Key 5116877310 7159"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GEMC-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90CL Panipat Rofin"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,37,200"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27-4-2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26-3-2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S type Wheel Key 51168777 5189304"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GEMC-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90CL Mathura Rofin"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,39,800"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17-10-2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4-11-2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Matured"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Matured"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "A. K. Darmann\nName of Bidder\nMODERN MACHINERY MART\nKLKATA\n(Signature of the authorised signatory of bidder with stamp, date & place)\nJob Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604\nAnnexure 2.1\nPast Track Record (PTR)/Experience details\nSl. No | Description Of Supply | LOA/PO No with Date | Full postal address & phone no. of the client | Order Value | Scheduled Delivery Period | Actual Delivery Period | Remarks\n(1) | (2) | (3) | (4) | (5) | (6) | (7) | (8)\n1. | Style valve key 5116877413 73331 ct 14-1-2026 | GEMC- | 90CL Aumaha Rofin | 4,62,100 | 12-2-2025 | 7-3-2025 | \n2- | F Shape Wheel Key 5116877310 7159 | GEMC- | 90CL Panipat Rofin | 1,37,200 | 27-4-2026 | 26-3-2026 | \n3. | S type Wheel Key 51168777 5189304 | GEMC- | 90CL Mathura Rofin | 3,39,800 | 17-10-2024 | 4-11-2024 | \n |  |  | Matured |  |  |  | \n |  |  | Matured |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \nTender: PUR1011604 Page 19 of 76\nSys. Gen."
+}

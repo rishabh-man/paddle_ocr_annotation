@@ -1,0 +1,379 @@
+{
+ "answer_key": "1ce76814089607ff52243f1eb9c853cc8eb370e567dfcbf0f16b7fd87c7bb489",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    221.71,
+    188.63,
+    372.39,
+    205.19
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(Domestic Open Tender)"
+  },
+  {
+   "bbox": [
+    222.67,
+    220.07,
+    371.67,
+    236.63
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "TENDER DOCUMENT"
+  },
+  {
+   "bbox": [
+    280.25,
+    252.23,
+    314.09,
+    268.07
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "FOR"
+  },
+  {
+   "bbox": [
+    82.54,
+    284.39,
+    511.32,
+    301.91
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months"
+  },
+  {
+   "bbox": [
+    246.9,
+    318.23,
+    346.96,
+    333.83
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "[PUR-IIS-1012303]"
+  },
+  {
+   "bbox": [
+    219.55,
+    350.87,
+    374.79,
+    367.91
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Tender No: PUR1012303"
+  },
+  {
+   "bbox": [
+    231.07,
+    400.07,
+    363.27,
+    416.87
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Tender Type: Service"
+  },
+  {
+   "bbox": [
+    168.68,
+    432.22,
+    424.46,
+    449.26
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Location of Execution: Numaligarh, Assam"
+  },
+  {
+   "bbox": [
+    71.74,
+    484.78,
+    523.08,
+    504.7
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Bidder’s offer ref: ________________ Dtd. ________________"
+  },
+  {
+   "bbox": [
+    188.84,
+    540.22,
+    405.5,
+    564.7
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "PART-I: UNPRICED BID"
+  },
+  {
+   "bbox": [
+    198.67,
+    621.1,
+    394.71,
+    638.86
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "PREPARED & ISSUED BY"
+  },
+  {
+   "bbox": [
+    155.72,
+    675.58,
+    437.18,
+    713.97
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "NUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)"
+  },
+  {
+   "bbox": [
+    156.44,
+    74.64,
+    445.58,
+    172.07
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    158.12,
+    75.36,
+    332.56,
+    171.35
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA ENTERPRISE"
+  },
+  {
+   "bbox": [
+    464.05,
+    665.02,
+    540.35,
+    727.89
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "d5f628b3be7424263a9e077a0207dcf7d48f75faa32fa38a2e4bbd94f53abd35",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    156.44,
+    74.64,
+    445.58,
+    172.07
+   ],
+   "label": "image",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    158.12,
+    75.36,
+    332.56,
+    171.35
+   ],
+   "label": "header",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    343.6,
+    78.24,
+    445.1,
+    169.67
+   ],
+   "label": "image",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    221.71,
+    188.63,
+    372.39,
+    205.19
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    222.67,
+    220.07,
+    371.67,
+    236.63
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    280.25,
+    252.23,
+    314.09,
+    268.07
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    82.54,
+    284.39,
+    511.32,
+    301.91
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    246.9,
+    318.23,
+    346.96,
+    333.83
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    219.55,
+    350.87,
+    374.79,
+    367.91
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    231.07,
+    400.07,
+    363.27,
+    416.87
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    168.68,
+    432.22,
+    424.46,
+    449.26
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    71.74,
+    484.78,
+    523.08,
+    504.7
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    188.84,
+    540.22,
+    405.5,
+    564.7
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    198.67,
+    621.1,
+    394.71,
+    638.86
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    155.72,
+    675.58,
+    437.18,
+    713.97
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    464.05,
+    665.02,
+    540.35,
+    727.89
+   ],
+   "label": "image",
+   "score": 0.872
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 107,
+ "page_id": "c5fbca510b61714a-p0107",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "(Domestic Open Tender)\nTENDER DOCUMENT\nFOR\nProcurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\n[PUR-IIS-1012303]\nTender No: PUR1012303\nTender Type: Service\nLocation of Execution: Numaligarh, Assam\nBidder’s offer ref: ________________ Dtd. ________________\nPART-I: UNPRICED BID\nPREPARED & ISSUED BY\nNUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)\n\nNUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA ENTERPRISE\n"
+}

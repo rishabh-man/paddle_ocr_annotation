@@ -1,0 +1,1050 @@
+{
+ "answer_key": "24e6135149d5f2e606595211a97fb2da6779596805429872c2282a89d5bbf390",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    223.92,
+    9.6,
+    478.08,
+    71.99
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Governments of India\nसिक्ख, लाख, पत्र, पंचक्रा, उद्योग, मंत्रालय\nMinistry of Micro, Small and Medium Enterprises"
+  },
+  {
+   "bbox": [
+    203.52,
+    93.11,
+    497.28,
+    138.94
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "UDYAM\nREGISTRATION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    106.32,
+    244.53,
+    207.12,
+    258.2
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "TYPE OF ENTERPRISE"
+  },
+  {
+   "bbox": [
+    287.04,
+    245.73,
+    323.52,
+    258.92
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "MICRO"
+  },
+  {
+   "bbox": [
+    450.96,
+    245.73,
+    536.88,
+    260.12
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "MANUFACTURING"
+  },
+  {
+   "bbox": [
+    81.6,
+    273.56,
+    232.56,
+    290.6
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "UDYAM REGISTRATION NUMBER"
+  },
+  {
+   "bbox": [
+    103.2,
+    299.48,
+    207.36,
+    314.36
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "NAME OF ENTERPRISE"
+  },
+  {
+   "bbox": [
+    103.44,
+    326.11,
+    207.6,
+    350.11
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "SOCIAL CATEGORY OF\nENTREPRENEUR"
+  },
+  {
+   "bbox": [
+    376.08,
+    276.44,
+    478.56,
+    290.12
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "UDYAM-WB-10-0007504"
+  },
+  {
+   "bbox": [
+    351.36,
+    301.64,
+    502.08,
+    315.56
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "M/S MODERN MACHINERY MART"
+  },
+  {
+   "bbox": [
+    409.92,
+    333.55,
+    444.96,
+    346.03
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "General"
+  },
+  {
+   "bbox": [
+    118.08,
+    364.27,
+    194.88,
+    378.67
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "NAME OF UNITS"
+  },
+  {
+   "bbox": [
+    104.16,
+    407.94,
+    205.68,
+    432.18
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "OFFICIAL ADDRESS OF\nENTERPRISE"
+  },
+  {
+   "bbox": [
+    416.4,
+    361.15,
+    456.48,
+    372.43
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Units Name"
+  },
+  {
+   "bbox": [
+    242.64,
+    371.71,
+    360.96,
+    383.95
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "1 MODERN MACHINERY MART"
+  },
+  {
+   "bbox": [
+    82.08,
+    460.01,
+    228.24,
+    484.49
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "DATE OF INCORPORATION / REGISTRATION OF ENTERPRISE"
+  },
+  {
+   "bbox": [
+    84.48,
+    494.33,
+    223.44,
+    520.01
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "DATE OF COMMENCEMENT OF\nPRODUCTION/BUSINESS"
+  },
+  {
+   "bbox": [
+    94.32,
+    542.08,
+    212.64,
+    565.36
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "NATIONAL INDUSTRY\nCLASSIFICATION CODE(S)"
+  },
+  {
+   "bbox": [
+    78.96,
+    586.0,
+    227.76,
+    601.83
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "DATE OF UDYAM REGISTRATION"
+  },
+  {
+   "bbox": [
+    403.2,
+    467.21,
+    447.84,
+    478.97
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "23/04/1965"
+  },
+  {
+   "bbox": [
+    403.68,
+    502.73,
+    448.08,
+    515.21
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "23/04/1965"
+  },
+  {
+   "bbox": [
+    402.72,
+    589.12,
+    446.64,
+    601.11
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "23/11/2020"
+  },
+  {
+   "bbox": [
+    70.8,
+    635.43,
+    212.88,
+    649.11
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "For any assistance, you may contact:"
+  },
+  {
+   "bbox": [
+    68.16,
+    660.15,
+    121.68,
+    688.94
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "1. DIC\n2. MSME-DI"
+  },
+  {
+   "bbox": [
+    155.76,
+    660.39,
+    207.6,
+    689.18
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "KOLKOTA\nKOLKATA"
+  },
+  {
+   "bbox": [
+    505.68,
+    663.75,
+    585.36,
+    753.01
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "BE A CHAMPI with the Ministry of MSME"
+  },
+  {
+   "bbox": [
+    74.64,
+    0.0,
+    212.88,
+    87.11
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    518.64,
+    1.2,
+    591.12,
+    49.19
+   ],
+   "id": "p028",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    71.76,
+    143.74,
+    589.92,
+    231.81
+   ],
+   "id": "p029",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    216.72,
+    175.18,
+    306.0,
+    199.41
+   ],
+   "id": "p030",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Our small hands to\nmake you LARGE"
+  },
+  {
+   "bbox": [
+    239.76,
+    389.46,
+    585.6,
+    453.06
+   ],
+   "id": "p031",
+   "label": "table",
+   "order": null,
+   "text": "Flat/Door/Block No. | 18 | Name of Premises/ Building | PNB BULIDING\nVillage/Town | KOLKATA | Block | KOLKATA\nRoad/Street/Lane | N S ROAD | City | Kolkata\nState | WEST BENGAL | District | KOLKOTA , Pin 700001\nMobile | 9831713982 | Email: | mm_mart@rediffmail.com"
+  },
+  {
+   "bbox": [
+    238.32,
+    527.92,
+    585.12,
+    580.48
+   ],
+   "id": "p032",
+   "label": "table",
+   "order": null,
+   "text": "SNo. | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit | Ac\n1 | 25 - Manufacture of fabricated metal products, except machinery and equipment | 2599 - Manufacture of other fabricated metal products n.e.c. | 25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products) | Manul"
+  },
+  {
+   "bbox": [
+    211.2,
+    610.71,
+    471.6,
+    633.99
+   ],
+   "id": "p033",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Disclaimer: This is computer generated statement, no signature required.\nPrinted from https://udyamregistration.gov.in"
+  },
+  {
+   "bbox": [
+    373.44,
+    707.18,
+    432.0,
+    767.41
+   ],
+   "id": "p034",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    83.76,
+    729.98,
+    369.36,
+    742.93
+   ],
+   "id": "p035",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Visit : www.msme.gov.in ; www.dcmsme.gov.in ; www.champions.gov.in"
+  },
+  {
+   "bbox": [
+    69.12,
+    746.77,
+    360.72,
+    769.09
+   ],
+   "id": "p036",
+   "label": "footer",
+   "order": null,
+   "text": "Follow us @minmsme & @msmechampions"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "ec96ad6274150106c9631bfd4047f92dae7f2c09aa71f67719f9d582bcbea75a",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    74.64,
+    0.0,
+    212.88,
+    87.11
+   ],
+   "label": "image",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    223.92,
+    9.6,
+    478.08,
+    71.99
+   ],
+   "label": "text",
+   "score": 0.503
+  },
+  {
+   "bbox": [
+    518.64,
+    1.2,
+    591.12,
+    49.19
+   ],
+   "label": "header_image",
+   "score": 0.699
+  },
+  {
+   "bbox": [
+    203.52,
+    93.11,
+    497.28,
+    138.94
+   ],
+   "label": "paragraph_title",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    72.24,
+    143.26,
+    199.44,
+    228.45
+   ],
+   "label": "image",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    71.76,
+    143.74,
+    589.92,
+    231.81
+   ],
+   "label": "image",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    216.72,
+    175.18,
+    306.0,
+    199.41
+   ],
+   "label": "vision_footnote",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    365.52,
+    144.94,
+    490.08,
+    230.37
+   ],
+   "label": "image",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    495.6,
+    147.82,
+    588.48,
+    231.33
+   ],
+   "label": "image",
+   "score": 0.557
+  },
+  {
+   "bbox": [
+    106.32,
+    244.53,
+    207.12,
+    258.2
+   ],
+   "label": "text",
+   "score": 0.873
+  },
+  {
+   "bbox": [
+    287.04,
+    245.73,
+    323.52,
+    258.92
+   ],
+   "label": "text",
+   "score": 0.794
+  },
+  {
+   "bbox": [
+    450.96,
+    245.73,
+    536.88,
+    260.12
+   ],
+   "label": "text",
+   "score": 0.643
+  },
+  {
+   "bbox": [
+    81.6,
+    273.56,
+    232.56,
+    290.6
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    103.2,
+    299.48,
+    207.36,
+    314.36
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    103.44,
+    326.11,
+    207.6,
+    350.11
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    376.08,
+    276.44,
+    478.56,
+    290.12
+   ],
+   "label": "text",
+   "score": 0.801
+  },
+  {
+   "bbox": [
+    351.36,
+    301.64,
+    502.08,
+    315.56
+   ],
+   "label": "text",
+   "score": 0.852
+  },
+  {
+   "bbox": [
+    409.92,
+    333.55,
+    444.96,
+    346.03
+   ],
+   "label": "text",
+   "score": 0.802
+  },
+  {
+   "bbox": [
+    118.08,
+    364.27,
+    194.88,
+    378.67
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    104.16,
+    407.94,
+    205.68,
+    432.18
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    416.4,
+    361.15,
+    456.48,
+    372.43
+   ],
+   "label": "text",
+   "score": 0.501
+  },
+  {
+   "bbox": [
+    242.64,
+    371.71,
+    360.96,
+    383.95
+   ],
+   "label": "text",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    239.76,
+    389.46,
+    585.6,
+    453.06
+   ],
+   "label": "table",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    82.08,
+    460.01,
+    228.24,
+    484.49
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    84.48,
+    494.33,
+    223.44,
+    520.01
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    94.32,
+    542.08,
+    212.64,
+    565.36
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    78.96,
+    586.0,
+    227.76,
+    601.83
+   ],
+   "label": "text",
+   "score": 0.556
+  },
+  {
+   "bbox": [
+    403.2,
+    467.21,
+    447.84,
+    478.97
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    403.68,
+    502.73,
+    448.08,
+    515.21
+   ],
+   "label": "text",
+   "score": 0.854
+  },
+  {
+   "bbox": [
+    238.32,
+    527.92,
+    585.12,
+    580.48
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    402.72,
+    589.12,
+    446.64,
+    601.11
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    211.2,
+    610.71,
+    471.6,
+    633.99
+   ],
+   "label": "vision_footnote",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    70.8,
+    635.43,
+    212.88,
+    649.11
+   ],
+   "label": "text",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    68.16,
+    660.15,
+    121.68,
+    688.94
+   ],
+   "label": "text",
+   "score": 0.802
+  },
+  {
+   "bbox": [
+    155.76,
+    660.39,
+    207.6,
+    689.18
+   ],
+   "label": "text",
+   "score": 0.775
+  },
+  {
+   "bbox": [
+    83.76,
+    729.98,
+    369.36,
+    742.93
+   ],
+   "label": "vision_footnote",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    69.12,
+    746.77,
+    360.72,
+    769.09
+   ],
+   "label": "footer",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    373.44,
+    707.18,
+    432.0,
+    767.41
+   ],
+   "label": "image",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    505.68,
+    663.75,
+    585.36,
+    753.01
+   ],
+   "label": "text",
+   "score": 0.534
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 58,
+ "page_id": "7605d34cd44d7082-p0058",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    239.76,
+    389.46,
+    585.6,
+    453.06
+   ],
+   "block": "p031",
+   "html": "<table><tr><td>Flat/Door/Block No.</td><td>18</td><td>Name of Premises/ Building</td><td>PNB BULIDING</td></tr><tr><td>Village/Town</td><td>KOLKATA</td><td>Block</td><td>KOLKATA</td></tr><tr><td>Road/Street/Lane</td><td>N S ROAD</td><td>City</td><td>Kolkata</td></tr><tr><td>State</td><td>WEST BENGAL</td><td>District</td><td>KOLKOTA , Pin 700001</td></tr><tr><td>Mobile</td><td>9831713982</td><td>Email:</td><td>mm_mart@rediffmail.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Flat/Door/Block No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Premises/ Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB BULIDING"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Village/Town"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KOLKATA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KOLKATA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road/Street/Lane"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N S ROAD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kolkata"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WEST BENGAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KOLKOTA , Pin 700001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9831713982"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "mm_mart@rediffmail.com"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    238.32,
+    527.92,
+    585.12,
+    580.48
+   ],
+   "block": "p032",
+   "html": "<table><tr><td>SNo.</td><td>NIC 2 Digit</td><td>NIC 4 Digit</td><td>NIC 5 Digit</td><td>Ac</td></tr><tr><td>1</td><td>25 - Manufacture of fabricated metal products, except machinery and equipment</td><td>2599 - Manufacture of other fabricated metal products n.e.c.</td><td>25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products)</td><td>Manul</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SNo."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 2 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 4 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 5 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ac"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25 - Manufacture of fabricated metal products, except machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2599 - Manufacture of other fabricated metal products n.e.c."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manul"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Governments of India\nसिक्ख, लाख, पत्र, पंचक्रा, उद्योग, मंत्रालय\nMinistry of Micro, Small and Medium Enterprises\nUDYAM\nREGISTRATION CERTIFICATE\nTYPE OF ENTERPRISE\nMICRO\nMANUFACTURING\nUDYAM REGISTRATION NUMBER\nNAME OF ENTERPRISE\nSOCIAL CATEGORY OF\nENTREPRENEUR\nUDYAM-WB-10-0007504\nM/S MODERN MACHINERY MART\nGeneral\nNAME OF UNITS\nOFFICIAL ADDRESS OF\nENTERPRISE\nUnits Name\n1 MODERN MACHINERY MART\nDATE OF INCORPORATION / REGISTRATION OF ENTERPRISE\nDATE OF COMMENCEMENT OF\nPRODUCTION/BUSINESS\nNATIONAL INDUSTRY\nCLASSIFICATION CODE(S)\nDATE OF UDYAM REGISTRATION\n23/04/1965\n23/04/1965\n23/11/2020\nFor any assistance, you may contact:\n1. DIC\n2. MSME-DI\nKOLKOTA\nKOLKATA\nBE A CHAMPI with the Ministry of MSME\n\n\n\nOur small hands to\nmake you LARGE\nFlat/Door/Block No. | 18 | Name of Premises/ Building | PNB BULIDING\nVillage/Town | KOLKATA | Block | KOLKATA\nRoad/Street/Lane | N S ROAD | City | Kolkata\nState | WEST BENGAL | District | KOLKOTA , Pin 700001\nMobile | 9831713982 | Email: | mm_mart@rediffmail.com\nSNo. | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit | Ac\n1 | 25 - Manufacture of fabricated metal products, except machinery and equipment | 2599 - Manufacture of other fabricated metal products n.e.c. | 25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products) | Manul\nDisclaimer: This is computer generated statement, no signature required.\nPrinted from https://udyamregistration.gov.in\n\nVisit : www.msme.gov.in ; www.dcmsme.gov.in ; www.champions.gov.in\nFollow us @minmsme & @msmechampions"
+}

@@ -1,0 +1,391 @@
+{
+ "answer_key": "71215a9116437f8661bfe09ca63bcfdca1ec8a25ce494741c0d78dc47bcea3ab",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    209.7,
+    148.05,
+    382.46,
+    166.53
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "TO WHOM SO EVER IT MAY CONCERN"
+  },
+  {
+   "bbox": [
+    56.86,
+    213.32,
+    430.92,
+    236.12
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Order Description: Purchase Order for Internet Leased Lines at DC and DR locations"
+  },
+  {
+   "bbox": [
+    56.86,
+    244.03,
+    542.01,
+    310.74
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "This is to certify that M/s Bharti Airtel Limited has successfully supplied, installed and commissioned 10 Gbps Internet Leased Line (ILL) with dual last mile from different service provider for secondary with DDOS 1:10 scrubbing services at both DC & DR as per the purchase order PO00007413/1 dated 07.09.2021. Total value of Contract is Rs 7,68,00,000/- and the validity of this PO is 5 years."
+  },
+  {
+   "bbox": [
+    59.5,
+    314.1,
+    386.06,
+    336.42
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "The services provided by them are satisfactory during the contract period."
+  },
+  {
+   "bbox": [
+    60.46,
+    370.25,
+    166.76,
+    401.44
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "(T Govinda Rao)\nAsst. General Manager"
+  },
+  {
+   "bbox": [
+    62.14,
+    420.4,
+    142.52,
+    435.04
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Date: 02.09.2024"
+  },
+  {
+   "bbox": [
+    434.52,
+    23.28,
+    546.81,
+    74.39
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "भारतीय स्टेट बैंक\nभारतीय स्टेट बैंक\nSTATE BANK OF INDIA"
+  },
+  {
+   "bbox": [
+    13.92,
+    36.47,
+    146.84,
+    92.62
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    51.83,
+    337.86,
+    192.19,
+    374.33
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    123.81,
+    445.84,
+    207.54,
+    533.18
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    253.85,
+    711.46,
+    336.63,
+    770.49
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    452.76,
+    751.54,
+    566.97,
+    812.49
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "State Bank Global I.T. Centre,\nNetworking & Communication\n1st Floor, \"D\" Wing, Sector - 11,\nC.B.D. Belapur,\nNavi Mumbai - 400 614."
+  },
+  {
+   "bbox": [
+    316.48,
+    755.14,
+    418.21,
+    818.0
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "वैश्विक सू. प्रौ. केंद्र,\nनेटवर्किंग एवं संचार\nपहला तल, डी खंड,\nसेक्टर-11, सी.बी.डी. बेलापुर,\nनवी मुंबई -400 614."
+  },
+  {
+   "bbox": [
+    176.83,
+    761.62,
+    281.68,
+    822.8
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "स्टेट बैंक वैश्विक सू. प्र. केंद्र,\nनेटवर्किंग आणि संप्रेषण\nपहिला मजला, डी विंग,\nसेक्टर-११, सी.बी.डी. बेलापूर,\nनवी मुंबई -४०० ६१४."
+  },
+  {
+   "bbox": [
+    62.14,
+    765.93,
+    148.04,
+    807.69
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": "bank.sbi\n022 2753 7730\ndgmit.nw@sbi.co.in"
+  },
+  {
+   "bbox": [
+    283.12,
+    806.25,
+    313.6,
+    824.0
+   ],
+   "id": "p016",
+   "label": "number",
+   "order": null,
+   "text": "100"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "157de92dc4026909a515c59f6e3a9396129ac73dc3840050baddaeab17db7476",
+  "variant": "original",
+  "width_px": 2484
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    13.92,
+    36.47,
+    146.84,
+    92.62
+   ],
+   "label": "header_image",
+   "score": 0.728
+  },
+  {
+   "bbox": [
+    434.52,
+    23.28,
+    546.81,
+    74.39
+   ],
+   "label": "header",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    209.7,
+    148.05,
+    382.46,
+    166.53
+   ],
+   "label": "doc_title",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    56.86,
+    213.32,
+    430.92,
+    236.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.746
+  },
+  {
+   "bbox": [
+    56.86,
+    244.03,
+    542.01,
+    310.74
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    59.5,
+    314.1,
+    386.06,
+    336.42
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    51.83,
+    337.86,
+    192.19,
+    374.33
+   ],
+   "label": "image",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    60.46,
+    370.25,
+    166.76,
+    401.44
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    62.14,
+    420.4,
+    142.52,
+    435.04
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    123.81,
+    445.84,
+    207.54,
+    533.18
+   ],
+   "label": "image",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    253.85,
+    711.46,
+    336.63,
+    770.49
+   ],
+   "label": "footer_image",
+   "score": 0.635
+  },
+  {
+   "bbox": [
+    62.14,
+    765.93,
+    148.04,
+    807.69
+   ],
+   "label": "footer",
+   "score": 0.695
+  },
+  {
+   "bbox": [
+    176.83,
+    761.62,
+    281.68,
+    822.8
+   ],
+   "label": "footer",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    316.48,
+    755.14,
+    418.21,
+    818.0
+   ],
+   "label": "footer",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    283.12,
+    806.25,
+    313.6,
+    824.0
+   ],
+   "label": "number",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    452.76,
+    751.54,
+    566.97,
+    812.49
+   ],
+   "label": "footer",
+   "score": 0.854
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 38,
+ "page_id": "c5fbca510b61714a-p0038",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "TO WHOM SO EVER IT MAY CONCERN\nOrder Description: Purchase Order for Internet Leased Lines at DC and DR locations\nThis is to certify that M/s Bharti Airtel Limited has successfully supplied, installed and commissioned 10 Gbps Internet Leased Line (ILL) with dual last mile from different service provider for secondary with DDOS 1:10 scrubbing services at both DC & DR as per the purchase order PO00007413/1 dated 07.09.2021. Total value of Contract is Rs 7,68,00,000/- and the validity of this PO is 5 years.\nThe services provided by them are satisfactory during the contract period.\n(T Govinda Rao)\nAsst. General Manager\nDate: 02.09.2024\nभारतीय स्टेट बैंक\nभारतीय स्टेट बैंक\nSTATE BANK OF INDIA\n\n\n\n\nState Bank Global I.T. Centre,\nNetworking & Communication\n1st Floor, \"D\" Wing, Sector - 11,\nC.B.D. Belapur,\nNavi Mumbai - 400 614.\nवैश्विक सू. प्रौ. केंद्र,\nनेटवर्किंग एवं संचार\nपहला तल, डी खंड,\nसेक्टर-11, सी.बी.डी. बेलापुर,\nनवी मुंबई -400 614.\nस्टेट बैंक वैश्विक सू. प्र. केंद्र,\nनेटवर्किंग आणि संप्रेषण\nपहिला मजला, डी विंग,\nसेक्टर-११, सी.बी.डी. बेलापूर,\nनवी मुंबई -४०० ६१४.\nbank.sbi\n022 2753 7730\ndgmit.nw@sbi.co.in\n100"
+}

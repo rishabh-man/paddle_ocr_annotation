@@ -1,0 +1,432 @@
+{
+ "answer_key": "f58c47e76e0a8cb403ac68d952de903e08bf432e1ac72e55cc2df6a16947f68a",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    74.16,
+    98.87,
+    473.04,
+    113.98
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "A. CHECKLIST FOR DOCUMENT SUBMISSION WITH UNPRICED OFFER"
+  },
+  {
+   "bbox": [
+    432.24,
+    715.1,
+    507.6,
+    774.37
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "RY MART*MODERN\nKOLMTA"
+  },
+  {
+   "bbox": [
+    493.2,
+    36.47,
+    536.64,
+    77.51
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    62.16,
+    78.23,
+    220.08,
+    90.23
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    66.48,
+    150.7,
+    552.0,
+    746.77
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "SN | Document/Annexure | Applicability\n1 | Documents in support of PQC Including Bidder Experience Details - Refer Annexure 2.1 | Applicable\n2 | Duly signed & Sealed Technical Specification, Datasheet and any other documents in support of Technical Specification (if any) | Applicable\n3 | Agreed Terms & Conditions (ATC) - Duly filled, signed & sealed by authorised signatory on each page of the document. | Applicable\n4 | Bidder Details - Refer Annexure 2 | Applicable\n5 | Self-Declaration of Debarment / Blacklisting / Holiday listing - Refer Annexure 8 | Applicable\n6 | Self-Declaration of Conflict-of-interest free bid - Refer Annexure 9 | Applicable\n7 | Indemnity Bond cum Undertaking - Refer Annexure 10 | Applicable\n8 | Special tender clause on procurement from a bidder from a country which shares land border with India - Refer Annexure 6 Form A: Certificate of Compliance - Refer Annexure 6.1 | Applicable\n9 | Domestically Manufactured Iron & Steel Products (DMI&SP) Policy (Including Gazette Notification) - Revised Dec 2025 - Refer Annexure 5 In case Bidder's Quoted Price (Item wise basis) is more than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.1: Form-1 Affidavit - For Compliance with Melt & Pour Requirements and/or Domestic Value Addition Requirements - Annexure 5.1 Includes Form 1A Annexure 5.2: Undertaking - For bidder who are Selling agents / Authorized distributors / Authorized Dealers / Authorized Supply Houses Annexure 5.3: Undertaking - For item rate / EPC / Package Contracts OR In case Bidder's Quoted Price (Item wise basis) is less than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.4: Undertaking - For Non-Applicability of DMI&SP Policy OR | Not Applicable\n10 | NRL's Policy for Micro and Small Enterprises (MSEs) & Start- Ups- Refer Annexure 3 a) UDYAM Registration certificate b) Manufacturer declaration in Agreed Terms & Conditions. | Applicable\n11 | Policy to provide Purchase Preference linked with Local Content (PP-LC) under Make in India (PPP-MII)- Refer Annexure 4. a) Format 2A : Declaration/ Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.1) b) Format 2AA : Format for calculation of Local Content in Goods. (Format attached in Annexure 4.2) | a) Not Applicable b) Not Applicable"
+  },
+  {
+   "bbox": [
+    360.0,
+    765.97,
+    558.96,
+    778.69
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    27.12,
+    801.49,
+    66.0,
+    813.48
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    438.24,
+    801.97,
+    575.04,
+    814.44
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 3 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "38a6ca89a91df581992821b66705a8562dc33fa5f2a2eb7e8f8e9966f0735a12",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    62.16,
+    78.23,
+    220.08,
+    90.23
+   ],
+   "label": "header",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    493.2,
+    36.47,
+    536.64,
+    77.51
+   ],
+   "label": "header_image",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    74.16,
+    98.87,
+    473.04,
+    113.98
+   ],
+   "label": "paragraph_title",
+   "score": 0.663
+  },
+  {
+   "bbox": [
+    66.48,
+    150.7,
+    552.0,
+    746.77
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    432.24,
+    715.1,
+    507.6,
+    774.37
+   ],
+   "label": "seal",
+   "score": 0.828
+  },
+  {
+   "bbox": [
+    360.0,
+    765.97,
+    558.96,
+    778.69
+   ],
+   "label": "footer",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    27.12,
+    801.49,
+    66.0,
+    813.48
+   ],
+   "label": "footer",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    438.24,
+    801.97,
+    575.04,
+    814.44
+   ],
+   "label": "footer",
+   "score": 0.956
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 22,
+ "page_id": "7605d34cd44d7082-p0022",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    66.48,
+    150.7,
+    552.0,
+    746.77
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>SN</td><td>Document/Annexure</td><td>Applicability</td></tr><tr><td>1</td><td>Documents in support of PQC Including Bidder Experience Details - Refer Annexure 2.1</td><td>Applicable</td></tr><tr><td>2</td><td>Duly signed &amp; Sealed Technical Specification, Datasheet and any other documents in support of Technical Specification (if any)</td><td>Applicable</td></tr><tr><td>3</td><td>Agreed Terms &amp; Conditions (ATC) - Duly filled, signed &amp; sealed by authorised signatory on each page of the document.</td><td>Applicable</td></tr><tr><td>4</td><td>Bidder Details - Refer Annexure 2</td><td>Applicable</td></tr><tr><td>5</td><td>Self-Declaration of Debarment / Blacklisting / Holiday listing - Refer Annexure 8</td><td>Applicable</td></tr><tr><td>6</td><td>Self-Declaration of Conflict-of-interest free bid - Refer Annexure 9</td><td>Applicable</td></tr><tr><td>7</td><td>Indemnity Bond cum Undertaking - Refer Annexure 10</td><td>Applicable</td></tr><tr><td>8</td><td>Special tender clause on procurement from a bidder from a country which shares land border with India - Refer Annexure 6 Form A: Certificate of Compliance - Refer Annexure 6.1</td><td>Applicable</td></tr><tr><td>9</td><td>Domestically Manufactured Iron &amp; Steel Products (DMI&amp;SP) Policy (Including Gazette Notification) - Revised Dec 2025 - Refer Annexure 5 In case Bidder&#x27;s Quoted Price (Item wise basis) is more than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.1: Form-1 Affidavit - For Compliance with Melt &amp; Pour Requirements and/or Domestic Value Addition Requirements - Annexure 5.1 Includes Form 1A Annexure 5.2: Undertaking - For bidder who are Selling agents / Authorized distributors / Authorized Dealers / Authorized Supply Houses Annexure 5.3: Undertaking - For item rate / EPC / Package Contracts OR In case Bidder&#x27;s Quoted Price (Item wise basis) is less than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.4: Undertaking - For Non-Applicability of DMI&amp;SP Policy OR</td><td>Not Applicable</td></tr><tr><td>10</td><td>NRL&#x27;s Policy for Micro and Small Enterprises (MSEs) &amp; Start- Ups- Refer Annexure 3 a) UDYAM Registration certificate b) Manufacturer declaration in Agreed Terms &amp; Conditions.</td><td>Applicable</td></tr><tr><td>11</td><td>Policy to provide Purchase Preference linked with Local Content (PP-LC) under Make in India (PPP-MII)- Refer Annexure 4. a) Format 2A : Declaration/ Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.1) b) Format 2AA : Format for calculation of Local Content in Goods. (Format attached in Annexure 4.2)</td><td>a) Not Applicable b) Not Applicable</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Document/Annexure"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicability"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Documents in support of PQC Including Bidder Experience Details - Refer Annexure 2.1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Duly signed & Sealed Technical Specification, Datasheet and any other documents in support of Technical Specification (if any)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Agreed Terms & Conditions (ATC) - Duly filled, signed & sealed by authorised signatory on each page of the document."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder Details - Refer Annexure 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Self-Declaration of Debarment / Blacklisting / Holiday listing - Refer Annexure 8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Self-Declaration of Conflict-of-interest free bid - Refer Annexure 9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indemnity Bond cum Undertaking - Refer Annexure 10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Special tender clause on procurement from a bidder from a country which shares land border with India - Refer Annexure 6 Form A: Certificate of Compliance - Refer Annexure 6.1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Domestically Manufactured Iron & Steel Products (DMI&SP) Policy (Including Gazette Notification) - Revised Dec 2025 - Refer Annexure 5 In case Bidder's Quoted Price (Item wise basis) is more than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.1: Form-1 Affidavit - For Compliance with Melt & Pour Requirements and/or Domestic Value Addition Requirements - Annexure 5.1 Includes Form 1A Annexure 5.2: Undertaking - For bidder who are Selling agents / Authorized distributors / Authorized Dealers / Authorized Supply Houses Annexure 5.3: Undertaking - For item rate / EPC / Package Contracts OR In case Bidder's Quoted Price (Item wise basis) is less than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.4: Undertaking - For Non-Applicability of DMI&SP Policy OR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Not Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL's Policy for Micro and Small Enterprises (MSEs) & Start- Ups- Refer Annexure 3 a) UDYAM Registration certificate b) Manufacturer declaration in Agreed Terms & Conditions."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Policy to provide Purchase Preference linked with Local Content (PP-LC) under Make in India (PPP-MII)- Refer Annexure 4. a) Format 2A : Declaration/ Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.1) b) Format 2AA : Format for calculation of Local Content in Goods. (Format attached in Annexure 4.2)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a) Not Applicable b) Not Applicable"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "A. CHECKLIST FOR DOCUMENT SUBMISSION WITH UNPRICED OFFER\nRY MART*MODERN\nKOLMTA\n\nNRL Tender Ref. No: PUR1011604\nSN | Document/Annexure | Applicability\n1 | Documents in support of PQC Including Bidder Experience Details - Refer Annexure 2.1 | Applicable\n2 | Duly signed & Sealed Technical Specification, Datasheet and any other documents in support of Technical Specification (if any) | Applicable\n3 | Agreed Terms & Conditions (ATC) - Duly filled, signed & sealed by authorised signatory on each page of the document. | Applicable\n4 | Bidder Details - Refer Annexure 2 | Applicable\n5 | Self-Declaration of Debarment / Blacklisting / Holiday listing - Refer Annexure 8 | Applicable\n6 | Self-Declaration of Conflict-of-interest free bid - Refer Annexure 9 | Applicable\n7 | Indemnity Bond cum Undertaking - Refer Annexure 10 | Applicable\n8 | Special tender clause on procurement from a bidder from a country which shares land border with India - Refer Annexure 6 Form A: Certificate of Compliance - Refer Annexure 6.1 | Applicable\n9 | Domestically Manufactured Iron & Steel Products (DMI&SP) Policy (Including Gazette Notification) - Revised Dec 2025 - Refer Annexure 5 In case Bidder's Quoted Price (Item wise basis) is more than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.1: Form-1 Affidavit - For Compliance with Melt & Pour Requirements and/or Domestic Value Addition Requirements - Annexure 5.1 Includes Form 1A Annexure 5.2: Undertaking - For bidder who are Selling agents / Authorized distributors / Authorized Dealers / Authorized Supply Houses Annexure 5.3: Undertaking - For item rate / EPC / Package Contracts OR In case Bidder's Quoted Price (Item wise basis) is less than INR 5 lakhs. Following declaration need to be submitted. Annexure 5.4: Undertaking - For Non-Applicability of DMI&SP Policy OR | Not Applicable\n10 | NRL's Policy for Micro and Small Enterprises (MSEs) & Start- Ups- Refer Annexure 3 a) UDYAM Registration certificate b) Manufacturer declaration in Agreed Terms & Conditions. | Applicable\n11 | Policy to provide Purchase Preference linked with Local Content (PP-LC) under Make in India (PPP-MII)- Refer Annexure 4. a) Format 2A : Declaration/ Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.1) b) Format 2AA : Format for calculation of Local Content in Goods. (Format attached in Annexure 4.2) | a) Not Applicable b) Not Applicable\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nTender: PUR1011604 Page 3 of 76"
+}

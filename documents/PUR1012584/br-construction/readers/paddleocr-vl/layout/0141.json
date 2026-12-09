@@ -1,0 +1,1450 @@
+{
+ "answer_key": "296e52ef8d0ec187730db90370baa1eefc2872b4dd7e7f07a44b5111a3930ae0",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    20.4,
+    60.48,
+    184.32,
+    71.76
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Balance Sheet as at 31st March 2025"
+  },
+  {
+   "bbox": [
+    429.84,
+    61.68,
+    484.32,
+    71.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "₹ in rupees"
+  },
+  {
+   "bbox": [
+    20.88,
+    609.12,
+    123.6,
+    618.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "As per our report of even date"
+  },
+  {
+   "bbox": [
+    20.88,
+    617.52,
+    159.84,
+    627.36
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "For AKHIL AGARWAL AND ASSOCIATES"
+  },
+  {
+   "bbox": [
+    20.88,
+    627.12,
+    100.56,
+    634.8
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Chartered Accountants"
+  },
+  {
+   "bbox": [
+    20.88,
+    634.56,
+    80.4,
+    644.16
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "(FRN: 0329255E)"
+  },
+  {
+   "bbox": [
+    381.6,
+    625.2,
+    484.32,
+    635.76
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "For M/s B. R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    20.16,
+    665.76,
+    36.96,
+    673.92
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Sd/-"
+  },
+  {
+   "bbox": [
+    19.92,
+    669.12,
+    122.4,
+    720.48
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Sd/-\nAKHIL AGARWAL\nPartner\nMembership No.: 538404\nUDIN : 25538404BMLEVV1000\nPlace: JORHAT\nDate: 20/10/2025"
+  },
+  {
+   "bbox": [
+    387.12,
+    673.92,
+    469.2,
+    698.88
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Sd/-\nGAURAV KR AGARWAL\nPartner"
+  },
+  {
+   "bbox": [
+    19.44,
+    14.16,
+    330.72,
+    50.64
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "B R CONSTRUCTION\nN.A., HOSPITAL ROAD, BOKAKHAT, BOKAKHAT, GOLAGHAT-785612"
+  },
+  {
+   "bbox": [
+    412.08,
+    26.64,
+    483.84,
+    38.4
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "(F.Y. 2024-2025)"
+  },
+  {
+   "bbox": [
+    19.2,
+    70.8,
+    485.52,
+    590.64
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Note No. | As at 31st March 2025 | As at 31st March 2024\nPARTNERS' FUNDS AND LIABILITIES |  |  | \nPartners' Funds | 3 | - | -\nPartners' Capital Account |  | (89,16,693.00) | (40,66,693.00)\n(i) Partners' Contribution |  | 50,49,446.00 | 46,64,684.00\n(ii) Partners' Current Account |  | - | -\nReserves and surplus |  | (38,67,247.00) | 5,97,991.00\nNon-current liabilities |  |  | \nLong-term borrowings | 4 | 31,27,606.00 | 31,27,606.00\nDeferred tax liabilities (Net) |  | - | -\nOther long term liabilities |  | - | -\nLong-term provisions | 5 | - | -\n |  | 31,27,606.00 | 31,27,606.00\nCurrent liabilities |  |  | \nShort-term borrowings |  | - | -\nTrade payables | 6 |  | \n(A) Micro,small and medium enterprises |  | - | -\n(B) Others |  | 2,09,73,445.00 | 1,74,53,921.00\nOther current liabilities | 7 | 50,89,578.00 | 49,86,098.00\nShort-term provisions |  | 2,48,240.00 | 2,45,680.00\n |  | 2,63,11,263.00 | 2,26,85,699.00\nTOTAL |  | 2,55,71,622.00 | 2,64,11,296.00\nASSETS |  |  | \nNon-current assets |  |  | \nProperty,Plant and Equipment and Intangible assets | 8 | 4,53,553.00 | 4,44,516.00\nIntangible assets |  | - | -\nCapital work-in-Progress |  | - | -\nIntangible assets under development |  | - | -\n |  |  | \nNon-current investments |  | - | -\nDeferred tax assets (net) |  | - | -\nLong-term loans and advances | 9 | - | -\nOther non-current assets |  | - | -\n |  | 4,53,553.00 | 4,44,516.00\nCurrent assets |  |  | \nCurrent investments | 10 | 29,06,421.00 | 11,34,568.00\nInventories | 11 | 11,59,120.00 | 45,59,500.00\nTrade receivables | 12 | 18,34,577.00 | 12,46,828.00\nCash and Bank Balances | 13 | 4,04,193.00 | 22,99,508.00\nShort-term loans and advances |  | 29,25,443.00 | 19,25,474.00\nOther current assets | 14 | 1,58,88,315.00 | 1,48,00,902.00\n |  | 2,51,18,069.00 | 2,59,66,780.00\nTOTAL |  | 2,55,71,622.00 | 2,64,11,296.00\nBrief about the Entity | 1 |  | \nSummary of significant accounting policies | 2 |  | "
+  },
+  {
+   "bbox": [
+    20.4,
+    598.32,
+    261.12,
+    608.16
+   ],
+   "id": "p014",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "The accompanying notes are an integral part of the financial statements."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "f7b9582db054027d47699ff712854ea0db340d162faa180171e86f5d5f0e8fc9",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    20.4,
+    15.84,
+    81.36,
+    26.16
+   ],
+   "label": "header",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    20.16,
+    16.56,
+    115.44,
+    36.96
+   ],
+   "label": "header",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    20.16,
+    27.6,
+    115.68,
+    37.44
+   ],
+   "label": "header",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    19.44,
+    14.16,
+    330.72,
+    50.64
+   ],
+   "label": "header",
+   "score": 0.555
+  },
+  {
+   "bbox": [
+    412.08,
+    26.64,
+    483.84,
+    38.4
+   ],
+   "label": "header",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    20.64,
+    37.68,
+    330.48,
+    50.4
+   ],
+   "label": "header",
+   "score": 0.736
+  },
+  {
+   "bbox": [
+    20.4,
+    60.48,
+    184.32,
+    71.76
+   ],
+   "label": "text",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    429.84,
+    61.68,
+    484.32,
+    71.52
+   ],
+   "label": "text",
+   "score": 0.516
+  },
+  {
+   "bbox": [
+    19.2,
+    70.8,
+    485.52,
+    590.64
+   ],
+   "label": "table",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    20.4,
+    598.32,
+    261.12,
+    608.16
+   ],
+   "label": "vision_footnote",
+   "score": 0.675
+  },
+  {
+   "bbox": [
+    20.88,
+    609.12,
+    123.6,
+    618.0
+   ],
+   "label": "text",
+   "score": 0.616
+  },
+  {
+   "bbox": [
+    20.88,
+    617.52,
+    159.84,
+    627.36
+   ],
+   "label": "text",
+   "score": 0.441
+  },
+  {
+   "bbox": [
+    20.88,
+    627.12,
+    100.56,
+    634.8
+   ],
+   "label": "text",
+   "score": 0.477
+  },
+  {
+   "bbox": [
+    20.88,
+    634.56,
+    80.4,
+    644.16
+   ],
+   "label": "text",
+   "score": 0.572
+  },
+  {
+   "bbox": [
+    381.6,
+    625.2,
+    484.32,
+    635.76
+   ],
+   "label": "text",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    20.16,
+    665.76,
+    36.96,
+    673.92
+   ],
+   "label": "text",
+   "score": 0.697
+  },
+  {
+   "bbox": [
+    20.88,
+    674.16,
+    82.56,
+    682.8
+   ],
+   "label": "text",
+   "score": 0.608
+  },
+  {
+   "bbox": [
+    20.64,
+    683.04,
+    48.48,
+    690.72
+   ],
+   "label": "text",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    20.88,
+    689.52,
+    105.6,
+    697.92
+   ],
+   "label": "text",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    19.92,
+    669.12,
+    122.4,
+    720.48
+   ],
+   "label": "text",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    20.64,
+    697.2,
+    121.68,
+    706.08
+   ],
+   "label": "text",
+   "score": 0.569
+  },
+  {
+   "bbox": [
+    20.64,
+    705.36,
+    74.88,
+    713.04
+   ],
+   "label": "text",
+   "score": 0.573
+  },
+  {
+   "bbox": [
+    20.64,
+    713.76,
+    78.0,
+    722.4
+   ],
+   "label": "text",
+   "score": 0.648
+  },
+  {
+   "bbox": [
+    387.12,
+    673.92,
+    469.2,
+    698.88
+   ],
+   "label": "text",
+   "score": 0.82
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 141,
+ "page_id": "8da967d430e3c03d-p0141",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    19.2,
+    70.8,
+    485.52,
+    590.64
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>Particulars</td><td>Note No.</td><td>As at 31st March 2025</td><td>As at 31st March 2024</td></tr><tr><td>PARTNERS&#x27; FUNDS AND LIABILITIES</td><td></td><td></td><td></td></tr><tr><td>Partners&#x27; Funds</td><td>3</td><td>-</td><td>-</td></tr><tr><td>Partners&#x27; Capital Account</td><td></td><td>(89,16,693.00)</td><td>(40,66,693.00)</td></tr><tr><td>(i) Partners&#x27; Contribution</td><td></td><td>50,49,446.00</td><td>46,64,684.00</td></tr><tr><td>(ii) Partners&#x27; Current Account</td><td></td><td>-</td><td>-</td></tr><tr><td>Reserves and surplus</td><td></td><td>(38,67,247.00)</td><td>5,97,991.00</td></tr><tr><td>Non-current liabilities</td><td></td><td></td><td></td></tr><tr><td>Long-term borrowings</td><td>4</td><td>31,27,606.00</td><td>31,27,606.00</td></tr><tr><td>Deferred tax liabilities (Net)</td><td></td><td>-</td><td>-</td></tr><tr><td>Other long term liabilities</td><td></td><td>-</td><td>-</td></tr><tr><td>Long-term provisions</td><td>5</td><td>-</td><td>-</td></tr><tr><td></td><td></td><td>31,27,606.00</td><td>31,27,606.00</td></tr><tr><td>Current liabilities</td><td></td><td></td><td></td></tr><tr><td>Short-term borrowings</td><td></td><td>-</td><td>-</td></tr><tr><td>Trade payables</td><td>6</td><td></td><td></td></tr><tr><td>(A) Micro,small and medium enterprises</td><td></td><td>-</td><td>-</td></tr><tr><td>(B) Others</td><td></td><td>2,09,73,445.00</td><td>1,74,53,921.00</td></tr><tr><td>Other current liabilities</td><td>7</td><td>50,89,578.00</td><td>49,86,098.00</td></tr><tr><td>Short-term provisions</td><td></td><td>2,48,240.00</td><td>2,45,680.00</td></tr><tr><td></td><td></td><td>2,63,11,263.00</td><td>2,26,85,699.00</td></tr><tr><td>TOTAL</td><td></td><td>2,55,71,622.00</td><td>2,64,11,296.00</td></tr><tr><td>ASSETS</td><td></td><td></td><td></td></tr><tr><td>Non-current assets</td><td></td><td></td><td></td></tr><tr><td>Property,Plant and Equipment and Intangible assets</td><td>8</td><td>4,53,553.00</td><td>4,44,516.00</td></tr><tr><td>Intangible assets</td><td></td><td>-</td><td>-</td></tr><tr><td>Capital work-in-Progress</td><td></td><td>-</td><td>-</td></tr><tr><td>Intangible assets under development</td><td></td><td>-</td><td>-</td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>Non-current investments</td><td></td><td>-</td><td>-</td></tr><tr><td>Deferred tax assets (net)</td><td></td><td>-</td><td>-</td></tr><tr><td>Long-term loans and advances</td><td>9</td><td>-</td><td>-</td></tr><tr><td>Other non-current assets</td><td></td><td>-</td><td>-</td></tr><tr><td></td><td></td><td>4,53,553.00</td><td>4,44,516.00</td></tr><tr><td>Current assets</td><td></td><td></td><td></td></tr><tr><td>Current investments</td><td>10</td><td>29,06,421.00</td><td>11,34,568.00</td></tr><tr><td>Inventories</td><td>11</td><td>11,59,120.00</td><td>45,59,500.00</td></tr><tr><td>Trade receivables</td><td>12</td><td>18,34,577.00</td><td>12,46,828.00</td></tr><tr><td>Cash and Bank Balances</td><td>13</td><td>4,04,193.00</td><td>22,99,508.00</td></tr><tr><td>Short-term loans and advances</td><td></td><td>29,25,443.00</td><td>19,25,474.00</td></tr><tr><td>Other current assets</td><td>14</td><td>1,58,88,315.00</td><td>1,48,00,902.00</td></tr><tr><td></td><td></td><td>2,51,18,069.00</td><td>2,59,66,780.00</td></tr><tr><td>TOTAL</td><td></td><td>2,55,71,622.00</td><td>2,64,11,296.00</td></tr><tr><td>Brief about the Entity</td><td>1</td><td></td><td></td></tr><tr><td>Summary of significant accounting policies</td><td>2</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Note No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As at 31st March 2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As at 31st March 2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTNERS' FUNDS AND LIABILITIES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Partners' Funds"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Partners' Capital Account"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(89,16,693.00)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(40,66,693.00)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(i) Partners' Contribution"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50,49,446.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46,64,684.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(ii) Partners' Current Account"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Reserves and surplus"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(38,67,247.00)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,97,991.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-current liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Long-term borrowings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,27,606.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,27,606.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deferred tax liabilities (Net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other long term liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Long-term provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,27,606.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,27,606.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Short-term borrowings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade payables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) Micro,small and medium enterprises"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) Others"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,09,73,445.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,74,53,921.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other current liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50,89,578.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,86,098.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Short-term provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,48,240.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,45,680.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,63,11,263.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,26,85,699.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,55,71,622.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,64,11,296.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Property,Plant and Equipment and Intangible assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,53,553.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,44,516.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Intangible assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capital work-in-Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Intangible assets under development"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-current investments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deferred tax assets (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Long-term loans and advances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other non-current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,53,553.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,44,516.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current investments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,06,421.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,34,568.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Inventories"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,59,120.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45,59,500.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade receivables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,34,577.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,46,828.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash and Bank Balances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,04,193.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22,99,508.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Short-term loans and advances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,25,443.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19,25,474.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,58,88,315.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,48,00,902.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,51,18,069.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,59,66,780.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,55,71,622.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,64,11,296.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Brief about the Entity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Summary of significant accounting policies"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Balance Sheet as at 31st March 2025\n₹ in rupees\nAs per our report of even date\nFor AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants\n(FRN: 0329255E)\nFor M/s B. R. CONSTRUCTION\nSd/-\nSd/-\nAKHIL AGARWAL\nPartner\nMembership No.: 538404\nUDIN : 25538404BMLEVV1000\nPlace: JORHAT\nDate: 20/10/2025\nSd/-\nGAURAV KR AGARWAL\nPartner\nB R CONSTRUCTION\nN.A., HOSPITAL ROAD, BOKAKHAT, BOKAKHAT, GOLAGHAT-785612\n(F.Y. 2024-2025)\nParticulars | Note No. | As at 31st March 2025 | As at 31st March 2024\nPARTNERS' FUNDS AND LIABILITIES |  |  | \nPartners' Funds | 3 | - | -\nPartners' Capital Account |  | (89,16,693.00) | (40,66,693.00)\n(i) Partners' Contribution |  | 50,49,446.00 | 46,64,684.00\n(ii) Partners' Current Account |  | - | -\nReserves and surplus |  | (38,67,247.00) | 5,97,991.00\nNon-current liabilities |  |  | \nLong-term borrowings | 4 | 31,27,606.00 | 31,27,606.00\nDeferred tax liabilities (Net) |  | - | -\nOther long term liabilities |  | - | -\nLong-term provisions | 5 | - | -\n |  | 31,27,606.00 | 31,27,606.00\nCurrent liabilities |  |  | \nShort-term borrowings |  | - | -\nTrade payables | 6 |  | \n(A) Micro,small and medium enterprises |  | - | -\n(B) Others |  | 2,09,73,445.00 | 1,74,53,921.00\nOther current liabilities | 7 | 50,89,578.00 | 49,86,098.00\nShort-term provisions |  | 2,48,240.00 | 2,45,680.00\n |  | 2,63,11,263.00 | 2,26,85,699.00\nTOTAL |  | 2,55,71,622.00 | 2,64,11,296.00\nASSETS |  |  | \nNon-current assets |  |  | \nProperty,Plant and Equipment and Intangible assets | 8 | 4,53,553.00 | 4,44,516.00\nIntangible assets |  | - | -\nCapital work-in-Progress |  | - | -\nIntangible assets under development |  | - | -\n |  |  | \nNon-current investments |  | - | -\nDeferred tax assets (net) |  | - | -\nLong-term loans and advances | 9 | - | -\nOther non-current assets |  | - | -\n |  | 4,53,553.00 | 4,44,516.00\nCurrent assets |  |  | \nCurrent investments | 10 | 29,06,421.00 | 11,34,568.00\nInventories | 11 | 11,59,120.00 | 45,59,500.00\nTrade receivables | 12 | 18,34,577.00 | 12,46,828.00\nCash and Bank Balances | 13 | 4,04,193.00 | 22,99,508.00\nShort-term loans and advances |  | 29,25,443.00 | 19,25,474.00\nOther current assets | 14 | 1,58,88,315.00 | 1,48,00,902.00\n |  | 2,51,18,069.00 | 2,59,66,780.00\nTOTAL |  | 2,55,71,622.00 | 2,64,11,296.00\nBrief about the Entity | 1 |  | \nSummary of significant accounting policies | 2 |  | \nThe accompanying notes are an integral part of the financial statements."
+}

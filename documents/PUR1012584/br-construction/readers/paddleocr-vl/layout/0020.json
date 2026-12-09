@@ -1,0 +1,352 @@
+{
+ "answer_key": "25a8d2b1c8ee57ce8aabef362c9fdc6bc744feb61fc00c3fbdef9183fc1f8d30",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    15.36,
+    56.64,
+    178.8,
+    87.36
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "GST Registration"
+  },
+  {
+   "bbox": [
+    203.76,
+    230.64,
+    284.88,
+    294.96
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Government of India\nAnd\nGovernment of Assam\nForm GST REG-25"
+  },
+  {
+   "bbox": [
+    105.6,
+    613.2,
+    219.84,
+    660.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "M/S B.R. CONSTRUCTION\nGarnier Agarvel\nPARTNER"
+  },
+  {
+   "bbox": [
+    227.04,
+    145.44,
+    260.64,
+    215.28
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    170.16,
+    318.24,
+    318.48,
+    333.36
+   ],
+   "id": "p005",
+   "label": "figure_title",
+   "order": null,
+   "text": "Certificate of Provisional Registration"
+  },
+  {
+   "bbox": [
+    74.16,
+    346.56,
+    414.72,
+    524.16
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "1. | GSTIN | 18AALFB4612N1Z6\n2. | PAN | AALFB4612N\n3. | Legal Name | B R CONSTRUCTION\n4. | Trade Name | B R CONSTRUCTION\n5. | Registration Details under Existing Law\n | Act | Registration Number\n(a) | TEN under Value Added Tax | GRN18820095821\nDate | 25/06/2017"
+  },
+  {
+   "bbox": [
+    75.36,
+    527.52,
+    327.6,
+    540.48
+   ],
+   "id": "p007",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "This is a Certificate of Provisional Registration issued under the provisions of the Act."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "c8924732273a3abf4a1ad44d658a9fda50540377fad14b75b93a15b6944929c3",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    15.36,
+    56.64,
+    178.8,
+    87.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.428
+  },
+  {
+   "bbox": [
+    227.04,
+    145.44,
+    260.64,
+    215.28
+   ],
+   "label": "image",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    203.76,
+    230.64,
+    284.88,
+    294.96
+   ],
+   "label": "text",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    170.16,
+    318.24,
+    318.48,
+    333.36
+   ],
+   "label": "figure_title",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    74.16,
+    346.56,
+    414.72,
+    524.16
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    75.36,
+    527.52,
+    327.6,
+    540.48
+   ],
+   "label": "vision_footnote",
+   "score": 0.773
+  },
+  {
+   "bbox": [
+    112.32,
+    614.88,
+    209.04,
+    625.2
+   ],
+   "label": "text",
+   "score": 0.372
+  },
+  {
+   "bbox": [
+    105.6,
+    613.2,
+    219.84,
+    660.72
+   ],
+   "label": "text",
+   "score": 0.528
+  },
+  {
+   "bbox": [
+    174.96,
+    638.4,
+    211.92,
+    647.04
+   ],
+   "label": "text",
+   "score": 0.308
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 20,
+ "page_id": "8da967d430e3c03d-p0020",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    74.16,
+    346.56,
+    414.72,
+    524.16
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>1.</td><td colspan=\"2\">GSTIN</td><td colspan=\"2\">18AALFB4612N1Z6</td></tr><tr><td>2.</td><td colspan=\"2\">PAN</td><td colspan=\"2\">AALFB4612N</td></tr><tr><td>3.</td><td colspan=\"2\">Legal Name</td><td colspan=\"2\">B R CONSTRUCTION</td></tr><tr><td>4.</td><td colspan=\"2\">Trade Name</td><td colspan=\"2\">B R CONSTRUCTION</td></tr><tr><td>5.</td><td colspan=\"4\">Registration Details under Existing Law</td></tr><tr><td></td><td colspan=\"3\">Act</td><td>Registration Number</td></tr><tr><td>(a)</td><td colspan=\"3\">TEN under Value Added Tax</td><td>GRN18820095821</td></tr><tr><td colspan=\"2\">Date</td><td colspan=\"3\">25/06/2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "GSTIN"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "18AALFB4612N1Z6"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "AALFB4612N"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Legal Name"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "B R CONSTRUCTION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Trade Name"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "B R CONSTRUCTION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5."
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Registration Details under Existing Law"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Act"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Registration Number"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(a)"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TEN under Value Added Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GRN18820095821"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "25/06/2017"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "GST Registration\nGovernment of India\nAnd\nGovernment of Assam\nForm GST REG-25\nM/S B.R. CONSTRUCTION\nGarnier Agarvel\nPARTNER\n\nCertificate of Provisional Registration\n1. | GSTIN | 18AALFB4612N1Z6\n2. | PAN | AALFB4612N\n3. | Legal Name | B R CONSTRUCTION\n4. | Trade Name | B R CONSTRUCTION\n5. | Registration Details under Existing Law\n | Act | Registration Number\n(a) | TEN under Value Added Tax | GRN18820095821\nDate | 25/06/2017\nThis is a Certificate of Provisional Registration issued under the provisions of the Act."
+}

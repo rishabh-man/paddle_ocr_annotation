@@ -1,0 +1,301 @@
+{
+ "answer_key": "373f6e024775e92c295f688cec8ddc67f240b1d4a827004086cea47802b0fa5f",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    32.63,
+    145.67,
+    557.39,
+    247.67
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "भारत का राजपत्र\nThe Gazette of India"
+  },
+  {
+   "bbox": [
+    230.11,
+    281.27,
+    385.35,
+    307.91
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "सी.जी.-डी.एल.-अ.-18122025-268626\nCG-DL-E-18122025-268626"
+  },
+  {
+   "bbox": [
+    249.54,
+    327.83,
+    344.08,
+    354.47
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "असाधारण\nEXTRAORDINARY"
+  },
+  {
+   "bbox": [
+    220.03,
+    370.55,
+    382.95,
+    397.91
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "भाग II—खण्ड 3—उप-खण्ड (i)\nPART II—Section 3—Sub-section (i)"
+  },
+  {
+   "bbox": [
+    224.11,
+    408.71,
+    368.79,
+    436.54
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "प्राजधकार से प्रकाजित\nPUBLISHED BY AUTHORITY"
+  },
+  {
+   "bbox": [
+    53.75,
+    448.3,
+    430.46,
+    462.94
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "सं. 818]\nनई दिल्ली, बुधवार, दिसम्बर 17, 2025/अग्रहायण 26, 1947"
+  },
+  {
+   "bbox": [
+    54.47,
+    465.1,
+    515.88,
+    479.26
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "No. 818]\nNEW DELHI, WEDNESDAY, DECEMBER 17, 2025/AGRAHAYANA 26, 1947"
+  },
+  {
+   "bbox": [
+    33.83,
+    48.72,
+    114.93,
+    60.48
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "रजिस्ट्री सं. डी.एल.- 33004/99"
+  },
+  {
+   "bbox": [
+    425.42,
+    49.44,
+    529.08,
+    60.48
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "REGD. No. D. L.-33004/99"
+  },
+  {
+   "bbox": [
+    258.42,
+    83.04,
+    315.05,
+    173.51
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    461.89,
+    661.18,
+    550.19,
+    730.53
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "5cf558c485254284041e370cfad9efd8c021f9b2e76d1cc267c36c66d8c30486",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    33.83,
+    48.72,
+    114.93,
+    60.48
+   ],
+   "label": "header",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    425.42,
+    49.44,
+    529.08,
+    60.48
+   ],
+   "label": "header",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    258.42,
+    83.04,
+    315.05,
+    173.51
+   ],
+   "label": "image",
+   "score": 0.898
+  },
+  {
+   "bbox": [
+    32.63,
+    145.67,
+    557.39,
+    247.67
+   ],
+   "label": "paragraph_title",
+   "score": 0.508
+  },
+  {
+   "bbox": [
+    230.11,
+    281.27,
+    385.35,
+    307.91
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    249.54,
+    327.83,
+    344.08,
+    354.47
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    220.03,
+    370.55,
+    382.95,
+    397.91
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    224.11,
+    408.71,
+    368.79,
+    436.54
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    54.71,
+    448.3,
+    93.1,
+    462.46
+   ],
+   "label": "text",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    53.75,
+    448.3,
+    430.46,
+    462.94
+   ],
+   "label": "text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    225.31,
+    448.3,
+    429.98,
+    462.46
+   ],
+   "label": "text",
+   "score": 0.386
+  },
+  {
+   "bbox": [
+    54.47,
+    465.1,
+    515.88,
+    479.26
+   ],
+   "label": "text",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    461.89,
+    661.18,
+    550.19,
+    730.53
+   ],
+   "label": "image",
+   "score": 0.694
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 142,
+ "page_id": "c5fbca510b61714a-p0142",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "भारत का राजपत्र\nThe Gazette of India\nसी.जी.-डी.एल.-अ.-18122025-268626\nCG-DL-E-18122025-268626\nअसाधारण\nEXTRAORDINARY\nभाग II—खण्ड 3—उप-खण्ड (i)\nPART II—Section 3—Sub-section (i)\nप्राजधकार से प्रकाजित\nPUBLISHED BY AUTHORITY\nसं. 818]\nनई दिल्ली, बुधवार, दिसम्बर 17, 2025/अग्रहायण 26, 1947\nNo. 818]\nNEW DELHI, WEDNESDAY, DECEMBER 17, 2025/AGRAHAYANA 26, 1947\nरजिस्ट्री सं. डी.एल.- 33004/99\nREGD. No. D. L.-33004/99\n\n"
+}

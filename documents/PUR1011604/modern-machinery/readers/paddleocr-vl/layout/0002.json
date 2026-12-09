@@ -1,0 +1,684 @@
+{
+ "answer_key": "73d99c1521b0058bdde77b3ac788d6a35c5e4f70234e743e9bcbfca5cc190e4d",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    38.87,
+    23.28,
+    561.17,
+    816.32
+   ],
+   "id": "p001",
+   "label": "table",
+   "order": null,
+   "text": "क्र.सं. | S.No | परिषति | Consignee | वस्सु | Item | लॉट नंबर | Lot No. | मात्रा | Quantity | दिनांक के बाद दिलीवरी शुरू करना है | Delivery Start After | विरण पूरा कब तक करना है | Delivery To Be Completed By\n1 | पद | Designation :- ईमेर आईडी | Email ID : buycon71.igr.as@gembuyer.in संपर्क | Contact : 0361-2597259- जीएसटीआईएस | GSTIN :- पता | Address : GUWAHATI REFINERY,NOONMATI,GUWAHATI, Kamrup, ASSAM-781020, India | S-type Valve Key (Size 6 Inch) | - | 650 | 14-Nov-2024 | 12-Feb-2025\nS-type Valve Key (Size 6 Inch) | - | 250 | 14-Nov-2024 | 12-Feb-2025\nProduct Specification for S-type Valve Key (Size 6 Inch)\nविन्देश | Specification | उप-विन्देश | Sub-Spec | मूल्य | Value\nCustom Specification | Custom Specification | Yes\n\nविक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:\n1. SpecificationDocument1 | mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf\nखरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:\n1. SpecificationDocument | mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_specs_forgem_2024-08-09-16-01-11_4be4543073ff5ceefa202c6f5232959b.pdf\nProduct Specification for S-type Valve Key (Size 6 Inch)\nविन्देश | Specification | उप-विन्देश | Sub-Spec | मूल्य | Value\nCustom Specification | Custom Specification | Yes\n\nविक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:\n1. SpecificationDocument1 | mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf\nखरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:\n1. SpecificationDocument | mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_spects_forgem_2024-08-09-16-02-35_04b084809a8a3fe0790c854f68aa467c.pdf\nईपीबीजी विवरण | ePBG Detail\nसलाहकार बैंक | Advisory Bank : | NA\nईपीबीजी प्रतिशत (%) | ePBG Percentage(%): | NA\n\nनियम और शर्त | Terms and Conditions\n1. General Terms and Conditions-\n1.1 This contract is governed by the General Terms and Conditions, conditions stipulated to this Product/Service as provided in the Marketplace.\n1.2 This Contract between the Seller and the Buyer, is for the supply of the Goods and/ or Services, detailed in the schedule above, in accordance with the General Terms and Conditions (GTC) unless otherwise superseded by Goods / Services specific Special Terms and Conditions (STC) and/ or BID/Reverse Auction Additional Terms and Conditions (ATC), as applicable\n2. Buyer Added Bid Specific Terms and Conditions-\n2.1 Scope of Supply; Scope of supply (Bid price to include all cost components): Only supply of Goods\n2.2 Buyer Added Bid Specific ATC: Buyer Added text based ATC clauses"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "8e96b61724a38dcb7370488a2999020499a3de35641f718513d690c3219a08fa",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.95,
+    25.2,
+    553.01,
+    151.41
+   ],
+   "label": "table",
+   "score": 0.728
+  },
+  {
+   "bbox": [
+    45.82,
+    158.13,
+    245.92,
+    169.65
+   ],
+   "label": "figure_title",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    41.75,
+    171.81,
+    552.05,
+    206.6
+   ],
+   "label": "table",
+   "score": 0.578
+  },
+  {
+   "bbox": [
+    44.62,
+    226.76,
+    235.6,
+    238.75
+   ],
+   "label": "paragraph_title",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    38.87,
+    23.28,
+    561.17,
+    816.32
+   ],
+   "label": "table",
+   "score": 0.53
+  },
+  {
+   "bbox": [
+    41.99,
+    243.55,
+    550.61,
+    288.67
+   ],
+   "label": "table",
+   "score": 0.613
+  },
+  {
+   "bbox": [
+    44.86,
+    295.38,
+    238.96,
+    308.1
+   ],
+   "label": "paragraph_title",
+   "score": 0.419
+  },
+  {
+   "bbox": [
+    41.75,
+    312.42,
+    549.18,
+    359.21
+   ],
+   "label": "table",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    44.39,
+    364.97,
+    245.44,
+    377.45
+   ],
+   "label": "paragraph_title",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    41.75,
+    379.37,
+    552.29,
+    418.96
+   ],
+   "label": "table",
+   "score": 0.662
+  },
+  {
+   "bbox": [
+    43.91,
+    433.36,
+    234.88,
+    445.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    41.03,
+    432.64,
+    552.29,
+    500.3
+   ],
+   "label": "table",
+   "score": 0.719
+  },
+  {
+   "bbox": [
+    44.62,
+    502.46,
+    238.48,
+    514.7
+   ],
+   "label": "paragraph_title",
+   "score": 0.481
+  },
+  {
+   "bbox": [
+    41.99,
+    521.42,
+    550.14,
+    564.85
+   ],
+   "label": "table",
+   "score": 0.658
+  },
+  {
+   "bbox": [
+    44.39,
+    571.57,
+    146.35,
+    583.33
+   ],
+   "label": "paragraph_title",
+   "score": 0.426
+  },
+  {
+   "bbox": [
+    41.03,
+    570.61,
+    552.53,
+    629.88
+   ],
+   "label": "table",
+   "score": 0.648
+  },
+  {
+   "bbox": [
+    45.58,
+    652.44,
+    173.7,
+    664.67
+   ],
+   "label": "paragraph_title",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    46.3,
+    674.03,
+    152.35,
+    684.59
+   ],
+   "label": "text",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    46.54,
+    691.31,
+    453.69,
+    701.15
+   ],
+   "label": "text",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    45.82,
+    698.99,
+    544.14,
+    730.9
+   ],
+   "label": "text",
+   "score": 0.561
+  },
+  {
+   "bbox": [
+    45.82,
+    737.86,
+    204.89,
+    747.94
+   ],
+   "label": "text",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    45.34,
+    754.18,
+    106.52,
+    764.73
+   ],
+   "label": "text",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    45.82,
+    761.62,
+    274.71,
+    774.09
+   ],
+   "label": "text",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    45.82,
+    779.85,
+    145.63,
+    789.45
+   ],
+   "label": "text",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    44.15,
+    778.41,
+    151.63,
+    799.77
+   ],
+   "label": "text",
+   "score": 0.304
+  },
+  {
+   "bbox": [
+    45.82,
+    789.69,
+    150.91,
+    798.81
+   ],
+   "label": "text",
+   "score": 0.341
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 2,
+ "page_id": "7605d34cd44d7082-p0002",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    38.87,
+    23.28,
+    561.17,
+    816.32
+   ],
+   "block": "p001",
+   "html": "<table><tr><td>क्र.सं. | S.No</td><td>परिषति | Consignee</td><td>वस्सु | Item</td><td>लॉट नंबर | Lot No.</td><td>मात्रा | Quantity</td><td>दिनांक के बाद दिलीवरी शुरू करना है | Delivery Start After</td><td>विरण पूरा कब तक करना है | Delivery To Be Completed By</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">पद | Designation :- ईमेर आईडी | Email ID : buycon71.igr.as@gembuyer.in संपर्क | Contact : 0361-2597259- जीएसटीआईएस | GSTIN :- पता | Address : GUWAHATI REFINERY,NOONMATI,GUWAHATI, Kamrup, ASSAM-781020, India</td><td>S-type Valve Key (Size 6 Inch)</td><td>-</td><td>650</td><td>14-Nov-2024</td><td>12-Feb-2025</td></tr><tr><td>S-type Valve Key (Size 6 Inch)</td><td>-</td><td>250</td><td>14-Nov-2024</td><td>12-Feb-2025</td></tr><tr><td colspan=\"7\">Product Specification for S-type Valve Key (Size 6 Inch)</td></tr><tr><td>विन्देश | Specification</td><td colspan=\"3\">उप-विन्देश | Sub-Spec</td><td colspan=\"3\">मूल्य | Value</td></tr><tr><td>Custom Specification</td><td colspan=\"3\">Custom Specification</td><td colspan=\"3\">Yes</td></tr><tr><td colspan=\"7\"></td></tr><tr><td colspan=\"7\">विक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:</td></tr><tr><td>1. SpecificationDocument1</td><td colspan=\"6\">mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf</td></tr><tr><td colspan=\"7\">खरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:</td></tr><tr><td>1. SpecificationDocument</td><td colspan=\"6\">mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_specs_forgem_2024-08-09-16-01-11_4be4543073ff5ceefa202c6f5232959b.pdf</td></tr><tr><td colspan=\"7\">Product Specification for S-type Valve Key (Size 6 Inch)</td></tr><tr><td>विन्देश | Specification</td><td colspan=\"3\">उप-विन्देश | Sub-Spec</td><td colspan=\"3\">मूल्य | Value</td></tr><tr><td>Custom Specification</td><td colspan=\"3\">Custom Specification</td><td colspan=\"3\">Yes</td></tr><tr><td colspan=\"7\"></td></tr><tr><td colspan=\"7\">विक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:</td></tr><tr><td>1. SpecificationDocument1</td><td colspan=\"6\">mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf</td></tr><tr><td colspan=\"7\">खरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:</td></tr><tr><td>1. SpecificationDocument</td><td colspan=\"6\">mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_spects_forgem_2024-08-09-16-02-35_04b084809a8a3fe0790c854f68aa467c.pdf</td></tr><tr><td colspan=\"7\">ईपीबीजी विवरण | ePBG Detail</td></tr><tr><td colspan=\"6\">सलाहकार बैंक | Advisory Bank :</td><td>NA</td></tr><tr><td colspan=\"6\">ईपीबीजी प्रतिशत (%) | ePBG Percentage(%):</td><td>NA</td></tr><tr><td colspan=\"7\"></td></tr><tr><td colspan=\"7\">नियम और शर्त | Terms and Conditions</td></tr><tr><td colspan=\"7\">1. General Terms and Conditions-</td></tr><tr><td colspan=\"7\">1.1 This contract is governed by the General Terms and Conditions, conditions stipulated to this Product/Service as provided in the Marketplace.</td></tr><tr><td colspan=\"7\">1.2 This Contract between the Seller and the Buyer, is for the supply of the Goods and/ or Services, detailed in the schedule above, in accordance with the General Terms and Conditions (GTC) unless otherwise superseded by Goods / Services specific Special Terms and Conditions (STC) and/ or BID/Reverse Auction Additional Terms and Conditions (ATC), as applicable</td></tr><tr><td colspan=\"7\">2. Buyer Added Bid Specific Terms and Conditions-</td></tr><tr><td colspan=\"7\">2.1 Scope of Supply; Scope of supply (Bid price to include all cost components): Only supply of Goods</td></tr><tr><td colspan=\"7\">2.2 Buyer Added Bid Specific ATC: Buyer Added text based ATC clauses</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "क्र.सं. | S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "परिषति | Consignee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वस्सु | Item"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "लॉट नंबर | Lot No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मात्रा | Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "दिनांक के बाद दिलीवरी शुरू करना है | Delivery Start After"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विरण पूरा कब तक करना है | Delivery To Be Completed By"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "पद | Designation :- ईमेर आईडी | Email ID : buycon71.igr.as@gembuyer.in संपर्क | Contact : 0361-2597259- जीएसटीआईएस | GSTIN :- पता | Address : GUWAHATI REFINERY,NOONMATI,GUWAHATI, Kamrup, ASSAM-781020, India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S-type Valve Key (Size 6 Inch)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "650"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14-Nov-2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12-Feb-2025"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S-type Valve Key (Size 6 Inch)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14-Nov-2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12-Feb-2025"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Product Specification for S-type Valve Key (Size 6 Inch)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विन्देश | Specification"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "उप-विन्देश | Sub-Spec"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "मूल्य | Value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Custom Specification"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Custom Specification"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "विक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. SpecificationDocument1"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "खरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. SpecificationDocument"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_specs_forgem_2024-08-09-16-01-11_4be4543073ff5ceefa202c6f5232959b.pdf"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Product Specification for S-type Valve Key (Size 6 Inch)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विन्देश | Specification"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "उप-विन्देश | Sub-Spec"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "मूल्य | Value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Custom Specification"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Custom Specification"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "विक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. SpecificationDocument1"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "खरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. SpecificationDocument"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_spects_forgem_2024-08-09-16-02-35_04b084809a8a3fe0790c854f68aa467c.pdf"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "ईपीबीजी विवरण | ePBG Detail"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "सलाहकार बैंक | Advisory Bank :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "ईपीबीजी प्रतिशत (%) | ePBG Percentage(%):"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "नियम और शर्त | Terms and Conditions"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "1. General Terms and Conditions-"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "1.1 This contract is governed by the General Terms and Conditions, conditions stipulated to this Product/Service as provided in the Marketplace."
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "1.2 This Contract between the Seller and the Buyer, is for the supply of the Goods and/ or Services, detailed in the schedule above, in accordance with the General Terms and Conditions (GTC) unless otherwise superseded by Goods / Services specific Special Terms and Conditions (STC) and/ or BID/Reverse Auction Additional Terms and Conditions (ATC), as applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "2. Buyer Added Bid Specific Terms and Conditions-"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "2.1 Scope of Supply; Scope of supply (Bid price to include all cost components): Only supply of Goods"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "2.2 Buyer Added Bid Specific ATC: Buyer Added text based ATC clauses"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "क्र.सं. | S.No | परिषति | Consignee | वस्सु | Item | लॉट नंबर | Lot No. | मात्रा | Quantity | दिनांक के बाद दिलीवरी शुरू करना है | Delivery Start After | विरण पूरा कब तक करना है | Delivery To Be Completed By\n1 | पद | Designation :- ईमेर आईडी | Email ID : buycon71.igr.as@gembuyer.in संपर्क | Contact : 0361-2597259- जीएसटीआईएस | GSTIN :- पता | Address : GUWAHATI REFINERY,NOONMATI,GUWAHATI, Kamrup, ASSAM-781020, India | S-type Valve Key (Size 6 Inch) | - | 650 | 14-Nov-2024 | 12-Feb-2025\nS-type Valve Key (Size 6 Inch) | - | 250 | 14-Nov-2024 | 12-Feb-2025\nProduct Specification for S-type Valve Key (Size 6 Inch)\nविन्देश | Specification | उप-विन्देश | Sub-Spec | मूल्य | Value\nCustom Specification | Custom Specification | Yes\n\nविक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:\n1. SpecificationDocument1 | mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf\nखरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:\n1. SpecificationDocument | mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_specs_forgem_2024-08-09-16-01-11_4be4543073ff5ceefa202c6f5232959b.pdf\nProduct Specification for S-type Valve Key (Size 6 Inch)\nविन्देश | Specification | उप-विन्देश | Sub-Spec | मूल्य | Value\nCustom Specification | Custom Specification | Yes\n\nविक्रता विशिष्टता दस्तावेज़ | Seller Specification Document:\n1. SpecificationDocument1 | mkp.gem.gov.in/catalog_data/catalog_support_document/80/43/865/CatalogAttrs/SpecificationDocument/2024/8/24/2024_08_24_12_50_19_catalogulatest_2024-08-24-12-50-21_fbd361fddc3e204ae48369274bd4654e.pdf\nखरीदार विशिष्टता दस्तावेज़ | Buyer Specification Document:\n1. SpecificationDocument | mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/762552/54/78/703/CatalogAttrs/SpecificationDocument/2024/8/9/tech_spects_forgem_2024-08-09-16-02-35_04b084809a8a3fe0790c854f68aa467c.pdf\nईपीबीजी विवरण | ePBG Detail\nसलाहकार बैंक | Advisory Bank : | NA\nईपीबीजी प्रतिशत (%) | ePBG Percentage(%): | NA\n\nनियम और शर्त | Terms and Conditions\n1. General Terms and Conditions-\n1.1 This contract is governed by the General Terms and Conditions, conditions stipulated to this Product/Service as provided in the Marketplace.\n1.2 This Contract between the Seller and the Buyer, is for the supply of the Goods and/ or Services, detailed in the schedule above, in accordance with the General Terms and Conditions (GTC) unless otherwise superseded by Goods / Services specific Special Terms and Conditions (STC) and/ or BID/Reverse Auction Additional Terms and Conditions (ATC), as applicable\n2. Buyer Added Bid Specific Terms and Conditions-\n2.1 Scope of Supply; Scope of supply (Bid price to include all cost components): Only supply of Goods\n2.2 Buyer Added Bid Specific ATC: Buyer Added text based ATC clauses"
+}

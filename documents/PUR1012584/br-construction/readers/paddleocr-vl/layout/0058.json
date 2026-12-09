@@ -1,0 +1,821 @@
+{
+ "answer_key": "4cadf69fb08412e8a3ba45e4eaf581917d5a1832ab1b0445c2e4234084094166",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    64.08,
+    363.12,
+    253.2,
+    385.92
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "00830 CEL0403306 30.000\nStreet light fitting (up to 9 N height)"
+  },
+  {
+   "bbox": [
+    63.84,
+    437.28,
+    177.6,
+    459.12
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "00840\nHIGH MAST INSTALLATION"
+  },
+  {
+   "bbox": [
+    63.36,
+    470.64,
+    254.16,
+    534.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "00850    11.000\nErection, Installation, testing &\ncommissioning of High Mast tower inall\nrespect including electrical, earthing\n& civil foundation work andmounting of\nLED flood lights.\nEA    436.39    13.091.70\nRs.FOUR HUNDRED    Rs.THIRTEEN\nTHIRTY-SIX &    THOUSAND\nPAISE    NINETY-ONE &\nTHIRTY-NINE ONLY    PAISE SEVENTY\nONLY"
+  },
+  {
+   "bbox": [
+    271.2,
+    362.4,
+    458.88,
+    424.56
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": ""
+  },
+  {
+   "bbox": [
+    271.2,
+    469.2,
+    458.64,
+    544.08
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "EA 193,772.40 2,131,496.40\nRs.ONE LAC Rs.TWENTY-ONE\nNINETY-THREE LAC THIRTY-ONE\nTHOUSAND SEVEN THOUSAND FOUR\nHUNDRED HUNDRED\nSEVENTY-TWO & NINETY-SIX &\nPAISE FORTY ONLY PAISE FORTY ONLY"
+  },
+  {
+   "bbox": [
+    63.84,
+    553.68,
+    146.64,
+    564.24
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "00860 CE102006XX"
+  },
+  {
+   "bbox": [
+    62.88,
+    564.0,
+    259.2,
+    662.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "EARTHING WITH GI WIRE ROPEEarthing\nwith GI wire rope, providing and\nconnecting equipmentwith earth buss bar\nincluding supply and fixing of GI wire\nrope offollowing diameter and making\nconnection with equipment by means ofGI\nbolts, nuts, washers, copper lugs etc.\nall complete with labour andmaterials\nas per direction of Engineer-In-Charge."
+  },
+  {
+   "bbox": [
+    92.16,
+    688.08,
+    175.2,
+    731.28
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "M.E.R. CONSTRUCTION\nGrand Age\nPARTNER"
+  },
+  {
+   "bbox": [
+    305.28,
+    646.08,
+    475.2,
+    704.64
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER"
+  },
+  {
+   "bbox": [
+    361.2,
+    701.76,
+    473.52,
+    714.72
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "M-143077-1    page 20"
+  },
+  {
+   "bbox": [
+    62.4,
+    66.0,
+    433.68,
+    93.12
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Vendor No. 11106446 | B.A. No.: 24976719\nContractor Name: S.R. CONSTRUCTION | Date: 12.01.2017"
+  },
+  {
+   "bbox": [
+    63.6,
+    129.12,
+    453.6,
+    155.04
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Q.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    62.4,
+    164.64,
+    453.12,
+    356.64
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": " | FOUR HUNDRED | TWELVE THOUSAND\n | TWENTY-SIX & | EIGHT HUNDRED\n | PAISE | FIVE & PAISE\n | EIGHTY-SIX ONLY | EIGHTY ONLY\n00820 CKLD4033XX |  | \nINSTALLATION OF LIGHTING FIXTURES |  | \n(EXCLUDING COST OF FIXTURES) Fixing of following light fittings attachments on MS hanger/supports/concrete wall structure /steel structure completed with lead in wires and other accessories all complete with labour and materials as per direction of the Engineer-in-Charge. (cost of light fittings/lamp control years and other fittings shall be excluded). |  | "
+  },
+  {
+   "bbox": [
+    352.8,
+    614.64,
+    414.72,
+    642.24
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "c6b15741d9d588dc9f72a23e5a7255faf84ef0d4daaba5cfb844f361e16a7b01",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    63.36,
+    68.16,
+    184.56,
+    89.76
+   ],
+   "label": "header",
+   "score": 0.697
+  },
+  {
+   "bbox": [
+    62.4,
+    66.0,
+    433.68,
+    93.12
+   ],
+   "label": "table",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    328.56,
+    68.64,
+    395.52,
+    89.52
+   ],
+   "label": "header",
+   "score": 0.739
+  },
+  {
+   "bbox": [
+    326.64,
+    66.24,
+    434.16,
+    94.08
+   ],
+   "label": "header",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    63.6,
+    129.12,
+    453.6,
+    155.04
+   ],
+   "label": "table",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    418.32,
+    132.48,
+    451.92,
+    143.04
+   ],
+   "label": "text",
+   "score": 0.34
+  },
+  {
+   "bbox": [
+    64.32,
+    165.84,
+    448.56,
+    218.88
+   ],
+   "label": "table",
+   "score": 0.429
+  },
+  {
+   "bbox": [
+    281.76,
+    173.28,
+    358.08,
+    216.24
+   ],
+   "label": "text",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    280.56,
+    172.8,
+    449.04,
+    217.44
+   ],
+   "label": "table",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    370.56,
+    173.04,
+    448.56,
+    216.72
+   ],
+   "label": "text",
+   "score": 0.404
+  },
+  {
+   "bbox": [
+    62.4,
+    164.64,
+    453.12,
+    356.64
+   ],
+   "label": "table",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    63.84,
+    225.84,
+    146.88,
+    236.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.584
+  },
+  {
+   "bbox": [
+    63.12,
+    234.72,
+    258.24,
+    354.48
+   ],
+   "label": "text",
+   "score": 0.728
+  },
+  {
+   "bbox": [
+    64.08,
+    363.12,
+    253.2,
+    385.92
+   ],
+   "label": "text",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    63.84,
+    438.0,
+    92.64,
+    448.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.54
+  },
+  {
+   "bbox": [
+    63.84,
+    437.28,
+    177.6,
+    459.12
+   ],
+   "label": "text",
+   "score": 0.655
+  },
+  {
+   "bbox": [
+    64.32,
+    468.72,
+    92.64,
+    480.0
+   ],
+   "label": "paragraph_title",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    219.84,
+    469.2,
+    252.48,
+    480.0
+   ],
+   "label": "text",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    63.36,
+    470.64,
+    254.16,
+    534.72
+   ],
+   "label": "text",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    271.68,
+    364.32,
+    285.12,
+    374.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.387
+  },
+  {
+   "bbox": [
+    271.68,
+    364.08,
+    361.44,
+    417.6
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    271.2,
+    362.4,
+    458.88,
+    424.56
+   ],
+   "label": "text",
+   "score": 0.521
+  },
+  {
+   "bbox": [
+    377.52,
+    364.32,
+    457.68,
+    426.0
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    271.44,
+    467.28,
+    458.4,
+    480.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    271.2,
+    469.2,
+    458.64,
+    544.08
+   ],
+   "label": "text",
+   "score": 0.371
+  },
+  {
+   "bbox": [
+    276.0,
+    482.88,
+    358.32,
+    543.36
+   ],
+   "label": "text",
+   "score": 0.534
+  },
+  {
+   "bbox": [
+    367.68,
+    472.32,
+    452.64,
+    543.12
+   ],
+   "label": "text",
+   "score": 0.564
+  },
+  {
+   "bbox": [
+    63.84,
+    553.68,
+    146.64,
+    564.24
+   ],
+   "label": "paragraph_title",
+   "score": 0.673
+  },
+  {
+   "bbox": [
+    62.88,
+    564.0,
+    259.2,
+    662.16
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    95.04,
+    689.52,
+    171.12,
+    700.56
+   ],
+   "label": "text",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    92.16,
+    688.08,
+    175.2,
+    731.28
+   ],
+   "label": "text",
+   "score": 0.806
+  },
+  {
+   "bbox": [
+    352.8,
+    614.64,
+    414.72,
+    642.24
+   ],
+   "label": "image",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    305.76,
+    646.32,
+    474.24,
+    665.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    305.28,
+    646.08,
+    475.2,
+    704.64
+   ],
+   "label": "text",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    362.4,
+    702.48,
+    417.84,
+    714.96
+   ],
+   "label": "text",
+   "score": 0.438
+  },
+  {
+   "bbox": [
+    361.2,
+    701.76,
+    473.52,
+    714.72
+   ],
+   "label": "text",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    438.0,
+    702.24,
+    473.28,
+    713.28
+   ],
+   "label": "text",
+   "score": 0.506
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 58,
+ "page_id": "8da967d430e3c03d-p0058",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    62.4,
+    66.0,
+    433.68,
+    93.12
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>Vendor No. 11106446</td><td>B.A. No.: 24976719</td></tr><tr><td>Contractor Name: S.R. CONSTRUCTION</td><td>Date: 12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vendor No. 11106446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B.A. No.: 24976719"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contractor Name: S.R. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date: 12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    63.6,
+    129.12,
+    453.6,
+    155.04
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Q.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Q.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    62.4,
+    164.64,
+    453.12,
+    356.64
+   ],
+   "block": "p013",
+   "html": "<table><tr><td></td><td>FOUR HUNDRED</td><td>TWELVE THOUSAND</td></tr><tr><td></td><td>TWENTY-SIX &amp;</td><td>EIGHT HUNDRED</td></tr><tr><td></td><td>PAISE</td><td>FIVE &amp; PAISE</td></tr><tr><td></td><td>EIGHTY-SIX ONLY</td><td>EIGHTY ONLY</td></tr><tr><td>00820 CKLD4033XX</td><td></td><td></td></tr><tr><td>INSTALLATION OF LIGHTING FIXTURES</td><td></td><td></td></tr><tr><td>(EXCLUDING COST OF FIXTURES) Fixing of following light fittings attachments on MS hanger/supports/concrete wall structure /steel structure completed with lead in wires and other accessories all complete with labour and materials as per direction of the Engineer-in-Charge. (cost of light fittings/lamp control years and other fittings shall be excluded).</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FOUR HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWELVE THOUSAND"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-SIX &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EIGHT HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIVE & PAISE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EIGHTY-SIX ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EIGHTY ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00820 CKLD4033XX"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INSTALLATION OF LIGHTING FIXTURES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(EXCLUDING COST OF FIXTURES) Fixing of following light fittings attachments on MS hanger/supports/concrete wall structure /steel structure completed with lead in wires and other accessories all complete with labour and materials as per direction of the Engineer-in-Charge. (cost of light fittings/lamp control years and other fittings shall be excluded)."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "00830 CEL0403306 30.000\nStreet light fitting (up to 9 N height)\n00840\nHIGH MAST INSTALLATION\n00850    11.000\nErection, Installation, testing &\ncommissioning of High Mast tower inall\nrespect including electrical, earthing\n& civil foundation work andmounting of\nLED flood lights.\nEA    436.39    13.091.70\nRs.FOUR HUNDRED    Rs.THIRTEEN\nTHIRTY-SIX &    THOUSAND\nPAISE    NINETY-ONE &\nTHIRTY-NINE ONLY    PAISE SEVENTY\nONLY\n\nEA 193,772.40 2,131,496.40\nRs.ONE LAC Rs.TWENTY-ONE\nNINETY-THREE LAC THIRTY-ONE\nTHOUSAND SEVEN THOUSAND FOUR\nHUNDRED HUNDRED\nSEVENTY-TWO & NINETY-SIX &\nPAISE FORTY ONLY PAISE FORTY ONLY\n00860 CE102006XX\nEARTHING WITH GI WIRE ROPEEarthing\nwith GI wire rope, providing and\nconnecting equipmentwith earth buss bar\nincluding supply and fixing of GI wire\nrope offollowing diameter and making\nconnection with equipment by means ofGI\nbolts, nuts, washers, copper lugs etc.\nall complete with labour andmaterials\nas per direction of Engineer-In-Charge.\nM.E.R. CONSTRUCTION\nGrand Age\nPARTNER\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1    page 20\nVendor No. 11106446 | B.A. No.: 24976719\nContractor Name: S.R. CONSTRUCTION | Date: 12.01.2017\nQ.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n | FOUR HUNDRED | TWELVE THOUSAND\n | TWENTY-SIX & | EIGHT HUNDRED\n | PAISE | FIVE & PAISE\n | EIGHTY-SIX ONLY | EIGHTY ONLY\n00820 CKLD4033XX |  | \nINSTALLATION OF LIGHTING FIXTURES |  | \n(EXCLUDING COST OF FIXTURES) Fixing of following light fittings attachments on MS hanger/supports/concrete wall structure /steel structure completed with lead in wires and other accessories all complete with labour and materials as per direction of the Engineer-in-Charge. (cost of light fittings/lamp control years and other fittings shall be excluded). |  | \n"
+}

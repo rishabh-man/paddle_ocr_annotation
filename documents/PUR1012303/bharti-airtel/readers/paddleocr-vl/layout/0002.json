@@ -1,0 +1,281 @@
+{
+ "answer_key": "f903724ceeb0dd114d088024d8e93f5a89532450b35cac6b59bd8e32640c7315",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    69.12,
+    71.52,
+    551.76,
+    94.32
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "IN WITNESS WHEREOF I, Abhishek Maheshwari, Senior Vice-President on behalf of the company and by virtue of the aforementioned Power of Attorney hereunto set and subscribed my hand and signature on this [04 Jun 2026]"
+  },
+  {
+   "bbox": [
+    69.6,
+    125.04,
+    223.68,
+    136.08
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Attorney Authorized Representative"
+  },
+  {
+   "bbox": [
+    70.32,
+    208.08,
+    146.88,
+    217.92
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Ms. Vipanchy Das"
+  },
+  {
+   "bbox": [
+    70.8,
+    219.12,
+    225.12,
+    229.44
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "(Senior Manager, Government Sales)"
+  },
+  {
+   "bbox": [
+    367.92,
+    124.8,
+    532.8,
+    135.6
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For & on behalf of Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    374.16,
+    209.28,
+    485.52,
+    220.08
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Mr. Abhishek Maheshwari"
+  },
+  {
+   "bbox": [
+    374.16,
+    220.32,
+    473.76,
+    230.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "(Senior Vice-President)"
+  },
+  {
+   "bbox": [
+    455.76,
+    140.64,
+    514.56,
+    195.12
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    351.36,
+    146.64,
+    431.76,
+    197.76
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    159.12,
+    150.24,
+    226.56,
+    196.8
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    284.88,
+    743.76,
+    336.72,
+    755.76
+   ],
+   "id": "p011",
+   "label": "number",
+   "order": null,
+   "text": "Page 2 of 2"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "7907f99427646ba27566402f5dc978fafaaefe05b6cc90ac145febac50e4aa06",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    69.12,
+    71.52,
+    551.76,
+    94.32
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    69.6,
+    125.04,
+    223.68,
+    136.08
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    159.12,
+    150.24,
+    226.56,
+    196.8
+   ],
+   "label": "image",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    70.32,
+    208.08,
+    146.88,
+    217.92
+   ],
+   "label": "text",
+   "score": 0.871
+  },
+  {
+   "bbox": [
+    70.8,
+    219.12,
+    225.12,
+    229.44
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    367.92,
+    124.8,
+    532.8,
+    135.6
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    351.36,
+    146.64,
+    431.76,
+    197.76
+   ],
+   "label": "image",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    455.76,
+    140.64,
+    514.56,
+    195.12
+   ],
+   "label": "image",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    374.16,
+    209.28,
+    485.52,
+    220.08
+   ],
+   "label": "text",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    374.16,
+    220.32,
+    473.76,
+    230.4
+   ],
+   "label": "text",
+   "score": 0.842
+  },
+  {
+   "bbox": [
+    284.88,
+    743.76,
+    336.72,
+    755.76
+   ],
+   "label": "number",
+   "score": 0.965
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 2,
+ "page_id": "c5fbca510b61714a-p0002",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "IN WITNESS WHEREOF I, Abhishek Maheshwari, Senior Vice-President on behalf of the company and by virtue of the aforementioned Power of Attorney hereunto set and subscribed my hand and signature on this [04 Jun 2026]\nAttorney Authorized Representative\nMs. Vipanchy Das\n(Senior Manager, Government Sales)\nFor & on behalf of Bharti Airtel Limited\nMr. Abhishek Maheshwari\n(Senior Vice-President)\n\n\n\nPage 2 of 2"
+}

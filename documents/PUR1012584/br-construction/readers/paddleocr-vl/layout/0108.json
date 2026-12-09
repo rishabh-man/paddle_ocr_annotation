@@ -1,0 +1,516 @@
+{
+ "answer_key": "4635fcd7b8128ac549e0b9fb729d999afbef5a38f79871304188809419bcdc5b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    188.4,
+    172.32,
+    349.44,
+    188.88
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "TO WHOMSOEVER IT MAY CONCERN"
+  },
+  {
+   "bbox": [
+    50.88,
+    202.08,
+    487.44,
+    255.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "This is to certify that the Gross Annual Turnover of M/S B R CONSTRUCTION (PAN: AALFB4612N), a partnership firm having its registered office at Hospital Road, Bokakhat, Assam, 785612 from its works contract business for the preceding five (5) years is as follows:"
+  },
+  {
+   "bbox": [
+    50.88,
+    456.96,
+    487.44,
+    510.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "This certificate is issued based on Audited Financial Statements, Income Tax Returns, and books of accounts produced before us and information and explanation given to us in this regard by one of its partners. The above figures are true to the best of our knowledge and belief."
+  },
+  {
+   "bbox": [
+    51.36,
+    565.68,
+    131.04,
+    576.24
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "PLACE : JORHAT"
+  },
+  {
+   "bbox": [
+    51.84,
+    575.52,
+    137.28,
+    586.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "DATE : 24.02.2026"
+  },
+  {
+   "bbox": [
+    51.84,
+    585.6,
+    188.64,
+    597.84
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "UDIN : 26538404HCJYOD4263"
+  },
+  {
+   "bbox": [
+    303.84,
+    533.28,
+    487.44,
+    568.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "For AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants\n(Firm Reg. No.:329255E)"
+  },
+  {
+   "bbox": [
+    356.16,
+    575.28,
+    484.32,
+    594.48
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Akhil Digitally signed by Akhil Agarwal"
+  },
+  {
+   "bbox": [
+    356.16,
+    597.6,
+    484.8,
+    614.88
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Agarwal\nDate: 2026.02.24\n12:28:30 +05'30'"
+  },
+  {
+   "bbox": [
+    398.64,
+    615.36,
+    487.2,
+    633.6
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "(CA AKHIL AGARWAL)\nPartner"
+  },
+  {
+   "bbox": [
+    453.36,
+    627.12,
+    486.48,
+    637.68
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Partner"
+  },
+  {
+   "bbox": [
+    411.84,
+    636.48,
+    486.48,
+    648.24
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Mem. No.:538404"
+  },
+  {
+   "bbox": [
+    41.52,
+    88.56,
+    240.96,
+    125.28
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    335.04,
+    88.8,
+    496.56,
+    128.16
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "1ST FLOOR, ANSARI PLAZA, BABU PATTY, JORHAT, ASSAM, 785001\nPh. 9706710975\ne-mail: caakhilagarwal@hotmail.com"
+  },
+  {
+   "bbox": [
+    247.2,
+    90.24,
+    309.6,
+    141.12
+   ],
+   "id": "p015",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    64.8,
+    265.92,
+    490.8,
+    430.56
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Financial Year | Gross Annual Turnover (In Rs.)\nF.Y. 2020-21 | 3,68,84,559.00\nF.Y. 2021-22 | 3,77,65,185.00\nF.Y. 2022-23 | 8,46,59,075.00\nF.Y. 2023-24 | 2,03,78,693.00\nF.Y. 2024-25 | 2,31,87,961.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "f9fc59388cb297c6f30beb2c3fef5b83ef693c91a70e622b685502299c5d0f62",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    41.52,
+    88.56,
+    240.96,
+    125.28
+   ],
+   "label": "header",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    247.2,
+    90.24,
+    309.6,
+    141.12
+   ],
+   "label": "header_image",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    335.04,
+    88.8,
+    496.56,
+    128.16
+   ],
+   "label": "header",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    188.4,
+    172.32,
+    349.44,
+    188.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    50.88,
+    202.08,
+    487.44,
+    255.84
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    64.8,
+    265.92,
+    490.8,
+    430.56
+   ],
+   "label": "table",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    50.88,
+    456.96,
+    487.44,
+    510.0
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    51.36,
+    565.68,
+    131.04,
+    576.24
+   ],
+   "label": "text",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    51.84,
+    575.52,
+    137.28,
+    586.32
+   ],
+   "label": "text",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    51.84,
+    585.6,
+    188.64,
+    597.84
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    304.32,
+    533.52,
+    487.2,
+    545.76
+   ],
+   "label": "text",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    303.84,
+    533.28,
+    487.44,
+    568.56
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    356.16,
+    575.28,
+    484.32,
+    594.48
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    421.2,
+    574.56,
+    481.2,
+    586.32
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    421.2,
+    586.08,
+    485.04,
+    597.6
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    356.16,
+    597.6,
+    484.8,
+    614.88
+   ],
+   "label": "text",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    423.36,
+    605.52,
+    481.2,
+    616.32
+   ],
+   "label": "text",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    398.64,
+    615.36,
+    487.2,
+    633.6
+   ],
+   "label": "text",
+   "score": 0.808
+  },
+  {
+   "bbox": [
+    453.36,
+    627.12,
+    486.48,
+    637.68
+   ],
+   "label": "text",
+   "score": 0.494
+  },
+  {
+   "bbox": [
+    411.84,
+    636.48,
+    486.48,
+    648.24
+   ],
+   "label": "text",
+   "score": 0.747
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 108,
+ "page_id": "8da967d430e3c03d-p0108",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    64.8,
+    265.92,
+    490.8,
+    430.56
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Financial Year</td><td>Gross Annual Turnover (In Rs.)</td></tr><tr><td>F.Y. 2020-21</td><td>3,68,84,559.00</td></tr><tr><td>F.Y. 2021-22</td><td>3,77,65,185.00</td></tr><tr><td>F.Y. 2022-23</td><td>8,46,59,075.00</td></tr><tr><td>F.Y. 2023-24</td><td>2,03,78,693.00</td></tr><tr><td>F.Y. 2024-25</td><td>2,31,87,961.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Annual Turnover (In Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F.Y. 2020-21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,68,84,559.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F.Y. 2021-22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,77,65,185.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F.Y. 2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,46,59,075.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F.Y. 2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,03,78,693.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F.Y. 2024-25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,31,87,961.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "TO WHOMSOEVER IT MAY CONCERN\nThis is to certify that the Gross Annual Turnover of M/S B R CONSTRUCTION (PAN: AALFB4612N), a partnership firm having its registered office at Hospital Road, Bokakhat, Assam, 785612 from its works contract business for the preceding five (5) years is as follows:\nThis certificate is issued based on Audited Financial Statements, Income Tax Returns, and books of accounts produced before us and information and explanation given to us in this regard by one of its partners. The above figures are true to the best of our knowledge and belief.\nPLACE : JORHAT\nDATE : 24.02.2026\nUDIN : 26538404HCJYOD4263\nFor AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants\n(Firm Reg. No.:329255E)\nAkhil Digitally signed by Akhil Agarwal\nAgarwal\nDate: 2026.02.24\n12:28:30 +05'30'\n(CA AKHIL AGARWAL)\nPartner\nPartner\nMem. No.:538404\nAKHIL AGARWAL AND ASSOCIATES\nChartered Accountants\n1ST FLOOR, ANSARI PLAZA, BABU PATTY, JORHAT, ASSAM, 785001\nPh. 9706710975\ne-mail: caakhilagarwal@hotmail.com\n\nFinancial Year | Gross Annual Turnover (In Rs.)\nF.Y. 2020-21 | 3,68,84,559.00\nF.Y. 2021-22 | 3,77,65,185.00\nF.Y. 2022-23 | 8,46,59,075.00\nF.Y. 2023-24 | 2,03,78,693.00\nF.Y. 2024-25 | 2,31,87,961.00"
+}

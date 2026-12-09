@@ -1,0 +1,520 @@
+{
+ "answer_key": "7f41ca032c9959ee97f6f9210944e2ffad023c015b4f7d961027e2083d2c826d",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    222.0,
+    97.68,
+    415.68,
+    111.84
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "AGREED TERMS & CONDITIONS (ATC)"
+  },
+  {
+   "bbox": [
+    33.12,
+    122.88,
+    564.24,
+    163.92
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "DULY FILLED, SIGNED & STAMPED COPY OF THIS PRE-FILLED \"QUESTIONNAIRE\" SHALL BE ENCLOSED WITH BIDDER'S UNPRICED BID WITHOUT ANY DEVIATIONS. SUBMITTING INCOMPLETE REPLIES MAY LEAD TO REJECTION OF BIDDER'S QUOTATION\"."
+  },
+  {
+   "bbox": [
+    495.84,
+    4.08,
+    578.4,
+    69.12
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.48,
+    26.64,
+    130.32,
+    77.76
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.52,
+    53.04,
+    242.64,
+    78.48
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    38.16,
+    174.72,
+    590.16,
+    715.2
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "SN | DESCRIPTION | BIDDER'S CONFIRMATION\nA | SCOPE OF WORK AND SUPPLY: The scope of work & supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge. | Noted & Confirmed\nB | RATES: Rates should be quoted in line with clause 9 above | Noted & Confirmed\nC | EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above | Noted & Confirmed\nD | CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above | Noted & Confirmed\nE | DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above | Noted & Confirmed\nF | SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above | Noted & Confirmed\nG | MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below | Noted & Confirmed\nH | PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below | Noted & Confirmed\nI | PRICE, TAXES, DUTIES: Shall be as per clause 15 above | Noted & Confirmed\nJ | PENALTY CLAUSE: Shall be as per clause 16 above and NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nK | GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job | 18%\nL | SAC CODE: Please mention applicable SAC code for the tendered items | 9984\nM | COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nN | COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation. | Noted & Confirmed\nO | BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening. | Noted & Confirmed"
+  },
+  {
+   "bbox": [
+    481.2,
+    722.16,
+    532.08,
+    756.72
+   ],
+   "id": "p007",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.12,
+    756.24,
+    506.64,
+    778.08
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "d5943bb1a2a8fed8dd54d13440c5218c3d8a02dc29a85922b58769322b6687ed",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.48,
+    26.64,
+    130.32,
+    77.76
+   ],
+   "label": "header",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    155.52,
+    53.04,
+    242.64,
+    78.48
+   ],
+   "label": "header",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    495.84,
+    4.08,
+    578.4,
+    69.12
+   ],
+   "label": "header_image",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    222.0,
+    97.68,
+    415.68,
+    111.84
+   ],
+   "label": "paragraph_title",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    33.12,
+    122.88,
+    564.24,
+    163.92
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    38.16,
+    174.72,
+    590.16,
+    715.2
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    481.2,
+    722.16,
+    532.08,
+    756.72
+   ],
+   "label": "footer_image",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    45.6,
+    755.76,
+    394.32,
+    765.84
+   ],
+   "label": "footer",
+   "score": 0.713
+  },
+  {
+   "bbox": [
+    45.12,
+    756.24,
+    506.64,
+    778.08
+   ],
+   "label": "footer",
+   "score": 0.778
+  },
+  {
+   "bbox": [
+    45.36,
+    766.56,
+    509.04,
+    777.12
+   ],
+   "label": "footer",
+   "score": 0.503
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 205,
+ "page_id": "c5fbca510b61714a-p0205",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    38.16,
+    174.72,
+    590.16,
+    715.2
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>SN</td><td>DESCRIPTION</td><td>BIDDER&#x27;S CONFIRMATION</td></tr><tr><td>A</td><td>SCOPE OF WORK AND SUPPLY: The scope of work &amp; supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge.</td><td>Noted &amp; Confirmed</td></tr><tr><td>B</td><td>RATES: Rates should be quoted in line with clause 9 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>C</td><td>EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>D</td><td>CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>E</td><td>DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>F</td><td>SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above</td><td>Noted &amp; Confirmed</td></tr><tr><td>G</td><td>MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below</td><td>Noted &amp; Confirmed</td></tr><tr><td>H</td><td>PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below</td><td>Noted &amp; Confirmed</td></tr><tr><td>I</td><td>PRICE, TAXES, DUTIES: Shall be as per clause 15 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>J</td><td>PENALTY CLAUSE: Shall be as per clause 16 above and NRL&#x27;s General Conditions of Contract (GCC)</td><td>Noted &amp; Confirmed</td></tr><tr><td>K</td><td>GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job</td><td>18%</td></tr><tr><td>L</td><td>SAC CODE: Please mention applicable SAC code for the tendered items</td><td>9984</td></tr><tr><td>M</td><td>COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL&#x27;s General Conditions of Contract (GCC)</td><td>Noted &amp; Confirmed</td></tr><tr><td>N</td><td>COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation.</td><td>Noted &amp; Confirmed</td></tr><tr><td>O</td><td>BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening.</td><td>Noted &amp; Confirmed</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DESCRIPTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BIDDER'S CONFIRMATION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SCOPE OF WORK AND SUPPLY: The scope of work & supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RATES: Rates should be quoted in line with clause 9 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "H"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "I"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PRICE, TAXES, DUTIES: Shall be as per clause 15 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "J"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PENALTY CLAUSE: Shall be as per clause 16 above and NRL's General Conditions of Contract (GCC)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "K"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "L"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SAC CODE: Please mention applicable SAC code for the tendered items"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9984"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL's General Conditions of Contract (GCC)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "AGREED TERMS & CONDITIONS (ATC)\nDULY FILLED, SIGNED & STAMPED COPY OF THIS PRE-FILLED \"QUESTIONNAIRE\" SHALL BE ENCLOSED WITH BIDDER'S UNPRICED BID WITHOUT ANY DEVIATIONS. SUBMITTING INCOMPLETE REPLIES MAY LEAD TO REJECTION OF BIDDER'S QUOTATION\".\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nSN | DESCRIPTION | BIDDER'S CONFIRMATION\nA | SCOPE OF WORK AND SUPPLY: The scope of work & supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge. | Noted & Confirmed\nB | RATES: Rates should be quoted in line with clause 9 above | Noted & Confirmed\nC | EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above | Noted & Confirmed\nD | CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above | Noted & Confirmed\nE | DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above | Noted & Confirmed\nF | SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above | Noted & Confirmed\nG | MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below | Noted & Confirmed\nH | PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below | Noted & Confirmed\nI | PRICE, TAXES, DUTIES: Shall be as per clause 15 above | Noted & Confirmed\nJ | PENALTY CLAUSE: Shall be as per clause 16 above and NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nK | GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job | 18%\nL | SAC CODE: Please mention applicable SAC code for the tendered items | 9984\nM | COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nN | COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation. | Noted & Confirmed\nO | BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening. | Noted & Confirmed\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

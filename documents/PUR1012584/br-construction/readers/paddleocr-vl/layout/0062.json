@@ -1,0 +1,617 @@
+{
+ "answer_key": "986319e3e634cb4ab6352a389d31f158f164c0e4821b2f3bea488a9d663399b7",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    75.6,
+    742.56,
+    251.28,
+    762.72
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "KISHORE KUMAR DUTTA"
+  },
+  {
+   "bbox": [
+    136.32,
+    762.96,
+    189.84,
+    771.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "a. 0.001.00"
+  },
+  {
+   "bbox": [
+    64.8,
+    71.04,
+    187.2,
+    92.64
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Vendor No. 1106445\nContractor Name: A.B. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    336.96,
+    71.52,
+    412.32,
+    92.16
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "1.6. No.: 24976719\nIssue:12.01.2017"
+  },
+  {
+   "bbox": [
+    64.56,
+    131.52,
+    468.96,
+    165.12
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    60.48,
+    181.68,
+    480.48,
+    713.52
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "01090 | 8.000 | EA | 7,839.62 | 62,716.96\nTR above 1MVA & including 2.5MVA | Rs.SEVEN | Rs.SIXTY-TWO\n | THOUSAND EIGHT | THOUSAND SEVEN\n | HUNDRED | HUNDRED SIXTEEN\n | THIRTY-NINE & | & PAISE\n | PAISE SIXTY-TWO | NINETY-SIX ONLY\n | ONLY | \n01100\nSupply of LI porcelain bushing without metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushings should be supplied as per the direction of EIC.\n01110 | 4.000 | EA | 2,195.09 | 8,780.36\nTR above 1MVA & including 2.5MVA | Rs.TWO THOUSAND ONE HUNDRED NINETY-FIVE & PAISE NINE ONLY | Rs.EIGHT THOUSAND SEVEN HUNDRED EIGHTY & PAISE ITHIRTY-SIX ONLY\n01120\nSupply of LI Bushing metal part. The metal part should be identical to the existing one which is to be replaced. The metal part should be supplied with complete accessories and as per direction of EIC.\n01130 | 4.000 | EA | 6,271.70 | 25,086.80\nTR above 1MVA & including 2.5MVA | Rs.SIX THOUSAND TWO HUNDRED SEVENTY-ONE & PAISE SEVENTY ONLY | Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX & PAISE EIGHTY ONLY\n01140\nSupply of LI cast resin type bushing with metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushing should be supplied as per the direction of EIC.\n01150 | 4.000 | EA | 9,407.54 | 37,630.16\nTR above 1MVA & including 2.5MVA | Rs.NINE | Rs.THIRTY-SEVEN"
+  },
+  {
+   "bbox": [
+    124.56,
+    712.32,
+    190.08,
+    738.24
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    306.24,
+    715.2,
+    392.88,
+    761.52
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "9c2477d0ec8470a949b6ebf83b5b8eac23f9e0620cd4dcf579227ffef349a967",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    65.28,
+    71.76,
+    137.52,
+    81.36
+   ],
+   "label": "header",
+   "score": 0.327
+  },
+  {
+   "bbox": [
+    64.8,
+    71.04,
+    187.2,
+    92.64
+   ],
+   "label": "header",
+   "score": 0.625
+  },
+  {
+   "bbox": [
+    336.96,
+    71.52,
+    412.32,
+    92.16
+   ],
+   "label": "header",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    64.56,
+    131.52,
+    468.96,
+    165.12
+   ],
+   "label": "table",
+   "score": 0.597
+  },
+  {
+   "bbox": [
+    60.48,
+    181.68,
+    480.48,
+    713.52
+   ],
+   "label": "table",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    124.56,
+    712.32,
+    190.08,
+    738.24
+   ],
+   "label": "image",
+   "score": 0.834
+  },
+  {
+   "bbox": [
+    75.6,
+    742.56,
+    251.28,
+    762.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.532
+  },
+  {
+   "bbox": [
+    136.32,
+    762.96,
+    189.84,
+    771.36
+   ],
+   "label": "text",
+   "score": 0.493
+  },
+  {
+   "bbox": [
+    306.24,
+    715.2,
+    392.88,
+    761.52
+   ],
+   "label": "image",
+   "score": 0.543
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 62,
+ "page_id": "8da967d430e3c03d-p0062",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    64.56,
+    131.52,
+    468.96,
+    165.12
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    60.48,
+    181.68,
+    480.48,
+    713.52
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>01090</td><td>8.000</td><td>EA</td><td>7,839.62</td><td>62,716.96</td></tr><tr><td colspan=\"3\">TR above 1MVA &amp; including 2.5MVA</td><td>Rs.SEVEN</td><td>Rs.SIXTY-TWO</td></tr><tr><td colspan=\"3\"></td><td>THOUSAND EIGHT</td><td>THOUSAND SEVEN</td></tr><tr><td colspan=\"3\"></td><td>HUNDRED</td><td>HUNDRED SIXTEEN</td></tr><tr><td colspan=\"3\"></td><td>THIRTY-NINE &amp;</td><td>&amp; PAISE</td></tr><tr><td colspan=\"3\"></td><td>PAISE SIXTY-TWO</td><td>NINETY-SIX ONLY</td></tr><tr><td colspan=\"3\"></td><td>ONLY</td><td></td></tr><tr><td colspan=\"5\">01100</td></tr><tr><td colspan=\"5\">Supply of LI porcelain bushing without metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushings should be supplied as per the direction of EIC.</td></tr><tr><td>01110</td><td>4.000</td><td>EA</td><td>2,195.09</td><td>8,780.36</td></tr><tr><td colspan=\"3\">TR above 1MVA &amp; including 2.5MVA</td><td>Rs.TWO THOUSAND ONE HUNDRED NINETY-FIVE &amp; PAISE NINE ONLY</td><td>Rs.EIGHT THOUSAND SEVEN HUNDRED EIGHTY &amp; PAISE ITHIRTY-SIX ONLY</td></tr><tr><td colspan=\"5\">01120</td></tr><tr><td colspan=\"5\">Supply of LI Bushing metal part. The metal part should be identical to the existing one which is to be replaced. The metal part should be supplied with complete accessories and as per direction of EIC.</td></tr><tr><td>01130</td><td>4.000</td><td>EA</td><td>6,271.70</td><td>25,086.80</td></tr><tr><td colspan=\"3\">TR above 1MVA &amp; including 2.5MVA</td><td>Rs.SIX THOUSAND TWO HUNDRED SEVENTY-ONE &amp; PAISE SEVENTY ONLY</td><td>Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX &amp; PAISE EIGHTY ONLY</td></tr><tr><td colspan=\"5\">01140</td></tr><tr><td colspan=\"5\">Supply of LI cast resin type bushing with metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushing should be supplied as per the direction of EIC.</td></tr><tr><td>01150</td><td>4.000</td><td>EA</td><td>9,407.54</td><td>37,630.16</td></tr><tr><td colspan=\"3\">TR above 1MVA &amp; including 2.5MVA</td><td>Rs.NINE</td><td>Rs.THIRTY-SEVEN</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01090"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,839.62"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "62,716.96"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TR above 1MVA & including 2.5MVA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVEN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SIXTY-TWO"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND EIGHT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND SEVEN"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED SIXTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THIRTY-NINE &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "& PAISE"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE SIXTY-TWO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NINETY-SIX ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "01100"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Supply of LI porcelain bushing without metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushings should be supplied as per the direction of EIC."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01110"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,195.09"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,780.36"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TR above 1MVA & including 2.5MVA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWO THOUSAND ONE HUNDRED NINETY-FIVE & PAISE NINE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.EIGHT THOUSAND SEVEN HUNDRED EIGHTY & PAISE ITHIRTY-SIX ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "01120"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Supply of LI Bushing metal part. The metal part should be identical to the existing one which is to be replaced. The metal part should be supplied with complete accessories and as per direction of EIC."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01130"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,271.70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,086.80"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TR above 1MVA & including 2.5MVA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SIX THOUSAND TWO HUNDRED SEVENTY-ONE & PAISE SEVENTY ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX & PAISE EIGHTY ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "01140"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Supply of LI cast resin type bushing with metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushing should be supplied as per the direction of EIC."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01150"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,407.54"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37,630.16"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TR above 1MVA & including 2.5MVA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.NINE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THIRTY-SEVEN"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "KISHORE KUMAR DUTTA\na. 0.001.00\nVendor No. 1106445\nContractor Name: A.B. CONSTRUCTION\n1.6. No.: 24976719\nIssue:12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n01090 | 8.000 | EA | 7,839.62 | 62,716.96\nTR above 1MVA & including 2.5MVA | Rs.SEVEN | Rs.SIXTY-TWO\n | THOUSAND EIGHT | THOUSAND SEVEN\n | HUNDRED | HUNDRED SIXTEEN\n | THIRTY-NINE & | & PAISE\n | PAISE SIXTY-TWO | NINETY-SIX ONLY\n | ONLY | \n01100\nSupply of LI porcelain bushing without metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushings should be supplied as per the direction of EIC.\n01110 | 4.000 | EA | 2,195.09 | 8,780.36\nTR above 1MVA & including 2.5MVA | Rs.TWO THOUSAND ONE HUNDRED NINETY-FIVE & PAISE NINE ONLY | Rs.EIGHT THOUSAND SEVEN HUNDRED EIGHTY & PAISE ITHIRTY-SIX ONLY\n01120\nSupply of LI Bushing metal part. The metal part should be identical to the existing one which is to be replaced. The metal part should be supplied with complete accessories and as per direction of EIC.\n01130 | 4.000 | EA | 6,271.70 | 25,086.80\nTR above 1MVA & including 2.5MVA | Rs.SIX THOUSAND TWO HUNDRED SEVENTY-ONE & PAISE SEVENTY ONLY | Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX & PAISE EIGHTY ONLY\n01140\nSupply of LI cast resin type bushing with metal part. The Bushing should be identical to the existing Bushing which is to be replaced. The Bushing should be supplied as per the direction of EIC.\n01150 | 4.000 | EA | 9,407.54 | 37,630.16\nTR above 1MVA & including 2.5MVA | Rs.NINE | Rs.THIRTY-SEVEN\n\n"
+}

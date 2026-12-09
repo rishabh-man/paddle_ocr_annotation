@@ -1,0 +1,830 @@
+{
+ "answer_key": "a06243f93507f049f8a34cfd2e34838c57f0d4fd08a6bf90360beb72d0039a42",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    29.28,
+    28.32,
+    155.76,
+    84.96
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "updesco"
+  },
+  {
+   "bbox": [
+    377.28,
+    82.08,
+    501.12,
+    121.2
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Ref. No.: 7965\nDate: 7-3-19"
+  },
+  {
+   "bbox": [
+    233.28,
+    118.56,
+    303.84,
+    133.44
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "Work Order"
+  },
+  {
+   "bbox": [
+    45.12,
+    147.12,
+    74.88,
+    163.68
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "To,"
+  },
+  {
+   "bbox": [
+    324.72,
+    124.8,
+    546.72,
+    170.16
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "I.T. & Electronics Department Approval\nLetter No. & Date पत्रांक-133/78-2-2019-\n21आई.टी./2004टीसी दिनांक 07.03.2019"
+  },
+  {
+   "bbox": [
+    88.32,
+    160.8,
+    224.64,
+    175.44
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "M/s. Bharti Airtel Limited."
+  },
+  {
+   "bbox": [
+    88.56,
+    176.4,
+    286.56,
+    191.76
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": " $$ TCG 7/7, Vibhuti Khand, Gomti Nagar, $$ "
+  },
+  {
+   "bbox": [
+    88.32,
+    192.72,
+    191.52,
+    206.64
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": " $$ Lucknow - 226010. $$ "
+  },
+  {
+   "bbox": [
+    52.8,
+    213.36,
+    75.84,
+    226.8
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Sir,"
+  },
+  {
+   "bbox": [
+    51.36,
+    226.56,
+    541.92,
+    265.68
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Kindly refer to your e-bid submitted on 25/02/2019 on U.P. Government e-Procurement portal http://etender.up.nic.in against our tender reference no UPSWAN 2.0/2019/01. regarding implementing UPSWAN Project."
+  },
+  {
+   "bbox": [
+    51.84,
+    266.4,
+    542.4,
+    357.84
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "We are pleased to issue this work order to M/s Bharti Airtel Limited, Lucknow for providing bandwidth services for five years at 885 Point of presence (PoPs) located at State/District/Tehsil/Block Head Quarters as per detail given in Annexure-1 on total price of Rs 2,79,00,04,561.00 (Rs. Two Hundred Seventy Nine Crore Four Thousand Five Hundred Sixty One Only) inclusive of goods & services (GST). The payment will be made on Quarterly basis subject to verification of the bills against Service Level Agreement (SLA) executed between M/s. Bharti Airtel Limited, Lucknow & UPDESCO. No other additional payment shall be made to you on any account against providing bandwidth services."
+  },
+  {
+   "bbox": [
+    52.08,
+    359.04,
+    541.2,
+    384.72
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "You are requested to execute required agreement within Two weeks from the date of issue of this work order to establish 885 PoPs as per T&C mentioned in the tender document."
+  },
+  {
+   "bbox": [
+    51.6,
+    385.44,
+    541.68,
+    424.08
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "The inspection and testing for Installation of Hardware equipments for installing the bandwidth items/services shall be done by the representative of the Corporation at randomly selected 5% of total numbers of 885 (43) SWAN PoPs by a team of UPDESCO."
+  },
+  {
+   "bbox": [
+    51.36,
+    425.28,
+    541.92,
+    478.8
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "The Tax invoice/Bill must be raised in the name of the U.P. Development Systems Corporation Ltd., Lucknow mentioning your firm name, address, PAN, GSTIN, Bill no. and date, GSTIN of UPDESCO, description of goods, quantity, rate, and amount, tax rate, UPDESCO work order number and date on it. Also mention the it is also to be mentioned that another T&C may be issued by UPDESCO for smooth running of 885 SWAN PoPs from time to time."
+  },
+  {
+   "bbox": [
+    52.8,
+    582.96,
+    130.56,
+    595.68
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Encl.: As above"
+  },
+  {
+   "bbox": [
+    453.36,
+    611.28,
+    538.8,
+    637.2
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "(Kumar Prashant)\nManaging Director"
+  },
+  {
+   "bbox": [
+    51.84,
+    635.28,
+    399.6,
+    649.2
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Copy of the above Work Order is sent to the following for kind information:-"
+  },
+  {
+   "bbox": [
+    69.36,
+    648.48,
+    389.76,
+    661.44
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "1. Additional Chief Secretary (ACS), I.T. & Electronics, Govt of UP."
+  },
+  {
+   "bbox": [
+    69.36,
+    661.68,
+    207.84,
+    674.4
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "2. Sr. Accountant, Updesco."
+  },
+  {
+   "bbox": [
+    58.08,
+    673.92,
+    301.44,
+    688.08
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "3. Mr. Rahul Rastogi, LAN Supervisor, Updesco."
+  },
+  {
+   "bbox": [
+    452.64,
+    687.84,
+    539.52,
+    714.0
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "(Kumar Prashant)\nManaging Director"
+  },
+  {
+   "bbox": [
+    127.68,
+    748.56,
+    449.52,
+    769.2
+   ],
+   "id": "p022",
+   "label": "paragraph_title",
+   "order": 22,
+   "text": "उत्तर प्रदेश डेवलपमेंट सार्टम्स कारपोरेशन लि."
+  },
+  {
+   "bbox": [
+    207.84,
+    771.36,
+    374.16,
+    787.2
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "(उ. प्र. सरकार का उपक्रम)"
+  },
+  {
+   "bbox": [
+    106.8,
+    777.36,
+    472.08,
+    831.84
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "(उ. प्र. सरकार की उपक्रम)\nअपट्टान बिल्डिंग, द्वितीय तल, निकट गोमती बैराज, गोमती नगर, लखनऊ - 226010\nदूरभाष : 0522-2307803 | फैक्स : 0522-2307832\nemail : mdupdesco.up@gmail.com | Website : www.upite.gov.in/UPDESCO"
+  },
+  {
+   "bbox": [
+    267.84,
+    482.88,
+    354.24,
+    494.64
+   ],
+   "id": "p025",
+   "label": "figure_title",
+   "order": null,
+   "text": " $$ \\underline{\\text{Support contact:}} $$ "
+  },
+  {
+   "bbox": [
+    53.52,
+    491.76,
+    540.72,
+    577.2
+   ],
+   "id": "p026",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Company/Firm's Details | Nodal Agency\nName | M/s. Bharati Airtel Limited.TCG 7/7, Vibhuti Khand, Gomti Nagar, Lucknow - 226010. | U.P. Development Systems Corporation Ltd., Lucknow\nContact Person | Ankit Tiwari | R.S. Singh\nDesignation | Manager | Incharge, H/W\nMobile No.: | 9918472111 | 9335075943\nID: | ankit.tiwari@airtel.com | mdupdesco.up@gmail.com"
+  },
+  {
+   "bbox": [
+    452.64,
+    594.48,
+    539.04,
+    637.68
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    264.72,
+    713.28,
+    334.32,
+    760.08
+   ],
+   "id": "p028",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "d871a8fdc5d3a53612f8969b32b536579953b416f91e05e7361daa1c82eb2c76",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    29.28,
+    28.32,
+    155.76,
+    84.96
+   ],
+   "label": "doc_title",
+   "score": 0.331
+  },
+  {
+   "bbox": [
+    377.28,
+    82.08,
+    501.12,
+    121.2
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    233.28,
+    118.56,
+    303.84,
+    133.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.679
+  },
+  {
+   "bbox": [
+    45.12,
+    147.12,
+    74.88,
+    163.68
+   ],
+   "label": "text",
+   "score": 0.698
+  },
+  {
+   "bbox": [
+    325.2,
+    125.04,
+    541.92,
+    138.96
+   ],
+   "label": "text",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    324.72,
+    124.8,
+    546.72,
+    170.16
+   ],
+   "label": "text",
+   "score": 0.802
+  },
+  {
+   "bbox": [
+    88.32,
+    160.8,
+    224.64,
+    175.44
+   ],
+   "label": "text",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    88.56,
+    176.4,
+    286.56,
+    191.76
+   ],
+   "label": "text",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    341.76,
+    154.56,
+    545.28,
+    169.92
+   ],
+   "label": "text",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    88.32,
+    192.72,
+    191.52,
+    206.64
+   ],
+   "label": "text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    52.8,
+    213.36,
+    75.84,
+    226.8
+   ],
+   "label": "text",
+   "score": 0.715
+  },
+  {
+   "bbox": [
+    51.36,
+    226.56,
+    541.92,
+    265.68
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    51.84,
+    266.4,
+    542.4,
+    357.84
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    52.08,
+    359.04,
+    541.2,
+    384.72
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    51.6,
+    385.44,
+    541.68,
+    424.08
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    51.36,
+    425.28,
+    541.92,
+    478.8
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    267.84,
+    482.88,
+    354.24,
+    494.64
+   ],
+   "label": "figure_title",
+   "score": 0.782
+  },
+  {
+   "bbox": [
+    53.52,
+    491.76,
+    540.72,
+    577.2
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    52.8,
+    582.96,
+    130.56,
+    595.68
+   ],
+   "label": "text",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    476.88,
+    593.76,
+    497.76,
+    614.16
+   ],
+   "label": "image",
+   "score": 0.458
+  },
+  {
+   "bbox": [
+    452.64,
+    594.48,
+    539.04,
+    637.68
+   ],
+   "label": "image",
+   "score": 0.587
+  },
+  {
+   "bbox": [
+    453.36,
+    611.28,
+    538.8,
+    637.2
+   ],
+   "label": "text",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    51.84,
+    635.28,
+    399.6,
+    649.2
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    69.36,
+    648.48,
+    389.76,
+    661.44
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    69.36,
+    661.68,
+    207.84,
+    674.4
+   ],
+   "label": "text",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    58.08,
+    673.92,
+    301.44,
+    688.08
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    452.64,
+    687.84,
+    539.52,
+    714.0
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    264.72,
+    713.28,
+    334.32,
+    760.08
+   ],
+   "label": "image",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    127.68,
+    748.56,
+    449.52,
+    769.2
+   ],
+   "label": "paragraph_title",
+   "score": 0.387
+  },
+  {
+   "bbox": [
+    207.84,
+    771.36,
+    374.16,
+    787.2
+   ],
+   "label": "text",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    106.32,
+    787.68,
+    473.52,
+    803.28
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    106.8,
+    777.36,
+    472.08,
+    831.84
+   ],
+   "label": "text",
+   "score": 0.535
+  },
+  {
+   "bbox": [
+    186.24,
+    803.52,
+    393.84,
+    816.72
+   ],
+   "label": "footer",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    113.28,
+    816.48,
+    465.36,
+    830.4
+   ],
+   "label": "footer",
+   "score": 0.52
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 40,
+ "page_id": "c5fbca510b61714a-p0040",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    53.52,
+    491.76,
+    540.72,
+    577.2
+   ],
+   "block": "p026",
+   "html": "<table><tr><td>Particulars</td><td>Company/Firm&#x27;s Details</td><td>Nodal Agency</td></tr><tr><td>Name</td><td>M/s. Bharati Airtel Limited.TCG 7/7, Vibhuti Khand, Gomti Nagar, Lucknow - 226010.</td><td>U.P. Development Systems Corporation Ltd., Lucknow</td></tr><tr><td>Contact Person</td><td>Ankit Tiwari</td><td>R.S. Singh</td></tr><tr><td>Designation</td><td>Manager</td><td>Incharge, H/W</td></tr><tr><td>Mobile No.:</td><td>9918472111</td><td>9335075943</td></tr><tr><td>ID:</td><td>ankit.tiwari@airtel.com</td><td>mdupdesco.up@gmail.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Company/Firm's Details"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nodal Agency"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/s. Bharati Airtel Limited.TCG 7/7, Vibhuti Khand, Gomti Nagar, Lucknow - 226010."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "U.P. Development Systems Corporation Ltd., Lucknow"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ankit Tiwari"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "R.S. Singh"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manager"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Incharge, H/W"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile No.:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9918472111"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9335075943"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ID:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ankit.tiwari@airtel.com"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "mdupdesco.up@gmail.com"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "updesco\nRef. No.: 7965\nDate: 7-3-19\nWork Order\nTo,\nI.T. & Electronics Department Approval\nLetter No. & Date पत्रांक-133/78-2-2019-\n21आई.टी./2004टीसी दिनांक 07.03.2019\nM/s. Bharti Airtel Limited.\n $$ TCG 7/7, Vibhuti Khand, Gomti Nagar, $$ \n $$ Lucknow - 226010. $$ \nSir,\nKindly refer to your e-bid submitted on 25/02/2019 on U.P. Government e-Procurement portal http://etender.up.nic.in against our tender reference no UPSWAN 2.0/2019/01. regarding implementing UPSWAN Project.\nWe are pleased to issue this work order to M/s Bharti Airtel Limited, Lucknow for providing bandwidth services for five years at 885 Point of presence (PoPs) located at State/District/Tehsil/Block Head Quarters as per detail given in Annexure-1 on total price of Rs 2,79,00,04,561.00 (Rs. Two Hundred Seventy Nine Crore Four Thousand Five Hundred Sixty One Only) inclusive of goods & services (GST). The payment will be made on Quarterly basis subject to verification of the bills against Service Level Agreement (SLA) executed between M/s. Bharti Airtel Limited, Lucknow & UPDESCO. No other additional payment shall be made to you on any account against providing bandwidth services.\nYou are requested to execute required agreement within Two weeks from the date of issue of this work order to establish 885 PoPs as per T&C mentioned in the tender document.\nThe inspection and testing for Installation of Hardware equipments for installing the bandwidth items/services shall be done by the representative of the Corporation at randomly selected 5% of total numbers of 885 (43) SWAN PoPs by a team of UPDESCO.\nThe Tax invoice/Bill must be raised in the name of the U.P. Development Systems Corporation Ltd., Lucknow mentioning your firm name, address, PAN, GSTIN, Bill no. and date, GSTIN of UPDESCO, description of goods, quantity, rate, and amount, tax rate, UPDESCO work order number and date on it. Also mention the it is also to be mentioned that another T&C may be issued by UPDESCO for smooth running of 885 SWAN PoPs from time to time.\nEncl.: As above\n(Kumar Prashant)\nManaging Director\nCopy of the above Work Order is sent to the following for kind information:-\n1. Additional Chief Secretary (ACS), I.T. & Electronics, Govt of UP.\n2. Sr. Accountant, Updesco.\n3. Mr. Rahul Rastogi, LAN Supervisor, Updesco.\n(Kumar Prashant)\nManaging Director\nउत्तर प्रदेश डेवलपमेंट सार्टम्स कारपोरेशन लि.\n(उ. प्र. सरकार का उपक्रम)\n(उ. प्र. सरकार की उपक्रम)\nअपट्टान बिल्डिंग, द्वितीय तल, निकट गोमती बैराज, गोमती नगर, लखनऊ - 226010\nदूरभाष : 0522-2307803 | फैक्स : 0522-2307832\nemail : mdupdesco.up@gmail.com | Website : www.upite.gov.in/UPDESCO\n $$ \\underline{\\text{Support contact:}} $$ \nParticulars | Company/Firm's Details | Nodal Agency\nName | M/s. Bharati Airtel Limited.TCG 7/7, Vibhuti Khand, Gomti Nagar, Lucknow - 226010. | U.P. Development Systems Corporation Ltd., Lucknow\nContact Person | Ankit Tiwari | R.S. Singh\nDesignation | Manager | Incharge, H/W\nMobile No.: | 9918472111 | 9335075943\nID: | ankit.tiwari@airtel.com | mdupdesco.up@gmail.com\n\n"
+}

@@ -1,0 +1,377 @@
+{
+ "answer_key": "8e50bd6c94cfbaf5112f8184eadb945fde285b410001b0a046505a3738da65ca",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    232.78,
+    11.04,
+    630.65,
+    53.75
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "/PERMANENT ACCOUNT NUMBER"
+  },
+  {
+   "bbox": [
+    344.36,
+    52.07,
+    543.54,
+    89.74
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "ACQPB2050F"
+  },
+  {
+   "bbox": [
+    289.65,
+    84.7,
+    396.44,
+    111.33
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "नाम /NAME"
+  },
+  {
+   "bbox": [
+    287.01,
+    114.69,
+    479.23,
+    150.44
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "BINOD BORUAH"
+  },
+  {
+   "bbox": [
+    283.65,
+    183.56,
+    549.3,
+    255.06
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "पिता का नाम /FATHER'S NAME\nKESHAB BORUAH"
+  },
+  {
+   "bbox": [
+    279.57,
+    284.33,
+    518.11,
+    327.76
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "जन्म तिथि /DATE OF BIRTH"
+  },
+  {
+   "bbox": [
+    279.33,
+    327.52,
+    405.8,
+    359.43
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "07-04-1969"
+  },
+  {
+   "bbox": [
+    59.75,
+    346.48,
+    243.81,
+    379.59
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "/SIGNATURE"
+  },
+  {
+   "bbox": [
+    57.83,
+    381.51,
+    264.21,
+    430.46
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Bienel Bahrah"
+  },
+  {
+   "bbox": [
+    510.43,
+    339.76,
+    598.98,
+    394.94
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "4"
+  },
+  {
+   "bbox": [
+    456.19,
+    395.18,
+    661.37,
+    426.38
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "आयकर आयुक्त(विपादन), किसान"
+  },
+  {
+   "bbox": [
+    262.29,
+    429.98,
+    729.28,
+    473.41
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "COMMISSIONER OF INCOME-TAX(SYSTEMS) SHILLON"
+  },
+  {
+   "bbox": [
+    59.99,
+    51.59,
+    271.65,
+    255.06
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    94.79,
+    456.85,
+    168.7,
+    495.0
+   ],
+   "id": "p014",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2063,
+  "sha256": "6e41a8f8a7f8badbc84cddffba75e02b9d6dffedf2ff527b17d3ef898359b9f6",
+  "variant": "original",
+  "width_px": 3167
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    232.78,
+    11.04,
+    630.65,
+    53.75
+   ],
+   "label": "text",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    344.36,
+    52.07,
+    543.54,
+    89.74
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    59.99,
+    51.59,
+    271.65,
+    255.06
+   ],
+   "label": "image",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    289.65,
+    84.7,
+    396.44,
+    111.33
+   ],
+   "label": "text",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    287.01,
+    114.69,
+    479.23,
+    150.44
+   ],
+   "label": "text",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    284.37,
+    182.84,
+    549.3,
+    222.67
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    283.65,
+    183.56,
+    549.3,
+    255.06
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    283.17,
+    215.71,
+    501.07,
+    253.38
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    279.57,
+    284.33,
+    518.11,
+    327.76
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    279.33,
+    327.52,
+    405.8,
+    359.43
+   ],
+   "label": "text",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    59.75,
+    346.48,
+    243.81,
+    379.59
+   ],
+   "label": "text",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    129.35,
+    352.95,
+    239.97,
+    379.59
+   ],
+   "label": "text",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    57.83,
+    381.51,
+    264.21,
+    430.46
+   ],
+   "label": "text",
+   "score": 0.53
+  },
+  {
+   "bbox": [
+    510.43,
+    339.76,
+    598.98,
+    394.94
+   ],
+   "label": "text",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    456.19,
+    395.18,
+    661.37,
+    426.38
+   ],
+   "label": "text",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    262.29,
+    429.98,
+    729.28,
+    473.41
+   ],
+   "label": "text",
+   "score": 0.638
+  },
+  {
+   "bbox": [
+    94.79,
+    456.85,
+    168.7,
+    495.0
+   ],
+   "label": "footer_image",
+   "score": 0.307
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 18,
+ "page_id": "ce8bcfc7c4a76e97-p0018",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "/PERMANENT ACCOUNT NUMBER\nACQPB2050F\nनाम /NAME\nBINOD BORUAH\nपिता का नाम /FATHER'S NAME\nKESHAB BORUAH\nजन्म तिथि /DATE OF BIRTH\n07-04-1969\n/SIGNATURE\nBienel Bahrah\n4\nआयकर आयुक्त(विपादन), किसान\nCOMMISSIONER OF INCOME-TAX(SYSTEMS) SHILLON\n\n"
+}

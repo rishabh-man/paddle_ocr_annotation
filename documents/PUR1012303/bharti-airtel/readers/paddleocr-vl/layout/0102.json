@@ -1,0 +1,734 @@
+{
+ "answer_key": "7b991b1efbcf1d94a51e7e7e8d5475818f1aef7a51619a620be49077a9ccaff3",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    397.92,
+    502.8,
+    477.12,
+    581.76
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "Haskins & Sells LLP\nChartered\nAccountants"
+  },
+  {
+   "bbox": [
+    64.56,
+    34.32,
+    192.96,
+    66.24
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "Deloitte\nHaskins & Sells LLP"
+  },
+  {
+   "bbox": [
+    88.8,
+    75.84,
+    530.88,
+    370.32
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "140 | The Airtel Africa Employee Benefit Trust | 143 | The Airtel Africa Foundation $^{\\wedge}$\n141 | Nxtra Africa Data (Kenya) SEZ Limited $^{\\wedge}$ | 144 | SmarTx Services Limited $^{\\text{®}}$\n142 | Indus Towers Limited $^{\\text{®}}$ | 145 | Indus Towers Employees Welfare Trust $^{\\text{®}}$\n | Joint Ventures & Associates |  | \n | (Including their subsidiaries) |  | \n146 | Indus Towers Limited $^{\\text{®}}$ | 157 | Robi Axiata PLC (Formerly known as Robi Axiata Limited)\n147 | Airtel Payments Bank Limited | 158 | Lavelle Networks Private Limited\n148 | Bridge Mobile Pte Limited | 159 | MAWEZI RDC S.A.\n149 | RedDot Digital Limited | 160 | HCIL Netcom India Private Limited (formerly known as Hughes Global Education India Private Limited)\n150 | Bharti Airtel Ghana Holdings B.V. | 161 | HCIL COMTEL PRIVATE LIMITED\n151 | Millicom Ghana Company Limited $^{\\$}$ | 162 | Dixon Electro Applicances Private Limited\n152 | Hughes Communications India Private Limited | 163 | Rventures PLC\n153 | Seychelles Cable Systems Company Limited | 164 | SmartPay Limited\n154 | SmarTx Services Limited $^{\\text{®}}$ | 165 | AxEnTec PLC\n155 | FireFly Networks Limited $^{\\#\\#}$ | 166 | Oneweb India Communications Private Limited $^{\\text{®}}$\n156 | Indus Towers Employees Welfare Trust $^{\\text{®}}$ |  | "
+  },
+  {
+   "bbox": [
+    89.28,
+    379.2,
+    155.04,
+    387.6
+   ],
+   "id": "p004",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "$ Under liquidation"
+  },
+  {
+   "bbox": [
+    89.28,
+    387.36,
+    156.48,
+    394.8
+   ],
+   "id": "p005",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "* Under dissolution"
+  },
+  {
+   "bbox": [
+    89.76,
+    394.56,
+    267.6,
+    403.44
+   ],
+   "id": "p006",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "** Liquidated during the year ended March 31, 2025"
+  },
+  {
+   "bbox": [
+    89.52,
+    402.72,
+    264.96,
+    410.88
+   ],
+   "id": "p007",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "& In process of removal from register of companies."
+  },
+  {
+   "bbox": [
+    89.76,
+    410.4,
+    310.8,
+    419.28
+   ],
+   "id": "p008",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "% Ceased to be subsidiary during the year ended March 31, 2025"
+  },
+  {
+   "bbox": [
+    90.48,
+    418.32,
+    276.0,
+    426.96
+   ],
+   "id": "p009",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "^ Incorporated during the year ended March 31, 2025"
+  },
+  {
+   "bbox": [
+    90.48,
+    426.72,
+    357.6,
+    435.6
+   ],
+   "id": "p010",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "# Amalgamated with Network i2i Limited during the year ended March 31, 2025"
+  },
+  {
+   "bbox": [
+    90.72,
+    434.88,
+    346.32,
+    443.52
+   ],
+   "id": "p011",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "~ Ceased to be subsidiary and became associate w.e.f. September 21, 2024"
+  },
+  {
+   "bbox": [
+    90.24,
+    442.56,
+    357.12,
+    454.32
+   ],
+   "id": "p012",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "@ Ceased to be joint venture and became subsidiary w.e.f. November 19, 2024"
+  },
+  {
+   "bbox": [
+    90.24,
+    451.2,
+    250.32,
+    460.32
+   ],
+   "id": "p013",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "## Sold during the year ended March 31, 2025"
+  },
+  {
+   "bbox": [
+    264.96,
+    681.84,
+    354.0,
+    748.8
+   ],
+   "id": "p014",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    470.64,
+    751.92,
+    516.0,
+    762.0
+   ],
+   "id": "p015",
+   "label": "number",
+   "order": null,
+   "text": "Page 7 of 7"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "c0d2c950e7a7ce6dfd8438cc21c3e628ac639ec211df03bfb1473eff7705a8c8",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    64.56,
+    34.32,
+    192.96,
+    66.24
+   ],
+   "label": "header",
+   "score": 0.388
+  },
+  {
+   "bbox": [
+    88.8,
+    75.84,
+    530.88,
+    370.32
+   ],
+   "label": "table",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    89.28,
+    379.2,
+    155.04,
+    387.6
+   ],
+   "label": "vision_footnote",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    89.28,
+    387.36,
+    156.48,
+    394.8
+   ],
+   "label": "vision_footnote",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    89.76,
+    394.56,
+    267.6,
+    403.44
+   ],
+   "label": "vision_footnote",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    89.52,
+    402.72,
+    264.96,
+    410.88
+   ],
+   "label": "vision_footnote",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    89.76,
+    410.4,
+    310.8,
+    419.28
+   ],
+   "label": "vision_footnote",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    90.48,
+    418.32,
+    276.0,
+    426.96
+   ],
+   "label": "vision_footnote",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    90.48,
+    426.72,
+    357.6,
+    435.6
+   ],
+   "label": "vision_footnote",
+   "score": 0.871
+  },
+  {
+   "bbox": [
+    90.72,
+    434.88,
+    346.32,
+    443.52
+   ],
+   "label": "vision_footnote",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    90.24,
+    442.56,
+    357.12,
+    454.32
+   ],
+   "label": "vision_footnote",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    90.24,
+    451.2,
+    250.32,
+    460.32
+   ],
+   "label": "vision_footnote",
+   "score": 0.768
+  },
+  {
+   "bbox": [
+    397.92,
+    502.8,
+    477.12,
+    581.76
+   ],
+   "label": "seal",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    264.96,
+    681.84,
+    354.0,
+    748.8
+   ],
+   "label": "footer_image",
+   "score": 0.596
+  },
+  {
+   "bbox": [
+    470.64,
+    751.92,
+    516.0,
+    762.0
+   ],
+   "label": "number",
+   "score": 0.957
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 102,
+ "page_id": "c5fbca510b61714a-p0102",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    88.8,
+    75.84,
+    530.88,
+    370.32
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>140</td><td>The Airtel Africa Employee Benefit Trust</td><td>143</td><td>The Airtel Africa Foundation $^{\\wedge}$</td></tr><tr><td>141</td><td>Nxtra Africa Data (Kenya) SEZ Limited $^{\\wedge}$</td><td>144</td><td>SmarTx Services Limited $^{\\text{®}}$</td></tr><tr><td>142</td><td>Indus Towers Limited $^{\\text{®}}$</td><td>145</td><td>Indus Towers Employees Welfare Trust $^{\\text{®}}$</td></tr><tr><td></td><td>Joint Ventures &amp; Associates</td><td></td><td></td></tr><tr><td></td><td>(Including their subsidiaries)</td><td></td><td></td></tr><tr><td>146</td><td>Indus Towers Limited $^{\\text{®}}$</td><td>157</td><td>Robi Axiata PLC (Formerly known as Robi Axiata Limited)</td></tr><tr><td>147</td><td>Airtel Payments Bank Limited</td><td>158</td><td>Lavelle Networks Private Limited</td></tr><tr><td>148</td><td>Bridge Mobile Pte Limited</td><td>159</td><td>MAWEZI RDC S.A.</td></tr><tr><td>149</td><td>RedDot Digital Limited</td><td>160</td><td>HCIL Netcom India Private Limited (formerly known as Hughes Global Education India Private Limited)</td></tr><tr><td>150</td><td>Bharti Airtel Ghana Holdings B.V.</td><td>161</td><td>HCIL COMTEL PRIVATE LIMITED</td></tr><tr><td>151</td><td>Millicom Ghana Company Limited $^{\\$}$</td><td>162</td><td>Dixon Electro Applicances Private Limited</td></tr><tr><td>152</td><td>Hughes Communications India Private Limited</td><td>163</td><td>Rventures PLC</td></tr><tr><td>153</td><td>Seychelles Cable Systems Company Limited</td><td>164</td><td>SmartPay Limited</td></tr><tr><td>154</td><td>SmarTx Services Limited $^{\\text{®}}$</td><td>165</td><td>AxEnTec PLC</td></tr><tr><td>155</td><td>FireFly Networks Limited $^{\\#\\#}$</td><td>166</td><td>Oneweb India Communications Private Limited $^{\\text{®}}$</td></tr><tr><td>156</td><td>Indus Towers Employees Welfare Trust $^{\\text{®}}$</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "140"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The Airtel Africa Employee Benefit Trust"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "143"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The Airtel Africa Foundation $^{\\wedge}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "141"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Africa Data (Kenya) SEZ Limited $^{\\wedge}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "144"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SmarTx Services Limited $^{\\text{®}}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "142"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indus Towers Limited $^{\\text{®}}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "145"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indus Towers Employees Welfare Trust $^{\\text{®}}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Joint Ventures & Associates"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Including their subsidiaries)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "146"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indus Towers Limited $^{\\text{®}}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "157"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Robi Axiata PLC (Formerly known as Robi Axiata Limited)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "147"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Payments Bank Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "158"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Lavelle Networks Private Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "148"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bridge Mobile Pte Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "159"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MAWEZI RDC S.A."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "149"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RedDot Digital Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "160"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HCIL Netcom India Private Limited (formerly known as Hughes Global Education India Private Limited)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Ghana Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "161"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HCIL COMTEL PRIVATE LIMITED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "151"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Millicom Ghana Company Limited $^{\\$}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "162"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dixon Electro Applicances Private Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "152"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hughes Communications India Private Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "163"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rventures PLC"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "153"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Seychelles Cable Systems Company Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "164"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SmartPay Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "154"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SmarTx Services Limited $^{\\text{®}}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "165"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AxEnTec PLC"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "155"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FireFly Networks Limited $^{\\#\\#}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "166"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Oneweb India Communications Private Limited $^{\\text{®}}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "156"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indus Towers Employees Welfare Trust $^{\\text{®}}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Haskins & Sells LLP\nChartered\nAccountants\nDeloitte\nHaskins & Sells LLP\n140 | The Airtel Africa Employee Benefit Trust | 143 | The Airtel Africa Foundation $^{\\wedge}$\n141 | Nxtra Africa Data (Kenya) SEZ Limited $^{\\wedge}$ | 144 | SmarTx Services Limited $^{\\text{®}}$\n142 | Indus Towers Limited $^{\\text{®}}$ | 145 | Indus Towers Employees Welfare Trust $^{\\text{®}}$\n | Joint Ventures & Associates |  | \n | (Including their subsidiaries) |  | \n146 | Indus Towers Limited $^{\\text{®}}$ | 157 | Robi Axiata PLC (Formerly known as Robi Axiata Limited)\n147 | Airtel Payments Bank Limited | 158 | Lavelle Networks Private Limited\n148 | Bridge Mobile Pte Limited | 159 | MAWEZI RDC S.A.\n149 | RedDot Digital Limited | 160 | HCIL Netcom India Private Limited (formerly known as Hughes Global Education India Private Limited)\n150 | Bharti Airtel Ghana Holdings B.V. | 161 | HCIL COMTEL PRIVATE LIMITED\n151 | Millicom Ghana Company Limited $^{\\$}$ | 162 | Dixon Electro Applicances Private Limited\n152 | Hughes Communications India Private Limited | 163 | Rventures PLC\n153 | Seychelles Cable Systems Company Limited | 164 | SmartPay Limited\n154 | SmarTx Services Limited $^{\\text{®}}$ | 165 | AxEnTec PLC\n155 | FireFly Networks Limited $^{\\#\\#}$ | 166 | Oneweb India Communications Private Limited $^{\\text{®}}$\n156 | Indus Towers Employees Welfare Trust $^{\\text{®}}$ |  | \n$ Under liquidation\n* Under dissolution\n** Liquidated during the year ended March 31, 2025\n& In process of removal from register of companies.\n% Ceased to be subsidiary during the year ended March 31, 2025\n^ Incorporated during the year ended March 31, 2025\n# Amalgamated with Network i2i Limited during the year ended March 31, 2025\n~ Ceased to be subsidiary and became associate w.e.f. September 21, 2024\n@ Ceased to be joint venture and became subsidiary w.e.f. November 19, 2024\n## Sold during the year ended March 31, 2025\n\nPage 7 of 7"
+}

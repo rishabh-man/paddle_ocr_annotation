@@ -1,0 +1,377 @@
+{
+ "answer_key": "099cb2aea8a908a98c10c5478292ec6686d913e481abeb78779f48150ad91536",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    221.47,
+    188.39,
+    372.87,
+    205.43
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(Domestic Open Tender)"
+  },
+  {
+   "bbox": [
+    222.43,
+    219.59,
+    372.39,
+    252.23
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "TENDER DOCUMENT FOR"
+  },
+  {
+   "bbox": [
+    47.03,
+    266.63,
+    547.07,
+    302.63
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Piping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)"
+  },
+  {
+   "bbox": [
+    244.02,
+    317.99,
+    350.8,
+    334.07
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "[PUR-IHP-1011848]"
+  },
+  {
+   "bbox": [
+    219.31,
+    350.63,
+    374.79,
+    367.91
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Tender No: PUR1011848"
+  },
+  {
+   "bbox": [
+    207.31,
+    399.83,
+    387.27,
+    416.87
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Tender Type: Works Contract"
+  },
+  {
+   "bbox": [
+    168.68,
+    431.98,
+    424.7,
+    449.5
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Location of Execution: Numaligarh, Assam"
+  },
+  {
+   "bbox": [
+    71.5,
+    484.3,
+    523.32,
+    505.18
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Bidder’s offer ref: ________________ Dtd. ________________"
+  },
+  {
+   "bbox": [
+    188.6,
+    540.22,
+    405.74,
+    562.06
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "PART-I: UNPRICED BID"
+  },
+  {
+   "bbox": [
+    198.43,
+    620.86,
+    395.19,
+    639.1
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "PREPARED & ISSUED BY"
+  },
+  {
+   "bbox": [
+    155.72,
+    675.58,
+    437.66,
+    714.21
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "NUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)"
+  },
+  {
+   "bbox": [
+    155.0,
+    73.68,
+    445.58,
+    172.55
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    165.8,
+    75.12,
+    338.56,
+    170.87
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED\nGOVERNMENT OF INDIA ENTERPRISE"
+  },
+  {
+   "bbox": [
+    364.23,
+    757.17,
+    495.24,
+    795.81
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "North East Seven Sisters Const. Co\nAuthorised Signatory"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "7b8fa988488d0a6235293e0d64b32979bfd8e7c408a2e9faf126b1e52389c8b0",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    165.8,
+    75.12,
+    338.56,
+    170.87
+   ],
+   "label": "header",
+   "score": 0.53
+  },
+  {
+   "bbox": [
+    155.0,
+    73.68,
+    445.58,
+    172.55
+   ],
+   "label": "image",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    343.12,
+    77.76,
+    445.34,
+    169.91
+   ],
+   "label": "image",
+   "score": 0.827
+  },
+  {
+   "bbox": [
+    221.47,
+    188.39,
+    372.87,
+    205.43
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    222.43,
+    219.59,
+    372.39,
+    252.23
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    47.03,
+    266.63,
+    547.07,
+    302.63
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    244.02,
+    317.99,
+    350.8,
+    334.07
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    219.31,
+    350.63,
+    374.79,
+    367.91
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    207.31,
+    399.83,
+    387.27,
+    416.87
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    168.68,
+    431.98,
+    424.7,
+    449.5
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    71.5,
+    484.3,
+    523.32,
+    505.18
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    188.6,
+    540.22,
+    405.74,
+    562.06
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    198.43,
+    620.86,
+    395.19,
+    639.1
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    155.72,
+    675.58,
+    437.66,
+    714.21
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    364.23,
+    757.17,
+    495.24,
+    795.81
+   ],
+   "label": "footer",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    408.86,
+    770.37,
+    450.85,
+    782.37
+   ],
+   "label": "footer",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    392.07,
+    782.61,
+    471.49,
+    795.33
+   ],
+   "label": "footer",
+   "score": 0.408
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 74,
+ "page_id": "0c73f69a697c5f2a-p0074",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "(Domestic Open Tender)\nTENDER DOCUMENT FOR\nPiping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)\n[PUR-IHP-1011848]\nTender No: PUR1011848\nTender Type: Works Contract\nLocation of Execution: Numaligarh, Assam\nBidder’s offer ref: ________________ Dtd. ________________\nPART-I: UNPRICED BID\nPREPARED & ISSUED BY\nNUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)\n\nNUMALIGARH\nREFINERY\nLIMITED\nGOVERNMENT OF INDIA ENTERPRISE\nNorth East Seven Sisters Const. Co\nAuthorised Signatory"
+}

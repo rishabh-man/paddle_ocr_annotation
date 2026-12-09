@@ -1,0 +1,585 @@
+{
+ "answer_key": "79d8558d74a7ed494b2e376cfa7d6b14f266ebbdfeef705c5bf9234ebac16e26",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    70.32,
+    26.63,
+    129.84,
+    81.34
+   ],
+   "id": "p001",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    139.68,
+    53.03,
+    287.28,
+    78.94
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH REFINERY LTD.\nNumaligarh"
+  },
+  {
+   "bbox": [
+    63.12,
+    90.94,
+    807.36,
+    538.69
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Item Ref. | Description | Unit | Qty | Rate in INR | Amount\nFigures\n210 | Spiral Gasket 6.00 | Numbers | 8.000 |  | \n | Supply of Spiral Gasket 12.00 ASME B16.20/150/B16.5/SS316 SPR.WND/ GRAF.FILL with SS inner and CS outer centering ring |  |  |  | \n220 | Stud M22x150 | Numbers | 150.000 |  | \n | Supply of Stud M22x150 with 2Nuts/SA193 Gr.B7/SA194 Gr.2H |  |  |  | \n230 | ERW PIPE/10.00/B36.10/ S20/ API 5LGr.B | Meter | 12.000 |  | \n | Supply of ERW PIPE 10.00 B36.10/ BE/ S20/ API 5LGr.B |  |  |  | \n240 | EQ.TEE 10.00 | Numbers | 1.000 |  | \n | Supply of EQ.TEE 10.00 B16.9/BW/S20/ASTMA234GrWPB. |  |  |  | \n250 | ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/AS | Numbers | 1.000 |  | \n | Supply of ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/ASTMA234GrWPB |  |  | B.Boruah | \n260 | CHECK VALVE 6.00 | Numbers | 1.000 |  | "
+  },
+  {
+   "bbox": [
+    701.28,
+    542.29,
+    782.64,
+    554.77
+   ],
+   "id": "p004",
+   "label": "number",
+   "order": null,
+   "text": "SOR Page 7 of 10"
+  },
+  {
+   "bbox": [
+    10.08,
+    573.72,
+    50.4,
+    585.96
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    682.32,
+    573.96,
+    830.4,
+    585.48
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011848 Page 65 of 85"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2481,
+  "sha256": "fb42d91bfd3d6914eaa34b931b58edba6d68df05a2c8cd7495d0f0681981104b",
+  "variant": "original",
+  "width_px": 3508
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    70.32,
+    26.63,
+    129.84,
+    81.34
+   ],
+   "label": "header_image",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    139.68,
+    53.03,
+    287.28,
+    78.94
+   ],
+   "label": "header",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    63.12,
+    90.94,
+    807.36,
+    538.69
+   ],
+   "label": "table",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    617.04,
+    471.27,
+    693.6,
+    518.54
+   ],
+   "label": "image",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    701.28,
+    542.29,
+    782.64,
+    554.77
+   ],
+   "label": "number",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    10.08,
+    573.72,
+    50.4,
+    585.96
+   ],
+   "label": "footer",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    682.32,
+    573.96,
+    830.4,
+    585.48
+   ],
+   "label": "footer",
+   "score": 0.952
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 87,
+ "page_id": "ce8bcfc7c4a76e97-p0087",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    63.12,
+    90.94,
+    807.36,
+    538.69
+   ],
+   "block": "p003",
+   "html": "<table><tr><td rowspan=\"2\">Item Ref.</td><td rowspan=\"2\">Description</td><td rowspan=\"2\">Unit</td><td rowspan=\"2\">Qty</td><td>Rate in INR</td><td rowspan=\"2\">Amount</td></tr><tr><td>Figures</td></tr><tr><td>210</td><td>Spiral Gasket 6.00</td><td>Numbers</td><td>8.000</td><td></td><td></td></tr><tr><td></td><td>Supply of Spiral Gasket 12.00 ASME B16.20/150/B16.5/SS316 SPR.WND/ GRAF.FILL with SS inner and CS outer centering ring</td><td></td><td></td><td></td><td></td></tr><tr><td>220</td><td>Stud M22x150</td><td>Numbers</td><td>150.000</td><td></td><td></td></tr><tr><td></td><td>Supply of Stud M22x150 with 2Nuts/SA193 Gr.B7/SA194 Gr.2H</td><td></td><td></td><td></td><td></td></tr><tr><td>230</td><td>ERW PIPE/10.00/B36.10/ S20/ API 5LGr.B</td><td>Meter</td><td>12.000</td><td></td><td></td></tr><tr><td></td><td>Supply of ERW PIPE 10.00 B36.10/ BE/ S20/ API 5LGr.B</td><td></td><td></td><td></td><td></td></tr><tr><td>240</td><td>EQ.TEE 10.00</td><td>Numbers</td><td>1.000</td><td></td><td></td></tr><tr><td></td><td>Supply of EQ.TEE 10.00 B16.9/BW/S20/ASTMA234GrWPB.</td><td></td><td></td><td></td><td></td></tr><tr><td>250</td><td>ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/AS</td><td>Numbers</td><td>1.000</td><td></td><td></td></tr><tr><td></td><td>Supply of ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/ASTMA234GrWPB</td><td></td><td></td><td>B.Boruah <img src=\"imgs/img_in_image_box_2571_1964_2890_2161.jpg\" alt=\"Image\"\" /></td><td></td></tr><tr><td>260</td><td>CHECK VALVE 6.00</td><td>Numbers</td><td>1.000</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Item Ref."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Qty"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate in INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Figures"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "210"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Spiral Gasket 6.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numbers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply of Spiral Gasket 12.00 ASME B16.20/150/B16.5/SS316 SPR.WND/ GRAF.FILL with SS inner and CS outer centering ring"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "220"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Stud M22x150"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numbers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply of Stud M22x150 with 2Nuts/SA193 Gr.B7/SA194 Gr.2H"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "230"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ERW PIPE/10.00/B36.10/ S20/ API 5LGr.B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Meter"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply of ERW PIPE 10.00 B36.10/ BE/ S20/ API 5LGr.B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "240"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EQ.TEE 10.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numbers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply of EQ.TEE 10.00 B16.9/BW/S20/ASTMA234GrWPB."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/AS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numbers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply of ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/ASTMA234GrWPB"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B.Boruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "260"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CHECK VALVE 6.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numbers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "\nNUMALIGARH REFINERY LTD.\nNumaligarh\nItem Ref. | Description | Unit | Qty | Rate in INR | Amount\nFigures\n210 | Spiral Gasket 6.00 | Numbers | 8.000 |  | \n | Supply of Spiral Gasket 12.00 ASME B16.20/150/B16.5/SS316 SPR.WND/ GRAF.FILL with SS inner and CS outer centering ring |  |  |  | \n220 | Stud M22x150 | Numbers | 150.000 |  | \n | Supply of Stud M22x150 with 2Nuts/SA193 Gr.B7/SA194 Gr.2H |  |  |  | \n230 | ERW PIPE/10.00/B36.10/ S20/ API 5LGr.B | Meter | 12.000 |  | \n | Supply of ERW PIPE 10.00 B36.10/ BE/ S20/ API 5LGr.B |  |  |  | \n240 | EQ.TEE 10.00 | Numbers | 1.000 |  | \n | Supply of EQ.TEE 10.00 B16.9/BW/S20/ASTMA234GrWPB. |  |  |  | \n250 | ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/AS | Numbers | 1.000 |  | \n | Supply of ECC.REDUCR 10.0X6.00 B16.9/BW/STD/STD/ASTMA234GrWPB |  |  | B.Boruah | \n260 | CHECK VALVE 6.00 | Numbers | 1.000 |  | \nSOR Page 7 of 10\nSys. Gen.\nTender: PUR1011848 Page 65 of 85"
+}

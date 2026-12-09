@@ -1,0 +1,365 @@
+{
+ "answer_key": "88dbb8c2435f3df9ffbcff5c271393d9c678b58a746fe016b496e89697e69071",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    138.24,
+    84.96,
+    499.68,
+    113.52
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "ANNEXURE-A\nInternet Service Provider’s UNDERTAKING on PQC Requirements of ILL"
+  },
+  {
+   "bbox": [
+    64.56,
+    124.8,
+    216.24,
+    176.88
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "To,\nCGM (Commercial),\nNumaligarh Refinery Limited\nNumaligarh, Assam."
+  },
+  {
+   "bbox": [
+    64.56,
+    188.16,
+    474.0,
+    216.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Sub: Internet Service Provider’s Compliance against the requirements with the Tender\nGEM/2026/B/7541016"
+  },
+  {
+   "bbox": [
+    64.56,
+    226.08,
+    515.76,
+    267.36
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Bidder's Name: Bharti Airtel Limited\nName of the Tender: Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\nTender No: GEM/2026/B/7541016"
+  },
+  {
+   "bbox": [
+    64.32,
+    278.4,
+    557.52,
+    305.76
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "We as Internet Service Provider (ISP) also hereby undertake and declare the following as compliances to the tender terms:"
+  },
+  {
+   "bbox": [
+    64.08,
+    317.52,
+    559.44,
+    370.8
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "1. We as an Internet Service Provider, are not presently providing any Internet Leased Line (ILL) service under any active contract that does not expire by May'2027 (excluding any extension), to the Purchaser i.e. NRL at the same premises, other than the ILL link which is being proposed to be procured through this tender."
+  },
+  {
+   "bbox": [
+    64.56,
+    394.8,
+    185.76,
+    421.92
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    64.56,
+    473.28,
+    293.76,
+    524.64
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Name: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $"
+  },
+  {
+   "bbox": [
+    493.92,
+    3.36,
+    578.64,
+    69.84
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.48,
+    26.16,
+    130.32,
+    78.0
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.52,
+    52.8,
+    241.92,
+    78.72
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    215.52,
+    431.52,
+    282.96,
+    479.28
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.84,
+    755.04,
+    506.88,
+    778.08
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "47474e90e4186c875afba80ae1c79dce450fd448eb1a284c4a26c85c011ddb66",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.48,
+    26.16,
+    130.32,
+    78.0
+   ],
+   "label": "header",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    155.52,
+    52.8,
+    241.92,
+    78.72
+   ],
+   "label": "header",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    493.92,
+    3.36,
+    578.64,
+    69.84
+   ],
+   "label": "header_image",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    138.24,
+    84.96,
+    499.68,
+    113.52
+   ],
+   "label": "doc_title",
+   "score": 0.747
+  },
+  {
+   "bbox": [
+    64.56,
+    124.8,
+    216.24,
+    176.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    64.56,
+    188.16,
+    474.0,
+    216.0
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    64.56,
+    226.08,
+    515.76,
+    267.36
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    64.32,
+    278.4,
+    557.52,
+    305.76
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    64.08,
+    317.52,
+    559.44,
+    370.8
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    64.56,
+    394.8,
+    185.76,
+    421.92
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    215.52,
+    431.52,
+    282.96,
+    479.28
+   ],
+   "label": "image",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    65.04,
+    472.08,
+    166.08,
+    486.0
+   ],
+   "label": "text",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    64.56,
+    473.28,
+    293.76,
+    524.64
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    65.52,
+    498.24,
+    206.64,
+    511.44
+   ],
+   "label": "text",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    45.6,
+    756.0,
+    393.84,
+    765.84
+   ],
+   "label": "footer",
+   "score": 0.741
+  },
+  {
+   "bbox": [
+    45.84,
+    755.04,
+    506.88,
+    778.08
+   ],
+   "label": "footer",
+   "score": 0.668
+  },
+  {
+   "bbox": [
+    46.32,
+    766.32,
+    507.36,
+    776.88
+   ],
+   "label": "footer",
+   "score": 0.662
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 241,
+ "page_id": "c5fbca510b61714a-p0241",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "ANNEXURE-A\nInternet Service Provider’s UNDERTAKING on PQC Requirements of ILL\nTo,\nCGM (Commercial),\nNumaligarh Refinery Limited\nNumaligarh, Assam.\nSub: Internet Service Provider’s Compliance against the requirements with the Tender\nGEM/2026/B/7541016\nBidder's Name: Bharti Airtel Limited\nName of the Tender: Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\nTender No: GEM/2026/B/7541016\nWe as Internet Service Provider (ISP) also hereby undertake and declare the following as compliances to the tender terms:\n1. We as an Internet Service Provider, are not presently providing any Internet Leased Line (ILL) service under any active contract that does not expire by May'2027 (excluding any extension), to the Purchaser i.e. NRL at the same premises, other than the ILL link which is being proposed to be procured through this tender.\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

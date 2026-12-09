@@ -1,0 +1,930 @@
+{
+ "answer_key": "f007c6d874dbe3db37875abb315587d10d26424c83f474683037780ba53b3ccd",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    267.6,
+    684.48,
+    338.4,
+    748.32
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "Bari Airtel Limitec\nGuv"
+  },
+  {
+   "bbox": [
+    364.32,
+    712.32,
+    444.24,
+    788.4
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "Deloitte Haskins & Sells LLP\nChartered\nAccountants\nUS\nRS"
+  },
+  {
+   "bbox": [
+    63.6,
+    33.36,
+    192.48,
+    64.08
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Deloitte\nHaskins & Sells LLP"
+  },
+  {
+   "bbox": [
+    87.12,
+    77.28,
+    531.84,
+    728.88
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "72 | Bharti Airtel Services B.V. | 106 | Airtel Congo Telesonic Holdings (UK) Limited\n73 | Bharti Airtel Tanzania B.V. | 107 | Airtel DRC Telesonic Holdings (UK) Limited\n74 | Bharti Airtel Uganda Holdings B.V. | 108 | Airtel Gabon Telesonic Holdings (UK) Limited\n75 | Bharti Airtel Zambia Holdings B.V. | 109 | Airtel Kenya Telesonic Holdings (UK) Limited\n76 | Celtel (Mauritius) Holdings Limited | 110 | Airtel Madagascar Telesonic Holdings (UK) Limited\n77 | Airtel Congo RDC S.A. | 111 | Airtel Niger Telesonic Holdings (UK) Limited\n78 | Celtel Niger S.A. | 112 | Airtel Nigeria Telesonic Holdings (UK) Limited\n79 | Channel Sea Management Company (Mauritius) Limited $^{\\&}$ | 113 | Airtel Rwanda Telesonic Holdings (UK) Limited\n80 | Congo RDC Towers S.A. | 114 | Airtel Seychelles Telesonic Holdings (UK) Limited\n81 | Gabon Towers S.A. $^{*}$ | 115 | Airtel Tanzania Telesonic Holdings (UK) Limited\n82 | Indian Ocean Telecom Limited | 116 | Airtel Uganda Telesonic Holdings (UK) Limited\n83 | Mobile Commerce Congo S.A. | 117 | Airtel Zambia Telesonic Holdings (UK) Limited\n84 | Montana International $^{\\&}$ | 118 | Airtel Tchad Telesonic Holdings (UK) Limited\n85 | Partnership Investments Sarlu | 119 | Airtel (M) Telesonic Limited\n86 | The Registered Trustees of Airtel Money Trust Fund | 120 | Airtel Kenya Telesonic Limited\n87 | Airtel Africa Services (UK) Limited | 121 | Airtel Nigeria Telesonic Limited\n88 | Airtel Mobile Commerce Services Limited | 122 | Airtel Rwanda Telesonic Limited\n89 | SmartCash Payment Service Bank Limited | 123 | Airtel Telesonic Uganda Limited\n90 | Airtel (M) Telesonic Holdings (UK) Limited | 124 | Airtel Zambia Telesonic Limited\n91 | Airtel Africa Telesonic Holdings Limited | 125 | Airtel (Seychelles) Telesonic Limited\n92 | Airtel Africa Telesonic Limited | 126 | Nxtra Africa Data Holdings Limited\n93 | Airtel Money Trust Fund | 127 | Nxtra Congo Data Holdings (UK) Limited\n94 | Airtel Mobile Commerce Madagascar B.V. | 128 | Nxtra DRC Data Holdings (UK) Limited\n95 | Airtel Mobile Commerce Malawi B.V. | 129 | Nxtra Gabon Data Holdings (UK) Limited\n96 | Airtel Mobile Commerce Rwanda B.V. | 130 | Nxtra Kenya Data Holdings (UK) Limited\n97 | Airtel Mobile Commerce Tchad B.V. | 131 | Airtel Mobile Commerce Tanzania B.V.\n98 | Airtel Mobile Commerce Uganda B.V. | 132 | Nxtra Nigeria Data Holdings (UK) Limited\n99 | Airtel Mobile Commerce Zambia B.V. | 133 | Airtel Congo RDC Telesonic S.A.U.\n100 | Airtel International LLP | 134 | Nxtra Africa Data (Nigeria) Limited\n101 | Airtel Mobile Commerce DRC B.V. | 135 | Airtel Gabon Telesonic S.A.\n102 | Airtel Mobile Commerce Gabon B.V. | 136 | Nxtra Africa Data (Kenya) Limited\n103 | Airtel Mobile Commerce Niger B.V. | 137 | Nxtra Africa Data (Nigeria) FZE\n104 | Airtel Money Kenya Limited | 138 | Beetel Teletech Limited\n105 | Network i2i (UK) Limited |  | Beetel Teletech Singapore Private Limited"
+  },
+  {
+   "bbox": [
+    470.4,
+    752.4,
+    515.52,
+    762.72
+   ],
+   "id": "p005",
+   "label": "number",
+   "order": null,
+   "text": "Page 6 of 7"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "6489c3719a0cc72fc86327dc669389b11335de11c41de20baec9551e74283306",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    65.04,
+    34.32,
+    120.0,
+    48.24
+   ],
+   "label": "header",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    63.6,
+    33.36,
+    192.48,
+    64.08
+   ],
+   "label": "header",
+   "score": 0.546
+  },
+  {
+   "bbox": [
+    64.8,
+    48.24,
+    192.24,
+    63.84
+   ],
+   "label": "header",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    87.12,
+    77.28,
+    531.84,
+    728.88
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    267.6,
+    684.48,
+    338.4,
+    748.32
+   ],
+   "label": "seal",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    364.32,
+    712.32,
+    444.24,
+    788.4
+   ],
+   "label": "seal",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    470.4,
+    752.4,
+    515.52,
+    762.72
+   ],
+   "label": "number",
+   "score": 0.972
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 101,
+ "page_id": "c5fbca510b61714a-p0101",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    87.12,
+    77.28,
+    531.84,
+    728.88
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>72</td><td>Bharti Airtel Services B.V.</td><td>106</td><td>Airtel Congo Telesonic Holdings (UK) Limited</td></tr><tr><td>73</td><td>Bharti Airtel Tanzania B.V.</td><td>107</td><td>Airtel DRC Telesonic Holdings (UK) Limited</td></tr><tr><td>74</td><td>Bharti Airtel Uganda Holdings B.V.</td><td>108</td><td>Airtel Gabon Telesonic Holdings (UK) Limited</td></tr><tr><td>75</td><td>Bharti Airtel Zambia Holdings B.V.</td><td>109</td><td>Airtel Kenya Telesonic Holdings (UK) Limited</td></tr><tr><td>76</td><td>Celtel (Mauritius) Holdings Limited</td><td>110</td><td>Airtel Madagascar Telesonic Holdings (UK) Limited</td></tr><tr><td>77</td><td>Airtel Congo RDC S.A.</td><td>111</td><td>Airtel Niger Telesonic Holdings (UK) Limited</td></tr><tr><td>78</td><td>Celtel Niger S.A.</td><td>112</td><td>Airtel Nigeria Telesonic Holdings (UK) Limited</td></tr><tr><td>79</td><td>Channel Sea Management Company (Mauritius) Limited $^{\\&amp;}$</td><td>113</td><td>Airtel Rwanda Telesonic Holdings (UK) Limited</td></tr><tr><td>80</td><td>Congo RDC Towers S.A.</td><td>114</td><td>Airtel Seychelles Telesonic Holdings (UK) Limited</td></tr><tr><td>81</td><td>Gabon Towers S.A. $^{*}$</td><td>115</td><td>Airtel Tanzania Telesonic Holdings (UK) Limited</td></tr><tr><td>82</td><td>Indian Ocean Telecom Limited</td><td>116</td><td>Airtel Uganda Telesonic Holdings (UK) Limited</td></tr><tr><td>83</td><td>Mobile Commerce Congo S.A.</td><td>117</td><td>Airtel Zambia Telesonic Holdings (UK) Limited</td></tr><tr><td>84</td><td>Montana International $^{\\&amp;}$</td><td>118</td><td>Airtel Tchad Telesonic Holdings (UK) Limited</td></tr><tr><td>85</td><td>Partnership Investments Sarlu</td><td>119</td><td>Airtel (M) Telesonic Limited</td></tr><tr><td>86</td><td>The Registered Trustees of Airtel Money Trust Fund</td><td>120</td><td>Airtel Kenya Telesonic Limited</td></tr><tr><td>87</td><td>Airtel Africa Services (UK) Limited</td><td>121</td><td>Airtel Nigeria Telesonic Limited</td></tr><tr><td>88</td><td>Airtel Mobile Commerce Services Limited</td><td>122</td><td>Airtel Rwanda Telesonic Limited</td></tr><tr><td>89</td><td>SmartCash Payment Service Bank Limited</td><td>123</td><td>Airtel Telesonic Uganda Limited</td></tr><tr><td>90</td><td>Airtel (M) Telesonic Holdings (UK) Limited</td><td>124</td><td>Airtel Zambia Telesonic Limited</td></tr><tr><td>91</td><td>Airtel Africa Telesonic Holdings Limited</td><td>125</td><td>Airtel (Seychelles) Telesonic Limited</td></tr><tr><td>92</td><td>Airtel Africa Telesonic Limited</td><td>126</td><td>Nxtra Africa Data Holdings Limited</td></tr><tr><td>93</td><td>Airtel Money Trust Fund</td><td>127</td><td>Nxtra Congo Data Holdings (UK) Limited</td></tr><tr><td>94</td><td>Airtel Mobile Commerce Madagascar B.V.</td><td>128</td><td>Nxtra DRC Data Holdings (UK) Limited</td></tr><tr><td>95</td><td>Airtel Mobile Commerce Malawi B.V.</td><td>129</td><td>Nxtra Gabon Data Holdings (UK) Limited</td></tr><tr><td>96</td><td>Airtel Mobile Commerce Rwanda B.V.</td><td>130</td><td>Nxtra Kenya Data Holdings (UK) Limited</td></tr><tr><td>97</td><td>Airtel Mobile Commerce Tchad B.V.</td><td>131</td><td>Airtel Mobile Commerce Tanzania B.V.</td></tr><tr><td>98</td><td>Airtel Mobile Commerce Uganda B.V.</td><td>132</td><td>Nxtra Nigeria Data Holdings (UK) Limited</td></tr><tr><td>99</td><td>Airtel Mobile Commerce Zambia B.V.</td><td>133</td><td>Airtel Congo RDC Telesonic S.A.U.</td></tr><tr><td>100</td><td>Airtel International LLP</td><td>134</td><td>Nxtra Africa Data (Nigeria) Limited</td></tr><tr><td>101</td><td>Airtel Mobile Commerce DRC B.V.</td><td>135</td><td>Airtel Gabon Telesonic S.A.</td></tr><tr><td>102</td><td>Airtel Mobile Commerce Gabon B.V.</td><td>136</td><td>Nxtra Africa Data (Kenya) Limited</td></tr><tr><td>103</td><td>Airtel Mobile Commerce Niger B.V.</td><td>137</td><td>Nxtra Africa Data (Nigeria) FZE</td></tr><tr><td>104</td><td>Airtel Money Kenya Limited</td><td>138</td><td>Beetel Teletech Limited</td></tr><tr><td>105</td><td>Network i2i (UK) Limited</td><td></td><td>Beetel Teletech Singapore Private Limited</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "72"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Services B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "106"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Congo Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "73"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Tanzania B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "107"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel DRC Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "74"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Uganda Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "108"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Gabon Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Zambia Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "109"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Kenya Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "76"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Celtel (Mauritius) Holdings Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "110"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Madagascar Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Congo RDC S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "111"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Niger Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Celtel Niger S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "112"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Nigeria Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Channel Sea Management Company (Mauritius) Limited $^{\\&}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "113"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Rwanda Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Congo RDC Towers S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "114"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Seychelles Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gabon Towers S.A. $^{*}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "115"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Tanzania Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "82"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indian Ocean Telecom Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "116"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Uganda Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "83"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile Commerce Congo S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "117"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Zambia Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "84"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Montana International $^{\\&}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "118"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Tchad Telesonic Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Partnership Investments Sarlu"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "119"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel (M) Telesonic Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "86"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The Registered Trustees of Airtel Money Trust Fund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "120"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Kenya Telesonic Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "87"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Africa Services (UK) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "121"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Nigeria Telesonic Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "88"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Services Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "122"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Rwanda Telesonic Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "89"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SmartCash Payment Service Bank Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "123"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Telesonic Uganda Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel (M) Telesonic Holdings (UK) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "124"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Zambia Telesonic Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "91"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Africa Telesonic Holdings Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "125"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel (Seychelles) Telesonic Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "92"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Africa Telesonic Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "126"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Africa Data Holdings Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "93"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Money Trust Fund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "127"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Congo Data Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "94"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Madagascar B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "128"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra DRC Data Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "95"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Malawi B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Gabon Data Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "96"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Rwanda B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "130"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Kenya Data Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "97"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Tchad B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "131"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Tanzania B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "98"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Uganda B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "132"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Nigeria Data Holdings (UK) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "99"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Zambia B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "133"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Congo RDC Telesonic S.A.U."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel International LLP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "134"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Africa Data (Nigeria) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "101"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce DRC B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "135"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Gabon Telesonic S.A."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "102"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Gabon B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "136"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Africa Data (Kenya) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "103"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Niger B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "137"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Africa Data (Nigeria) FZE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "104"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Money Kenya Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "138"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Beetel Teletech Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "105"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Network i2i (UK) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Beetel Teletech Singapore Private Limited"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Bari Airtel Limitec\nGuv\nDeloitte Haskins & Sells LLP\nChartered\nAccountants\nUS\nRS\nDeloitte\nHaskins & Sells LLP\n72 | Bharti Airtel Services B.V. | 106 | Airtel Congo Telesonic Holdings (UK) Limited\n73 | Bharti Airtel Tanzania B.V. | 107 | Airtel DRC Telesonic Holdings (UK) Limited\n74 | Bharti Airtel Uganda Holdings B.V. | 108 | Airtel Gabon Telesonic Holdings (UK) Limited\n75 | Bharti Airtel Zambia Holdings B.V. | 109 | Airtel Kenya Telesonic Holdings (UK) Limited\n76 | Celtel (Mauritius) Holdings Limited | 110 | Airtel Madagascar Telesonic Holdings (UK) Limited\n77 | Airtel Congo RDC S.A. | 111 | Airtel Niger Telesonic Holdings (UK) Limited\n78 | Celtel Niger S.A. | 112 | Airtel Nigeria Telesonic Holdings (UK) Limited\n79 | Channel Sea Management Company (Mauritius) Limited $^{\\&}$ | 113 | Airtel Rwanda Telesonic Holdings (UK) Limited\n80 | Congo RDC Towers S.A. | 114 | Airtel Seychelles Telesonic Holdings (UK) Limited\n81 | Gabon Towers S.A. $^{*}$ | 115 | Airtel Tanzania Telesonic Holdings (UK) Limited\n82 | Indian Ocean Telecom Limited | 116 | Airtel Uganda Telesonic Holdings (UK) Limited\n83 | Mobile Commerce Congo S.A. | 117 | Airtel Zambia Telesonic Holdings (UK) Limited\n84 | Montana International $^{\\&}$ | 118 | Airtel Tchad Telesonic Holdings (UK) Limited\n85 | Partnership Investments Sarlu | 119 | Airtel (M) Telesonic Limited\n86 | The Registered Trustees of Airtel Money Trust Fund | 120 | Airtel Kenya Telesonic Limited\n87 | Airtel Africa Services (UK) Limited | 121 | Airtel Nigeria Telesonic Limited\n88 | Airtel Mobile Commerce Services Limited | 122 | Airtel Rwanda Telesonic Limited\n89 | SmartCash Payment Service Bank Limited | 123 | Airtel Telesonic Uganda Limited\n90 | Airtel (M) Telesonic Holdings (UK) Limited | 124 | Airtel Zambia Telesonic Limited\n91 | Airtel Africa Telesonic Holdings Limited | 125 | Airtel (Seychelles) Telesonic Limited\n92 | Airtel Africa Telesonic Limited | 126 | Nxtra Africa Data Holdings Limited\n93 | Airtel Money Trust Fund | 127 | Nxtra Congo Data Holdings (UK) Limited\n94 | Airtel Mobile Commerce Madagascar B.V. | 128 | Nxtra DRC Data Holdings (UK) Limited\n95 | Airtel Mobile Commerce Malawi B.V. | 129 | Nxtra Gabon Data Holdings (UK) Limited\n96 | Airtel Mobile Commerce Rwanda B.V. | 130 | Nxtra Kenya Data Holdings (UK) Limited\n97 | Airtel Mobile Commerce Tchad B.V. | 131 | Airtel Mobile Commerce Tanzania B.V.\n98 | Airtel Mobile Commerce Uganda B.V. | 132 | Nxtra Nigeria Data Holdings (UK) Limited\n99 | Airtel Mobile Commerce Zambia B.V. | 133 | Airtel Congo RDC Telesonic S.A.U.\n100 | Airtel International LLP | 134 | Nxtra Africa Data (Nigeria) Limited\n101 | Airtel Mobile Commerce DRC B.V. | 135 | Airtel Gabon Telesonic S.A.\n102 | Airtel Mobile Commerce Gabon B.V. | 136 | Nxtra Africa Data (Kenya) Limited\n103 | Airtel Mobile Commerce Niger B.V. | 137 | Nxtra Africa Data (Nigeria) FZE\n104 | Airtel Money Kenya Limited | 138 | Beetel Teletech Limited\n105 | Network i2i (UK) Limited |  | Beetel Teletech Singapore Private Limited\nPage 6 of 7"
+}

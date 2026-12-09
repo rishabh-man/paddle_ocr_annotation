@@ -1,0 +1,639 @@
+{
+ "answer_key": "22d7f88811e92e37b6034d8259cbb3e6460a58ee7fd8cab01ed42a72222acda5",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    40.32,
+    106.79,
+    66.48,
+    124.55
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Not"
+  },
+  {
+   "bbox": [
+    518.37,
+    113.27,
+    549.33,
+    128.63
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date:"
+  },
+  {
+   "bbox": [
+    98.87,
+    145.91,
+    193.19,
+    167.75
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Date: 21.11.2017"
+  },
+  {
+   "bbox": [
+    291.34,
+    198.46,
+    476.13,
+    219.34
+   ],
+   "id": "p004",
+   "label": "doc_title",
+   "order": 4,
+   "text": "JOB COMPLETION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    98.63,
+    243.34,
+    556.53,
+    268.78
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Name of Work : Mechanical Piping Works in Nursing School (COMM/C15/4270)"
+  },
+  {
+   "bbox": [
+    100.07,
+    274.78,
+    395.5,
+    300.22
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Name of Contractor : M/s North East Seven Sister Co"
+  },
+  {
+   "bbox": [
+    100.55,
+    306.94,
+    483.57,
+    332.13
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "WO No. & Date : 4300050485 (Pre-GST) & 4300052882 (Post GST)"
+  },
+  {
+   "bbox": [
+    101.03,
+    338.37,
+    320.38,
+    362.61
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Contract Value : Rs. 89,86,873.00/-"
+  },
+  {
+   "bbox": [
+    101.75,
+    367.89,
+    322.06,
+    391.41
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Final Executed Value : Rs. 82,60,520.60/-"
+  },
+  {
+   "bbox": [
+    101.75,
+    400.77,
+    470.13,
+    423.57
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Contractual Date of commencement : 22.05.2017 (Date of FOA)"
+  },
+  {
+   "bbox": [
+    102.95,
+    431.97,
+    268.06,
+    455.0
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Contractual Date of Completion\n21.11.2017"
+  },
+  {
+   "bbox": [
+    311.98,
+    434.37,
+    396.22,
+    453.8
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": ""
+  },
+  {
+   "bbox": [
+    101.51,
+    463.88,
+    239.99,
+    486.68
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Actual Date of completion"
+  },
+  {
+   "bbox": [
+    312.94,
+    465.32,
+    398.38,
+    485.24
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": ": 15.11.2017"
+  },
+  {
+   "bbox": [
+    101.51,
+    495.32,
+    234.71,
+    519.56
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Extension of time (if any)"
+  },
+  {
+   "bbox": [
+    314.86,
+    496.04,
+    340.3,
+    517.16
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "NA"
+  },
+  {
+   "bbox": [
+    100.07,
+    542.84,
+    653.72,
+    582.43
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Certified that the work has been completed in all respected as per relevant drawings, specification, standards and instruction of Engineering-in-Charge."
+  },
+  {
+   "bbox": [
+    101.51,
+    641.95,
+    179.75,
+    677.71
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "P J Sarma\nDGM (Project)"
+  },
+  {
+   "bbox": [
+    37.92,
+    21.84,
+    214.07,
+    93.35
+   ],
+   "id": "p019",
+   "label": "header",
+   "order": null,
+   "text": "नमालिंगक रिफाइनरी लिमिटेड\nभारत सर्वाधिक उपयोग\nसूचनीय विभाग इटमवी लिमिटेड\nआवट प्रकाशण एक दाखिल"
+  },
+  {
+   "bbox": [
+    446.85,
+    26.4,
+    681.32,
+    97.91
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    34.56,
+    450.92,
+    51.84,
+    553.64
+   ],
+   "id": "p021",
+   "label": "aside_text",
+   "order": null,
+   "text": "1."
+  },
+  {
+   "bbox": [
+    33.12,
+    606.67,
+    186.23,
+    679.39
+   ],
+   "id": "p022",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    251.27,
+    893.69,
+    502.53,
+    928.49
+   ],
+   "id": "p023",
+   "label": "footer",
+   "order": null,
+   "text": "पोस्ट: इन, आर. प्रोकेट, पिता: गोलाबात, अरम, पिन-785899\nP.O.: N.R. Project, District : Golaghat, Assam, PIN-785899"
+  },
+  {
+   "bbox": [
+    334.3,
+    932.81,
+    416.62,
+    946.72
+   ],
+   "id": "p024",
+   "label": "footer",
+   "order": null,
+   "text": "i"
+  },
+  {
+   "bbox": [
+    104.87,
+    943.12,
+    645.56,
+    976.48
+   ],
+   "id": "p025",
+   "label": "footer",
+   "order": null,
+   "text": "122 0361-2203146, Websites: www.nrl.co.in\n122A, Q. E. Road, Christenbankell, Greenhall - 731006 (Assam), Phone: 0361-2203146/2203147, Fax: 0361-2203146, Websites: www.nrl.co.in"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 4167,
+  "sha256": "4d27b7a9e65fba2955b1992b23115a820f9750d443386e5df1d271e5284b69d5",
+  "variant": "original",
+  "width_px": 2946
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    34.56,
+    450.92,
+    51.84,
+    553.64
+   ],
+   "label": "aside_text",
+   "score": 0.474
+  },
+  {
+   "bbox": [
+    37.92,
+    21.84,
+    214.07,
+    93.35
+   ],
+   "label": "header",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    446.85,
+    26.4,
+    681.32,
+    97.91
+   ],
+   "label": "header_image",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    614.61,
+    27.36,
+    681.08,
+    94.07
+   ],
+   "label": "header_image",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    40.32,
+    106.79,
+    66.48,
+    124.55
+   ],
+   "label": "text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    518.37,
+    113.27,
+    549.33,
+    128.63
+   ],
+   "label": "text",
+   "score": 0.773
+  },
+  {
+   "bbox": [
+    98.87,
+    145.91,
+    193.19,
+    167.75
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    291.34,
+    198.46,
+    476.13,
+    219.34
+   ],
+   "label": "doc_title",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    98.63,
+    243.34,
+    556.53,
+    268.78
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    100.07,
+    274.78,
+    395.5,
+    300.22
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    100.55,
+    306.94,
+    483.57,
+    332.13
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    101.03,
+    338.37,
+    320.38,
+    362.61
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    101.75,
+    367.89,
+    322.06,
+    391.41
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    101.51,
+    400.77,
+    290.62,
+    423.33
+   ],
+   "label": "text",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    101.75,
+    400.77,
+    470.13,
+    423.57
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    312.22,
+    402.21,
+    470.61,
+    422.85
+   ],
+   "label": "text",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    102.95,
+    431.97,
+    268.06,
+    455.0
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    311.98,
+    434.37,
+    396.22,
+    453.8
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    101.51,
+    463.88,
+    239.99,
+    486.68
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    312.94,
+    465.32,
+    398.38,
+    485.24
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    101.51,
+    495.32,
+    234.71,
+    519.56
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    314.86,
+    496.04,
+    340.3,
+    517.16
+   ],
+   "label": "text",
+   "score": 0.834
+  },
+  {
+   "bbox": [
+    100.07,
+    542.84,
+    653.72,
+    582.43
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    34.08,
+    618.67,
+    97.43,
+    676.51
+   ],
+   "label": "image",
+   "score": 0.534
+  },
+  {
+   "bbox": [
+    33.12,
+    606.67,
+    186.23,
+    679.39
+   ],
+   "label": "image",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    112.07,
+    606.19,
+    186.47,
+    640.75
+   ],
+   "label": "image",
+   "score": 0.521
+  },
+  {
+   "bbox": [
+    101.51,
+    641.95,
+    179.75,
+    677.71
+   ],
+   "label": "text",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    251.27,
+    893.69,
+    502.53,
+    928.49
+   ],
+   "label": "footer",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    334.3,
+    932.81,
+    416.62,
+    946.72
+   ],
+   "label": "footer",
+   "score": 0.791
+  },
+  {
+   "bbox": [
+    104.87,
+    943.12,
+    645.56,
+    976.48
+   ],
+   "label": "footer",
+   "score": 0.924
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 34,
+ "page_id": "0c73f69a697c5f2a-p0034",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "Not\nDate:\nDate: 21.11.2017\nJOB COMPLETION CERTIFICATE\nName of Work : Mechanical Piping Works in Nursing School (COMM/C15/4270)\nName of Contractor : M/s North East Seven Sister Co\nWO No. & Date : 4300050485 (Pre-GST) & 4300052882 (Post GST)\nContract Value : Rs. 89,86,873.00/-\nFinal Executed Value : Rs. 82,60,520.60/-\nContractual Date of commencement : 22.05.2017 (Date of FOA)\nContractual Date of Completion\n21.11.2017\n\nActual Date of completion\n: 15.11.2017\nExtension of time (if any)\nNA\nCertified that the work has been completed in all respected as per relevant drawings, specification, standards and instruction of Engineering-in-Charge.\nP J Sarma\nDGM (Project)\nनमालिंगक रिफाइनरी लिमिटेड\nभारत सर्वाधिक उपयोग\nसूचनीय विभाग इटमवी लिमिटेड\nआवट प्रकाशण एक दाखिल\n\n1.\n\nपोस्ट: इन, आर. प्रोकेट, पिता: गोलाबात, अरम, पिन-785899\nP.O.: N.R. Project, District : Golaghat, Assam, PIN-785899\ni\n122 0361-2203146, Websites: www.nrl.co.in\n122A, Q. E. Road, Christenbankell, Greenhall - 731006 (Assam), Phone: 0361-2203146/2203147, Fax: 0361-2203146, Websites: www.nrl.co.in"
+}

@@ -1,0 +1,884 @@
+{
+ "answer_key": "0c29be50d17d63bb33d0856e86767ec8ecb87470dd62c26f28d7bf3e27fca89c",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    29.03,
+    68.63,
+    577.73,
+    714.58
+   ],
+   "id": "p001",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | SCHEDULE | 31.03.2024 Amount | 31.03.2023 Amount\nRs | P | Rs | P\nSources of Fund |  |  |  |  | \nCapital Account |  |  | 15589871.16 |  | 13899734.64\nLoan Fund |  |  |  |  | \nSecured Loan | A |  | 17798296.31 |  | 22894601.09\nUnsecured Loan | A |  | 25624458.00 |  | 23480168.00\n |  |  | 59012625.47 |  | 60274503.73\nTOTAL (I) |  |  |  |  | \nII Application of Fund |  |  |  |  | \nFixed Assets | B |  | 18624108.79 |  | 18995208.79\nInvestment | C |  | 5399441.38 |  | 11798556.59\nCurrent Assets, Loans & Advances | D | 37332800.96 |  | 32415587.84 | \nLess: Current Liabilities & Provisions | E | 2343725.66 |  | 2934849.49 | \nNet Current Assets (D-E) |  |  | 34989075.30 |  | 29480738.35\nMisc Expenditure to the extent of not w/off |  |  | 0.00 |  | 0.00\nTOTAL (II) |  |  | 59012625.47 |  | 60274503.73\nSignificant Accounting Policies & Note on accounts | I |  |  |  | "
+  },
+  {
+   "bbox": [
+    462.08,
+    738.58,
+    566.69,
+    829.28
+   ],
+   "id": "p002",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    467.12,
+    795.69,
+    561.65,
+    828.32
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "Propener\nMia Dipak Kumar Daka\nPurabangla, Lekbulan\nGolaghat, Assam, 7241"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "a80b281f91468e9528c36259ff4d11678b3fef9d2b99ba5852d3c8fc7ab2cc20",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    185.7,
+    68.15,
+    401.39,
+    97.66
+   ],
+   "label": "figure_title",
+   "score": 0.688
+  },
+  {
+   "bbox": [
+    36.23,
+    87.34,
+    567.17,
+    133.65
+   ],
+   "label": "table",
+   "score": 0.626
+  },
+  {
+   "bbox": [
+    24.47,
+    143.97,
+    124.52,
+    159.33
+   ],
+   "label": "paragraph_title",
+   "score": 0.374
+  },
+  {
+   "bbox": [
+    28.31,
+    91.18,
+    570.05,
+    247.63
+   ],
+   "label": "table",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    34.31,
+    160.77,
+    569.33,
+    185.96
+   ],
+   "label": "table",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    35.51,
+    161.25,
+    571.49,
+    246.43
+   ],
+   "label": "table",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    29.03,
+    68.63,
+    577.73,
+    714.58
+   ],
+   "label": "table",
+   "score": 0.331
+  },
+  {
+   "bbox": [
+    40.55,
+    194.36,
+    569.57,
+    244.51
+   ],
+   "label": "table",
+   "score": 0.565
+  },
+  {
+   "bbox": [
+    43.19,
+    246.67,
+    94.29,
+    262.03
+   ],
+   "label": "paragraph_title",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    26.87,
+    270.91,
+    143.71,
+    286.99
+   ],
+   "label": "paragraph_title",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    42.71,
+    286.99,
+    571.01,
+    337.38
+   ],
+   "label": "table",
+   "score": 0.764
+  },
+  {
+   "bbox": [
+    47.26,
+    346.01,
+    571.97,
+    432.4
+   ],
+   "label": "table",
+   "score": 0.63
+  },
+  {
+   "bbox": [
+    49.18,
+    457.35,
+    574.85,
+    507.98
+   ],
+   "label": "table",
+   "score": 0.711
+  },
+  {
+   "bbox": [
+    49.9,
+    491.43,
+    104.6,
+    507.98
+   ],
+   "label": "text",
+   "score": 0.394
+  },
+  {
+   "bbox": [
+    50.38,
+    513.02,
+    299.66,
+    534.38
+   ],
+   "label": "text",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    148.27,
+    563.41,
+    274.47,
+    580.69
+   ],
+   "label": "text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    38.63,
+    680.51,
+    137.47,
+    711.46
+   ],
+   "label": "text",
+   "score": 0.698
+  },
+  {
+   "bbox": [
+    184.02,
+    663.71,
+    255.99,
+    678.35
+   ],
+   "label": "text",
+   "score": 0.799
+  },
+  {
+   "bbox": [
+    288.62,
+    609.72,
+    373.07,
+    694.43
+   ],
+   "label": "seal",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    369.72,
+    559.33,
+    576.29,
+    605.17
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    462.08,
+    606.12,
+    573.17,
+    641.4
+   ],
+   "label": "text",
+   "score": 0.797
+  },
+  {
+   "bbox": [
+    420.82,
+    645.24,
+    577.49,
+    705.95
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    462.08,
+    738.58,
+    566.69,
+    829.28
+   ],
+   "label": "image",
+   "score": 0.538
+  },
+  {
+   "bbox": [
+    467.12,
+    795.69,
+    561.65,
+    828.32
+   ],
+   "label": "footer",
+   "score": 0.436
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 63,
+ "page_id": "85999b0380b67fee-p0063",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    29.03,
+    68.63,
+    577.73,
+    714.58
+   ],
+   "block": "p001",
+   "html": "<table><tr><td rowspan=\"2\">PARTICULARS</td><td rowspan=\"2\">SCHEDULE</td><td colspan=\"2\">31.03.2024 Amount</td><td colspan=\"2\">31.03.2023 Amount</td></tr><tr><td>Rs</td><td>P</td><td>Rs</td><td>P</td></tr><tr><td>Sources of Fund</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Capital Account</td><td></td><td></td><td>15589871.16</td><td></td><td>13899734.64</td></tr><tr><td>Loan Fund</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Secured Loan</td><td>A</td><td></td><td>17798296.31</td><td></td><td>22894601.09</td></tr><tr><td>Unsecured Loan</td><td>A</td><td></td><td>25624458.00</td><td></td><td>23480168.00</td></tr><tr><td></td><td></td><td></td><td>59012625.47</td><td></td><td>60274503.73</td></tr><tr><td>TOTAL (I)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>II Application of Fund</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Fixed Assets</td><td>B</td><td></td><td>18624108.79</td><td></td><td>18995208.79</td></tr><tr><td>Investment</td><td>C</td><td></td><td>5399441.38</td><td></td><td>11798556.59</td></tr><tr><td>Current Assets, Loans &amp; Advances</td><td>D</td><td>37332800.96</td><td></td><td>32415587.84</td><td></td></tr><tr><td>Less: Current Liabilities &amp; Provisions</td><td>E</td><td>2343725.66</td><td></td><td>2934849.49</td><td></td></tr><tr><td>Net Current Assets (D-E)</td><td></td><td></td><td>34989075.30</td><td></td><td>29480738.35</td></tr><tr><td>Misc Expenditure to the extent of not w/off</td><td></td><td></td><td>0.00</td><td></td><td>0.00</td></tr><tr><td>TOTAL (II)</td><td></td><td></td><td>59012625.47</td><td></td><td>60274503.73</td></tr><tr><td>Significant Accounting Policies &amp; Note on accounts</td><td>I</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "SCHEDULE"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "31.03.2024 Amount"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "31.03.2023 Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sources of Fund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capital Account"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15589871.16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13899734.64"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loan Fund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Secured Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17798296.31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22894601.09"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unsecured Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25624458.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23480168.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "59012625.47"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60274503.73"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (I)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "II Application of Fund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fixed Assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18624108.79"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18995208.79"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Investment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5399441.38"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11798556.59"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current Assets, Loans & Advances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37332800.96"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32415587.84"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less: Current Liabilities & Provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2343725.66"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2934849.49"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Current Assets (D-E)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34989075.30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29480738.35"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Misc Expenditure to the extent of not w/off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (II)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "59012625.47"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60274503.73"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Significant Accounting Policies & Note on accounts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "I"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "PARTICULARS | SCHEDULE | 31.03.2024 Amount | 31.03.2023 Amount\nRs | P | Rs | P\nSources of Fund |  |  |  |  | \nCapital Account |  |  | 15589871.16 |  | 13899734.64\nLoan Fund |  |  |  |  | \nSecured Loan | A |  | 17798296.31 |  | 22894601.09\nUnsecured Loan | A |  | 25624458.00 |  | 23480168.00\n |  |  | 59012625.47 |  | 60274503.73\nTOTAL (I) |  |  |  |  | \nII Application of Fund |  |  |  |  | \nFixed Assets | B |  | 18624108.79 |  | 18995208.79\nInvestment | C |  | 5399441.38 |  | 11798556.59\nCurrent Assets, Loans & Advances | D | 37332800.96 |  | 32415587.84 | \nLess: Current Liabilities & Provisions | E | 2343725.66 |  | 2934849.49 | \nNet Current Assets (D-E) |  |  | 34989075.30 |  | 29480738.35\nMisc Expenditure to the extent of not w/off |  |  | 0.00 |  | 0.00\nTOTAL (II) |  |  | 59012625.47 |  | 60274503.73\nSignificant Accounting Policies & Note on accounts | I |  |  |  | \n\nPropener\nMia Dipak Kumar Daka\nPurabangla, Lekbulan\nGolaghat, Assam, 7241"
+}

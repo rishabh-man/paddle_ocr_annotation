@@ -1,0 +1,1444 @@
+{
+ "answer_key": "7cad0beaa793e16369103783dfc3337870fec230dfcdeb9328519c989c264a8a",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    86.85,
+    16.08,
+    441.21,
+    43.91
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "DIPAK KUMAR DEKA\nSCHEDULES ANNEXED TO BLANCE SHEET AND PROFIT & LOSS A/C.2022-23"
+  },
+  {
+   "bbox": [
+    13.2,
+    30.47,
+    518.95,
+    77.27
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "SCHEDULES | PARTICULARS | Amount | Amount\nRs | P | Rs | P"
+  },
+  {
+   "bbox": [
+    53.26,
+    83.98,
+    520.15,
+    204.68
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Loan Fund |  | \na) Secured Loan |  | \nPNB Loan A/c No-21306749156 | 980526.39 | 1304181.39\nPNB Loan A/c No-002120JK00000022 | 1826715.00 | 0.00\nPNB Loan A/c No-002120NC00000095 | 7746335.00 | 0.00\nPNB Loan A/c No-002120CN00000011 | 1833764.34 | 0.00\nHDFC CC Loan A/c No. 50200004874592 | 8511227.96 | 4533812.07\nHDFC Credit Card Loan | 903920.40 | 0.00\nPNB Loan A/c No-2120JK00000013 | 1092112.00 | 2035167.00\n | 22694601.09 | 7873160.46"
+  },
+  {
+   "bbox": [
+    54.7,
+    218.36,
+    520.39,
+    367.61
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "b)Unsecured Loan | 18700000.00 | 17100000.00\nBomali Phukan Deka | 2098994.00 | 2098994.00\nDipak Borah | 508364.00 | 3112364.00\nSanku Nag | 2172610.00 | 2172610.00\nNaren Tati | 23460168.00 | 24484166.00\n |  | \n | 46374769.09 | 32357328.46\nTOTAL (A= a+b) |  | \nInvestment | 11140878.61 | 7788702.31\nFD With HDFC | 657677.98 | 128730.78\nAccrued Interest on FD |  | \n | 11798556.59 | 7917433.09"
+  },
+  {
+   "bbox": [
+    63.82,
+    397.36,
+    522.54,
+    697.79
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "a)Sundry Debtors |  | 5367406.59 |  | 5722490.59\nNumigarh Refinery Ltd. |  | 16238570.00 |  | 17341322.00\nStock in Trade/WIP |  |  |  | \nb)Bank A/c |  |  | 27653.77 | \nHDFC Bank CA A/c 1646202000199 | 40727.77 |  | 38482.60 | \nHDFC Bank S/B A/c 16461000015854 | 34485.60 |  | 2102.11 | \nHDFC Kids A/c 50100026974076 | 1014732.91 |  | 3536.70 | \nHDFC New Kid A/c 50100237764982 | 1003694.70 |  | 230543.28 | \nSBI SB A/c No 11288856369 | 257768.28 |  | 1546899.50 | \nPNB SB A/c No 21010634724 | 2643298.60 |  | 8564.03 | 1857781.99\nCash in Hand | 220791.99 | 5215699.85 |  | \nc)Loans & Advances |  |  |  | 90158.00\nEMD |  | 90158.00 |  | 4945667.48\nSecurity Deposit |  | 3917554.48 |  | 604007.00\nSanjay Steel |  | 604007.00 |  | 8000.00\nAssam Paint House |  | 8000.00 |  | 11106.00\nATM Cargo Movers |  | 11106.00 |  | 2657.76\nHindustan Hardware |  | 0.00 |  | 37404.00\nKajaria Ceremics |  | 37404.00 |  | 0.00\nPower Line Green |  | 253600.00 |  | 899.00\nKamlesh Trading & Marketing |  | 899.00 |  | 4435.00\nPrince Pipe Corporation |  | 4435.00 |  | 906927.79\nGST Input |  | 0.00 |  | 62540.00\nIncome Tax Receivable |  | 254241.60 |  | 13621.00\nTCS |  | 68256.00 |  | 418913.60\nTDS |  | 344250.32 |  | 32027931.21"
+  },
+  {
+   "bbox": [
+    279.75,
+    725.38,
+    369.72,
+    807.93
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    94.05,
+    728.02,
+    209.93,
+    779.85
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    382.91,
+    820.16,
+    479.6,
+    830.24
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "3e60ef41a1979377a01adb2d506e49ab4f264ede7fef2b81c3a9ca9524cd7976",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    215.69,
+    14.64,
+    317.65,
+    29.75
+   ],
+   "label": "doc_title",
+   "score": 0.536
+  },
+  {
+   "bbox": [
+    86.85,
+    16.08,
+    441.21,
+    43.91
+   ],
+   "label": "text",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    13.2,
+    30.47,
+    518.95,
+    77.27
+   ],
+   "label": "table",
+   "score": 0.577
+  },
+  {
+   "bbox": [
+    325.33,
+    35.03,
+    518.95,
+    74.63
+   ],
+   "label": "table",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    53.26,
+    83.98,
+    520.15,
+    204.68
+   ],
+   "label": "table",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    55.9,
+    218.36,
+    519.43,
+    285.55
+   ],
+   "label": "table",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    54.7,
+    218.36,
+    520.39,
+    367.61
+   ],
+   "label": "table",
+   "score": 0.66
+  },
+  {
+   "bbox": [
+    61.42,
+    383.21,
+    519.43,
+    438.64
+   ],
+   "label": "table",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    62.38,
+    395.2,
+    520.39,
+    519.74
+   ],
+   "label": "table",
+   "score": 0.397
+  },
+  {
+   "bbox": [
+    63.82,
+    397.36,
+    522.54,
+    697.79
+   ],
+   "label": "table",
+   "score": 0.54
+  },
+  {
+   "bbox": [
+    67.18,
+    513.5,
+    519.43,
+    697.31
+   ],
+   "label": "table",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    94.05,
+    728.02,
+    209.93,
+    779.85
+   ],
+   "label": "image",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    279.75,
+    725.38,
+    369.72,
+    807.93
+   ],
+   "label": "image",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    382.91,
+    820.16,
+    479.6,
+    830.24
+   ],
+   "label": "footer",
+   "score": 0.924
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 33,
+ "page_id": "85999b0380b67fee-p0033",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    13.2,
+    30.47,
+    518.95,
+    77.27
+   ],
+   "block": "p002",
+   "html": "<table><tr><td rowspan=\"2\">SCHEDULES</td><td rowspan=\"2\">PARTICULARS</td><td colspan=\"2\">Amount</td><td colspan=\"2\">Amount</td></tr><tr><td>Rs</td><td>P</td><td>Rs</td><td>P</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "SCHEDULES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    53.26,
+    83.98,
+    520.15,
+    204.68
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Loan Fund</td><td></td><td></td></tr><tr><td>a) Secured Loan</td><td></td><td></td></tr><tr><td>PNB Loan A/c No-21306749156</td><td>980526.39</td><td>1304181.39</td></tr><tr><td>PNB Loan A/c No-002120JK00000022</td><td>1826715.00</td><td>0.00</td></tr><tr><td>PNB Loan A/c No-002120NC00000095</td><td>7746335.00</td><td>0.00</td></tr><tr><td>PNB Loan A/c No-002120CN00000011</td><td>1833764.34</td><td>0.00</td></tr><tr><td>HDFC CC Loan A/c No. 50200004874592</td><td>8511227.96</td><td>4533812.07</td></tr><tr><td>HDFC Credit Card Loan</td><td>903920.40</td><td>0.00</td></tr><tr><td>PNB Loan A/c No-2120JK00000013</td><td>1092112.00</td><td>2035167.00</td></tr><tr><td></td><td>22694601.09</td><td>7873160.46</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loan Fund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a) Secured Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB Loan A/c No-21306749156"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "980526.39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1304181.39"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB Loan A/c No-002120JK00000022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1826715.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB Loan A/c No-002120NC00000095"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7746335.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB Loan A/c No-002120CN00000011"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1833764.34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC CC Loan A/c No. 50200004874592"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8511227.96"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4533812.07"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Credit Card Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "903920.40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB Loan A/c No-2120JK00000013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1092112.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2035167.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22694601.09"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7873160.46"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    54.7,
+    218.36,
+    520.39,
+    367.61
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>b)Unsecured Loan</td><td>18700000.00</td><td>17100000.00</td></tr><tr><td>Bomali Phukan Deka</td><td>2098994.00</td><td>2098994.00</td></tr><tr><td>Dipak Borah</td><td>508364.00</td><td>3112364.00</td></tr><tr><td>Sanku Nag</td><td>2172610.00</td><td>2172610.00</td></tr><tr><td>Naren Tati</td><td>23460168.00</td><td>24484166.00</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td>46374769.09</td><td>32357328.46</td></tr><tr><td>TOTAL (A= a+b)</td><td></td><td></td></tr><tr><td>Investment</td><td>11140878.61</td><td>7788702.31</td></tr><tr><td>FD With HDFC</td><td>657677.98</td><td>128730.78</td></tr><tr><td>Accrued Interest on FD</td><td></td><td></td></tr><tr><td></td><td>11798556.59</td><td>7917433.09</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b)Unsecured Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18700000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17100000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bomali Phukan Deka"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2098994.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2098994.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dipak Borah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "508364.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3112364.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sanku Nag"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2172610.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2172610.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naren Tati"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23460168.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24484166.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46374769.09"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32357328.46"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (A= a+b)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Investment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11140878.61"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7788702.31"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FD With HDFC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "657677.98"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "128730.78"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Accrued Interest on FD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11798556.59"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7917433.09"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    63.82,
+    397.36,
+    522.54,
+    697.79
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>a)Sundry Debtors</td><td></td><td>5367406.59</td><td></td><td>5722490.59</td></tr><tr><td>Numigarh Refinery Ltd.</td><td></td><td>16238570.00</td><td></td><td>17341322.00</td></tr><tr><td>Stock in Trade/WIP</td><td></td><td></td><td></td><td></td></tr><tr><td>b)Bank A/c</td><td></td><td></td><td>27653.77</td><td></td></tr><tr><td>HDFC Bank CA A/c 1646202000199</td><td>40727.77</td><td></td><td>38482.60</td><td></td></tr><tr><td>HDFC Bank S/B A/c 16461000015854</td><td>34485.60</td><td></td><td>2102.11</td><td></td></tr><tr><td>HDFC Kids A/c 50100026974076</td><td>1014732.91</td><td></td><td>3536.70</td><td></td></tr><tr><td>HDFC New Kid A/c 50100237764982</td><td>1003694.70</td><td></td><td>230543.28</td><td></td></tr><tr><td>SBI SB A/c No 11288856369</td><td>257768.28</td><td></td><td>1546899.50</td><td></td></tr><tr><td>PNB SB A/c No 21010634724</td><td>2643298.60</td><td></td><td>8564.03</td><td>1857781.99</td></tr><tr><td>Cash in Hand</td><td>220791.99</td><td>5215699.85</td><td></td><td></td></tr><tr><td>c)Loans &amp; Advances</td><td></td><td></td><td></td><td>90158.00</td></tr><tr><td>EMD</td><td></td><td>90158.00</td><td></td><td>4945667.48</td></tr><tr><td>Security Deposit</td><td></td><td>3917554.48</td><td></td><td>604007.00</td></tr><tr><td>Sanjay Steel</td><td></td><td>604007.00</td><td></td><td>8000.00</td></tr><tr><td>Assam Paint House</td><td></td><td>8000.00</td><td></td><td>11106.00</td></tr><tr><td>ATM Cargo Movers</td><td></td><td>11106.00</td><td></td><td>2657.76</td></tr><tr><td>Hindustan Hardware</td><td></td><td>0.00</td><td></td><td>37404.00</td></tr><tr><td>Kajaria Ceremics</td><td></td><td>37404.00</td><td></td><td>0.00</td></tr><tr><td>Power Line Green</td><td></td><td>253600.00</td><td></td><td>899.00</td></tr><tr><td>Kamlesh Trading &amp; Marketing</td><td></td><td>899.00</td><td></td><td>4435.00</td></tr><tr><td>Prince Pipe Corporation</td><td></td><td>4435.00</td><td></td><td>906927.79</td></tr><tr><td>GST Input</td><td></td><td>0.00</td><td></td><td>62540.00</td></tr><tr><td>Income Tax Receivable</td><td></td><td>254241.60</td><td></td><td>13621.00</td></tr><tr><td>TCS</td><td></td><td>68256.00</td><td></td><td>418913.60</td></tr><tr><td>TDS</td><td></td><td>344250.32</td><td></td><td>32027931.21</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)Sundry Debtors"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5367406.59"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5722490.59"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numigarh Refinery Ltd."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16238570.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17341322.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Stock in Trade/WIP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b)Bank A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27653.77"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank CA A/c 1646202000199"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40727.77"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38482.60"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank S/B A/c 16461000015854"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34485.60"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2102.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Kids A/c 50100026974076"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1014732.91"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3536.70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC New Kid A/c 50100237764982"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1003694.70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "230543.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBI SB A/c No 11288856369"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "257768.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1546899.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB SB A/c No 21010634724"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2643298.60"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8564.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1857781.99"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash in Hand"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "220791.99"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5215699.85"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c)Loans & Advances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90158.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90158.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4945667.48"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Security Deposit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3917554.48"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "604007.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sanjay Steel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "604007.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam Paint House"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11106.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ATM Cargo Movers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11106.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2657.76"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hindustan Hardware"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37404.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kajaria Ceremics"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37404.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Power Line Green"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "253600.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "899.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kamlesh Trading & Marketing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "899.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4435.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Prince Pipe Corporation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4435.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "906927.79"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST Input"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "62540.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income Tax Receivable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "254241.60"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13621.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TCS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68256.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "418913.60"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "344250.32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32027931.21"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "DIPAK KUMAR DEKA\nSCHEDULES ANNEXED TO BLANCE SHEET AND PROFIT & LOSS A/C.2022-23\nSCHEDULES | PARTICULARS | Amount | Amount\nRs | P | Rs | P\nLoan Fund |  | \na) Secured Loan |  | \nPNB Loan A/c No-21306749156 | 980526.39 | 1304181.39\nPNB Loan A/c No-002120JK00000022 | 1826715.00 | 0.00\nPNB Loan A/c No-002120NC00000095 | 7746335.00 | 0.00\nPNB Loan A/c No-002120CN00000011 | 1833764.34 | 0.00\nHDFC CC Loan A/c No. 50200004874592 | 8511227.96 | 4533812.07\nHDFC Credit Card Loan | 903920.40 | 0.00\nPNB Loan A/c No-2120JK00000013 | 1092112.00 | 2035167.00\n | 22694601.09 | 7873160.46\nb)Unsecured Loan | 18700000.00 | 17100000.00\nBomali Phukan Deka | 2098994.00 | 2098994.00\nDipak Borah | 508364.00 | 3112364.00\nSanku Nag | 2172610.00 | 2172610.00\nNaren Tati | 23460168.00 | 24484166.00\n |  | \n | 46374769.09 | 32357328.46\nTOTAL (A= a+b) |  | \nInvestment | 11140878.61 | 7788702.31\nFD With HDFC | 657677.98 | 128730.78\nAccrued Interest on FD |  | \n | 11798556.59 | 7917433.09\na)Sundry Debtors |  | 5367406.59 |  | 5722490.59\nNumigarh Refinery Ltd. |  | 16238570.00 |  | 17341322.00\nStock in Trade/WIP |  |  |  | \nb)Bank A/c |  |  | 27653.77 | \nHDFC Bank CA A/c 1646202000199 | 40727.77 |  | 38482.60 | \nHDFC Bank S/B A/c 16461000015854 | 34485.60 |  | 2102.11 | \nHDFC Kids A/c 50100026974076 | 1014732.91 |  | 3536.70 | \nHDFC New Kid A/c 50100237764982 | 1003694.70 |  | 230543.28 | \nSBI SB A/c No 11288856369 | 257768.28 |  | 1546899.50 | \nPNB SB A/c No 21010634724 | 2643298.60 |  | 8564.03 | 1857781.99\nCash in Hand | 220791.99 | 5215699.85 |  | \nc)Loans & Advances |  |  |  | 90158.00\nEMD |  | 90158.00 |  | 4945667.48\nSecurity Deposit |  | 3917554.48 |  | 604007.00\nSanjay Steel |  | 604007.00 |  | 8000.00\nAssam Paint House |  | 8000.00 |  | 11106.00\nATM Cargo Movers |  | 11106.00 |  | 2657.76\nHindustan Hardware |  | 0.00 |  | 37404.00\nKajaria Ceremics |  | 37404.00 |  | 0.00\nPower Line Green |  | 253600.00 |  | 899.00\nKamlesh Trading & Marketing |  | 899.00 |  | 4435.00\nPrince Pipe Corporation |  | 4435.00 |  | 906927.79\nGST Input |  | 0.00 |  | 62540.00\nIncome Tax Receivable |  | 254241.60 |  | 13621.00\nTCS |  | 68256.00 |  | 418913.60\nTDS |  | 344250.32 |  | 32027931.21\n\n\nScanned with CamScanner"
+}

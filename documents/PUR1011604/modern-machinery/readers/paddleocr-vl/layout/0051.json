@@ -1,0 +1,171 @@
+{
+ "answer_key": "0f48698751e14605e7fc94ea4ffd0724207a2baae5628bd5fdfc85343aa4abe2",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    164.4,
+    91.19,
+    393.84,
+    113.02
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Forged Wheel Key size-6 inch"
+  },
+  {
+   "bbox": [
+    22.08,
+    144.94,
+    258.0,
+    600.87
+   ],
+   "id": "p002",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    313.44,
+    145.66,
+    488.16,
+    535.12
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    353.04,
+    525.05,
+    404.64,
+    539.92
+   ],
+   "id": "p004",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "3.5 inch"
+  },
+  {
+   "bbox": [
+    465.6,
+    652.23,
+    543.6,
+    729.74
+   ],
+   "id": "p005",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    78.48,
+    669.5,
+    298.08,
+    683.18
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Diameter of the wheel key and handle: 20 mm"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "99d38ce2ae047deeb9272e22f42df505e957bacefb928fa06fbc76d788072b4c",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    164.4,
+    91.19,
+    393.84,
+    113.02
+   ],
+   "label": "doc_title",
+   "score": 0.566
+  },
+  {
+   "bbox": [
+    22.08,
+    144.94,
+    258.0,
+    600.87
+   ],
+   "label": "image",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    313.44,
+    145.66,
+    488.16,
+    535.12
+   ],
+   "label": "image",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    353.04,
+    525.05,
+    404.64,
+    539.92
+   ],
+   "label": "vision_footnote",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    78.48,
+    669.5,
+    298.08,
+    683.18
+   ],
+   "label": "footer",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    465.6,
+    652.23,
+    543.6,
+    729.74
+   ],
+   "label": "footer_image",
+   "score": 0.732
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 51,
+ "page_id": "7605d34cd44d7082-p0051",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "Forged Wheel Key size-6 inch\n\n\n3.5 inch\n\nDiameter of the wheel key and handle: 20 mm"
+}

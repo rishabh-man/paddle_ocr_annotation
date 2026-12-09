@@ -1,0 +1,418 @@
+{
+ "answer_key": "923ceab2a5ee4cb4e30c12d36f3af33b2709b6b24ac1c120d38fd4ac5b71bf27",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    249.36,
+    98.4,
+    406.8,
+    138.72
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Annexure 6.1\nFORM A\nCERTIFICATE OF COMPLIANCE"
+  },
+  {
+   "bbox": [
+    33.36,
+    152.64,
+    184.8,
+    204.96
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "To,\nCGM (Commercial)\nNumaligarh Refinery Limited\nNumaligarh, Assam."
+  },
+  {
+   "bbox": [
+    33.6,
+    215.52,
+    221.76,
+    242.4
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Sub: Certificate of Compliance\nBidder's Details: Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    64.8,
+    595.2,
+    185.52,
+    622.32
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    65.04,
+    660.72,
+    294.0,
+    725.28
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Name: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    495.84,
+    3.6,
+    579.6,
+    69.6
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.72,
+    26.64,
+    130.32,
+    78.0
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    156.0,
+    53.76,
+    242.16,
+    78.24
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    25.2,
+    252.96,
+    597.84,
+    582.72
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Sl. | Bidder’s Undertaking | Please put Yes (✓) or No (X), as applicable\n1 | (A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country”. | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n2 | (A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.” | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n3 | (A) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.” | ✓\n(B) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.[If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X"
+  },
+  {
+   "bbox": [
+    227.04,
+    613.68,
+    294.24,
+    661.92
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.6,
+    754.32,
+    507.6,
+    777.6
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "eda12929f3d481fdffb2407efa696ea65c3aede7b9d2684e2910aeb1f05e9340",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.72,
+    26.64,
+    130.32,
+    78.0
+   ],
+   "label": "header",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    156.0,
+    53.76,
+    242.16,
+    78.24
+   ],
+   "label": "header",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    495.84,
+    3.6,
+    579.6,
+    69.6
+   ],
+   "label": "header_image",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    249.36,
+    98.4,
+    406.8,
+    138.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    33.36,
+    152.64,
+    184.8,
+    204.96
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    33.6,
+    215.52,
+    221.76,
+    242.4
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    25.2,
+    252.96,
+    597.84,
+    582.72
+   ],
+   "label": "table",
+   "score": 0.998
+  },
+  {
+   "bbox": [
+    64.8,
+    595.2,
+    185.52,
+    622.32
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    227.04,
+    613.68,
+    294.24,
+    661.92
+   ],
+   "label": "image",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    65.04,
+    660.72,
+    294.0,
+    725.28
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    45.6,
+    755.76,
+    393.6,
+    765.84
+   ],
+   "label": "footer",
+   "score": 0.609
+  },
+  {
+   "bbox": [
+    45.6,
+    754.32,
+    507.6,
+    777.6
+   ],
+   "label": "footer",
+   "score": 0.79
+  },
+  {
+   "bbox": [
+    46.32,
+    765.6,
+    507.12,
+    777.36
+   ],
+   "label": "footer",
+   "score": 0.634
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 230,
+ "page_id": "c5fbca510b61714a-p0230",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    25.2,
+    252.96,
+    597.84,
+    582.72
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>Sl.</td><td>Bidder’s Undertaking</td><td>Please put Yes (✓) or No (X), as applicable</td></tr><tr><td rowspan=\"2\">1</td><td>(A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country”.</td><td>✓</td></tr><tr><td>(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td>X</td></tr><tr><td rowspan=\"2\">2</td><td>(A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.”</td><td>✓</td></tr><tr><td>(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td>X</td></tr><tr><td rowspan=\"2\">3</td><td>(A) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.”</td><td>✓</td></tr><tr><td>(B) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.[If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td>X</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder’s Undertaking"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Please put Yes (✓) or No (X), as applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country”."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "X"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.”"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "X"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.”"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.[If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "X"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure 6.1\nFORM A\nCERTIFICATE OF COMPLIANCE\nTo,\nCGM (Commercial)\nNumaligarh Refinery Limited\nNumaligarh, Assam.\nSub: Certificate of Compliance\nBidder's Details: Bharti Airtel Limited\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nSl. | Bidder’s Undertaking | Please put Yes (✓) or No (X), as applicable\n1 | (A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country”. | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n2 | (A) “I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.” | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered.[If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n3 | (A) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.” | ✓\n(B) “I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.[If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+}

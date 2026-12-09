@@ -1,0 +1,438 @@
+{
+ "answer_key": "20b9939a1a34df127df4f61f45591ce920d45e6cbed839a99e3b7a927edd85ed",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    40.08,
+    33.84,
+    529.68,
+    59.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Job Name : AMC for Operation & Maintenance of Electrical System at CISF Complex, Dhansiri Nagar & any other location(s) under T&E Department, NRL."
+  },
+  {
+   "bbox": [
+    39.36,
+    59.04,
+    190.32,
+    71.28
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NRL Tender No. : PUR1012584"
+  },
+  {
+   "bbox": [
+    498.72,
+    73.92,
+    561.84,
+    87.36
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Annexure 2"
+  },
+  {
+   "bbox": [
+    259.92,
+    87.36,
+    335.52,
+    100.8
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bidder Details"
+  },
+  {
+   "bbox": [
+    34.8,
+    112.56,
+    552.48,
+    708.96
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Name of the Bidder | B.R.Construction\nAddress- Registered Office (& website, if available) | Hospital Road, Bokakhat, Dist: Golaghat, Assam PIN: 785612\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | Do PIN:\nContact Person for bid | Name & designation: Gaurav Kr Agarwal(Partner) Email ID: br.constructions1@gmail.com Mobile: 9435154314\nNature of Business | Electrical , Mechanical,Civil Contractor and supplier\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Partnership\nNRL Vendor Code | (if available) 300030\nPAN | (mandatory #) AALFB4612N\nGSTN | (if registered #) 18AALFB4612N1Z6\nCIN | (if available #)\nPF regn. | (if registered #) AS/TSK/4789\nESIC regn. | (if registered #)\nBANK A/C & IFSC | (##)\nUDYAM (MSME) | No. : UDYAM-AS-12-0000874 (if available #) Micro □ / Small □ / Medium □ Service □ / Manufacturing □ / Trading □\nAuthorised Signatory / Attorney | Name & Gaurav Kr Agarwal, Partner designation: Miss B.R. Construction Partner Partner PARTNER Place : 11/06/2026 (SIGNATURE)"
+  },
+  {
+   "bbox": [
+    34.08,
+    708.96,
+    174.96,
+    735.36
+   ],
+   "id": "p006",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "i\n# Attach copy\n## Attach cancelled cheque copy"
+  },
+  {
+   "bbox": [
+    10.56,
+    820.08,
+    49.92,
+    832.56
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    431.04,
+    820.08,
+    583.68,
+    832.56
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012584 Page 21 of 160"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "95ca7d79305afc0b4f688c98b641f26a916d45ea568cff8c5c8770e7bc14d2a6",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    39.12,
+    35.52,
+    82.56,
+    47.52
+   ],
+   "label": "header",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    40.08,
+    33.84,
+    529.68,
+    59.04
+   ],
+   "label": "text",
+   "score": 0.549
+  },
+  {
+   "bbox": [
+    39.36,
+    59.04,
+    190.32,
+    71.28
+   ],
+   "label": "text",
+   "score": 0.676
+  },
+  {
+   "bbox": [
+    498.72,
+    73.92,
+    561.84,
+    87.36
+   ],
+   "label": "text",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    259.92,
+    87.36,
+    335.52,
+    100.8
+   ],
+   "label": "figure_title",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    34.8,
+    112.56,
+    552.48,
+    708.96
+   ],
+   "label": "table",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    34.56,
+    710.16,
+    94.8,
+    721.44
+   ],
+   "label": "vision_footnote",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    34.08,
+    708.96,
+    174.96,
+    735.36
+   ],
+   "label": "vision_footnote",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    34.56,
+    720.0,
+    174.72,
+    735.12
+   ],
+   "label": "text",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    10.56,
+    820.08,
+    49.92,
+    832.56
+   ],
+   "label": "footer",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    431.04,
+    820.08,
+    583.68,
+    832.56
+   ],
+   "label": "footer",
+   "score": 0.957
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 181,
+ "page_id": "8da967d430e3c03d-p0181",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    34.8,
+    112.56,
+    552.48,
+    708.96
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Name of the Bidder</td><td>B.R.Construction</td></tr><tr><td>Address- Registered Office (&amp; website, if available)</td><td>Hospital Road, Bokakhat, Dist: Golaghat, Assam PIN: 785612</td></tr><tr><td>Address- Place of business (Office from where GST invoice will be raised if different from above)</td><td>Do PIN:</td></tr><tr><td>Contact Person for bid</td><td>Name &amp; designation: Gaurav Kr Agarwal(Partner) Email ID: br.constructions1@gmail.com Mobile: 9435154314</td></tr><tr><td>Nature of Business</td><td>Electrical , Mechanical,Civil Contractor and supplier</td></tr><tr><td>Constitution / Legal status</td><td>(Prop. / Co./PSU/Govt etc.) Partnership</td></tr><tr><td>NRL Vendor Code</td><td>(if available) 300030</td></tr><tr><td>PAN</td><td>(mandatory #) AALFB4612N</td></tr><tr><td>GSTN</td><td>(if registered #) 18AALFB4612N1Z6</td></tr><tr><td>CIN</td><td>(if available #)</td></tr><tr><td>PF regn.</td><td>(if registered #) AS/TSK/4789</td></tr><tr><td>ESIC regn.</td><td>(if registered #)</td></tr><tr><td>BANK A/C &amp; IFSC</td><td>(##)</td></tr><tr><td>UDYAM (MSME)</td><td>No. : UDYAM-AS-12-0000874 (if available #) Micro □ / Small □ / Medium □ Service □ / Manufacturing □ / Trading □</td></tr><tr><td>Authorised Signatory / Attorney</td><td>Name &amp; Gaurav Kr Agarwal, Partner designation: Miss B.R. Construction Partner Partner PARTNER Place : 11/06/2026 (SIGNATURE)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Bidder"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B.R.Construction"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Registered Office (& website, if available)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hospital Road, Bokakhat, Dist: Golaghat, Assam PIN: 785612"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Place of business (Office from where GST invoice will be raised if different from above)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Do PIN:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person for bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: Gaurav Kr Agarwal(Partner) Email ID: br.constructions1@gmail.com Mobile: 9435154314"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical , Mechanical,Civil Contractor and supplier"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution / Legal status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Prop. / Co./PSU/Govt etc.) Partnership"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL Vendor Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available) 300030"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(mandatory #) AALFB4612N"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) 18AALFB4612N1Z6"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) AS/TSK/4789"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESIC regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BANK A/C & IFSC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(##)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM (MSME)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. : UDYAM-AS-12-0000874 (if available #) Micro □ / Small □ / Medium □ Service □ / Manufacturing □ / Trading □"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Authorised Signatory / Attorney"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & Gaurav Kr Agarwal, Partner designation: Miss B.R. Construction Partner Partner PARTNER Place : 11/06/2026 (SIGNATURE)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Job Name : AMC for Operation & Maintenance of Electrical System at CISF Complex, Dhansiri Nagar & any other location(s) under T&E Department, NRL.\nNRL Tender No. : PUR1012584\nAnnexure 2\nBidder Details\nName of the Bidder | B.R.Construction\nAddress- Registered Office (& website, if available) | Hospital Road, Bokakhat, Dist: Golaghat, Assam PIN: 785612\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | Do PIN:\nContact Person for bid | Name & designation: Gaurav Kr Agarwal(Partner) Email ID: br.constructions1@gmail.com Mobile: 9435154314\nNature of Business | Electrical , Mechanical,Civil Contractor and supplier\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Partnership\nNRL Vendor Code | (if available) 300030\nPAN | (mandatory #) AALFB4612N\nGSTN | (if registered #) 18AALFB4612N1Z6\nCIN | (if available #)\nPF regn. | (if registered #) AS/TSK/4789\nESIC regn. | (if registered #)\nBANK A/C & IFSC | (##)\nUDYAM (MSME) | No. : UDYAM-AS-12-0000874 (if available #) Micro □ / Small □ / Medium □ Service □ / Manufacturing □ / Trading □\nAuthorised Signatory / Attorney | Name & Gaurav Kr Agarwal, Partner designation: Miss B.R. Construction Partner Partner PARTNER Place : 11/06/2026 (SIGNATURE)\ni\n# Attach copy\n## Attach cancelled cheque copy\nSys. Gen.\nTender: PUR1012584 Page 21 of 160"
+}

@@ -1,0 +1,333 @@
+{
+ "answer_key": "093a35846e6167341826c72eba009fc4cc1f73921802790d59fead7e26033f9a",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    49.68,
+    121.42,
+    515.76,
+    137.74
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "SELF DECLARATION OF BEING MANUFACTURER / OEM OF THE OFFERED GOODS"
+  },
+  {
+   "bbox": [
+    23.28,
+    146.86,
+    541.68,
+    185.49
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "With reference to our submitted offer against the subject bid, we hereby confirm that we are MANUFACTURER / OEM of goods(s) that are offered to NRL as per requirement of the tender. We understand that traders are not eligible for Purchase (price) preference and we shall not supply traded goods in the event of any preference granted to us resulting in an awr/ order.."
+  },
+  {
+   "bbox": [
+    23.04,
+    191.73,
+    319.68,
+    206.13
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Relevant NIC code of the submitted UDYAM certificate is 25991"
+  },
+  {
+   "bbox": [
+    23.28,
+    215.97,
+    539.28,
+    241.65
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "We understand that any wrong declaration in this context shall make my agency / company liable for penal action including Holiday Listing by NRL."
+  },
+  {
+   "bbox": [
+    26.88,
+    452.58,
+    114.72,
+    492.17
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "A. IC. Darmo\nName of Bidder"
+  },
+  {
+   "bbox": [
+    386.16,
+    419.22,
+    464.64,
+    488.81
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "KOLATNA\nMACHINERY"
+  },
+  {
+   "bbox": [
+    325.2,
+    475.61,
+    520.08,
+    500.33
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "(Signature of the authorized signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    397.44,
+    31.2,
+    551.04,
+    96.71
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    34.08,
+    41.75,
+    357.12,
+    69.35
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604"
+  },
+  {
+   "bbox": [
+    473.04,
+    97.43,
+    541.92,
+    110.14
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 3.2"
+  },
+  {
+   "bbox": [
+    5.76,
+    791.89,
+    44.4,
+    803.65
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    412.56,
+    794.05,
+    554.4,
+    806.29
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 28 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "5ccaeb75f3dd03e1b71b086e9c6f56c610cf1cda61043ce74926cb5df212cc19",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    35.04,
+    41.75,
+    78.24,
+    53.51
+   ],
+   "label": "header",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    34.08,
+    41.75,
+    357.12,
+    69.35
+   ],
+   "label": "header",
+   "score": 0.683
+  },
+  {
+   "bbox": [
+    397.44,
+    31.2,
+    551.04,
+    96.71
+   ],
+   "label": "header_image",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    473.04,
+    97.43,
+    541.92,
+    110.14
+   ],
+   "label": "header",
+   "score": 0.855
+  },
+  {
+   "bbox": [
+    49.68,
+    121.42,
+    515.76,
+    137.74
+   ],
+   "label": "doc_title",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    23.28,
+    146.86,
+    541.68,
+    185.49
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    23.04,
+    191.73,
+    319.68,
+    206.13
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    23.28,
+    215.97,
+    539.28,
+    241.65
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    42.24,
+    453.3,
+    113.52,
+    472.49
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    26.88,
+    452.58,
+    114.72,
+    492.17
+   ],
+   "label": "text",
+   "score": 0.586
+  },
+  {
+   "bbox": [
+    31.44,
+    479.45,
+    102.72,
+    491.69
+   ],
+   "label": "text",
+   "score": 0.53
+  },
+  {
+   "bbox": [
+    386.16,
+    419.22,
+    464.64,
+    488.81
+   ],
+   "label": "seal",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    325.2,
+    475.61,
+    520.08,
+    500.33
+   ],
+   "label": "text",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    5.76,
+    791.89,
+    44.4,
+    803.65
+   ],
+   "label": "footer",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    412.56,
+    794.05,
+    554.4,
+    806.29
+   ],
+   "label": "footer",
+   "score": 0.948
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 39,
+ "page_id": "7605d34cd44d7082-p0039",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "SELF DECLARATION OF BEING MANUFACTURER / OEM OF THE OFFERED GOODS\nWith reference to our submitted offer against the subject bid, we hereby confirm that we are MANUFACTURER / OEM of goods(s) that are offered to NRL as per requirement of the tender. We understand that traders are not eligible for Purchase (price) preference and we shall not supply traded goods in the event of any preference granted to us resulting in an awr/ order..\nRelevant NIC code of the submitted UDYAM certificate is 25991\nWe understand that any wrong declaration in this context shall make my agency / company liable for penal action including Holiday Listing by NRL.\nA. IC. Darmo\nName of Bidder\nKOLATNA\nMACHINERY\n(Signature of the authorized signatory of bidder with stamp, date & place)\n\nJob Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604\nAnnexure 3.2\nSys. Gen.\nTender: PUR1011604 Page 28 of 76"
+}

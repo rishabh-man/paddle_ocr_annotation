@@ -1,0 +1,395 @@
+{
+ "answer_key": "f493f7bd42cc2159775d9c597d173ef56d74cc6f12498682e804600132048937",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    502.32,
+    85.92,
+    572.88,
+    98.88
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure 2.1"
+  },
+  {
+   "bbox": [
+    20.16,
+    286.8,
+    140.88,
+    313.68
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    20.64,
+    351.6,
+    224.16,
+    416.64
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Name: Vipanchy Das\nDesignation: Senior Manager, Government\nSales Contact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    495.36,
+    4.32,
+    577.92,
+    69.12
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.0,
+    26.16,
+    130.08,
+    78.0
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.52,
+    53.28,
+    242.16,
+    78.72
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    205.44,
+    98.64,
+    432.96,
+    112.08
+   ],
+   "id": "p007",
+   "label": "figure_title",
+   "order": null,
+   "text": "Past Track Record (PTR)/Experience details"
+  },
+  {
+   "bbox": [
+    12.48,
+    122.64,
+    594.0,
+    273.6
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Details of POs Submitted | Job Completion Certificate\nS.No | PO No. | PO Date | Issuing Organization | Value of contract in INR | % Similarity | Completion Date | Executed Value in INR\n1. | CO/ITD/CNW/PO/1883/POI/2022-23 | 03.03.2023 | Indian Bank | 3,94,00,000 | 100% | Attached completion | Attached completion\nFew other work orders attached."
+  },
+  {
+   "bbox": [
+    180.24,
+    314.64,
+    226.32,
+    347.28
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.84,
+    755.76,
+    507.36,
+    777.6
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "887cad8d8229ccda758e6f58c0604a19acd699a257f60a87d01f1bbcab12fe63",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.0,
+    26.16,
+    130.08,
+    78.0
+   ],
+   "label": "header",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    155.52,
+    53.28,
+    242.16,
+    78.72
+   ],
+   "label": "header",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    495.36,
+    4.32,
+    577.92,
+    69.12
+   ],
+   "label": "header_image",
+   "score": 0.841
+  },
+  {
+   "bbox": [
+    502.32,
+    85.92,
+    572.88,
+    98.88
+   ],
+   "label": "text",
+   "score": 0.854
+  },
+  {
+   "bbox": [
+    205.44,
+    98.64,
+    432.96,
+    112.08
+   ],
+   "label": "figure_title",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    12.48,
+    122.64,
+    594.0,
+    273.6
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    20.16,
+    286.8,
+    140.88,
+    313.68
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    180.24,
+    314.64,
+    226.32,
+    347.28
+   ],
+   "label": "image",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    20.64,
+    351.6,
+    224.16,
+    416.64
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    46.32,
+    756.24,
+    393.84,
+    765.6
+   ],
+   "label": "footer",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    45.84,
+    755.76,
+    507.36,
+    777.6
+   ],
+   "label": "footer",
+   "score": 0.559
+  },
+  {
+   "bbox": [
+    46.8,
+    766.56,
+    507.12,
+    776.64
+   ],
+   "label": "footer",
+   "score": 0.741
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 226,
+ "page_id": "c5fbca510b61714a-p0226",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    12.48,
+    122.64,
+    594.0,
+    273.6
+   ],
+   "block": "p008",
+   "html": "<table><tr><td colspan=\"6\">Details of POs Submitted</td><td colspan=\"2\">Job Completion Certificate</td></tr><tr><td>S.No</td><td>PO No.</td><td>PO Date</td><td>Issuing Organization</td><td>Value of contract in INR</td><td>% Similarity</td><td>Completion Date</td><td>Executed Value in INR</td></tr><tr><td>1.</td><td>CO/ITD/CNW/PO/1883/POI/2022-23</td><td>03.03.2023</td><td>Indian Bank</td><td>3,94,00,000</td><td>100%</td><td>Attached completion</td><td>Attached completion</td></tr><tr><td colspan=\"8\">Few other work orders attached.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Details of POs Submitted"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Job Completion Certificate"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PO No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PO Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Issuing Organization"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Value of contract in INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "% Similarity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Completion Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Executed Value in INR"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CO/ITD/CNW/PO/1883/POI/2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "03.03.2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indian Bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,94,00,000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Attached completion"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Attached completion"
+     }
+    ],
+    [
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Few other work orders attached."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure 2.1\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government\nSales Contact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nPast Track Record (PTR)/Experience details\nDetails of POs Submitted | Job Completion Certificate\nS.No | PO No. | PO Date | Issuing Organization | Value of contract in INR | % Similarity | Completion Date | Executed Value in INR\n1. | CO/ITD/CNW/PO/1883/POI/2022-23 | 03.03.2023 | Indian Bank | 3,94,00,000 | 100% | Attached completion | Attached completion\nFew other work orders attached.\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

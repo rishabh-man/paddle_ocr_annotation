@@ -1,0 +1,795 @@
+{
+ "answer_key": "7de32772d2687f91b49d16ed7735fcc16fbba7e3976e702972117f4538f5c734",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    203.28,
+    64.08,
+    332.88,
+    86.88
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "GOVERNMENT OF ASSAM\nLICENCE"
+  },
+  {
+   "bbox": [
+    27.12,
+    102.96,
+    509.76,
+    152.88
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "FOR ELECTRICAL CONTRACTOR GRANTED UNDER ASSAM ELECTRICAL LICENCING RULES 2025, NOTIFIED BY GOVERNMENT OF ASSAM VIDE NOTIFICATION NO PEL 52/2025/2 DATED 30.06.2025. FROM POWER DEPARTMENT, UNDER PROVISION OF REGULATION 31 OF THE CENTRAL ELECTRICITY AUTHORITY (MEASURES RELATED TO SAFETY AND ELECTRIC SUPPLY) REGULATIONS, 2023."
+  },
+  {
+   "bbox": [
+    208.32,
+    166.8,
+    329.04,
+    179.04
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "Class II up to 33000 Volts"
+  },
+  {
+   "bbox": [
+    27.12,
+    202.32,
+    144.96,
+    212.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Registration No.: CEVECLJ20250514"
+  },
+  {
+   "bbox": [
+    27.12,
+    217.92,
+    256.32,
+    228.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "This license is hereby granted to Mr./Miss/Mrs/Messrs: B.R.Construction"
+  },
+  {
+   "bbox": [
+    26.88,
+    233.28,
+    259.44,
+    244.08
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Name of Proprietor/ Director/ Partner/ Manager: Gaurav Kumar Agarwal"
+  },
+  {
+   "bbox": [
+    27.36,
+    248.64,
+    507.6,
+    274.8
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Address of Business: Hospital Road, Ward No 1, Bokakhat, Pin 785612, Dist - GOLAGHAT, ASSAM of authorizing to carry out Electrical installation work in the state of Assam subject to the condition mentioned in the Assam Electrical Licensing Rules. 2025 issued by the Government of Assam vide Notification No PEL 52/2025/2, dated 30.06.2025"
+  },
+  {
+   "bbox": [
+    26.88,
+    278.88,
+    378.96,
+    304.56
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Work Limitation: Subject to qualified Parts/Classes of Electrical Supervisor's Certificate and Workman Permit.\nNote: Work Limitation Subject to competency of Supervisor & Workman.\nJurisdiction: ASSAM."
+  },
+  {
+   "bbox": [
+    347.28,
+    360.72,
+    436.08,
+    383.52
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Member Secretary\nElectrical Licensing Board\nAssam"
+  },
+  {
+   "bbox": [
+    28.08,
+    424.32,
+    123.84,
+    434.16
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Details of employees engaged:"
+  },
+  {
+   "bbox": [
+    27.6,
+    510.48,
+    120.96,
+    518.64
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Valid Mobile No.: 9435154314"
+  },
+  {
+   "bbox": [
+    28.32,
+    518.88,
+    173.04,
+    527.28
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Valid Email id: br.constructions1@gmail.com"
+  },
+  {
+   "bbox": [
+    28.08,
+    521.76,
+    265.44,
+    534.24
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Valid Email ID: br.constructions1@gmail.com\nOnline Application Reference No.: LIC-ELE-CN/2025/01085, did: 02/09/2025."
+  },
+  {
+   "bbox": [
+    27.84,
+    534.72,
+    181.68,
+    543.84
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "UBIN：288/466882/AALFB4612N/11/2022"
+  },
+  {
+   "bbox": [
+    27.6,
+    630.72,
+    428.16,
+    651.6
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "The concerned authorities are requested to verify the authority of the licenses using Third Party Verification option in\n(https://eodb.assam.gov.in) using UBIN mentioned in the licence."
+  },
+  {
+   "bbox": [
+    255.12,
+    21.12,
+    284.16,
+    58.32
+   ],
+   "id": "p016",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    105.6,
+    360.24,
+    195.6,
+    385.44
+   ],
+   "id": "p017",
+   "label": "figure_title",
+   "order": null,
+   "text": "Chairman\nElectrical Licensing Board\nAssam"
+  },
+  {
+   "bbox": [
+    29.28,
+    391.92,
+    512.4,
+    418.32
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "Date of Issue of the Licence | Installation & Voltage grade | Previous Expiry Date | Licence Valid Till | Chalian No. | Fees Amount\n09/09/2025 | Class II up to 33000 Volts | New Automated | 08/09/2028 | AS003537903202526E | Rs. 7000/-"
+  },
+  {
+   "bbox": [
+    29.04,
+    439.2,
+    512.88,
+    504.0
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "Sl No. | Employee Designation | Name | Registration No. | Valid Upto | Parts Qualified | Engaged Till\n1 | Supervisor 33000 V | Hangsadhar Das | 7608 | 29/03/2028 | 1, 2, 3, 4, 5a, 5b, 6, 7a, 7b, 9a | 08/09/2028\n2 | HT Workmen Permit | MD Armen Ali | 34464A | 07/03/2028 | LT, HT | 08/09/2028\n3 | Workmen Permit | Koliya Gogol | 60604 | 30/05/2026 | WP | 08/09/2028\n4 | Workmen Permit | Debananda Salkia | 60664 | 30/05/2026 | WP | 08/09/2028"
+  },
+  {
+   "bbox": [
+    30.96,
+    553.2,
+    99.84,
+    621.36
+   ],
+   "id": "p020",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    14.64,
+    753.84,
+    413.04,
+    763.2
+   ],
+   "id": "p021",
+   "label": "footer",
+   "order": null,
+   "text": "Reference No: LIC-ELE-CN/2025/01065 To View: https://eodb.assam.gov.in/eslive/l/eeAyi/99225F19 Token No: 99225F19"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "bb78df4e4606961d4c45f402ea04b14730426e49151ea68769492b28296f28bc",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    255.12,
+    21.12,
+    284.16,
+    58.32
+   ],
+   "label": "header_image",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    203.28,
+    64.08,
+    332.88,
+    86.88
+   ],
+   "label": "doc_title",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    27.12,
+    102.96,
+    509.76,
+    152.88
+   ],
+   "label": "doc_title",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    208.32,
+    166.8,
+    329.04,
+    179.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.669
+  },
+  {
+   "bbox": [
+    27.12,
+    202.32,
+    144.96,
+    212.64
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    27.12,
+    217.92,
+    256.32,
+    228.96
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    26.88,
+    233.28,
+    259.44,
+    244.08
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    27.36,
+    248.64,
+    507.6,
+    274.8
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    26.88,
+    278.88,
+    378.96,
+    304.56
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    105.6,
+    360.24,
+    195.6,
+    385.44
+   ],
+   "label": "figure_title",
+   "score": 0.559
+  },
+  {
+   "bbox": [
+    360.96,
+    360.96,
+    422.64,
+    368.88
+   ],
+   "label": "text",
+   "score": 0.479
+  },
+  {
+   "bbox": [
+    347.28,
+    360.72,
+    436.08,
+    383.52
+   ],
+   "label": "text",
+   "score": 0.654
+  },
+  {
+   "bbox": [
+    378.24,
+    377.28,
+    405.6,
+    384.96
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    29.28,
+    391.92,
+    512.4,
+    418.32
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    28.08,
+    424.32,
+    123.84,
+    434.16
+   ],
+   "label": "text",
+   "score": 0.695
+  },
+  {
+   "bbox": [
+    29.04,
+    439.2,
+    512.88,
+    504.0
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    27.6,
+    510.48,
+    120.96,
+    518.64
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    28.32,
+    518.88,
+    173.04,
+    527.28
+   ],
+   "label": "text",
+   "score": 0.404
+  },
+  {
+   "bbox": [
+    28.08,
+    521.76,
+    265.44,
+    534.24
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    27.84,
+    534.72,
+    181.68,
+    543.84
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    30.96,
+    553.2,
+    99.84,
+    621.36
+   ],
+   "label": "image",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    27.6,
+    630.72,
+    428.16,
+    651.6
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    14.64,
+    753.84,
+    413.04,
+    763.2
+   ],
+   "label": "footer",
+   "score": 0.926
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 19,
+ "page_id": "8da967d430e3c03d-p0019",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    29.28,
+    391.92,
+    512.4,
+    418.32
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>Date of Issue of the Licence</td><td>Installation &amp; Voltage grade</td><td>Previous Expiry Date</td><td>Licence Valid Till</td><td>Chalian No.</td><td>Fees Amount</td></tr><tr><td>09/09/2025</td><td>Class II up to 33000 Volts</td><td>New Automated</td><td>08/09/2028</td><td>AS003537903202526E</td><td>Rs. 7000/-</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Issue of the Licence"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Installation & Voltage grade"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Previous Expiry Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Licence Valid Till"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chalian No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fees Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09/09/2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Class II up to 33000 Volts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "New Automated"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08/09/2028"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AS003537903202526E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 7000/-"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    29.04,
+    439.2,
+    512.88,
+    504.0
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>Sl No.</td><td>Employee Designation</td><td>Name</td><td>Registration No.</td><td>Valid Upto</td><td>Parts Qualified</td><td>Engaged Till</td></tr><tr><td>1</td><td>Supervisor 33000 V</td><td>Hangsadhar Das</td><td>7608</td><td>29/03/2028</td><td>1, 2, 3, 4, 5a, 5b, 6, 7a, 7b, 9a</td><td>08/09/2028</td></tr><tr><td>2</td><td>HT Workmen Permit</td><td>MD Armen Ali</td><td>34464A</td><td>07/03/2028</td><td>LT, HT</td><td>08/09/2028</td></tr><tr><td>3</td><td>Workmen Permit</td><td>Koliya Gogol</td><td>60604</td><td>30/05/2026</td><td>WP</td><td>08/09/2028</td></tr><tr><td>4</td><td>Workmen Permit</td><td>Debananda Salkia</td><td>60664</td><td>30/05/2026</td><td>WP</td><td>08/09/2028</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Employee Designation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Registration No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Valid Upto"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Parts Qualified"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Engaged Till"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supervisor 33000 V"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hangsadhar Das"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7608"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29/03/2028"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1, 2, 3, 4, 5a, 5b, 6, 7a, 7b, 9a"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08/09/2028"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HT Workmen Permit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MD Armen Ali"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34464A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "07/03/2028"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LT, HT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08/09/2028"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Workmen Permit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Koliya Gogol"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60604"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30/05/2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08/09/2028"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Workmen Permit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Debananda Salkia"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60664"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30/05/2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08/09/2028"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "GOVERNMENT OF ASSAM\nLICENCE\nFOR ELECTRICAL CONTRACTOR GRANTED UNDER ASSAM ELECTRICAL LICENCING RULES 2025, NOTIFIED BY GOVERNMENT OF ASSAM VIDE NOTIFICATION NO PEL 52/2025/2 DATED 30.06.2025. FROM POWER DEPARTMENT, UNDER PROVISION OF REGULATION 31 OF THE CENTRAL ELECTRICITY AUTHORITY (MEASURES RELATED TO SAFETY AND ELECTRIC SUPPLY) REGULATIONS, 2023.\nClass II up to 33000 Volts\nRegistration No.: CEVECLJ20250514\nThis license is hereby granted to Mr./Miss/Mrs/Messrs: B.R.Construction\nName of Proprietor/ Director/ Partner/ Manager: Gaurav Kumar Agarwal\nAddress of Business: Hospital Road, Ward No 1, Bokakhat, Pin 785612, Dist - GOLAGHAT, ASSAM of authorizing to carry out Electrical installation work in the state of Assam subject to the condition mentioned in the Assam Electrical Licensing Rules. 2025 issued by the Government of Assam vide Notification No PEL 52/2025/2, dated 30.06.2025\nWork Limitation: Subject to qualified Parts/Classes of Electrical Supervisor's Certificate and Workman Permit.\nNote: Work Limitation Subject to competency of Supervisor & Workman.\nJurisdiction: ASSAM.\nMember Secretary\nElectrical Licensing Board\nAssam\nDetails of employees engaged:\nValid Mobile No.: 9435154314\nValid Email id: br.constructions1@gmail.com\nValid Email ID: br.constructions1@gmail.com\nOnline Application Reference No.: LIC-ELE-CN/2025/01085, did: 02/09/2025.\nUBIN：288/466882/AALFB4612N/11/2022\nThe concerned authorities are requested to verify the authority of the licenses using Third Party Verification option in\n(https://eodb.assam.gov.in) using UBIN mentioned in the licence.\n\nChairman\nElectrical Licensing Board\nAssam\nDate of Issue of the Licence | Installation & Voltage grade | Previous Expiry Date | Licence Valid Till | Chalian No. | Fees Amount\n09/09/2025 | Class II up to 33000 Volts | New Automated | 08/09/2028 | AS003537903202526E | Rs. 7000/-\nSl No. | Employee Designation | Name | Registration No. | Valid Upto | Parts Qualified | Engaged Till\n1 | Supervisor 33000 V | Hangsadhar Das | 7608 | 29/03/2028 | 1, 2, 3, 4, 5a, 5b, 6, 7a, 7b, 9a | 08/09/2028\n2 | HT Workmen Permit | MD Armen Ali | 34464A | 07/03/2028 | LT, HT | 08/09/2028\n3 | Workmen Permit | Koliya Gogol | 60604 | 30/05/2026 | WP | 08/09/2028\n4 | Workmen Permit | Debananda Salkia | 60664 | 30/05/2026 | WP | 08/09/2028\n\nReference No: LIC-ELE-CN/2025/01065 To View: https://eodb.assam.gov.in/eslive/l/eeAyi/99225F19 Token No: 99225F19"
+}

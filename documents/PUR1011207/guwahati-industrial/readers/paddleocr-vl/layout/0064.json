@@ -1,0 +1,934 @@
+{
+ "answer_key": "d849d990fa18714b545c89a65324eb41a446df8cd029c7268f0d91078f74d5af",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    88.3,
+    92.88,
+    443.91,
+    172.08
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "SRI SURAJIT MAHANTA,\nPROP:- M/S. GUWAHATI INDUSTRIAL ART,\nG.N.B. ROAD, GUWAHATI CLUB,\nGUWAHATI-781003.\n(Deal in sports items sale & supply)\nTRADING PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED 31ST MARCH/2023"
+  },
+  {
+   "bbox": [
+    462.39,
+    645.6,
+    531.25,
+    682.8
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Sun"
+  },
+  {
+   "bbox": [
+    410.8,
+    680.4,
+    538.21,
+    732.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    526.45,
+    14.88,
+    565.81,
+    57.84
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    53.51,
+    177.12,
+    490.94,
+    565.2
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNTS | PARTICULARS | AMOUNTS\nTo Opening stock | Rs. 44,37,884.00 | Sales A/c | Rs. 7674,853.00\n\" Purchases | Rs. 37,44,570.00 |  | \n\" Wages | Rs. 5,17,685.00 |  | \n\" Godown rent | Rs. 60,000.00 |  | \n\" Freight & handling | Rs. 2,18,116.00 | Closing stock | Rs. 36,27,031.00\n\" Gross profit | Rs.23,23,629.00 |  | \nTOTAL | Rs.113,01,884.00 | TOTAL | Rs.113,01,884.00\nTo Salary & wages | Rs. 185,000.00 | Gross profit | Rs.23,23,629.00\n\" Trade licence fees | Rs. 2,850.00 |  | \n\" Shop rent | Rs. 60,000.00 |  | \n\" Electricity charges | Rs. 49,383.00 |  | \n\" Telephone charges | Rs. 1,567.00 |  | \n\" Fuel & lubricant | Rs. 115,650.00 |  | \n\" Local conveyances | Rs. 43,715.00 |  | \n\" Entertainment exp. | Rs. 67,150.00 |  | \n\" Rent & taxes | Rs. 584,484.00 |  | \n\" Interest on Bank loan | Rs. 143,471.00 |  | \n\" Printing & stationery | Rs. 38,125.00 |  | \n\" Packing Materials | Rs. 61,650.00 |  | \n\" General expenses | Rs. 85,000.00 |  | \n\" Accounting charges | Rs. 30,000.00 |  | \n\" Depreciation A/c | Rs. 164,834.00 |  | \n\" Net profit | Rs. 690,750.00 |  | \nTOTAL | Rs.23,23,629.00 | TOTAL | Rs.23,23,629.00"
+  },
+  {
+   "bbox": [
+    263.23,
+    790.32,
+    330.65,
+    804.96
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3480,
+  "sha256": "451267941e2c6dc96ff54e99bc6e7d719e1a95187f4ad97d3bed64675c8f5ccc",
+  "variant": "original",
+  "width_px": 2488
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    191.48,
+    222.0,
+    265.39,
+    235.2
+   ],
+   "label": "text",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    536.53,
+    24.24,
+    561.97,
+    44.4
+   ],
+   "label": "number",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    526.45,
+    14.88,
+    565.81,
+    57.84
+   ],
+   "label": "header_image",
+   "score": 0.503
+  },
+  {
+   "bbox": [
+    88.3,
+    92.88,
+    443.91,
+    172.08
+   ],
+   "label": "paragraph_title",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    56.15,
+    182.4,
+    149.97,
+    274.8
+   ],
+   "label": "text",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    57.59,
+    182.16,
+    483.74,
+    281.28
+   ],
+   "label": "table",
+   "score": 0.581
+  },
+  {
+   "bbox": [
+    273.78,
+    184.08,
+    340.73,
+    209.52
+   ],
+   "label": "text",
+   "score": 0.399
+  },
+  {
+   "bbox": [
+    412.0,
+    185.52,
+    483.26,
+    210.96
+   ],
+   "label": "text",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    410.56,
+    249.36,
+    483.98,
+    263.04
+   ],
+   "label": "text",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    103.66,
+    285.6,
+    483.74,
+    314.64
+   ],
+   "label": "table",
+   "score": 0.387
+  },
+  {
+   "bbox": [
+    193.16,
+    286.56,
+    265.63,
+    311.52
+   ],
+   "label": "text",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    53.51,
+    177.12,
+    490.94,
+    565.2
+   ],
+   "label": "table",
+   "score": 0.419
+  },
+  {
+   "bbox": [
+    313.86,
+    288.48,
+    349.37,
+    300.0
+   ],
+   "label": "text",
+   "score": 0.43
+  },
+  {
+   "bbox": [
+    411.04,
+    287.52,
+    484.22,
+    313.68
+   ],
+   "label": "text",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    273.07,
+    327.36,
+    327.77,
+    340.08
+   ],
+   "label": "text",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    410.56,
+    327.12,
+    482.78,
+    341.04
+   ],
+   "label": "text",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    53.99,
+    323.28,
+    485.9,
+    540.96
+   ],
+   "label": "table",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    87.1,
+    544.56,
+    120.94,
+    557.04
+   ],
+   "label": "text",
+   "score": 0.333
+  },
+  {
+   "bbox": [
+    191.24,
+    544.32,
+    262.75,
+    570.24
+   ],
+   "label": "text",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    312.66,
+    545.76,
+    352.25,
+    559.68
+   ],
+   "label": "text",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    86.14,
+    542.4,
+    482.06,
+    571.92
+   ],
+   "label": "table",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    409.12,
+    545.76,
+    482.06,
+    571.92
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    462.39,
+    645.6,
+    531.25,
+    682.8
+   ],
+   "label": "text",
+   "score": 0.78
+  },
+  {
+   "bbox": [
+    410.8,
+    680.4,
+    538.21,
+    732.48
+   ],
+   "label": "text",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    263.23,
+    790.32,
+    330.65,
+    804.96
+   ],
+   "label": "footer",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    282.42,
+    790.8,
+    327.29,
+    803.52
+   ],
+   "label": "footer",
+   "score": 0.398
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 64,
+ "page_id": "54a05e0e1699993a-p0064",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    53.51,
+    177.12,
+    490.94,
+    565.2
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNTS</td><td>PARTICULARS</td><td>AMOUNTS</td></tr><tr><td>To Opening stock</td><td>Rs. 44,37,884.00</td><td>Sales A/c</td><td>Rs. 7674,853.00</td></tr><tr><td>&quot; Purchases</td><td>Rs. 37,44,570.00</td><td></td><td></td></tr><tr><td>&quot; Wages</td><td>Rs. 5,17,685.00</td><td></td><td></td></tr><tr><td>&quot; Godown rent</td><td>Rs. 60,000.00</td><td></td><td></td></tr><tr><td>&quot; Freight &amp; handling</td><td>Rs. 2,18,116.00</td><td>Closing stock</td><td>Rs. 36,27,031.00</td></tr><tr><td>&quot; Gross profit</td><td>Rs.23,23,629.00</td><td></td><td></td></tr><tr><td>TOTAL</td><td>Rs.113,01,884.00</td><td>TOTAL</td><td>Rs.113,01,884.00</td></tr><tr><td>To Salary &amp; wages</td><td>Rs. 185,000.00</td><td>Gross profit</td><td>Rs.23,23,629.00</td></tr><tr><td>&quot; Trade licence fees</td><td>Rs. 2,850.00</td><td></td><td></td></tr><tr><td>&quot; Shop rent</td><td>Rs. 60,000.00</td><td></td><td></td></tr><tr><td>&quot; Electricity charges</td><td>Rs. 49,383.00</td><td></td><td></td></tr><tr><td>&quot; Telephone charges</td><td>Rs. 1,567.00</td><td></td><td></td></tr><tr><td>&quot; Fuel &amp; lubricant</td><td>Rs. 115,650.00</td><td></td><td></td></tr><tr><td>&quot; Local conveyances</td><td>Rs. 43,715.00</td><td></td><td></td></tr><tr><td>&quot; Entertainment exp.</td><td>Rs. 67,150.00</td><td></td><td></td></tr><tr><td>&quot; Rent &amp; taxes</td><td>Rs. 584,484.00</td><td></td><td></td></tr><tr><td>&quot; Interest on Bank loan</td><td>Rs. 143,471.00</td><td></td><td></td></tr><tr><td>&quot; Printing &amp; stationery</td><td>Rs. 38,125.00</td><td></td><td></td></tr><tr><td>&quot; Packing Materials</td><td>Rs. 61,650.00</td><td></td><td></td></tr><tr><td>&quot; General expenses</td><td>Rs. 85,000.00</td><td></td><td></td></tr><tr><td>&quot; Accounting charges</td><td>Rs. 30,000.00</td><td></td><td></td></tr><tr><td>&quot; Depreciation A/c</td><td>Rs. 164,834.00</td><td></td><td></td></tr><tr><td>&quot; Net profit</td><td>Rs. 690,750.00</td><td></td><td></td></tr><tr><td>TOTAL</td><td>Rs.23,23,629.00</td><td>TOTAL</td><td>Rs.23,23,629.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNTS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNTS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Opening stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 44,37,884.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sales A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 7674,853.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Purchases"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 37,44,570.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Wages"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 5,17,685.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Godown rent"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 60,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Freight & handling"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 2,18,116.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Closing stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 36,27,031.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Gross profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.23,23,629.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.113,01,884.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.113,01,884.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Salary & wages"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 185,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.23,23,629.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Trade licence fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 2,850.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Shop rent"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 60,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Electricity charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 49,383.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Telephone charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 1,567.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Fuel & lubricant"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 115,650.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Local conveyances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 43,715.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Entertainment exp."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 67,150.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Rent & taxes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 584,484.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Interest on Bank loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 143,471.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Printing & stationery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 38,125.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Packing Materials"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 61,650.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" General expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 85,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Accounting charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 30,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Depreciation A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 164,834.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\" Net profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs. 690,750.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.23,23,629.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.23,23,629.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "SRI SURAJIT MAHANTA,\nPROP:- M/S. GUWAHATI INDUSTRIAL ART,\nG.N.B. ROAD, GUWAHATI CLUB,\nGUWAHATI-781003.\n(Deal in sports items sale & supply)\nTRADING PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED 31ST MARCH/2023\nSun\nGuwahati Industrial Art\n\nPARTICULARS | AMOUNTS | PARTICULARS | AMOUNTS\nTo Opening stock | Rs. 44,37,884.00 | Sales A/c | Rs. 7674,853.00\n\" Purchases | Rs. 37,44,570.00 |  | \n\" Wages | Rs. 5,17,685.00 |  | \n\" Godown rent | Rs. 60,000.00 |  | \n\" Freight & handling | Rs. 2,18,116.00 | Closing stock | Rs. 36,27,031.00\n\" Gross profit | Rs.23,23,629.00 |  | \nTOTAL | Rs.113,01,884.00 | TOTAL | Rs.113,01,884.00\nTo Salary & wages | Rs. 185,000.00 | Gross profit | Rs.23,23,629.00\n\" Trade licence fees | Rs. 2,850.00 |  | \n\" Shop rent | Rs. 60,000.00 |  | \n\" Electricity charges | Rs. 49,383.00 |  | \n\" Telephone charges | Rs. 1,567.00 |  | \n\" Fuel & lubricant | Rs. 115,650.00 |  | \n\" Local conveyances | Rs. 43,715.00 |  | \n\" Entertainment exp. | Rs. 67,150.00 |  | \n\" Rent & taxes | Rs. 584,484.00 |  | \n\" Interest on Bank loan | Rs. 143,471.00 |  | \n\" Printing & stationery | Rs. 38,125.00 |  | \n\" Packing Materials | Rs. 61,650.00 |  | \n\" General expenses | Rs. 85,000.00 |  | \n\" Accounting charges | Rs. 30,000.00 |  | \n\" Depreciation A/c | Rs. 164,834.00 |  | \n\" Net profit | Rs. 690,750.00 |  | \nTOTAL | Rs.23,23,629.00 | TOTAL | Rs.23,23,629.00\n"
+}

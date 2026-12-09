@@ -1,0 +1,611 @@
+{
+ "answer_key": "d6f404397cca66525f6083a2a078d78732ff3fcfc4403ef53587d0f10095ef97",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    67.68,
+    80.15,
+    288.0,
+    90.23
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "• This license is not transferable in respect of name & place"
+  },
+  {
+   "bbox": [
+    67.92,
+    91.67,
+    293.28,
+    101.27
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "• The said premise/building is authorized for commercial use."
+  },
+  {
+   "bbox": [
+    68.16,
+    102.23,
+    515.76,
+    124.78
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "• This license must be kept at a prominent visible place of the business, otherwise a fine of Rs. 500/- (Rupees Five Hundred) will be imposed."
+  },
+  {
+   "bbox": [
+    67.2,
+    125.26,
+    504.48,
+    147.34
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "i. Any alteration of the factory, workshop etc. change in H.P. or man power shall be reported to the Municipal Corporation within 30 days of the alteration or change as the case may be."
+  },
+  {
+   "bbox": [
+    67.92,
+    148.54,
+    229.2,
+    158.38
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "• This license is valid for one financial year."
+  },
+  {
+   "bbox": [
+    68.16,
+    158.86,
+    474.48,
+    169.66
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "• This license must be renewed within 31st March of the financial year failing which a penalty would be imposed."
+  },
+  {
+   "bbox": [
+    67.68,
+    170.86,
+    509.76,
+    192.93
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "• Apart from the business mentioned in the license, no other types of business can be carried out and if found violated, the license would be cancelled and the business would be sealed."
+  },
+  {
+   "bbox": [
+    67.2,
+    193.89,
+    520.56,
+    237.57
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "• The factory workshop etc. or any building or place in which steam water or other mechanical power is employed shall be kept in a cleanly state and shall ensure ventilation in such a manner as to render harmless, as far as practicable any gas, vapour dust or other impurity generated in the courage of work carried on there is which is a nonsense shall be so regulated as to eliminate danger or injury to the health of the persons employed."
+  },
+  {
+   "bbox": [
+    67.92,
+    239.25,
+    517.2,
+    272.6
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "• The owners/occupiers of a factory etc. shall comply to the requirements of the commissioner as may be made by a written noticed by putting and maintaining the factory etc. in a cleanly state or vantilasing the same, or for preventing the same from being over-crowded or for preventing danger to life or limb from any engine or other machinery therein."
+  },
+  {
+   "bbox": [
+    67.2,
+    273.56,
+    515.28,
+    294.92
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "• No goods or items can be placed in the road or path which is in front or outside the compound of the business place, and if found so violating a fine of Rs. 500/- (Rupees Five Hundred) will be imposed."
+  },
+  {
+   "bbox": [
+    67.92,
+    296.36,
+    512.64,
+    328.75
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "• No goods or items can be placed in the road or path which is in front of the business place by any other person, if violated both the business and the other party would be equally penalized with a fine of Rs. 500/- (Rupees Five Hundred) and also the primary trade license of the business will be cancelled."
+  },
+  {
+   "bbox": [
+    68.16,
+    330.19,
+    498.0,
+    351.55
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "• No garbage or litter can be accumulated or dumped within or in front of the business place. Proper hygiene should be maintained otherwise a penalty of Rs. 500/- (Rupees Five Hundred) fine would be imposed."
+  },
+  {
+   "bbox": [
+    67.44,
+    353.47,
+    509.76,
+    375.07
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "• A dustbin must be placed in a proper place within the business place which is also accessible to the general public and a proper visible label for the dustbin must be present."
+  },
+  {
+   "bbox": [
+    67.92,
+    376.03,
+    289.2,
+    385.86
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "• Fire extinguishers should be present in the business place."
+  },
+  {
+   "bbox": [
+    66.96,
+    387.54,
+    515.76,
+    408.9
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "• The garbage of the business premises should be dumped regularly after 7 pm or before 7 am in the available GMC garbage bins, if violated a penalty of Rs. 500/- (Rupees Five Hundred) will be imposed."
+  },
+  {
+   "bbox": [
+    67.68,
+    410.1,
+    500.16,
+    431.22
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "• Any kind of advertisement within the campus premises or beyond cannot be installed without permission, and if found violating a penalty of Rs. 500/- (Rupees Five Hundred) will be imposed along with the cancellation of the license."
+  },
+  {
+   "bbox": [
+    67.92,
+    432.66,
+    498.48,
+    454.01
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "• There should not be any loading or unloading from 6 am to 8 p.m in the street / by-lane / roads adjoining the business premises, violating which a penalty of Rs. 500/- (Rupees Five Hundred) will be imposed."
+  },
+  {
+   "bbox": [
+    68.16,
+    455.21,
+    485.76,
+    465.53
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "• For various kinds of business the respective associated rules and regulations of the business must be followed."
+  },
+  {
+   "bbox": [
+    68.16,
+    467.45,
+    385.68,
+    477.29
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "• The rules & regulations formulated by the GMC from time to time must be adhered to."
+  },
+  {
+   "bbox": [
+    68.4,
+    478.25,
+    513.6,
+    499.61
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "• Violation of the above mentioned rules, regulations and conditions under the GMC Act of 1971 would lead to cancellation / sealing / discard of the license at any moment and any place."
+  },
+  {
+   "bbox": [
+    419.76,
+    621.75,
+    544.08,
+    671.66
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    526.08,
+    19.68,
+    571.2,
+    74.87
+   ],
+   "id": "p022",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    198.48,
+    57.11,
+    372.96,
+    69.35
+   ],
+   "id": "p023",
+   "label": "header",
+   "order": null,
+   "text": "License Conditions & Guidelines."
+  },
+  {
+   "bbox": [
+    464.4,
+    588.4,
+    533.28,
+    622.23
+   ],
+   "id": "p024",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    141.12,
+    725.9,
+    430.08,
+    736.45
+   ],
+   "id": "p025",
+   "label": "footer",
+   "order": null,
+   "text": "This is computer generated license and doesn't require any signature or stamp by authority."
+  },
+  {
+   "bbox": [
+    270.0,
+    738.13,
+    301.2,
+    747.25
+   ],
+   "id": "p026",
+   "label": "number",
+   "order": null,
+   "text": "Page 2/2"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3473,
+  "sha256": "ed5c441ea58d66aab1407465a63092773d5f588d4d077d5fde79c96a39ea3019",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    198.48,
+    57.11,
+    372.96,
+    69.35
+   ],
+   "label": "header",
+   "score": 0.655
+  },
+  {
+   "bbox": [
+    526.08,
+    19.68,
+    571.2,
+    74.87
+   ],
+   "label": "header_image",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    67.68,
+    80.15,
+    288.0,
+    90.23
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    67.92,
+    91.67,
+    293.28,
+    101.27
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    68.16,
+    102.23,
+    515.76,
+    124.78
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    67.2,
+    125.26,
+    504.48,
+    147.34
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    67.92,
+    148.54,
+    229.2,
+    158.38
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    68.16,
+    158.86,
+    474.48,
+    169.66
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    67.68,
+    170.86,
+    509.76,
+    192.93
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    67.2,
+    193.89,
+    520.56,
+    237.57
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    67.92,
+    239.25,
+    517.2,
+    272.6
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    67.2,
+    273.56,
+    515.28,
+    294.92
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    67.92,
+    296.36,
+    512.64,
+    328.75
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    68.16,
+    330.19,
+    498.0,
+    351.55
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    67.44,
+    353.47,
+    509.76,
+    375.07
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    67.92,
+    376.03,
+    289.2,
+    385.86
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    66.96,
+    387.54,
+    515.76,
+    408.9
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    67.68,
+    410.1,
+    500.16,
+    431.22
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    67.92,
+    432.66,
+    498.48,
+    454.01
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    68.16,
+    455.21,
+    485.76,
+    465.53
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    68.16,
+    467.45,
+    385.68,
+    477.29
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    68.4,
+    478.25,
+    513.6,
+    499.61
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    464.4,
+    588.4,
+    533.28,
+    622.23
+   ],
+   "label": "image",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    419.76,
+    621.75,
+    544.08,
+    671.66
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    141.12,
+    725.9,
+    430.08,
+    736.45
+   ],
+   "label": "footer",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    270.0,
+    738.13,
+    301.2,
+    747.25
+   ],
+   "label": "number",
+   "score": 0.952
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 36,
+ "page_id": "54a05e0e1699993a-p0036",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "• This license is not transferable in respect of name & place\n• The said premise/building is authorized for commercial use.\n• This license must be kept at a prominent visible place of the business, otherwise a fine of Rs. 500/- (Rupees Five Hundred) will be imposed.\ni. Any alteration of the factory, workshop etc. change in H.P. or man power shall be reported to the Municipal Corporation within 30 days of the alteration or change as the case may be.\n• This license is valid for one financial year.\n• This license must be renewed within 31st March of the financial year failing which a penalty would be imposed.\n• Apart from the business mentioned in the license, no other types of business can be carried out and if found violated, the license would be cancelled and the business would be sealed.\n• The factory workshop etc. or any building or place in which steam water or other mechanical power is employed shall be kept in a cleanly state and shall ensure ventilation in such a manner as to render harmless, as far as practicable any gas, vapour dust or other impurity generated in the courage of work carried on there is which is a nonsense shall be so regulated as to eliminate danger or injury to the health of the persons employed.\n• The owners/occupiers of a factory etc. shall comply to the requirements of the commissioner as may be made by a written noticed by putting and maintaining the factory etc. in a cleanly state or vantilasing the same, or for preventing the same from being over-crowded or for preventing danger to life or limb from any engine or other machinery therein.\n• No goods or items can be placed in the road or path which is in front or outside the compound of the business place, and if found so violating a fine of Rs. 500/- (Rupees Five Hundred) will be imposed.\n• No goods or items can be placed in the road or path which is in front of the business place by any other person, if violated both the business and the other party would be equally penalized with a fine of Rs. 500/- (Rupees Five Hundred) and also the primary trade license of the business will be cancelled.\n• No garbage or litter can be accumulated or dumped within or in front of the business place. Proper hygiene should be maintained otherwise a penalty of Rs. 500/- (Rupees Five Hundred) fine would be imposed.\n• A dustbin must be placed in a proper place within the business place which is also accessible to the general public and a proper visible label for the dustbin must be present.\n• Fire extinguishers should be present in the business place.\n• The garbage of the business premises should be dumped regularly after 7 pm or before 7 am in the available GMC garbage bins, if violated a penalty of Rs. 500/- (Rupees Five Hundred) will be imposed.\n• Any kind of advertisement within the campus premises or beyond cannot be installed without permission, and if found violating a penalty of Rs. 500/- (Rupees Five Hundred) will be imposed along with the cancellation of the license.\n• There should not be any loading or unloading from 6 am to 8 p.m in the street / by-lane / roads adjoining the business premises, violating which a penalty of Rs. 500/- (Rupees Five Hundred) will be imposed.\n• For various kinds of business the respective associated rules and regulations of the business must be followed.\n• The rules & regulations formulated by the GMC from time to time must be adhered to.\n• Violation of the above mentioned rules, regulations and conditions under the GMC Act of 1971 would lead to cancellation / sealing / discard of the license at any moment and any place.\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nLicense Conditions & Guidelines.\n\nThis is computer generated license and doesn't require any signature or stamp by authority.\nPage 2/2"
+}

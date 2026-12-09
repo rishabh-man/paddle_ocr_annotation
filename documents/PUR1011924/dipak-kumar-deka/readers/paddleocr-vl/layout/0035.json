@@ -1,0 +1,774 @@
+{
+ "answer_key": "8bb76520e509d6ab9d3c1954b31e9cb8b8b14e0adfe7fce8b086692f5c822c96",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    48.94,
+    19.92,
+    559.73,
+    483.75
+   ],
+   "id": "p001",
+   "label": "table",
+   "order": null,
+   "text": "Direct Expenditure\nMaterials | 14829175.03 | 27560411.87\nFRCC | 716301.00 | 46641.06\nLabour Wages | 8757372.00 | 6601781.00\nEPF | 602275.00 | 917934.00\nESI | 2845.00 | 29572.00\nAdmin Charges PF | 19374.00 | 43635.00\nDeduction from Bill | 11393.00 | 0.00\nLiquidated Damage | 946524.00 | 31577.00\nEDL Charges | 273806.00 | 0.00\nTOTAL (F) | 26184596.03 | 35231551.93\nAdministrative & Other Expenses\nAudit Fees | 21000.00 | 21000.00\nAccounting Charges | 60000.00 | 60000.00\nBank Charges | 133399.90 | 39557.16\nDiscount | 10.00 | 0.00\nProfessional Tax | 15000.00 | 5000.00\nProfessional Fees | 29000.00 | 23000.00\nInterest on Professional Tax | 8030.00 | 468.00\nInterest on TDS | 42.00 | 0.00\nMotor Vehicle Tax | 225315.40 | 0.00\nDiesel | 863157.39 | 0.00\nMisc Expenses | 12471.29 | 10105.00\nElectricity Bill | 34779.00 | 8692.00\nInsurance | 336384.64 | 293632.24\nMobile Bill | 7701.00 | 7120.00\nOffice Expenses | 6500.00 | 6245.00\nPF Penalty | 6000.00 | 0.00\nRegistration fees | 71334.00 | 0.00\nRepairs & Maintenance | 86375.49 | 0.00\nRound off | 213.61 | -4.68\nTravelling | 13550.00 | 4280.00\nSalary | 150000.00 | 150000.00\nTOTAL (G) | 2080263.72 | 629094.72"
+  },
+  {
+   "bbox": [
+    4.8,
+    192.2,
+    19.91,
+    205.64
+   ],
+   "id": "p002",
+   "label": "figure_title",
+   "order": null,
+   "text": "G)"
+  },
+  {
+   "bbox": [
+    84.69,
+    472.71,
+    202.73,
+    572.29
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    223.12,
+    538.94,
+    321.25,
+    635.88
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    272.55,
+    723.22,
+    344.76,
+    747.46
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    245.68,
+    746.5,
+    345.0,
+    780.81
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nMs Diquit Kumur Ola\nPurabanglu, Lathukua\nGoleghui, Aram, 73641"
+  },
+  {
+   "bbox": [
+    382.91,
+    820.4,
+    479.84,
+    830.24
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "2addaca78a958af6238058045a1541b1ba8258cf5f6542f3852a6c1fc37d5652",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    4.8,
+    192.2,
+    19.91,
+    205.64
+   ],
+   "label": "figure_title",
+   "score": 0.525
+  },
+  {
+   "bbox": [
+    48.94,
+    19.92,
+    559.73,
+    483.75
+   ],
+   "label": "table",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    84.69,
+    472.71,
+    202.73,
+    572.29
+   ],
+   "label": "image",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    88.53,
+    515.18,
+    201.53,
+    571.81
+   ],
+   "label": "image",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    223.12,
+    538.94,
+    321.25,
+    635.88
+   ],
+   "label": "image",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    272.55,
+    723.22,
+    344.76,
+    747.46
+   ],
+   "label": "image",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    245.68,
+    746.5,
+    345.0,
+    780.81
+   ],
+   "label": "footer",
+   "score": 0.392
+  },
+  {
+   "bbox": [
+    382.91,
+    820.4,
+    479.84,
+    830.24
+   ],
+   "label": "footer",
+   "score": 0.911
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 35,
+ "page_id": "85999b0380b67fee-p0035",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    48.94,
+    19.92,
+    559.73,
+    483.75
+   ],
+   "block": "p001",
+   "html": "<table><tr><td colspan=\"3\">Direct Expenditure</td></tr><tr><td>Materials</td><td>14829175.03</td><td>27560411.87</td></tr><tr><td>FRCC</td><td>716301.00</td><td>46641.06</td></tr><tr><td>Labour Wages</td><td>8757372.00</td><td>6601781.00</td></tr><tr><td>EPF</td><td>602275.00</td><td>917934.00</td></tr><tr><td>ESI</td><td>2845.00</td><td>29572.00</td></tr><tr><td>Admin Charges PF</td><td>19374.00</td><td>43635.00</td></tr><tr><td>Deduction from Bill</td><td>11393.00</td><td>0.00</td></tr><tr><td>Liquidated Damage</td><td>946524.00</td><td>31577.00</td></tr><tr><td>EDL Charges</td><td>273806.00</td><td>0.00</td></tr><tr><td>TOTAL (F)</td><td>26184596.03</td><td>35231551.93</td></tr><tr><td colspan=\"3\">Administrative &amp; Other Expenses</td></tr><tr><td>Audit Fees</td><td>21000.00</td><td>21000.00</td></tr><tr><td>Accounting Charges</td><td>60000.00</td><td>60000.00</td></tr><tr><td>Bank Charges</td><td>133399.90</td><td>39557.16</td></tr><tr><td>Discount</td><td>10.00</td><td>0.00</td></tr><tr><td>Professional Tax</td><td>15000.00</td><td>5000.00</td></tr><tr><td>Professional Fees</td><td>29000.00</td><td>23000.00</td></tr><tr><td>Interest on Professional Tax</td><td>8030.00</td><td>468.00</td></tr><tr><td>Interest on TDS</td><td>42.00</td><td>0.00</td></tr><tr><td>Motor Vehicle Tax</td><td>225315.40</td><td>0.00</td></tr><tr><td>Diesel</td><td>863157.39</td><td>0.00</td></tr><tr><td>Misc Expenses</td><td>12471.29</td><td>10105.00</td></tr><tr><td>Electricity Bill</td><td>34779.00</td><td>8692.00</td></tr><tr><td>Insurance</td><td>336384.64</td><td>293632.24</td></tr><tr><td>Mobile Bill</td><td>7701.00</td><td>7120.00</td></tr><tr><td>Office Expenses</td><td>6500.00</td><td>6245.00</td></tr><tr><td>PF Penalty</td><td>6000.00</td><td>0.00</td></tr><tr><td>Registration fees</td><td>71334.00</td><td>0.00</td></tr><tr><td>Repairs &amp; Maintenance</td><td>86375.49</td><td>0.00</td></tr><tr><td>Round off</td><td>213.61</td><td>-4.68</td></tr><tr><td>Travelling</td><td>13550.00</td><td>4280.00</td></tr><tr><td>Salary</td><td>150000.00</td><td>150000.00</td></tr><tr><td>TOTAL (G)</td><td>2080263.72</td><td>629094.72</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Direct Expenditure"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Materials"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14829175.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27560411.87"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FRCC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "716301.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46641.06"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Labour Wages"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8757372.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6601781.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EPF"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "602275.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "917934.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESI"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2845.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29572.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Admin Charges PF"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19374.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43635.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deduction from Bill"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11393.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Liquidated Damage"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "946524.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31577.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EDL Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "273806.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (F)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26184596.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35231551.93"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Administrative & Other Expenses"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Audit Fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Accounting Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "133399.90"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39557.16"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Discount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Professional Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Professional Fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on Professional Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8030.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "468.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on TDS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Motor Vehicle Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "225315.40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Diesel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "863157.39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Misc Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12471.29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10105.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electricity Bill"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34779.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8692.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Insurance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "336384.64"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "293632.24"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile Bill"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7701.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7120.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Office Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6245.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF Penalty"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Registration fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "71334.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Repairs & Maintenance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "86375.49"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Round off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "213.61"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-4.68"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Travelling"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13550.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4280.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (G)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2080263.72"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "629094.72"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Direct Expenditure\nMaterials | 14829175.03 | 27560411.87\nFRCC | 716301.00 | 46641.06\nLabour Wages | 8757372.00 | 6601781.00\nEPF | 602275.00 | 917934.00\nESI | 2845.00 | 29572.00\nAdmin Charges PF | 19374.00 | 43635.00\nDeduction from Bill | 11393.00 | 0.00\nLiquidated Damage | 946524.00 | 31577.00\nEDL Charges | 273806.00 | 0.00\nTOTAL (F) | 26184596.03 | 35231551.93\nAdministrative & Other Expenses\nAudit Fees | 21000.00 | 21000.00\nAccounting Charges | 60000.00 | 60000.00\nBank Charges | 133399.90 | 39557.16\nDiscount | 10.00 | 0.00\nProfessional Tax | 15000.00 | 5000.00\nProfessional Fees | 29000.00 | 23000.00\nInterest on Professional Tax | 8030.00 | 468.00\nInterest on TDS | 42.00 | 0.00\nMotor Vehicle Tax | 225315.40 | 0.00\nDiesel | 863157.39 | 0.00\nMisc Expenses | 12471.29 | 10105.00\nElectricity Bill | 34779.00 | 8692.00\nInsurance | 336384.64 | 293632.24\nMobile Bill | 7701.00 | 7120.00\nOffice Expenses | 6500.00 | 6245.00\nPF Penalty | 6000.00 | 0.00\nRegistration fees | 71334.00 | 0.00\nRepairs & Maintenance | 86375.49 | 0.00\nRound off | 213.61 | -4.68\nTravelling | 13550.00 | 4280.00\nSalary | 150000.00 | 150000.00\nTOTAL (G) | 2080263.72 | 629094.72\nG)\n\n\n\nProprietor\nMs Diquit Kumur Ola\nPurabanglu, Lathukua\nGoleghui, Aram, 73641\nScanned with CamScanner"
+}

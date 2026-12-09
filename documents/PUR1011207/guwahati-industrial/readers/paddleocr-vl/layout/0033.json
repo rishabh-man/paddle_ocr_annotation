@@ -1,0 +1,1153 @@
+{
+ "answer_key": "3677b8cd5bf2fd1ba81388339abf85d6f8212718e180064abbef5530d978a438",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    239.47,
+    44.64,
+    305.7,
+    57.84
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "अनुबंध | Contract"
+  },
+  {
+   "bbox": [
+    325.37,
+    63.6,
+    485.18,
+    74.15
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "अनुबंध क्रमांक | Contract No: GEMC-511687771617498"
+  },
+  {
+   "bbox": [
+    325.61,
+    76.07,
+    455.43,
+    85.67
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "अनुबंध तिथि|Generated Date : 06-Apr-2024"
+  },
+  {
+   "bbox": [
+    325.61,
+    87.83,
+    515.9,
+    98.15
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "बोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2024/B/4743136"
+  },
+  {
+   "bbox": [
+    529.09,
+    19.92,
+    574.92,
+    73.19
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "33"
+  },
+  {
+   "bbox": [
+    58.31,
+    105.83,
+    171.09,
+    116.15
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "संगठन विवरण | Organisation Details"
+  },
+  {
+   "bbox": [
+    299.22,
+    106.07,
+    389.92,
+    116.15
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "खरीदार विवरण | Buyer Details"
+  },
+  {
+   "bbox": [
+    58.07,
+    191.03,
+    207.32,
+    201.83
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "क्तियाँ स्वीकृति विवरण | Financial Approval Detail"
+  },
+  {
+   "bbox": [
+    299.22,
+    191.51,
+    453.51,
+    202.31
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "भुगतान प्राधिकरण विवरण | Paying Authority Details"
+  },
+  {
+   "bbox": [
+    58.31,
+    305.5,
+    146.61,
+    316.3
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "विक्रैता विवरण | Seller Details"
+  },
+  {
+   "bbox": [
+    58.07,
+    464.61,
+    152.61,
+    475.89
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "उत्पाद विवरण | Product Details"
+  },
+  {
+   "bbox": [
+    53.27,
+    61.44,
+    119.26,
+    92.39
+   ],
+   "id": "p012",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    123.58,
+    63.12,
+    189.56,
+    92.15
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    298.26,
+    116.39,
+    522.38,
+    177.59
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "पद|Designation : | RAMESH BORO\nसंपर्क नंबर|Contact No. : | -8135075787-\nईमेल आईडी|Email ID : | buycon249.kvs.as@gembuyer.in\nजीएसटीआईएन|GSTIN : | -\nपता|Address : | KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY, MALIGAON GUWAHATI, KAMRUP, ASSAM-781011, India"
+  },
+  {
+   "bbox": [
+    57.59,
+    117.59,
+    279.54,
+    163.43
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "प्ररूप | Type : | Central Autonomous\nमंत्रालय | Ministry : | Ministry of Education\nविभाग | Department : | Department of School Education and Literacy\nसंगठन का नाम | Organisation Name : | KENDRIYA VIDYALAYA SANGATHAN\nकार्यालय क्षेत्र | Office Zone: | KV NFR MALIGAON"
+  },
+  {
+   "bbox": [
+    298.02,
+    199.67,
+    523.09,
+    281.98
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Role: | BUYER\nभुगतान का तरीका| | Offline\nPayment Mode: | \nपद|Designation : | RAMESH BORO\nईमेल आईडी|Email ID : | buycon249.kvs.as@gembuyer.in\nजीएसटीआईएन|GSTIN : | -\nपता|Address: | KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY,MALIGAON GUWAHATI,Kamrup, ASSAM-781011, India"
+  },
+  {
+   "bbox": [
+    57.35,
+    202.55,
+    262.75,
+    249.58
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "NoPrincipalPrincipal"
+  },
+  {
+   "bbox": [
+    57.11,
+    317.02,
+    374.32,
+    418.05
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "जेम विक्रेता आईडी|GeM Seller ID : | 1ZK5210003905487\nकंपनी का नाम|Company Name : | M/S- GUWAHATI INDUSTRIAL ART\nसंपर्क नंबर|Contact No. : | 07002107177\nईमेल आईडी|Email ID : | ghyindart@gmail.com\nपता| Address : | 2,Bora Building,G.N.B. ROAD/SILPUKHURI,NEAR GUWAHATI CLUB,Kamrup, ASSAM-781003, -\nएमएसएमई सत्यापित|MSME verified : | No\nएमएसएमई पंजीकरण संख्या|MSME Registration number : | UDYAM-AS-03-0007229\nएमएसई सामाजिक श्रेणी|MSE Social Category : | General\nएमएसई लिंग श्रेणी|MSE Gender : | Male\nजीएसटीआईएन|GSTIN: | 18AIGPM1020J1ZI"
+  },
+  {
+   "bbox": [
+    54.71,
+    420.69,
+    454.23,
+    458.13
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Buyer\nवितरण निर्देश | Delivery Instructions : NA"
+  },
+  {
+   "bbox": [
+    52.55,
+    479.73,
+    526.21,
+    751.87
+   ],
+   "id": "p020",
+   "label": "table",
+   "order": null,
+   "text": "# | आइटम विवरण| Item Description | आइटम विवरण| Ordered Quantity | इकाई| Unit | इकाई मूल्य (INR)| Unit Price (INR) | कर विभाजन (INR)| Tax Bifurcation (INR) | मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम | Product Name : Cemented Cricket pitch for Net Practice ब्रांड| Brand : N/A ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name & Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller | 1 | piece | 132,142 | NA | 132,142\n2 | उत्पाद का नाम | Product Name : Poles ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name & Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller | 5 | pieces | 21,428 | NA | 107,140\n3 | उत्पाद का नाम | Product Name : Net for full covering ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM | 2 | pieces | 17,857 | NA | 35,714"
+  },
+  {
+   "bbox": [
+    444.15,
+    750.67,
+    488.06,
+    787.38
+   ],
+   "id": "p021",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    391.36,
+    780.42,
+    513.74,
+    829.86
+   ],
+   "id": "p022",
+   "label": "footer",
+   "order": null,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    240.91,
+    788.34,
+    328.49,
+    800.58
+   ],
+   "id": "p023",
+   "label": "footer",
+   "order": null,
+   "text": " $ x_{1}=2 $\n $ x_{2}=3 $\n $ x_{3}=4 $\n $ x_{4}=5 $\n $ x_{5}=6 $\n $ x_{6}=7 $\n $ x_{7}=8 $\n $ x_{8}=9 $\n $ x_{9}=10 $\n $ x_{10}=11 $\n $ x_{11}=12 $\n $ x_{12}=13 $\n $ x_{13}=14 $\n $ x_{14}=15 $\n $ x_{15}=16 $\n $ x_{16}=17 $\n $ x_{17}=18 $\n $ x_{18}=19 $\n $ x_{19}=20 $\n $ x_{20}=21 $\n $ x_{21}=22 $\n $ x_{22}=23 $\n $ x_{23}=24 $\n $ x_{24}=25 $\n $ x_{25}=26 $\n $ x_{26}=27 $\n $ x_{27}=28 $\n $ x_{28}=29 $\n $ x_{29}=30 $\n $ x_{30}=31 $\n $ x_{31}=32 $\n $ x_{32}=33 $\n $ x_{33}=34 $\n $ x_{34}=35 $\n $ x_{35}=36 $\n $ x_{36}=37 $\n $ x_{37}=38 $\n $ x_{38}=39 $\n $ x_{39}=40 $\n $ x_{40}=41 $\n $ x_{41}=42 $\n $ x_{42}=43 $\n $ x_{43}=44 $\n $ x_{44}=45 $\n $ x_{45}=46 $\n $ x_{46}=47 $\n $ x_{47}=48 $\n $ x_{48}=49 $\n $ x_{49}=50 $\n $ x_{50}=51 $\n $ x_{51}=52 $\n $ x_{52}=53 $\n $ x_{53}=54 $\n $ x_{54}=55 $\n $ x_{56}=56 $\n $ x_{57}=57 $\n $ x_{58}=58 $\n $ x_{59}=60 $\n $ x_{60}=61 $\n $ x_{61}=62 $\n $ x_{62}=63 $\n $ x_{63}=64 $\n $ x_{64}=65 $\n $ x_{66}=67 $\n $ x_{67}=68 $\n $ x_{68}=69 $\n $ x_{69}=70 $\n $ x_{70}=71 $\n $ x_{71}=72 $\n $ x_{72}=73 $\n $ x_{74}=75 $\n $ x_{75}=76 $\n $ x_{76}=77 $\n $ x_{78}=79 $\n $ x_{79}=80 $\n $ x_{80}=81 $\n $ x_{81}=82} $\n $ x_{82}=83} $\n $ x_{83}=84} $\n $ x_{84}=85} $\n $ x_{86}=87} $\n $ x_{87}=88} $\n $ x_{88}=89} $\n $ x_{89}=90} $\n $ x_{90}=91} $\n $ x_{91}=92} $\n $ x_{92}=93} $\n $ x_{94}=95} $\n $ x_{95}=96} $\n $ x_{96}=97} $\n $ x_{98}=99} $\n $ x_{99}=100} $\n $ x_{100}=101} $\n $ x_{101}=102} $\n $ x_{102}=103} $\n $ x_{104}=105} $\n $ x_{105}=106} $\n $ x_{106}=107} $\n $ x_{108}=109} $\n $ x_{109}=110} $\n $ x_{110}=111} $\n $ x_{111}=112} $\n $ x_{112}=113} $\n $ x_{114}=115} $\n $ x_{115}=116} $\n $ x_{116}=117} $\n $ x_{118}=119} $\n $ x_{119}=120} $\n $ x_{120}=121} $\n $ x_{121}=122} $\n $ x_{122}=123} $\n $ x_{124}=125} $\n $ x_{125}=126} $\n $ x_{126}=127} $\n $ x_{128}=129} $\n $ x_{129}=130} $\n $ x_{130}=131} $\n $ x_{131}=132} $\n $ x_{132}=133} $\n $ x_{134}=135} $\n $ x_{135}=136} $\n $ x_{136}=137} $\n $ x_{138}=139} $\n $ x_{139}=140} $\n $ x_{140}=141} $\n $ x_{141}=142} $\n $ x_{142}=143} $\n $ x_{144}=145} $\n $ x_{145}=146} $\n $ x_{146}=147} $\n $ x_{148}=149} $\n $ x_{149}=150} $\n $ x_{150}=151} $\n $ x_{151}=152} $\n $ x_{152}=153} $\n $ x_{154}=155} $\n $ x_{155}=156} $\n $ x_{156}=157} $\n $ x_{158}=159} $\n $ x_{159}=160} $\n $ x_{160}=161} $\n $ x_{161}=162} $\n $ x_{162}=163} $\n $ x_{164}=165} $\n $ x_{165}=166} $\n $ x_{166}=167} $\n $ x_{168}=169} $\n $ x_{169}=170} $\n $ x_{170}=171} $\n $ x_{171}=172} $\n $ x_{172}=173} $\n $ x_{174}=175} $\n $ x_{175}=176} $\n $ x_{176}=177} $\n $ x_{178}=179} $\n $ x_{179}=180} $\n $ x_{180}=181} $\n $ x_{181}=182} $\n $ x_{182}=183} $\n $ x_{184}=185} $\n $ x_{185}=186} $\n $ x_{186}=187} $\n $ x_{188}=189} $\n $ x_{189}=190} $\n $ x_{190}=191} $\n $ x_{191}=192} $\n $ x_{192}=193} $\n $ x_{194}=195} $\n $ x_{195}=196} $\n $ x_{196}=197} $\n $ x_{198}=199} $\n $ x_{199}=200} $\n $ x_{200}=201} $\n $ x_{201}=202} $\n $ x_{202}=203} $\n $ x_{204}=205} $\n $ x_{205}=206} $\n $ x_{206}=207} $\n $ x_{208}=209} $\n $ x_{209}=210} $\n $ x_{210}=211} $\n $ x_{211}=212} $\n $ x_{212}=213} $\n $ x_{214}=215} $\n $ x_{215}=216} $\n $ x_{216}=217} $\n $ x_{218}=219} $\n $ x_{219}=220} $\n $ x_{220}=221} $\n $ x_{221}=222} $\n $ x_{222}=223} $\n $ x_{224}=225} $\n $ x_{225}=226} $\n $ x_{226}=227} $\n $ x_{228}=229} $\n $ x_{229}=230} $\n $ x_{230}=231} $\n $ x_{231}=232} $\n $ x_{232}=233} $\n $ x_{234}=235} $\n $ x_{235}=236} $\n $ x_{236}=237} $\n $ x_{238}=239} $\n $ x_{239}=240} $\n $ x_{240}=241} $\n $ x_{241}=242} $\n $ x_{242}=243} $\n $ x_{244}=245} $\n $ x_{245}=246} $\n $ x_{246}=247} $\n $ x_{248}=249} $\n $ x_{249}=250} $\n $ x_{250}=251} $\n $ x_{251}=252} $\n $ x_{252}=253} $\n $ x_{254}=255} $\n $ x_{255}=256} $\n $ x_{256}=257} $\n $ x_{258}=259} $\n $ x_{259}=260} $\n $ x_{260}=261} $\n $ x_{261}=262} $\n $ x_{262}=263} $\n $ x_{264}=265} $\n $ x_{265}=266} $\n $ x_{266}=267} $\n $ x_{268}=269} $\n $ x_{269}=270} $\n $ x_{270}=271} $\n $ x_{271}=272} $\n $ x_{272}=273} $\n $ x_{274}=275} $\n $ x_{275}=276} $\n $ x_{276}=277} $\n $ x_{278}=279} $\n $ x_{279}=280} $\n $ x_{280}=281} $\n $ x_{281}=282} $\n $ x_{282}=283} $\n $ x_{284}=285} $\n $ x_{285}=286} $\n $ x_{286}=287} $\n $ x_{288}=289} $\n $ x_{289}=290} $\n $ x_{290}=291} $\n $ x_{291}=292} $\n $ x_{292}=293} $\n $ x_{294}=295} $\n $ x_{295}=296} $\n $ x_{296}=297} $\n $ x_{298}=299} $\n $ x_{299}=300} $\n $ x_{299}=301} $\n $ x_{299}=302} $\n $ x_{299}=303} $\n $ x_{299}=304} $\n $ x_{299}=305} $\n $ x_{299}=306} $\n $ x_{299}=307} $\n $ x_{299}=308} $\n $ x_{299}=309} $\n $ x_{299}=310} $\n $ x_{299}=311} $\n $ x_{299}=312} $\n $ x_{299}=313} $\n $ x_{299}=314} $\n $ x_{299}=315} $\n $ x_{299}=316} $\n $ x_{299}=317} $\n $ x_{299}=318} $\n $ x_{299}=319} $\n $ x_{299}=320} $\n $ x_{299}=321} $\n $ x_{299}=322} $\n $ x_{299}=323} $\n $ x_{299}=324} $\n $ x_{299}=325} $\n $ x_{299}=326} $\n $ x_{299}=327} $\n $ x_{299}=328} $\n $ x_{299}=329} $\n $ x_{299}=330} $\n $ x_{299}=331} $\n $ x_{299}=332} $\n $ x_{299}=333} $\n $ x_{299}=334} $\n $ x_{299}=335} $\n $ x_{299}=336} $\n $ x_{299}=337} $\n $ x_{299}=338} $\n $ x_{299}=339} $\n $ x_{299}=340} $\n $ x_{299}=341} $\n $ x_{299}=342} $\n $ x_{299}=343} $\n $ x_{299}=344} $\n $ x_{299}=345} $\n $ x_{299}=346} $\n $ x_{299}=347} $\n $ x_{299}=348} $\n $ x_{299}=349} $\n $ x_{299}=350} $\n $ x_{299}=351} $\n $ x_{299}=352} $\n $ x_{299}=353} $\n $ x_{299}=354} $\n $ x_{299}=355} $\n $ x_{299}=356} $\n $ x_{299}=357} $\n $ x_{299}=358} $\n $ x_{299}=359} $\n $ x_{299}=360} $\n $ x_{299}=361} $\n $ x_{299}=362} $\n $ x_{299}=363} $\n $ x_{299}=364} $\n $ x_{299}=365} $\n $ x_{299}=366} $\n $ x_{299}=367} $\n $ x_{299}=368} $\n $ x_{299}=369} $\n $ x_{299}=370} $\n $ x_{299}=371} $\n $ x_{299}=372} $\n $ x_{299}=373} $\n $ x_{299}=374} $\n $ x_{299}=375} $\n $ x_{299}=376} $\n $ x_{299}=377} $\n $ x_{299}=378} $\n $ x_{299}=379} $\n $ x_{299}=380} $\n $ x_{299}=381} $\n $ x_{299}=382} $\n $ x_{299}=383} $\n $ x_{299}=384} $\n $ x_{2"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3479,
+  "sha256": "15465876855add36587f3e2a131d1801edc2ee5161513a4f28f4e1a9e040d4db",
+  "variant": "original",
+  "width_px": 2488
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    239.47,
+    44.64,
+    305.7,
+    57.84
+   ],
+   "label": "paragraph_title",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    53.27,
+    61.44,
+    119.26,
+    92.39
+   ],
+   "label": "header_image",
+   "score": 0.839
+  },
+  {
+   "bbox": [
+    123.58,
+    63.12,
+    189.56,
+    92.15
+   ],
+   "label": "image",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    325.37,
+    63.6,
+    485.18,
+    74.15
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    325.61,
+    76.07,
+    455.43,
+    85.67
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    325.61,
+    87.83,
+    515.9,
+    98.15
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    529.09,
+    19.92,
+    574.92,
+    73.19
+   ],
+   "label": "seal",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    58.31,
+    105.83,
+    171.09,
+    116.15
+   ],
+   "label": "paragraph_title",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    57.59,
+    117.59,
+    279.54,
+    163.43
+   ],
+   "label": "table",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    299.22,
+    106.07,
+    389.92,
+    116.15
+   ],
+   "label": "paragraph_title",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    298.26,
+    116.39,
+    522.38,
+    177.59
+   ],
+   "label": "table",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    58.07,
+    191.03,
+    207.32,
+    201.83
+   ],
+   "label": "paragraph_title",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    57.83,
+    203.03,
+    204.2,
+    249.1
+   ],
+   "label": "text",
+   "score": 0.52
+  },
+  {
+   "bbox": [
+    57.35,
+    202.55,
+    262.75,
+    249.58
+   ],
+   "label": "table",
+   "score": 0.557
+  },
+  {
+   "bbox": [
+    230.11,
+    203.03,
+    264.43,
+    246.22
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    299.22,
+    191.51,
+    453.51,
+    202.31
+   ],
+   "label": "paragraph_title",
+   "score": 0.79
+  },
+  {
+   "bbox": [
+    298.02,
+    199.67,
+    523.09,
+    281.98
+   ],
+   "label": "table",
+   "score": 0.798
+  },
+  {
+   "bbox": [
+    58.31,
+    305.5,
+    146.61,
+    316.3
+   ],
+   "label": "paragraph_title",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    57.11,
+    317.02,
+    374.32,
+    418.05
+   ],
+   "label": "table",
+   "score": 0.863
+  },
+  {
+   "bbox": [
+    58.55,
+    420.69,
+    449.19,
+    435.33
+   ],
+   "label": "text",
+   "score": 0.435
+  },
+  {
+   "bbox": [
+    54.71,
+    420.69,
+    454.23,
+    458.13
+   ],
+   "label": "table",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    58.07,
+    464.61,
+    152.61,
+    475.89
+   ],
+   "label": "paragraph_title",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    52.55,
+    479.73,
+    526.21,
+    751.87
+   ],
+   "label": "table",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    444.15,
+    750.67,
+    488.06,
+    787.38
+   ],
+   "label": "image",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    391.36,
+    780.42,
+    513.74,
+    829.86
+   ],
+   "label": "footer",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    240.91,
+    788.34,
+    328.49,
+    800.58
+   ],
+   "label": "footer",
+   "score": 0.34
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 33,
+ "page_id": "54a05e0e1699993a-p0033",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    298.26,
+    116.39,
+    522.38,
+    177.59
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>पद|Designation :</td><td>RAMESH BORO</td></tr><tr><td>संपर्क नंबर|Contact No. :</td><td>-8135075787-</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>buycon249.kvs.as@gembuyer.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>-</td></tr><tr><td>पता|Address :</td><td>KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY, MALIGAON GUWAHATI, KAMRUP, ASSAM-781011, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद|Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAMESH BORO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर|Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-8135075787-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "buycon249.kvs.as@gembuyer.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY, MALIGAON GUWAHATI, KAMRUP, ASSAM-781011, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    57.59,
+    117.59,
+    279.54,
+    163.43
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>प्ररूप | Type :</td><td>Central Autonomous</td></tr><tr><td>मंत्रालय | Ministry :</td><td>Ministry of Education</td></tr><tr><td>विभाग | Department :</td><td>Department of School Education and Literacy</td></tr><tr><td>संगठन का नाम | Organisation Name :</td><td>KENDRIYA VIDYALAYA SANGATHAN</td></tr><tr><td>कार्यालय क्षेत्र | Office Zone:</td><td>KV NFR MALIGAON</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "प्ररूप | Type :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Central Autonomous"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मंत्रालय | Ministry :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ministry of Education"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विभाग | Department :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Department of School Education and Literacy"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संगठन का नाम | Organisation Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KENDRIYA VIDYALAYA SANGATHAN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कार्यालय क्षेत्र | Office Zone:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KV NFR MALIGAON"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    298.02,
+    199.67,
+    523.09,
+    281.98
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Role:</td><td>BUYER</td></tr><tr><td>भुगतान का तरीका|</td><td>Offline</td></tr><tr><td>Payment Mode:</td><td></td></tr><tr><td>पद|Designation :</td><td>RAMESH BORO</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>buycon249.kvs.as@gembuyer.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>-</td></tr><tr><td>पता|Address:</td><td>KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY,MALIGAON GUWAHATI,Kamrup, ASSAM-781011, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Role:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BUYER"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "भुगतान का तरीका|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Offline"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment Mode:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद|Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAMESH BORO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "buycon249.kvs.as@gembuyer.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY,MALIGAON GUWAHATI,Kamrup, ASSAM-781011, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    57.35,
+    202.55,
+    262.75,
+    249.58
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>NoPrincipalPrincipal</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NoPrincipalPrincipal"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    57.11,
+    317.02,
+    374.32,
+    418.05
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>जेम विक्रेता आईडी|GeM Seller ID :</td><td>1ZK5210003905487</td></tr><tr><td>कंपनी का नाम|Company Name :</td><td>M/S- GUWAHATI INDUSTRIAL ART</td></tr><tr><td>संपर्क नंबर|Contact No. :</td><td>07002107177</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>ghyindart@gmail.com</td></tr><tr><td>पता| Address :</td><td>2,Bora Building,G.N.B. ROAD/SILPUKHURI,NEAR GUWAHATI CLUB,Kamrup, ASSAM-781003, -</td></tr><tr><td>एमएसएमई सत्यापित|MSME verified :</td><td>No</td></tr><tr><td>एमएसएमई पंजीकरण संख्या|MSME Registration number :</td><td>UDYAM-AS-03-0007229</td></tr><tr><td>एमएसई सामाजिक श्रेणी|MSE Social Category :</td><td>General</td></tr><tr><td>एमएसई लिंग श्रेणी|MSE Gender :</td><td>Male</td></tr><tr><td>जीएसटीआईएन|GSTIN:</td><td>18AIGPM1020J1ZI</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जेम विक्रेता आईडी|GeM Seller ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1ZK5210003905487"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कंपनी का नाम|Company Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S- GUWAHATI INDUSTRIAL ART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर|Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "07002107177"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ghyindart@gmail.com"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता| Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,Bora Building,G.N.B. ROAD/SILPUKHURI,NEAR GUWAHATI CLUB,Kamrup, ASSAM-781003, -"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसएमई सत्यापित|MSME verified :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसएमई पंजीकरण संख्या|MSME Registration number :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM-AS-03-0007229"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई सामाजिक श्रेणी|MSE Social Category :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "General"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई लिंग श्रेणी|MSE Gender :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18AIGPM1020J1ZI"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    54.71,
+    420.69,
+    454.23,
+    458.13
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Buyer</td></tr><tr><td>वितरण निर्देश | Delivery Instructions : NA</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Buyer"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वितरण निर्देश | Delivery Instructions : NA"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    52.55,
+    479.73,
+    526.21,
+    751.87
+   ],
+   "block": "p020",
+   "html": "<table><tr><td>#</td><td>आइटम विवरण| Item Description</td><td>आइटम विवरण| Ordered Quantity</td><td>इकाई| Unit</td><td>इकाई मूल्य (INR)| Unit Price (INR)</td><td>कर विभाजन (INR)| Tax Bifurcation (INR)</td><td>मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)</td></tr><tr><td>1</td><td>उत्पाद का नाम | Product Name : Cemented Cricket pitch for Net Practice ब्रांड| Brand : N/A ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name &amp; Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller</td><td>1</td><td>piece</td><td>132,142</td><td>NA</td><td>132,142</td></tr><tr><td>2</td><td>उत्पाद का नाम | Product Name : Poles ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name &amp; Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller</td><td>5</td><td>pieces</td><td>21,428</td><td>NA</td><td>107,140</td></tr><tr><td>3</td><td>उत्पाद का नाम | Product Name : Net for full covering ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM</td><td>2</td><td>pieces</td><td>17,857</td><td>NA</td><td>35,714</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "#"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण| Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण| Ordered Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई| Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई मूल्य (INR)| Unit Price (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कर विभाजन (INR)| Tax Bifurcation (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम | Product Name : Cemented Cricket pitch for Net Practice ब्रांड| Brand : N/A ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name & Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "piece"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "132,142"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "132,142"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम | Product Name : Poles ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name & Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,428"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "107,140"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम | Product Name : Net for full covering ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,857"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35,714"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "अनुबंध | Contract\nअनुबंध क्रमांक | Contract No: GEMC-511687771617498\nअनुबंध तिथि|Generated Date : 06-Apr-2024\nबोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2024/B/4743136\n33\nसंगठन विवरण | Organisation Details\nखरीदार विवरण | Buyer Details\nक्तियाँ स्वीकृति विवरण | Financial Approval Detail\nभुगतान प्राधिकरण विवरण | Paying Authority Details\nविक्रैता विवरण | Seller Details\nउत्पाद विवरण | Product Details\n\n\nपद|Designation : | RAMESH BORO\nसंपर्क नंबर|Contact No. : | -8135075787-\nईमेल आईडी|Email ID : | buycon249.kvs.as@gembuyer.in\nजीएसटीआईएन|GSTIN : | -\nपता|Address : | KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY, MALIGAON GUWAHATI, KAMRUP, ASSAM-781011, India\nप्ररूप | Type : | Central Autonomous\nमंत्रालय | Ministry : | Ministry of Education\nविभाग | Department : | Department of School Education and Literacy\nसंगठन का नाम | Organisation Name : | KENDRIYA VIDYALAYA SANGATHAN\nकार्यालय क्षेत्र | Office Zone: | KV NFR MALIGAON\nRole: | BUYER\nभुगतान का तरीका| | Offline\nPayment Mode: | \nपद|Designation : | RAMESH BORO\nईमेल आईडी|Email ID : | buycon249.kvs.as@gembuyer.in\nजीएसटीआईएन|GSTIN : | -\nपता|Address: | KENDRIYA VIDYALAYA NFR MALIGAON, ADARSHA COLONY,MALIGAON GUWAHATI,Kamrup, ASSAM-781011, India\nNoPrincipalPrincipal\nजेम विक्रेता आईडी|GeM Seller ID : | 1ZK5210003905487\nकंपनी का नाम|Company Name : | M/S- GUWAHATI INDUSTRIAL ART\nसंपर्क नंबर|Contact No. : | 07002107177\nईमेल आईडी|Email ID : | ghyindart@gmail.com\nपता| Address : | 2,Bora Building,G.N.B. ROAD/SILPUKHURI,NEAR GUWAHATI CLUB,Kamrup, ASSAM-781003, -\nएमएसएमई सत्यापित|MSME verified : | No\nएमएसएमई पंजीकरण संख्या|MSME Registration number : | UDYAM-AS-03-0007229\nएमएसई सामाजिक श्रेणी|MSE Social Category : | General\nएमएसई लिंग श्रेणी|MSE Gender : | Male\nजीएसटीआईएन|GSTIN: | 18AIGPM1020J1ZI\n*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Buyer\nवितरण निर्देश | Delivery Instructions : NA\n# | आइटम विवरण| Item Description | आइटम विवरण| Ordered Quantity | इकाई| Unit | इकाई मूल्य (INR)| Unit Price (INR) | कर विभाजन (INR)| Tax Bifurcation (INR) | मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम | Product Name : Cemented Cricket pitch for Net Practice ब्रांड| Brand : N/A ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name & Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller | 1 | piece | 132,142 | NA | 132,142\n2 | उत्पाद का नाम | Product Name : Poles ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM श्रेणी का नाम और चतुर्वांश| Category Name & Quadrant : BOQ (Q3) मॉडल| Model: N/A एचएसएन कोड| HSN Code: HSN not specified by seller | 5 | pieces | 21,428 | NA | 107,140\n3 | उत्पाद का नाम | Product Name : Net for full covering ब्रांड| Brand : UNBRANDED ब्रांड प्रकार| Brand Type : Unbranded कैट्सोंग की स्थिति| Catalogue Status: Catalogue not verified by OEM कैसे बेचा जा रहा है| Selling As : Reseller not verified by OEM | 2 | pieces | 17,857 | NA | 35,714\n\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n $ x_{1}=2 $\n $ x_{2}=3 $\n $ x_{3}=4 $\n $ x_{4}=5 $\n $ x_{5}=6 $\n $ x_{6}=7 $\n $ x_{7}=8 $\n $ x_{8}=9 $\n $ x_{9}=10 $\n $ x_{10}=11 $\n $ x_{11}=12 $\n $ x_{12}=13 $\n $ x_{13}=14 $\n $ x_{14}=15 $\n $ x_{15}=16 $\n $ x_{16}=17 $\n $ x_{17}=18 $\n $ x_{18}=19 $\n $ x_{19}=20 $\n $ x_{20}=21 $\n $ x_{21}=22 $\n $ x_{22}=23 $\n $ x_{23}=24 $\n $ x_{24}=25 $\n $ x_{25}=26 $\n $ x_{26}=27 $\n $ x_{27}=28 $\n $ x_{28}=29 $\n $ x_{29}=30 $\n $ x_{30}=31 $\n $ x_{31}=32 $\n $ x_{32}=33 $\n $ x_{33}=34 $\n $ x_{34}=35 $\n $ x_{35}=36 $\n $ x_{36}=37 $\n $ x_{37}=38 $\n $ x_{38}=39 $\n $ x_{39}=40 $\n $ x_{40}=41 $\n $ x_{41}=42 $\n $ x_{42}=43 $\n $ x_{43}=44 $\n $ x_{44}=45 $\n $ x_{45}=46 $\n $ x_{46}=47 $\n $ x_{47}=48 $\n $ x_{48}=49 $\n $ x_{49}=50 $\n $ x_{50}=51 $\n $ x_{51}=52 $\n $ x_{52}=53 $\n $ x_{53}=54 $\n $ x_{54}=55 $\n $ x_{56}=56 $\n $ x_{57}=57 $\n $ x_{58}=58 $\n $ x_{59}=60 $\n $ x_{60}=61 $\n $ x_{61}=62 $\n $ x_{62}=63 $\n $ x_{63}=64 $\n $ x_{64}=65 $\n $ x_{66}=67 $\n $ x_{67}=68 $\n $ x_{68}=69 $\n $ x_{69}=70 $\n $ x_{70}=71 $\n $ x_{71}=72 $\n $ x_{72}=73 $\n $ x_{74}=75 $\n $ x_{75}=76 $\n $ x_{76}=77 $\n $ x_{78}=79 $\n $ x_{79}=80 $\n $ x_{80}=81 $\n $ x_{81}=82} $\n $ x_{82}=83} $\n $ x_{83}=84} $\n $ x_{84}=85} $\n $ x_{86}=87} $\n $ x_{87}=88} $\n $ x_{88}=89} $\n $ x_{89}=90} $\n $ x_{90}=91} $\n $ x_{91}=92} $\n $ x_{92}=93} $\n $ x_{94}=95} $\n $ x_{95}=96} $\n $ x_{96}=97} $\n $ x_{98}=99} $\n $ x_{99}=100} $\n $ x_{100}=101} $\n $ x_{101}=102} $\n $ x_{102}=103} $\n $ x_{104}=105} $\n $ x_{105}=106} $\n $ x_{106}=107} $\n $ x_{108}=109} $\n $ x_{109}=110} $\n $ x_{110}=111} $\n $ x_{111}=112} $\n $ x_{112}=113} $\n $ x_{114}=115} $\n $ x_{115}=116} $\n $ x_{116}=117} $\n $ x_{118}=119} $\n $ x_{119}=120} $\n $ x_{120}=121} $\n $ x_{121}=122} $\n $ x_{122}=123} $\n $ x_{124}=125} $\n $ x_{125}=126} $\n $ x_{126}=127} $\n $ x_{128}=129} $\n $ x_{129}=130} $\n $ x_{130}=131} $\n $ x_{131}=132} $\n $ x_{132}=133} $\n $ x_{134}=135} $\n $ x_{135}=136} $\n $ x_{136}=137} $\n $ x_{138}=139} $\n $ x_{139}=140} $\n $ x_{140}=141} $\n $ x_{141}=142} $\n $ x_{142}=143} $\n $ x_{144}=145} $\n $ x_{145}=146} $\n $ x_{146}=147} $\n $ x_{148}=149} $\n $ x_{149}=150} $\n $ x_{150}=151} $\n $ x_{151}=152} $\n $ x_{152}=153} $\n $ x_{154}=155} $\n $ x_{155}=156} $\n $ x_{156}=157} $\n $ x_{158}=159} $\n $ x_{159}=160} $\n $ x_{160}=161} $\n $ x_{161}=162} $\n $ x_{162}=163} $\n $ x_{164}=165} $\n $ x_{165}=166} $\n $ x_{166}=167} $\n $ x_{168}=169} $\n $ x_{169}=170} $\n $ x_{170}=171} $\n $ x_{171}=172} $\n $ x_{172}=173} $\n $ x_{174}=175} $\n $ x_{175}=176} $\n $ x_{176}=177} $\n $ x_{178}=179} $\n $ x_{179}=180} $\n $ x_{180}=181} $\n $ x_{181}=182} $\n $ x_{182}=183} $\n $ x_{184}=185} $\n $ x_{185}=186} $\n $ x_{186}=187} $\n $ x_{188}=189} $\n $ x_{189}=190} $\n $ x_{190}=191} $\n $ x_{191}=192} $\n $ x_{192}=193} $\n $ x_{194}=195} $\n $ x_{195}=196} $\n $ x_{196}=197} $\n $ x_{198}=199} $\n $ x_{199}=200} $\n $ x_{200}=201} $\n $ x_{201}=202} $\n $ x_{202}=203} $\n $ x_{204}=205} $\n $ x_{205}=206} $\n $ x_{206}=207} $\n $ x_{208}=209} $\n $ x_{209}=210} $\n $ x_{210}=211} $\n $ x_{211}=212} $\n $ x_{212}=213} $\n $ x_{214}=215} $\n $ x_{215}=216} $\n $ x_{216}=217} $\n $ x_{218}=219} $\n $ x_{219}=220} $\n $ x_{220}=221} $\n $ x_{221}=222} $\n $ x_{222}=223} $\n $ x_{224}=225} $\n $ x_{225}=226} $\n $ x_{226}=227} $\n $ x_{228}=229} $\n $ x_{229}=230} $\n $ x_{230}=231} $\n $ x_{231}=232} $\n $ x_{232}=233} $\n $ x_{234}=235} $\n $ x_{235}=236} $\n $ x_{236}=237} $\n $ x_{238}=239} $\n $ x_{239}=240} $\n $ x_{240}=241} $\n $ x_{241}=242} $\n $ x_{242}=243} $\n $ x_{244}=245} $\n $ x_{245}=246} $\n $ x_{246}=247} $\n $ x_{248}=249} $\n $ x_{249}=250} $\n $ x_{250}=251} $\n $ x_{251}=252} $\n $ x_{252}=253} $\n $ x_{254}=255} $\n $ x_{255}=256} $\n $ x_{256}=257} $\n $ x_{258}=259} $\n $ x_{259}=260} $\n $ x_{260}=261} $\n $ x_{261}=262} $\n $ x_{262}=263} $\n $ x_{264}=265} $\n $ x_{265}=266} $\n $ x_{266}=267} $\n $ x_{268}=269} $\n $ x_{269}=270} $\n $ x_{270}=271} $\n $ x_{271}=272} $\n $ x_{272}=273} $\n $ x_{274}=275} $\n $ x_{275}=276} $\n $ x_{276}=277} $\n $ x_{278}=279} $\n $ x_{279}=280} $\n $ x_{280}=281} $\n $ x_{281}=282} $\n $ x_{282}=283} $\n $ x_{284}=285} $\n $ x_{285}=286} $\n $ x_{286}=287} $\n $ x_{288}=289} $\n $ x_{289}=290} $\n $ x_{290}=291} $\n $ x_{291}=292} $\n $ x_{292}=293} $\n $ x_{294}=295} $\n $ x_{295}=296} $\n $ x_{296}=297} $\n $ x_{298}=299} $\n $ x_{299}=300} $\n $ x_{299}=301} $\n $ x_{299}=302} $\n $ x_{299}=303} $\n $ x_{299}=304} $\n $ x_{299}=305} $\n $ x_{299}=306} $\n $ x_{299}=307} $\n $ x_{299}=308} $\n $ x_{299}=309} $\n $ x_{299}=310} $\n $ x_{299}=311} $\n $ x_{299}=312} $\n $ x_{299}=313} $\n $ x_{299}=314} $\n $ x_{299}=315} $\n $ x_{299}=316} $\n $ x_{299}=317} $\n $ x_{299}=318} $\n $ x_{299}=319} $\n $ x_{299}=320} $\n $ x_{299}=321} $\n $ x_{299}=322} $\n $ x_{299}=323} $\n $ x_{299}=324} $\n $ x_{299}=325} $\n $ x_{299}=326} $\n $ x_{299}=327} $\n $ x_{299}=328} $\n $ x_{299}=329} $\n $ x_{299}=330} $\n $ x_{299}=331} $\n $ x_{299}=332} $\n $ x_{299}=333} $\n $ x_{299}=334} $\n $ x_{299}=335} $\n $ x_{299}=336} $\n $ x_{299}=337} $\n $ x_{299}=338} $\n $ x_{299}=339} $\n $ x_{299}=340} $\n $ x_{299}=341} $\n $ x_{299}=342} $\n $ x_{299}=343} $\n $ x_{299}=344} $\n $ x_{299}=345} $\n $ x_{299}=346} $\n $ x_{299}=347} $\n $ x_{299}=348} $\n $ x_{299}=349} $\n $ x_{299}=350} $\n $ x_{299}=351} $\n $ x_{299}=352} $\n $ x_{299}=353} $\n $ x_{299}=354} $\n $ x_{299}=355} $\n $ x_{299}=356} $\n $ x_{299}=357} $\n $ x_{299}=358} $\n $ x_{299}=359} $\n $ x_{299}=360} $\n $ x_{299}=361} $\n $ x_{299}=362} $\n $ x_{299}=363} $\n $ x_{299}=364} $\n $ x_{299}=365} $\n $ x_{299}=366} $\n $ x_{299}=367} $\n $ x_{299}=368} $\n $ x_{299}=369} $\n $ x_{299}=370} $\n $ x_{299}=371} $\n $ x_{299}=372} $\n $ x_{299}=373} $\n $ x_{299}=374} $\n $ x_{299}=375} $\n $ x_{299}=376} $\n $ x_{299}=377} $\n $ x_{299}=378} $\n $ x_{299}=379} $\n $ x_{299}=380} $\n $ x_{299}=381} $\n $ x_{299}=382} $\n $ x_{299}=383} $\n $ x_{299}=384} $\n $ x_{2"
+}

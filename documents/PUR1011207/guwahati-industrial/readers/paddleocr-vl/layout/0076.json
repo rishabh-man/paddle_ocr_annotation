@@ -1,0 +1,1010 @@
+{
+ "answer_key": "72912f36a618e75f2041eeea7728de64737c42471bcf333d217cb387796f0edf",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    46.07,
+    332.4,
+    110.14,
+    345.36
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Bank Details"
+  },
+  {
+   "bbox": [
+    50.63,
+    729.12,
+    121.18,
+    743.04
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Unit(s) Details"
+  },
+  {
+   "bbox": [
+    406.96,
+    725.76,
+    511.1,
+    738.96
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "For, Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    266.59,
+    17.28,
+    391.12,
+    28.08
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Print : Udyam Registration Certificate"
+  },
+  {
+   "bbox": [
+    32.87,
+    17.52,
+    95.26,
+    27.6
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "10/18/23, 4:24 AM"
+  },
+  {
+   "bbox": [
+    535.81,
+    18.24,
+    569.41,
+    59.76
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    44.63,
+    35.28,
+    96.94,
+    95.04
+   ],
+   "id": "p007",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    465.03,
+    35.28,
+    527.17,
+    75.36
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    187.64,
+    39.6,
+    423.75,
+    98.16
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "भारत सरकार\nGovernment of India\nसूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय\nMinistry of Micro, Small and Medium Enterprises"
+  },
+  {
+   "bbox": [
+    153.09,
+    102.96,
+    426.63,
+    116.88
+   ],
+   "id": "p010",
+   "label": "figure_title",
+   "order": null,
+   "text": "Udyam Registration Number : UDYAM-AS-03-0007229"
+  },
+  {
+   "bbox": [
+    44.87,
+    129.36,
+    529.09,
+    319.92
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Type of Enterprise | MICRO | Major Activity | Manufacturing\nType of Organisation | Proprietary | Name of Enterprise | M/S- GUWAHATI INDUSTRIAL ART\nOwner Name | SHRI SURAJIT MAHANTA | PAN | AIGPM1020J\nDo you have GSTIN | Yes | Mobile No. | 9864358658\nEmail Id | ghyindart@gmail.com | Social Category | General\nGender | Male | Specially Abled(DIVYANG) | No\nDate of Incorporation | 02/05/1998 | Date of Commencement of Production/Business | 02/05/1998"
+  },
+  {
+   "bbox": [
+    47.99,
+    358.32,
+    504.86,
+    399.36
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Bank Name | IFS Code | Bank Account Number\nSTATE BANK OF INDIA | SBIN0012259 | 31006034024"
+  },
+  {
+   "bbox": [
+    47.03,
+    410.4,
+    145.89,
+    424.56
+   ],
+   "id": "p013",
+   "label": "figure_title",
+   "order": null,
+   "text": "Employment Details"
+  },
+  {
+   "bbox": [
+    47.75,
+    431.52,
+    521.18,
+    480.72
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "Male | Female | Other | Total\n9 | 5 | 1 | 15"
+  },
+  {
+   "bbox": [
+    47.99,
+    488.64,
+    331.13,
+    503.04
+   ],
+   "id": "p015",
+   "label": "figure_title",
+   "order": null,
+   "text": "Investment in Plant and Machinery OR Equipment (in Rs.)"
+  },
+  {
+   "bbox": [
+    53.51,
+    518.4,
+    534.37,
+    716.16
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "S.No. | Financial Year | Enterprise Type | Written Down Value (WDV) | Exclusion of cost of Pollution Control, Research & Development and Industrial Safety Devices | Net Investment in Plant and Machinery OR Equipment[(A)-(B)] | Total Turnover (A) | Export Turnover (B) | Net Turnover [(A)-(B)] | Is ITR Filled?\n1 | 2021-22 | Micro | 0.00 | 0.00 | 0.00 | 10021180.00 | 0.00 | 10021180.00 | Yes\n2 | 2020-21 | Micro | 0.00 | 0.00 | 0.00 | 7398589.00 | 0.00 | 7398589.00 | Yes\n3 | 2019-20 | Micro | 8500000.00 | 1200000.00 | 7300000.00 | 15827602.00 | 0.00 | 15827602.00 | Yes"
+  },
+  {
+   "bbox": [
+    469.35,
+    742.08,
+    540.13,
+    777.36
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    355.85,
+    747.12,
+    437.19,
+    778.08
+   ],
+   "id": "p018",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    40.07,
+    759.12,
+    289.62,
+    770.88
+   ],
+   "id": "p019",
+   "label": "footer",
+   "order": null,
+   "text": "https://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx"
+  },
+  {
+   "bbox": [
+    531.25,
+    760.56,
+    544.21,
+    770.16
+   ],
+   "id": "p020",
+   "label": "number",
+   "order": null,
+   "text": "3/4"
+  },
+  {
+   "bbox": [
+    321.54,
+    774.72,
+    444.15,
+    823.44
+   ],
+   "id": "p021",
+   "label": "footer",
+   "order": null,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNoer Guwahati Club\nGuwahati-784907"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3475,
+  "sha256": "b68bb280cfee9c2b80b3c981ec9e9b80638e7cfa75f0c2df112eae0337ea6341",
+  "variant": "original",
+  "width_px": 2488
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    32.87,
+    17.52,
+    95.26,
+    27.6
+   ],
+   "label": "header",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    266.59,
+    17.28,
+    391.12,
+    28.08
+   ],
+   "label": "header",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    65.51,
+    39.36,
+    95.26,
+    89.04
+   ],
+   "label": "header_image",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    44.63,
+    35.28,
+    96.94,
+    95.04
+   ],
+   "label": "header_image",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    276.42,
+    40.8,
+    330.65,
+    52.08
+   ],
+   "label": "header",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    187.64,
+    39.6,
+    423.75,
+    98.16
+   ],
+   "label": "header",
+   "score": 0.603
+  },
+  {
+   "bbox": [
+    465.03,
+    35.28,
+    527.17,
+    75.36
+   ],
+   "label": "header_image",
+   "score": 0.726
+  },
+  {
+   "bbox": [
+    535.81,
+    18.24,
+    569.41,
+    59.76
+   ],
+   "label": "header_image",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    153.09,
+    102.96,
+    426.63,
+    116.88
+   ],
+   "label": "figure_title",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    44.87,
+    129.36,
+    529.09,
+    319.92
+   ],
+   "label": "table",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    46.07,
+    332.4,
+    110.14,
+    345.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.724
+  },
+  {
+   "bbox": [
+    47.99,
+    358.32,
+    504.86,
+    399.36
+   ],
+   "label": "table",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    47.03,
+    410.4,
+    145.89,
+    424.56
+   ],
+   "label": "figure_title",
+   "score": 0.801
+  },
+  {
+   "bbox": [
+    47.75,
+    431.52,
+    521.18,
+    480.72
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    47.99,
+    488.64,
+    331.13,
+    503.04
+   ],
+   "label": "figure_title",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    53.51,
+    518.4,
+    534.37,
+    716.16
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    50.63,
+    729.12,
+    121.18,
+    743.04
+   ],
+   "label": "text",
+   "score": 0.6
+  },
+  {
+   "bbox": [
+    406.96,
+    725.76,
+    511.1,
+    738.96
+   ],
+   "label": "text",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    40.07,
+    759.12,
+    289.62,
+    770.88
+   ],
+   "label": "footer",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    355.85,
+    747.12,
+    437.19,
+    778.08
+   ],
+   "label": "image",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    469.35,
+    742.08,
+    540.13,
+    777.36
+   ],
+   "label": "image",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    321.54,
+    774.72,
+    444.15,
+    823.44
+   ],
+   "label": "footer",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    531.25,
+    760.56,
+    544.21,
+    770.16
+   ],
+   "label": "number",
+   "score": 0.816
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 76,
+ "page_id": "54a05e0e1699993a-p0076",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    44.87,
+    129.36,
+    529.09,
+    319.92
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>Type of Enterprise</td><td>MICRO</td><td>Major Activity</td><td>Manufacturing</td></tr><tr><td>Type of Organisation</td><td>Proprietary</td><td>Name of Enterprise</td><td>M/S- GUWAHATI INDUSTRIAL ART</td></tr><tr><td>Owner Name</td><td>SHRI SURAJIT MAHANTA</td><td>PAN</td><td>AIGPM1020J</td></tr><tr><td>Do you have GSTIN</td><td>Yes</td><td>Mobile No.</td><td>9864358658</td></tr><tr><td>Email Id</td><td>ghyindart@gmail.com</td><td>Social Category</td><td>General</td></tr><tr><td>Gender</td><td>Male</td><td>Specially Abled(DIVYANG)</td><td>No</td></tr><tr><td>Date of Incorporation</td><td>02/05/1998</td><td>Date of Commencement of Production/Business</td><td>02/05/1998</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Enterprise"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MICRO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Major Activity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Organisation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proprietary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Enterprise"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S- GUWAHATI INDUSTRIAL ART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Owner Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHRI SURAJIT MAHANTA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AIGPM1020J"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Do you have GSTIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9864358658"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email Id"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ghyindart@gmail.com"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Social Category"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "General"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gender"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Specially Abled(DIVYANG)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Incorporation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "02/05/1998"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Commencement of Production/Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "02/05/1998"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    47.99,
+    358.32,
+    504.86,
+    399.36
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Bank Name</td><td>IFS Code</td><td>Bank Account Number</td></tr><tr><td>STATE BANK OF INDIA</td><td>SBIN0012259</td><td>31006034024</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IFS Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank Account Number"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "STATE BANK OF INDIA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBIN0012259"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31006034024"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    47.75,
+    431.52,
+    521.18,
+    480.72
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>Male</td><td>Female</td><td>Other</td><td>Total</td></tr><tr><td>9</td><td>5</td><td>1</td><td>15</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Female"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    53.51,
+    518.4,
+    534.37,
+    716.16
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>S.No.</td><td>Financial Year</td><td>Enterprise Type</td><td>Written Down Value (WDV)</td><td>Exclusion of cost of Pollution Control, Research &amp; Development and Industrial Safety Devices</td><td>Net Investment in Plant and Machinery OR Equipment[(A)-(B)]</td><td>Total Turnover (A)</td><td>Export Turnover (B)</td><td>Net Turnover [(A)-(B)]</td><td>Is ITR Filled?</td></tr><tr><td>1</td><td>2021-22</td><td>Micro</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10021180.00</td><td>0.00</td><td>10021180.00</td><td>Yes</td></tr><tr><td>2</td><td>2020-21</td><td>Micro</td><td>0.00</td><td>0.00</td><td>0.00</td><td>7398589.00</td><td>0.00</td><td>7398589.00</td><td>Yes</td></tr><tr><td>3</td><td>2019-20</td><td>Micro</td><td>8500000.00</td><td>1200000.00</td><td>7300000.00</td><td>15827602.00</td><td>0.00</td><td>15827602.00</td><td>Yes</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Enterprise Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Written Down Value (WDV)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Exclusion of cost of Pollution Control, Research & Development and Industrial Safety Devices"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Investment in Plant and Machinery OR Equipment[(A)-(B)]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Turnover (A)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Export Turnover (B)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Turnover [(A)-(B)]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Is ITR Filled?"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2021-22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Micro"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10021180.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10021180.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2020-21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Micro"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7398589.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7398589.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2019-20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Micro"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8500000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1200000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7300000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15827602.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15827602.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Bank Details\nUnit(s) Details\nFor, Guwahati Industrial Art\nPrint : Udyam Registration Certificate\n10/18/23, 4:24 AM\n\n\n\nभारत सरकार\nGovernment of India\nसूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय\nMinistry of Micro, Small and Medium Enterprises\nUdyam Registration Number : UDYAM-AS-03-0007229\nType of Enterprise | MICRO | Major Activity | Manufacturing\nType of Organisation | Proprietary | Name of Enterprise | M/S- GUWAHATI INDUSTRIAL ART\nOwner Name | SHRI SURAJIT MAHANTA | PAN | AIGPM1020J\nDo you have GSTIN | Yes | Mobile No. | 9864358658\nEmail Id | ghyindart@gmail.com | Social Category | General\nGender | Male | Specially Abled(DIVYANG) | No\nDate of Incorporation | 02/05/1998 | Date of Commencement of Production/Business | 02/05/1998\nBank Name | IFS Code | Bank Account Number\nSTATE BANK OF INDIA | SBIN0012259 | 31006034024\nEmployment Details\nMale | Female | Other | Total\n9 | 5 | 1 | 15\nInvestment in Plant and Machinery OR Equipment (in Rs.)\nS.No. | Financial Year | Enterprise Type | Written Down Value (WDV) | Exclusion of cost of Pollution Control, Research & Development and Industrial Safety Devices | Net Investment in Plant and Machinery OR Equipment[(A)-(B)] | Total Turnover (A) | Export Turnover (B) | Net Turnover [(A)-(B)] | Is ITR Filled?\n1 | 2021-22 | Micro | 0.00 | 0.00 | 0.00 | 10021180.00 | 0.00 | 10021180.00 | Yes\n2 | 2020-21 | Micro | 0.00 | 0.00 | 0.00 | 7398589.00 | 0.00 | 7398589.00 | Yes\n3 | 2019-20 | Micro | 8500000.00 | 1200000.00 | 7300000.00 | 15827602.00 | 0.00 | 15827602.00 | Yes\n\n\nhttps://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx\n3/4\nGuwahati Industrial Art\nG. N. B. Road\nNoer Guwahati Club\nGuwahati-784907"
+}

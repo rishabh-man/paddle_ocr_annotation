@@ -1,0 +1,653 @@
+{
+ "answer_key": "99fc5617b62dcf4398f652fb93c2df51e14726eb612cda3761f810d88b052121",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    231.52,
+    100.54,
+    353.4,
+    117.34
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "FORM NO. 3CB"
+  },
+  {
+   "bbox": [
+    239.92,
+    118.06,
+    346.68,
+    131.5
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "[See rule 6G(1)(b)]"
+  },
+  {
+   "bbox": [
+    71.98,
+    126.7,
+    508.15,
+    152.37
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Audit report under section 44AB of the Income-Tax Act, 1961 in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G"
+  },
+  {
+   "bbox": [
+    29.03,
+    158.13,
+    550.38,
+    192.2
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "1. We have examined the Balance Sheet as on 31-MAR-2024, and the Profit and Loss Account for the period beginning from 1-APR-2023 to ending on 31-MAR-2024, attached herewith, of DIPAK KUMAR DEKA USHA AMRIT COMPLEX, PURA BANGLA, LETEKUJAN, GOLAGHAT, GOLAGHAT-PAN-AGFPD5109G"
+  },
+  {
+   "bbox": [
+    29.75,
+    209.0,
+    553.01,
+    242.59
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "2. We certify that the Balance Sheet and the Profit and Loss Account are in agreement with the books of account maintained at the head office at X, USHA AMRIT COMPLEX, PURA BANGLA, LETEKUJAN, GOLAGHAT, GOLAGHAT and Nil Branches"
+  },
+  {
+   "bbox": [
+    30.95,
+    250.51,
+    420.58,
+    264.19
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "3. (a) We report the following observations/comments/discrepancies/inconsistencies; if any"
+  },
+  {
+   "bbox": [
+    66.94,
+    270.19,
+    555.17,
+    295.38
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "1. The attached financial statements are the responsibility of the proprietor. Our responsibility is to express on opinion on these financial statements based on our audit."
+  },
+  {
+   "bbox": [
+    66.46,
+    299.46,
+    558.05,
+    367.85
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "2. We conducted our audit in accordance with auditing standards generally accepted in India. Those Standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatements. An audit includes examining, on a test basis, evidence supporting the amounts and disclosures in the financial statements. An audit also includes assessing the accounting principles use and significant estimates made by management, as well as evaluating the overall financial presentation. We believe that our audit provides a reasonable basis of our opinion."
+  },
+  {
+   "bbox": [
+    67.9,
+    372.65,
+    558.29,
+    399.76
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "3.Cash balance, closing WIP and its value were not physically verified by us and taken as correct as valued and certified by the proprietor."
+  },
+  {
+   "bbox": [
+    68.62,
+    403.36,
+    559.49,
+    431.92
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "4.In absence of vouchers, expenses of general and administrative nature are taken as correct as appears in the books of accounts and certified by the proprietor:"
+  },
+  {
+   "bbox": [
+    69.1,
+    435.52,
+    494.71,
+    452.79
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "5.sundry Debtors, Sundry Creditors and Advance given to parties are subject to balance confirmation."
+  },
+  {
+   "bbox": [
+    50.14,
+    491.43,
+    153.07,
+    505.58
+   ],
+   "id": "p012",
+   "label": "paragraph_title",
+   "order": 12,
+   "text": "(b) Subject to above -"
+  },
+  {
+   "bbox": [
+    65.26,
+    507.5,
+    564.05,
+    537.5
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "(A) We have obtained all the information and explanations which, to the best of our knowledge and belief, were necessary for the purpose of the audit."
+  },
+  {
+   "bbox": [
+    65.5,
+    538.94,
+    565.25,
+    569.41
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "(B) In our opinion, proper books of account have been kept by the head office so far as appears from our examination of the books."
+  },
+  {
+   "bbox": [
+    65.5,
+    570.85,
+    566.45,
+    601.33
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "(C) In our opinion and to the best of our information and according to the explanations given to us, the said accounts, read with notes thereon, if any give a true and fair view:-"
+  },
+  {
+   "bbox": [
+    85.65,
+    602.77,
+    529.26,
+    623.64
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "(i) in the case of the Balance Sheet, of the state of the affairs of the assessee as at 31-MAR-2024; and"
+  },
+  {
+   "bbox": [
+    85.17,
+    623.88,
+    536.22,
+    645.48
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "(ii) in the case of the Profit and Loss Account of the profit of the assessee for the year ended on that date"
+  },
+  {
+   "bbox": [
+    33.35,
+    645.72,
+    528.54,
+    668.03
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "4. The statement of particulars required to be furnished under section 44AB is annexed herewith in Form No. 3CD.\n5. In our opinion and to the best of our information and according to explanations given to us, the particulars given in the said Form No. 3CD are true and correct subject to following observations/qualifications, if any:"
+  },
+  {
+   "bbox": [
+    33.35,
+    667.07,
+    553.01,
+    698.75
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": ""
+  },
+  {
+   "bbox": [
+    249.76,
+    745.78,
+    343.08,
+    833.12
+   ],
+   "id": "p020",
+   "label": "seal",
+   "order": 20,
+   "text": "*MAYANK SOM\nPHC\nDERAGO\n(ASSAM)\nCHARTERED ACCOUNT"
+  },
+  {
+   "bbox": [
+    471.2,
+    769.77,
+    565.97,
+    830.72
+   ],
+   "id": "p021",
+   "label": "seal",
+   "order": 21,
+   "text": ""
+  },
+  {
+   "bbox": [
+    467.12,
+    795.93,
+    561.41,
+    827.36
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Propeter\nNis Dipak Kumar Daka\nPurabangla, Lembulan\nGolaghat, Assam, 7244"
+  },
+  {
+   "bbox": [
+    264.15,
+    20.88,
+    334.93,
+    76.79
+   ],
+   "id": "p023",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    26.87,
+    21.36,
+    215.45,
+    51.59
+   ],
+   "id": "p024",
+   "label": "header",
+   "order": null,
+   "text": "MAYANK SOMANI AND CO\nChartered Accountanis"
+  },
+  {
+   "bbox": [
+    339.73,
+    22.32,
+    501.91,
+    65.51
+   ],
+   "id": "p025",
+   "label": "header",
+   "order": null,
+   "text": "DERGAON,PHG ROAD,DERGAON\nCHARIALI,DERGAON ASSAM 785614\nPh. 9954478561,376-2380772\ne-mail : camayanksomani@gmail.com"
+  },
+  {
+   "bbox": [
+    47.02,
+    689.39,
+    572.93,
+    791.37
+   ],
+   "id": "p026",
+   "label": "table",
+   "order": null,
+   "text": "SN | Qualification Type | Observations/Qualifications\n1 | Creditors under Micro, Small and Medium Enterprises to the various suppliers/parties are not available with the assessors. Hence, identification of Micro and Small enterprises under MSMED Act, 2000 is not possible. Consequently, the amount inadmissable u/s 43B(h) cannot be ascertained and reported as required under clause 22(ii) of Form 3CD"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "a641c666dbe9e65785e402623265742e7d7a91dbfc302bfb7476f0ce91a01e7e",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    26.87,
+    21.36,
+    215.45,
+    51.59
+   ],
+   "label": "header",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    264.15,
+    20.88,
+    334.93,
+    76.79
+   ],
+   "label": "header_image",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    339.73,
+    22.32,
+    501.91,
+    65.51
+   ],
+   "label": "header",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    231.52,
+    100.54,
+    353.4,
+    117.34
+   ],
+   "label": "doc_title",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    239.92,
+    118.06,
+    346.68,
+    131.5
+   ],
+   "label": "text",
+   "score": 0.642
+  },
+  {
+   "bbox": [
+    71.98,
+    126.7,
+    508.15,
+    152.37
+   ],
+   "label": "text",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    29.03,
+    158.13,
+    550.38,
+    192.2
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    29.75,
+    209.0,
+    553.01,
+    242.59
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    30.95,
+    250.51,
+    420.58,
+    264.19
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    66.94,
+    270.19,
+    555.17,
+    295.38
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    66.46,
+    299.46,
+    558.05,
+    367.85
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    67.9,
+    372.65,
+    558.29,
+    399.76
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    68.62,
+    403.36,
+    559.49,
+    431.92
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    69.1,
+    435.52,
+    494.71,
+    452.79
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    50.14,
+    491.43,
+    153.07,
+    505.58
+   ],
+   "label": "paragraph_title",
+   "score": 0.587
+  },
+  {
+   "bbox": [
+    65.26,
+    507.5,
+    564.05,
+    537.5
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    65.5,
+    538.94,
+    565.25,
+    569.41
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    65.5,
+    570.85,
+    566.45,
+    601.33
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    85.65,
+    602.77,
+    529.26,
+    623.64
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    85.17,
+    623.88,
+    536.22,
+    645.48
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    33.35,
+    645.72,
+    528.54,
+    668.03
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    33.35,
+    667.07,
+    553.01,
+    698.75
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    47.02,
+    689.39,
+    572.93,
+    791.37
+   ],
+   "label": "table",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    249.76,
+    745.78,
+    343.08,
+    833.12
+   ],
+   "label": "seal",
+   "score": 0.861
+  },
+  {
+   "bbox": [
+    471.2,
+    769.77,
+    565.97,
+    830.72
+   ],
+   "label": "seal",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    467.12,
+    795.93,
+    561.41,
+    827.36
+   ],
+   "label": "text",
+   "score": 0.855
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 46,
+ "page_id": "85999b0380b67fee-p0046",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    47.02,
+    689.39,
+    572.93,
+    791.37
+   ],
+   "block": "p026",
+   "html": "<table><tr><td>SN</td><td>Qualification Type</td><td>Observations/Qualifications</td></tr><tr><td>1</td><td colspan=\"2\">Creditors under Micro, Small and Medium Enterprises to the various suppliers/parties are not available with the assessors. Hence, identification of Micro and Small enterprises under MSMED Act, 2000 is not possible. Consequently, the amount inadmissable u/s 43B(h) cannot be ascertained and reported as required under clause 22(ii) of Form 3CD</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qualification Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Observations/Qualifications"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Creditors under Micro, Small and Medium Enterprises to the various suppliers/parties are not available with the assessors. Hence, identification of Micro and Small enterprises under MSMED Act, 2000 is not possible. Consequently, the amount inadmissable u/s 43B(h) cannot be ascertained and reported as required under clause 22(ii) of Form 3CD"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "FORM NO. 3CB\n[See rule 6G(1)(b)]\nAudit report under section 44AB of the Income-Tax Act, 1961 in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G\n1. We have examined the Balance Sheet as on 31-MAR-2024, and the Profit and Loss Account for the period beginning from 1-APR-2023 to ending on 31-MAR-2024, attached herewith, of DIPAK KUMAR DEKA USHA AMRIT COMPLEX, PURA BANGLA, LETEKUJAN, GOLAGHAT, GOLAGHAT-PAN-AGFPD5109G\n2. We certify that the Balance Sheet and the Profit and Loss Account are in agreement with the books of account maintained at the head office at X, USHA AMRIT COMPLEX, PURA BANGLA, LETEKUJAN, GOLAGHAT, GOLAGHAT and Nil Branches\n3. (a) We report the following observations/comments/discrepancies/inconsistencies; if any\n1. The attached financial statements are the responsibility of the proprietor. Our responsibility is to express on opinion on these financial statements based on our audit.\n2. We conducted our audit in accordance with auditing standards generally accepted in India. Those Standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatements. An audit includes examining, on a test basis, evidence supporting the amounts and disclosures in the financial statements. An audit also includes assessing the accounting principles use and significant estimates made by management, as well as evaluating the overall financial presentation. We believe that our audit provides a reasonable basis of our opinion.\n3.Cash balance, closing WIP and its value were not physically verified by us and taken as correct as valued and certified by the proprietor.\n4.In absence of vouchers, expenses of general and administrative nature are taken as correct as appears in the books of accounts and certified by the proprietor:\n5.sundry Debtors, Sundry Creditors and Advance given to parties are subject to balance confirmation.\n(b) Subject to above -\n(A) We have obtained all the information and explanations which, to the best of our knowledge and belief, were necessary for the purpose of the audit.\n(B) In our opinion, proper books of account have been kept by the head office so far as appears from our examination of the books.\n(C) In our opinion and to the best of our information and according to the explanations given to us, the said accounts, read with notes thereon, if any give a true and fair view:-\n(i) in the case of the Balance Sheet, of the state of the affairs of the assessee as at 31-MAR-2024; and\n(ii) in the case of the Profit and Loss Account of the profit of the assessee for the year ended on that date\n4. The statement of particulars required to be furnished under section 44AB is annexed herewith in Form No. 3CD.\n5. In our opinion and to the best of our information and according to explanations given to us, the particulars given in the said Form No. 3CD are true and correct subject to following observations/qualifications, if any:\n\n*MAYANK SOM\nPHC\nDERAGO\n(ASSAM)\nCHARTERED ACCOUNT\n\nPropeter\nNis Dipak Kumar Daka\nPurabangla, Lembulan\nGolaghat, Assam, 7244\n\nMAYANK SOMANI AND CO\nChartered Accountanis\nDERGAON,PHG ROAD,DERGAON\nCHARIALI,DERGAON ASSAM 785614\nPh. 9954478561,376-2380772\ne-mail : camayanksomani@gmail.com\nSN | Qualification Type | Observations/Qualifications\n1 | Creditors under Micro, Small and Medium Enterprises to the various suppliers/parties are not available with the assessors. Hence, identification of Micro and Small enterprises under MSMED Act, 2000 is not possible. Consequently, the amount inadmissable u/s 43B(h) cannot be ascertained and reported as required under clause 22(ii) of Form 3CD"
+}

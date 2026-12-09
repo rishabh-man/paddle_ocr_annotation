@@ -1,0 +1,203 @@
+{
+ "answer_key": "97dc20f7d9e2d8995769abfd238d4bf3e30261091b3f957013587d3e28741b25",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    264.87,
+    241.15,
+    292.22,
+    256.27
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(P/3)"
+  },
+  {
+   "bbox": [
+    132.92,
+    262.75,
+    420.1,
+    284.35
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "NOW THIS INDENTURE WITNESSETH AS FOLLOWS"
+  },
+  {
+   "bbox": [
+    159.79,
+    309.78,
+    483.2,
+    369.29
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "1. The party hereto of the part One part has/have retired from the partnership of on and with effect from 18th day of Auguste,2023."
+  },
+  {
+   "bbox": [
+    154.75,
+    388.97,
+    482.96,
+    506.06
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "2. It is also agreed by and between the parties hereto that the Continuing partner/s shall become the absolute owner/s of the all the assets, liabilities, stock in trade, property, fixtures and articles and goodwill of the said business under the name and style of \"NORTH EAST SEVEN SISTERS\" CONSTRUCTION CO. (NESSCCO)\"."
+  },
+  {
+   "bbox": [
+    143.95,
+    541.58,
+    482.0,
+    663.71
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "3. It is also agreed by and between the parties hereto that the Continuing partner/s shall become the absolute owner/s of the all the assets, liabilities, stock in trade, property, fixtures and articles and goodwill of the said business under the name and style of \"NORTH EAST SEVEN SISTERS\" CONSTRUCTION CO. (NESSCCO)\"."
+  },
+  {
+   "bbox": [
+    359.4,
+    100.06,
+    480.08,
+    261.07
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    414.34,
+    710.5,
+    480.08,
+    726.58
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Contd...P/4"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "6af3fcda8a5caf739fdf26a19cd48761ea609779b19d62f04ce5b701c86b5df3",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    264.87,
+    241.15,
+    292.22,
+    256.27
+   ],
+   "label": "text",
+   "score": 0.639
+  },
+  {
+   "bbox": [
+    359.4,
+    100.06,
+    480.08,
+    261.07
+   ],
+   "label": "image",
+   "score": 0.745
+  },
+  {
+   "bbox": [
+    132.92,
+    262.75,
+    420.1,
+    284.35
+   ],
+   "label": "paragraph_title",
+   "score": 0.608
+  },
+  {
+   "bbox": [
+    159.79,
+    309.78,
+    483.2,
+    369.29
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    397.31,
+    328.98,
+    434.01,
+    345.77
+   ],
+   "label": "inline_formula",
+   "score": 0.676
+  },
+  {
+   "bbox": [
+    154.75,
+    388.97,
+    482.96,
+    506.06
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    143.95,
+    541.58,
+    482.0,
+    663.71
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    414.34,
+    710.5,
+    480.08,
+    726.58
+   ],
+   "label": "footer",
+   "score": 0.877
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 51,
+ "page_id": "0c73f69a697c5f2a-p0051",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "(P/3)\nNOW THIS INDENTURE WITNESSETH AS FOLLOWS\n1. The party hereto of the part One part has/have retired from the partnership of on and with effect from 18th day of Auguste,2023.\n2. It is also agreed by and between the parties hereto that the Continuing partner/s shall become the absolute owner/s of the all the assets, liabilities, stock in trade, property, fixtures and articles and goodwill of the said business under the name and style of \"NORTH EAST SEVEN SISTERS\" CONSTRUCTION CO. (NESSCCO)\".\n3. It is also agreed by and between the parties hereto that the Continuing partner/s shall become the absolute owner/s of the all the assets, liabilities, stock in trade, property, fixtures and articles and goodwill of the said business under the name and style of \"NORTH EAST SEVEN SISTERS\" CONSTRUCTION CO. (NESSCCO)\".\n\nContd...P/4"
+}

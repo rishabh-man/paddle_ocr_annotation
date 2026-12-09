@@ -1,0 +1,280 @@
+{
+ "answer_key": "81e5025942f6a81ad6f94c27f1f8f33cda0b4898444bb2f2cb5dbe9140e5ce21",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    16.08,
+    76.56,
+    472.56,
+    95.28
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "This form has been digitally signed by OMPRAKASH PRITHANI having PAN ADVPP8701H from IP Address - on 17/09/2022 04:37:04 PM Dsc SI.No and issuer ,C=IN,O=Pantagon Sign Securities Pvt. Ltd.,OU=Certifying Authority"
+  },
+  {
+   "bbox": [
+    73.44,
+    111.36,
+    147.36,
+    123.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    387.12,
+    134.64,
+    499.92,
+    182.64
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "PARTNER\nGarravAgrvel"
+  },
+  {
+   "bbox": [
+    10.32,
+    6.24,
+    179.76,
+    14.64
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Acknowledgement Number:501910500170922"
+  },
+  {
+   "bbox": [
+    24.0,
+    21.6,
+    507.6,
+    61.92
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Place | GOLAGHAT\nDate | 17-Sep-2022"
+  },
+  {
+   "bbox": [
+    49.2,
+    107.52,
+    194.64,
+    190.08
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    79.44,
+    251.76,
+    446.4,
+    501.6
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "f37d4dbc2656e9b2f3a98dbac6e56c749e2fcac189bfe2debbfcea6a0fbeef3f",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    10.32,
+    6.24,
+    179.76,
+    14.64
+   ],
+   "label": "header",
+   "score": 0.709
+  },
+  {
+   "bbox": [
+    27.84,
+    24.72,
+    46.8,
+    32.16
+   ],
+   "label": "text",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    467.52,
+    24.24,
+    504.96,
+    32.16
+   ],
+   "label": "text",
+   "score": 0.658
+  },
+  {
+   "bbox": [
+    24.0,
+    21.6,
+    507.6,
+    61.92
+   ],
+   "label": "table",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    28.08,
+    46.8,
+    43.68,
+    54.96
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    24.72,
+    43.68,
+    505.92,
+    60.0
+   ],
+   "label": "text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    465.6,
+    46.56,
+    505.2,
+    55.2
+   ],
+   "label": "text",
+   "score": 0.695
+  },
+  {
+   "bbox": [
+    16.08,
+    76.56,
+    472.56,
+    95.28
+   ],
+   "label": "text",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    49.2,
+    107.52,
+    194.64,
+    190.08
+   ],
+   "label": "image",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    73.44,
+    111.36,
+    147.36,
+    123.84
+   ],
+   "label": "text",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    387.12,
+    134.64,
+    499.92,
+    182.64
+   ],
+   "label": "seal",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    79.44,
+    251.76,
+    446.4,
+    501.6
+   ],
+   "label": "image",
+   "score": 0.549
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 120,
+ "page_id": "8da967d430e3c03d-p0120",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    24.0,
+    21.6,
+    507.6,
+    61.92
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Place</td><td>GOLAGHAT</td></tr><tr><td>Date</td><td>17-Sep-2022</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Place"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GOLAGHAT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17-Sep-2022"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "This form has been digitally signed by OMPRAKASH PRITHANI having PAN ADVPP8701H from IP Address - on 17/09/2022 04:37:04 PM Dsc SI.No and issuer ,C=IN,O=Pantagon Sign Securities Pvt. Ltd.,OU=Certifying Authority\nATTESTED\nPARTNER\nGarravAgrvel\nAcknowledgement Number:501910500170922\nPlace | GOLAGHAT\nDate | 17-Sep-2022\n\n"
+}

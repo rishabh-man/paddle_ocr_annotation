@@ -1,0 +1,943 @@
+{
+ "answer_key": "ee5ac24e414f2cf9bf44ac14664fbd1f7c48df2c76470eaf40b213983c791ded",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    240.24,
+    90.24,
+    410.64,
+    109.44
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INDIA NON JUDICIAL"
+  },
+  {
+   "bbox": [
+    201.36,
+    124.8,
+    530.64,
+    147.36
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "Government of National Capital Territory of Delhi"
+  },
+  {
+   "bbox": [
+    284.88,
+    161.28,
+    343.92,
+    178.32
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "e-Stamp"
+  },
+  {
+   "bbox": [
+    72.72,
+    223.92,
+    355.44,
+    240.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Certificate No. : IN-DL57785387906168K"
+  },
+  {
+   "bbox": [
+    71.28,
+    240.0,
+    349.44,
+    254.88
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Certificate Issued Date : 19-Dec-2012 02:50 PM"
+  },
+  {
+   "bbox": [
+    70.8,
+    255.6,
+    421.92,
+    271.44
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Account Reference : IMPACC (IV)/ dl705403/ DELHI/ DL-DLH"
+  },
+  {
+   "bbox": [
+    70.32,
+    270.48,
+    418.8,
+    286.08
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Unique Doc. Reference : SUBIN-DLDL70540315438683854369K"
+  },
+  {
+   "bbox": [
+    70.8,
+    285.36,
+    360.24,
+    301.92
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Purchased by : BHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    70.08,
+    301.2,
+    405.36,
+    317.28
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Description of Document : Article 48(c) Power of attorney - GPA"
+  },
+  {
+   "bbox": [
+    71.04,
+    314.88,
+    542.4,
+    344.16
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Property Description : BHARTI CRESENT, 1 NELSON MANDELA ROAD, VASANT KUNJ, PHASE-II, NEW DELHI-110070."
+  },
+  {
+   "bbox": [
+    68.16,
+    339.84,
+    252.48,
+    356.64
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Consideration Price (Rs.) : 0"
+  },
+  {
+   "bbox": [
+    245.76,
+    361.2,
+    274.8,
+    374.64
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "(Zero)"
+  },
+  {
+   "bbox": [
+    68.64,
+    372.24,
+    357.6,
+    390.48
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "First Party : BHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    67.2,
+    388.56,
+    259.68,
+    403.2
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Second Party : NA"
+  },
+  {
+   "bbox": [
+    66.72,
+    403.2,
+    356.64,
+    420.24
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Stamp Duty Paid By : BHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    65.76,
+    418.32,
+    262.32,
+    434.64
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Stamp Duty Amount(Rs.) : 100"
+  },
+  {
+   "bbox": [
+    243.12,
+    439.44,
+    331.2,
+    453.12
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "(One Hundred only)"
+  },
+  {
+   "bbox": [
+    404.88,
+    501.36,
+    539.04,
+    625.2
+   ],
+   "id": "p018",
+   "label": "seal",
+   "order": 18,
+   "text": "NOTARY\nGOV\nON\nA"
+  },
+  {
+   "bbox": [
+    243.84,
+    607.44,
+    366.24,
+    620.88
+   ],
+   "id": "p019",
+   "label": "paragraph_title",
+   "order": 19,
+   "text": " $$ \\underline{\\text{POWER OF ATTORNEY}} $$ "
+  },
+  {
+   "bbox": [
+    75.6,
+    628.8,
+    533.04,
+    682.56
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "KNOW ALL MEN BY THESE PRESENTS THAT by this Power of Attorney, Bharti Airtel Limited, a company incorporated under the Companies Act, 1956 and having its registered office at Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj, Phase – II, New Delhi – 110 070 (hereinafter referred to as \"the Company\")."
+  },
+  {
+   "bbox": [
+    74.4,
+    688.56,
+    532.08,
+    741.6
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "AND WHEREAS in connection with its business, the Company has to take decisions and to enter\ninto and execute contracts, undertakings, arrangements for acquiring assets and for managing\nthe day to day business of the Company, to submit and file statutory returns, letters, forms,\nmaintain registers and other documents under various Central and State Statutes."
+  },
+  {
+   "bbox": [
+    82.56,
+    777.12,
+    137.52,
+    787.68
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Statuatory Alert"
+  },
+  {
+   "bbox": [
+    520.8,
+    43.92,
+    580.08,
+    102.0
+   ],
+   "id": "p023",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    110.16,
+    92.4,
+    183.84,
+    195.84
+   ],
+   "id": "p024",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    115.92,
+    198.72,
+    173.28,
+    210.48
+   ],
+   "id": "p025",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "सत्यमेय जयते"
+  },
+  {
+   "bbox": [
+    96.48,
+    469.2,
+    195.36,
+    567.6
+   ],
+   "id": "p026",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    233.04,
+    578.88,
+    363.6,
+    591.12
+   ],
+   "id": "p027",
+   "label": "vision_footnote",
+   "order": null,
+   "text": ".Please write or type below this line."
+  },
+  {
+   "bbox": [
+    461.04,
+    742.8,
+    564.24,
+    818.16
+   ],
+   "id": "p028",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    96.24,
+    743.04,
+    204.72,
+    785.04
+   ],
+   "id": "p029",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    270.96,
+    744.72,
+    363.36,
+    790.32
+   ],
+   "id": "p030",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    17.76,
+    751.44,
+    76.56,
+    810.72
+   ],
+   "id": "p031",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    82.32,
+    787.68,
+    498.24,
+    808.8
+   ],
+   "id": "p032",
+   "label": "footer",
+   "order": null,
+   "text": "1. The authenticity of the Stamp Certificate can be verified at Authorised Collection Centers (ACCs), SHCIL Offices and Sub-registrar Offices (SROs)\n2. The Contact Details of ACCs, SHCIL Offices and SROs are available on the Web site \"www.shcilestamp.com\""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "c6097a55ca8342ec57b4de0cfa16b1d0f3c72b0fa5282db81b6f3785fb7e20e7",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    520.8,
+    43.92,
+    580.08,
+    102.0
+   ],
+   "label": "header_image",
+   "score": 0.7
+  },
+  {
+   "bbox": [
+    110.16,
+    92.4,
+    183.84,
+    195.84
+   ],
+   "label": "image",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    115.92,
+    198.72,
+    173.28,
+    210.48
+   ],
+   "label": "vision_footnote",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    240.24,
+    90.24,
+    410.64,
+    109.44
+   ],
+   "label": "doc_title",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    201.36,
+    124.8,
+    530.64,
+    147.36
+   ],
+   "label": "doc_title",
+   "score": 0.836
+  },
+  {
+   "bbox": [
+    284.88,
+    161.28,
+    343.92,
+    178.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.604
+  },
+  {
+   "bbox": [
+    71.52,
+    223.44,
+    134.64,
+    236.88
+   ],
+   "label": "text",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    72.72,
+    223.92,
+    355.44,
+    240.0
+   ],
+   "label": "text",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    238.56,
+    225.84,
+    356.16,
+    240.48
+   ],
+   "label": "text",
+   "score": 0.658
+  },
+  {
+   "bbox": [
+    71.52,
+    239.04,
+    170.88,
+    252.72
+   ],
+   "label": "text",
+   "score": 0.747
+  },
+  {
+   "bbox": [
+    71.28,
+    240.0,
+    349.44,
+    254.88
+   ],
+   "label": "text",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    234.72,
+    241.68,
+    349.2,
+    255.36
+   ],
+   "label": "text",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    71.04,
+    255.36,
+    155.52,
+    267.84
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    70.8,
+    255.6,
+    421.92,
+    271.44
+   ],
+   "label": "text",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    232.8,
+    256.8,
+    422.4,
+    271.92
+   ],
+   "label": "text",
+   "score": 0.632
+  },
+  {
+   "bbox": [
+    70.8,
+    270.24,
+    173.04,
+    283.44
+   ],
+   "label": "text",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    70.32,
+    270.48,
+    418.8,
+    286.08
+   ],
+   "label": "text",
+   "score": 0.441
+  },
+  {
+   "bbox": [
+    231.12,
+    272.16,
+    419.52,
+    287.04
+   ],
+   "label": "text",
+   "score": 0.52
+  },
+  {
+   "bbox": [
+    70.08,
+    285.12,
+    133.92,
+    298.32
+   ],
+   "label": "text",
+   "score": 0.782
+  },
+  {
+   "bbox": [
+    70.8,
+    285.36,
+    360.24,
+    301.92
+   ],
+   "label": "text",
+   "score": 0.432
+  },
+  {
+   "bbox": [
+    235.68,
+    287.76,
+    360.24,
+    301.68
+   ],
+   "label": "text",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    69.6,
+    300.24,
+    178.08,
+    314.4
+   ],
+   "label": "text",
+   "score": 0.548
+  },
+  {
+   "bbox": [
+    70.08,
+    301.2,
+    405.36,
+    317.28
+   ],
+   "label": "text",
+   "score": 0.695
+  },
+  {
+   "bbox": [
+    235.92,
+    302.88,
+    405.84,
+    317.52
+   ],
+   "label": "text",
+   "score": 0.481
+  },
+  {
+   "bbox": [
+    69.36,
+    316.08,
+    159.6,
+    330.0
+   ],
+   "label": "text",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    71.04,
+    314.88,
+    542.4,
+    344.16
+   ],
+   "label": "text",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    238.8,
+    317.28,
+    540.96,
+    342.96
+   ],
+   "label": "text",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    68.64,
+    339.84,
+    178.8,
+    354.96
+   ],
+   "label": "text",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    68.16,
+    339.84,
+    252.48,
+    356.64
+   ],
+   "label": "text",
+   "score": 0.766
+  },
+  {
+   "bbox": [
+    245.76,
+    361.2,
+    274.8,
+    374.64
+   ],
+   "label": "text",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    67.68,
+    372.48,
+    115.2,
+    386.16
+   ],
+   "label": "text",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    68.64,
+    372.24,
+    357.6,
+    390.48
+   ],
+   "label": "text",
+   "score": 0.64
+  },
+  {
+   "bbox": [
+    233.52,
+    375.84,
+    357.36,
+    390.24
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    67.44,
+    387.84,
+    128.4,
+    401.76
+   ],
+   "label": "text",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    67.2,
+    388.56,
+    259.68,
+    403.2
+   ],
+   "label": "text",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    66.72,
+    403.2,
+    356.64,
+    420.24
+   ],
+   "label": "text",
+   "score": 0.814
+  },
+  {
+   "bbox": [
+    239.52,
+    406.32,
+    356.64,
+    420.72
+   ],
+   "label": "text",
+   "score": 0.405
+  },
+  {
+   "bbox": [
+    66.96,
+    418.56,
+    176.4,
+    433.2
+   ],
+   "label": "text",
+   "score": 0.326
+  },
+  {
+   "bbox": [
+    65.76,
+    418.32,
+    262.32,
+    434.64
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    243.12,
+    439.44,
+    331.2,
+    453.12
+   ],
+   "label": "text",
+   "score": 0.839
+  },
+  {
+   "bbox": [
+    96.48,
+    469.2,
+    195.36,
+    567.6
+   ],
+   "label": "image",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    233.04,
+    578.88,
+    363.6,
+    591.12
+   ],
+   "label": "vision_footnote",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    404.88,
+    501.36,
+    539.04,
+    625.2
+   ],
+   "label": "seal",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    243.84,
+    607.44,
+    366.24,
+    620.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    75.6,
+    628.8,
+    533.04,
+    682.56
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    74.4,
+    688.56,
+    532.08,
+    741.6
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    96.24,
+    743.04,
+    204.72,
+    785.04
+   ],
+   "label": "image",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    82.56,
+    777.12,
+    137.52,
+    787.68
+   ],
+   "label": "text",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    270.96,
+    744.72,
+    363.36,
+    790.32
+   ],
+   "label": "image",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    17.76,
+    751.44,
+    76.56,
+    810.72
+   ],
+   "label": "footer_image",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    82.32,
+    787.68,
+    498.24,
+    808.8
+   ],
+   "label": "footer",
+   "score": 0.808
+  },
+  {
+   "bbox": [
+    461.04,
+    742.8,
+    564.24,
+    818.16
+   ],
+   "label": "footer_image",
+   "score": 0.547
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 4,
+ "page_id": "c5fbca510b61714a-p0004",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "INDIA NON JUDICIAL\nGovernment of National Capital Territory of Delhi\ne-Stamp\nCertificate No. : IN-DL57785387906168K\nCertificate Issued Date : 19-Dec-2012 02:50 PM\nAccount Reference : IMPACC (IV)/ dl705403/ DELHI/ DL-DLH\nUnique Doc. Reference : SUBIN-DLDL70540315438683854369K\nPurchased by : BHARTI AIRTEL LIMITED\nDescription of Document : Article 48(c) Power of attorney - GPA\nProperty Description : BHARTI CRESENT, 1 NELSON MANDELA ROAD, VASANT KUNJ, PHASE-II, NEW DELHI-110070.\nConsideration Price (Rs.) : 0\n(Zero)\nFirst Party : BHARTI AIRTEL LIMITED\nSecond Party : NA\nStamp Duty Paid By : BHARTI AIRTEL LIMITED\nStamp Duty Amount(Rs.) : 100\n(One Hundred only)\nNOTARY\nGOV\nON\nA\n $$ \\underline{\\text{POWER OF ATTORNEY}} $$ \nKNOW ALL MEN BY THESE PRESENTS THAT by this Power of Attorney, Bharti Airtel Limited, a company incorporated under the Companies Act, 1956 and having its registered office at Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj, Phase – II, New Delhi – 110 070 (hereinafter referred to as \"the Company\").\nAND WHEREAS in connection with its business, the Company has to take decisions and to enter\ninto and execute contracts, undertakings, arrangements for acquiring assets and for managing\nthe day to day business of the Company, to submit and file statutory returns, letters, forms,\nmaintain registers and other documents under various Central and State Statutes.\nStatuatory Alert\n\n\nसत्यमेय जयते\n\n.Please write or type below this line.\n\n\n\n\n1. The authenticity of the Stamp Certificate can be verified at Authorised Collection Centers (ACCs), SHCIL Offices and Sub-registrar Offices (SROs)\n2. The Contact Details of ACCs, SHCIL Offices and SROs are available on the Web site \"www.shcilestamp.com\""
+}

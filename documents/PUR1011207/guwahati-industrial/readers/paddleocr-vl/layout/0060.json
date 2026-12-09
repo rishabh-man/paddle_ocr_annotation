@@ -1,0 +1,796 @@
+{
+ "answer_key": "c14c9040b740c01a022a0cca9396039b70693752fe21ecfb85ce547a5b371e21",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    110.4,
+    69.59,
+    389.76,
+    81.83
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT"
+  },
+  {
+   "bbox": [
+    53.28,
+    83.03,
+    445.92,
+    108.71
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "[Where the data of the Return of Income in Form ITR-1(SAHAJ), ITR-2, ITR-3, ITR-4(SUGAM), ITR-5, ITR-6, ITR-7 filed and verified]\n(Please see Rule 12 of the Income-tax Rules, 1962)\nAssessment\nYear\n2023-24"
+  },
+  {
+   "bbox": [
+    463.68,
+    72.47,
+    519.36,
+    107.27
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    57.6,
+    550.52,
+    515.28,
+    598.76
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Income Tax Return submitted electronically on 23-Sep-2023 16:15:59 from IP address 49.37.89.220 and verified by SURAJIT MAHANTA having PAN AIGPM1020J on 23-Sep-2023 using paper ITR-Verification Form /Electronic Verification Code 7B88TW3KKI generated through Aadhaar OTP mode"
+  },
+  {
+   "bbox": [
+    73.68,
+    616.04,
+    142.8,
+    626.11
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "System Generated"
+  },
+  {
+   "bbox": [
+    73.68,
+    632.83,
+    139.2,
+    642.67
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Barcode/QR Code"
+  },
+  {
+   "bbox": [
+    162.48,
+    659.95,
+    414.72,
+    669.79
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "DO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU"
+  },
+  {
+   "bbox": [
+    46.32,
+    671.23,
+    528.72,
+    690.43
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "*If the return is verified after 30 days of transmission of return data electronically, then date of verification will be considered as date of filing the return (Notification No.05 of 2022 dated 29-07-2022 issued by the DGIT (Systems), CBDT).\""
+  },
+  {
+   "bbox": [
+    416.4,
+    759.31,
+    540.48,
+    808.5
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    534.96,
+    13.68,
+    575.52,
+    61.92
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.6,
+    43.44,
+    271.92,
+    54.96
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "Acknowledgement Number:291730560230923"
+  },
+  {
+   "bbox": [
+    388.8,
+    43.68,
+    529.92,
+    55.2
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "Date of filing : 23-Sep-2023*"
+  },
+  {
+   "bbox": [
+    47.28,
+    115.91,
+    528.96,
+    563.96
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "PAN | AIGPM1020J\nName | SURAJIT MAHANTA\nAddress | GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP , Silpukhuri S.O , 04-Assam, 91- INDIA, 781003\nStatus | Individual | Form Number | ITR-4\nFiled u/s | 139(4)-After due date | e-Filing Acknowledgement Number | 291730560230923\nTaxable Income and Tax Details | Current Year business loss, if any | 1 | 0\nTotal Income | 2 | 4,21,100\nBook Profit under MAT, where applicable | 3 | 0\nAdjusted Total Income under AMT, where applicable | 4 | 0\nNet tax payable | 5 | 0\nInterest and Fee Payable | 6 | 1,000\nTotal tax, interest and Fee payable | 7 | 1,000\nTaxes Paid | 8 | 999\n(+) Tax Payable /(-) Refundable (7-8) | 9 | 0\nAccreted Income and Tax Detail | Accreted Income as per section 115TD | 10 | 0\nAdditional Tax payable u/s 115TD | 11 | 0\nInterest payable u/s 115TE | 12 | 0\nAdditional Tax and interest payable | 13 | 0\nTax and interest paid | 14 | 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 | 0\nIncome Tax Return submitted electronically on 23-Sep-2023 16:15:59 from IP address 49.37.89.220 and"
+  },
+  {
+   "bbox": [
+    197.04,
+    610.04,
+    347.28,
+    641.23
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    190.56,
+    642.67,
+    517.44,
+    652.51
+   ],
+   "id": "p015",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "A1020J04291730560230923624e02bbe50d9b00072256f1a4b4b93b927bf95d"
+  },
+  {
+   "bbox": [
+    471.6,
+    727.39,
+    542.88,
+    760.75
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3474,
+  "sha256": "1874c653036c3c6e5a60635bbb7ad1b06c2889a2cbf0db96282b4de1828f31ea",
+  "variant": "original",
+  "width_px": 2490
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    45.6,
+    43.44,
+    271.92,
+    54.96
+   ],
+   "label": "header",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    388.8,
+    43.68,
+    529.92,
+    55.2
+   ],
+   "label": "header",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    534.96,
+    13.68,
+    575.52,
+    61.92
+   ],
+   "label": "header_image",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    110.4,
+    69.59,
+    389.76,
+    81.83
+   ],
+   "label": "doc_title",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    53.28,
+    83.03,
+    445.92,
+    108.71
+   ],
+   "label": "text",
+   "score": 0.757
+  },
+  {
+   "bbox": [
+    463.68,
+    72.47,
+    519.36,
+    107.27
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    471.12,
+    96.23,
+    510.72,
+    107.51
+   ],
+   "label": "text",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    47.28,
+    115.91,
+    528.96,
+    563.96
+   ],
+   "label": "table",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    57.6,
+    550.52,
+    515.28,
+    598.76
+   ],
+   "label": "text",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    73.68,
+    616.04,
+    142.8,
+    626.11
+   ],
+   "label": "text",
+   "score": 0.832
+  },
+  {
+   "bbox": [
+    73.68,
+    632.83,
+    139.2,
+    642.67
+   ],
+   "label": "text",
+   "score": 0.833
+  },
+  {
+   "bbox": [
+    197.04,
+    610.04,
+    347.28,
+    641.23
+   ],
+   "label": "image",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    190.56,
+    642.67,
+    517.44,
+    652.51
+   ],
+   "label": "vision_footnote",
+   "score": 0.55
+  },
+  {
+   "bbox": [
+    162.48,
+    659.95,
+    414.72,
+    669.79
+   ],
+   "label": "paragraph_title",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    46.32,
+    671.23,
+    528.72,
+    690.43
+   ],
+   "label": "text",
+   "score": 0.831
+  },
+  {
+   "bbox": [
+    471.6,
+    727.39,
+    542.88,
+    760.75
+   ],
+   "label": "image",
+   "score": 0.703
+  },
+  {
+   "bbox": [
+    416.4,
+    759.31,
+    540.48,
+    808.5
+   ],
+   "label": "text",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    441.36,
+    773.22,
+    518.88,
+    783.3
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    425.04,
+    784.5,
+    533.28,
+    795.3
+   ],
+   "label": "text",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    429.12,
+    793.86,
+    530.88,
+    807.54
+   ],
+   "label": "text",
+   "score": 0.301
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 60,
+ "page_id": "54a05e0e1699993a-p0060",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    47.28,
+    115.91,
+    528.96,
+    563.96
+   ],
+   "block": "p013",
+   "html": "<table><tr><td colspan=\"2\">PAN</td><td colspan=\"4\">AIGPM1020J</td></tr><tr><td colspan=\"2\">Name</td><td colspan=\"4\">SURAJIT MAHANTA</td></tr><tr><td colspan=\"2\">Address</td><td colspan=\"4\">GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP , Silpukhuri S.O , 04-Assam, 91- INDIA, 781003</td></tr><tr><td colspan=\"2\">Status</td><td>Individual</td><td colspan=\"2\">Form Number</td><td>ITR-4</td></tr><tr><td colspan=\"2\">Filed u/s</td><td>139(4)-After due date</td><td colspan=\"2\">e-Filing Acknowledgement Number</td><td>291730560230923</td></tr><tr><td rowspan=\"9\">Taxable Income and Tax Details</td><td colspan=\"3\">Current Year business loss, if any</td><td>1</td><td>0</td></tr><tr><td colspan=\"3\">Total Income</td><td>2</td><td>4,21,100</td></tr><tr><td colspan=\"3\">Book Profit under MAT, where applicable</td><td>3</td><td>0</td></tr><tr><td colspan=\"3\">Adjusted Total Income under AMT, where applicable</td><td>4</td><td>0</td></tr><tr><td colspan=\"3\">Net tax payable</td><td>5</td><td>0</td></tr><tr><td colspan=\"3\">Interest and Fee Payable</td><td>6</td><td>1,000</td></tr><tr><td colspan=\"3\">Total tax, interest and Fee payable</td><td>7</td><td>1,000</td></tr><tr><td colspan=\"3\">Taxes Paid</td><td>8</td><td>999</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (7-8)</td><td>9</td><td>0</td></tr><tr><td rowspan=\"6\">Accreted Income and Tax Detail</td><td colspan=\"3\">Accreted Income as per section 115TD</td><td>10</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax payable u/s 115TD</td><td>11</td><td>0</td></tr><tr><td colspan=\"3\">Interest payable u/s 115TE</td><td>12</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax and interest payable</td><td>13</td><td>0</td></tr><tr><td colspan=\"3\">Tax and interest paid</td><td>14</td><td>0</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (13-14)</td><td>15</td><td>0</td></tr><tr><td colspan=\"6\">Income Tax Return submitted electronically on 23-Sep-2023 16:15:59 from IP address 49.37.89.220 and</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "AIGPM1020J"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "SURAJIT MAHANTA"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP , Silpukhuri S.O , 04-Assam, 91- INDIA, 781003"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Individual"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Form Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR-4"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Filed u/s"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "139(4)-After due date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "e-Filing Acknowledgement Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "291730560230923"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 9,
+      "text": "Taxable Income and Tax Details"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Current Year business loss, if any"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,21,100"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Book Profit under MAT, where applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Adjusted Total Income under AMT, where applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Net tax payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest and Fee Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,000"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total tax, interest and Fee payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,000"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Taxes Paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "999"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (7-8)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 6,
+      "text": "Accreted Income and Tax Detail"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Accreted Income as per section 115TD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax payable u/s 115TD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest payable u/s 115TE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax and interest payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Tax and interest paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (13-14)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Income Tax Return submitted electronically on 23-Sep-2023 16:15:59 from IP address 49.37.89.220 and"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT\n[Where the data of the Return of Income in Form ITR-1(SAHAJ), ITR-2, ITR-3, ITR-4(SUGAM), ITR-5, ITR-6, ITR-7 filed and verified]\n(Please see Rule 12 of the Income-tax Rules, 1962)\nAssessment\nYear\n2023-24\n\nIncome Tax Return submitted electronically on 23-Sep-2023 16:15:59 from IP address 49.37.89.220 and verified by SURAJIT MAHANTA having PAN AIGPM1020J on 23-Sep-2023 using paper ITR-Verification Form /Electronic Verification Code 7B88TW3KKI generated through Aadhaar OTP mode\nSystem Generated\nBarcode/QR Code\nDO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU\n*If the return is verified after 30 days of transmission of return data electronically, then date of verification will be considered as date of filing the return (Notification No.05 of 2022 dated 29-07-2022 issued by the DGIT (Systems), CBDT).\"\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nAcknowledgement Number:291730560230923\nDate of filing : 23-Sep-2023*\nPAN | AIGPM1020J\nName | SURAJIT MAHANTA\nAddress | GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP , Silpukhuri S.O , 04-Assam, 91- INDIA, 781003\nStatus | Individual | Form Number | ITR-4\nFiled u/s | 139(4)-After due date | e-Filing Acknowledgement Number | 291730560230923\nTaxable Income and Tax Details | Current Year business loss, if any | 1 | 0\nTotal Income | 2 | 4,21,100\nBook Profit under MAT, where applicable | 3 | 0\nAdjusted Total Income under AMT, where applicable | 4 | 0\nNet tax payable | 5 | 0\nInterest and Fee Payable | 6 | 1,000\nTotal tax, interest and Fee payable | 7 | 1,000\nTaxes Paid | 8 | 999\n(+) Tax Payable /(-) Refundable (7-8) | 9 | 0\nAccreted Income and Tax Detail | Accreted Income as per section 115TD | 10 | 0\nAdditional Tax payable u/s 115TD | 11 | 0\nInterest payable u/s 115TE | 12 | 0\nAdditional Tax and interest payable | 13 | 0\nTax and interest paid | 14 | 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 | 0\nIncome Tax Return submitted electronically on 23-Sep-2023 16:15:59 from IP address 49.37.89.220 and\n\nA1020J04291730560230923624e02bbe50d9b00072256f1a4b4b93b927bf95d\n"
+}

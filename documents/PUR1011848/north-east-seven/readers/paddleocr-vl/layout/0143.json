@@ -1,0 +1,279 @@
+{
+ "answer_key": "5972c0bd5b7686807a2b905bf284e007926a5a34ab171189c019b125b8d56454",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    173.48,
+    253.43,
+    420.38,
+    276.47
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Special Conditions of Contract"
+  },
+  {
+   "bbox": [
+    83.02,
+    387.11,
+    510.36,
+    443.74
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Name of Work: Piping and other ancillary work in EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)"
+  },
+  {
+   "bbox": [
+    330.88,
+    645.58,
+    465.25,
+    684.94
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "North East Seven Sisters Const. Co\nAuthorised Signatory"
+  },
+  {
+   "bbox": [
+    210.67,
+    708.45,
+    383.43,
+    736.05
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "NUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)"
+  },
+  {
+   "bbox": [
+    187.4,
+    98.4,
+    443.18,
+    173.99
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA UNDERTAKING"
+  },
+  {
+   "bbox": [
+    441.74,
+    99.6,
+    511.8,
+    171.83
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    291.53,
+    457.18,
+    302.81,
+    468.7
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.95,
+    753.33,
+    122.61,
+    767.01
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "1. introduction"
+  },
+  {
+   "bbox": [
+    435.98,
+    819.81,
+    584.02,
+    832.53
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011848 Page 70 of 85"
+  },
+  {
+   "bbox": [
+    10.56,
+    820.77,
+    50.63,
+    832.29
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "067992753e3e0e45e0bfeb0445002fa277435d2998fe9a513e6f3e1292a48054",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    187.4,
+    98.4,
+    443.18,
+    173.99
+   ],
+   "label": "header",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    330.16,
+    99.6,
+    435.5,
+    149.03
+   ],
+   "label": "header",
+   "score": 0.736
+  },
+  {
+   "bbox": [
+    197.71,
+    156.95,
+    434.54,
+    173.03
+   ],
+   "label": "header",
+   "score": 0.591
+  },
+  {
+   "bbox": [
+    441.74,
+    99.6,
+    511.8,
+    171.83
+   ],
+   "label": "header_image",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    173.48,
+    253.43,
+    420.38,
+    276.47
+   ],
+   "label": "paragraph_title",
+   "score": 0.537
+  },
+  {
+   "bbox": [
+    83.02,
+    387.11,
+    510.36,
+    443.74
+   ],
+   "label": "paragraph_title",
+   "score": 0.738
+  },
+  {
+   "bbox": [
+    291.53,
+    457.18,
+    302.81,
+    468.7
+   ],
+   "label": "image",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    330.88,
+    645.58,
+    465.25,
+    684.94
+   ],
+   "label": "text",
+   "score": 0.729
+  },
+  {
+   "bbox": [
+    210.67,
+    708.45,
+    383.43,
+    736.05
+   ],
+   "label": "text",
+   "score": 0.727
+  },
+  {
+   "bbox": [
+    36.95,
+    753.33,
+    122.61,
+    767.01
+   ],
+   "label": "footer",
+   "score": 0.807
+  },
+  {
+   "bbox": [
+    10.56,
+    820.77,
+    50.63,
+    832.29
+   ],
+   "label": "footer",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    435.98,
+    819.81,
+    584.02,
+    832.53
+   ],
+   "label": "footer",
+   "score": 0.958
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 143,
+ "page_id": "0c73f69a697c5f2a-p0143",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "Special Conditions of Contract\nName of Work: Piping and other ancillary work in EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)\nNorth East Seven Sisters Const. Co\nAuthorised Signatory\nNUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)\nNUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA UNDERTAKING\n\n\n1. introduction\nTender: PUR1011848 Page 70 of 85\nSys. Gen."
+}

@@ -1,0 +1,658 @@
+{
+ "answer_key": "0720142ea4b08abf54d1407ebbb64e0393377b0109589a1cc8c17a4332db8ef8",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    235.2,
+    5.04,
+    303.12,
+    18.72
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": " $$ \\text{Tax Invoice} $$ "
+  },
+  {
+   "bbox": [
+    384.0,
+    3.36,
+    512.88,
+    16.08
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(TRIPLICATE FOR SUPPLIER)"
+  },
+  {
+   "bbox": [
+    30.0,
+    633.51,
+    206.4,
+    645.75
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Company's PAN : AAEFM 9702F"
+  },
+  {
+   "bbox": [
+    30.0,
+    647.91,
+    74.16,
+    658.23
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Declaration"
+  },
+  {
+   "bbox": [
+    29.76,
+    657.27,
+    259.92,
+    689.9
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "We declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details\nA/c Holder's Name : Modern Machinery Mart\nBank Name : State Bank of India\nA/c No. : 30057174127\nBranch & IFS Code : CHETLA & SBIN0003691"
+  },
+  {
+   "bbox": [
+    273.36,
+    596.56,
+    469.44,
+    647.19
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    337.68,
+    648.87,
+    515.76,
+    659.91
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "for Modern Machinery Mart - (from 1-Apr-24)"
+  },
+  {
+   "bbox": [
+    436.8,
+    681.02,
+    517.92,
+    692.78
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    485.52,
+    630.63,
+    561.6,
+    705.5
+   ],
+   "id": "p009",
+   "label": "seal",
+   "order": 9,
+   "text": "K0L-1\nMO8RN MACHINERY MART"
+  },
+  {
+   "bbox": [
+    42.72,
+    5.28,
+    51.12,
+    15.36
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    27.84,
+    32.16,
+    519.36,
+    567.28
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Description of Goods | HSN/SAC | Quantity | Rate | per | Amount\nVALVE KEY TYPE S 8 IN S TYPE VALVE KEY & INCH AS PER TECH SPEC | 8487 | 250 NOS | 588.13 | NOS | 1,47,032.50\nIGST SALES Rounded Off |  |  | 18 | % | 26,465.85\nTotal |  | 250 NOS |  |  | 1.65\nAmount Chargeable (in words) | E. & O.E\nIndian Rupees One Lakh Seventy Three Thousand Five Hundred Only\n | Taxable Value | IGST | Total\n | Rate | Amount | Tax Amount\n | 1,47,032.50 | 18% | 26,465.85 | 26,465.85\nTotal: 1,47,032.50 |  | 26,465.85\nTax Amount (in words) : Indian Rupees Twenty Six Thousand Four Hundred Sixty Five and Eighty Five paise Only"
+  },
+  {
+   "bbox": [
+    193.2,
+    696.86,
+    347.76,
+    707.66
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "This is a Computer Generated Invoice"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "b36789f2c5f2c42acd2356d182330b63d9ef4ff61f088b57222b7732d8444ca1",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    42.72,
+    5.28,
+    51.12,
+    15.36
+   ],
+   "label": "header_image",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    235.2,
+    5.04,
+    303.12,
+    18.72
+   ],
+   "label": "text",
+   "score": 0.452
+  },
+  {
+   "bbox": [
+    384.0,
+    3.36,
+    512.88,
+    16.08
+   ],
+   "label": "text",
+   "score": 0.624
+  },
+  {
+   "bbox": [
+    27.36,
+    28.32,
+    517.44,
+    262.52
+   ],
+   "label": "table",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    27.84,
+    32.16,
+    519.36,
+    567.28
+   ],
+   "label": "table",
+   "score": 0.844
+  },
+  {
+   "bbox": [
+    26.64,
+    267.08,
+    516.96,
+    527.68
+   ],
+   "label": "table",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    30.48,
+    544.72,
+    499.68,
+    571.36
+   ],
+   "label": "text",
+   "score": 0.428
+  },
+  {
+   "bbox": [
+    30.24,
+    633.51,
+    98.16,
+    645.03
+   ],
+   "label": "text",
+   "score": 0.341
+  },
+  {
+   "bbox": [
+    30.0,
+    633.51,
+    206.4,
+    645.75
+   ],
+   "label": "text",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    136.08,
+    634.47,
+    205.44,
+    645.51
+   ],
+   "label": "text",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    30.0,
+    647.91,
+    74.16,
+    658.23
+   ],
+   "label": "text",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    29.76,
+    657.27,
+    259.92,
+    689.9
+   ],
+   "label": "text",
+   "score": 0.46
+  },
+  {
+   "bbox": [
+    274.56,
+    595.12,
+    375.6,
+    605.43
+   ],
+   "label": "text",
+   "score": 0.619
+  },
+  {
+   "bbox": [
+    275.28,
+    605.43,
+    466.8,
+    616.47
+   ],
+   "label": "text",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    273.36,
+    596.56,
+    469.44,
+    647.19
+   ],
+   "label": "text",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    274.8,
+    616.23,
+    446.16,
+    626.55
+   ],
+   "label": "text",
+   "score": 0.618
+  },
+  {
+   "bbox": [
+    275.52,
+    627.03,
+    420.0,
+    637.35
+   ],
+   "label": "text",
+   "score": 0.572
+  },
+  {
+   "bbox": [
+    275.04,
+    636.87,
+    468.96,
+    648.15
+   ],
+   "label": "text",
+   "score": 0.651
+  },
+  {
+   "bbox": [
+    337.68,
+    648.87,
+    515.76,
+    659.91
+   ],
+   "label": "text",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    436.8,
+    681.02,
+    517.92,
+    692.78
+   ],
+   "label": "text",
+   "score": 0.742
+  },
+  {
+   "bbox": [
+    485.52,
+    630.63,
+    561.6,
+    705.5
+   ],
+   "label": "seal",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    193.2,
+    696.86,
+    347.76,
+    707.66
+   ],
+   "label": "footer",
+   "score": 0.873
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 9,
+ "page_id": "7605d34cd44d7082-p0009",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    27.84,
+    32.16,
+    519.36,
+    567.28
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>Description of Goods</td><td>HSN/SAC</td><td>Quantity</td><td>Rate</td><td>per</td><td>Amount</td></tr><tr><td>VALVE KEY TYPE S 8 IN S TYPE VALVE KEY &amp; INCH AS PER TECH SPEC</td><td>8487</td><td>250 NOS</td><td>588.13</td><td>NOS</td><td>1,47,032.50</td></tr><tr><td>IGST SALES Rounded Off</td><td></td><td></td><td>18</td><td>%</td><td>26,465.85</td></tr><tr><td>Total</td><td></td><td>250 NOS</td><td></td><td></td><td>1.65</td></tr><tr><td colspan=\"5\">Amount Chargeable (in words)</td><td>E. &amp; O.E</td></tr><tr><td colspan=\"6\">Indian Rupees One Lakh Seventy Three Thousand Five Hundred Only</td></tr><tr><td></td><td rowspan=\"2\">Taxable Value</td><td colspan=\"3\">IGST</td><td>Total</td></tr><tr><td></td><td>Rate</td><td colspan=\"2\">Amount</td><td>Tax Amount</td></tr><tr><td></td><td>1,47,032.50</td><td>18%</td><td colspan=\"2\">26,465.85</td><td>26,465.85</td></tr><tr><td colspan=\"3\">Total: 1,47,032.50</td><td></td><td colspan=\"2\">26,465.85</td></tr><tr><td colspan=\"6\">Tax Amount (in words) : Indian Rupees Twenty Six Thousand Four Hundred Sixty Five and Eighty Five paise Only</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of Goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HSN/SAC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "per"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "VALVE KEY TYPE S 8 IN S TYPE VALVE KEY & INCH AS PER TECH SPEC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "588.13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,47,032.50"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IGST SALES Rounded Off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26,465.85"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1.65"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Amount Chargeable (in words)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E. & O.E"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Indian Rupees One Lakh Seventy Three Thousand Five Hundred Only"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Taxable Value"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "IGST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,47,032.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18%"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "26,465.85"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26,465.85"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total: 1,47,032.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "26,465.85"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Tax Amount (in words) : Indian Rupees Twenty Six Thousand Four Hundred Sixty Five and Eighty Five paise Only"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": " $$ \\text{Tax Invoice} $$ \n(TRIPLICATE FOR SUPPLIER)\nCompany's PAN : AAEFM 9702F\nDeclaration\nWe declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details\nA/c Holder's Name : Modern Machinery Mart\nBank Name : State Bank of India\nA/c No. : 30057174127\nBranch & IFS Code : CHETLA & SBIN0003691\n\nfor Modern Machinery Mart - (from 1-Apr-24)\nAuthorised Signatory\nK0L-1\nMO8RN MACHINERY MART\n\nDescription of Goods | HSN/SAC | Quantity | Rate | per | Amount\nVALVE KEY TYPE S 8 IN S TYPE VALVE KEY & INCH AS PER TECH SPEC | 8487 | 250 NOS | 588.13 | NOS | 1,47,032.50\nIGST SALES Rounded Off |  |  | 18 | % | 26,465.85\nTotal |  | 250 NOS |  |  | 1.65\nAmount Chargeable (in words) | E. & O.E\nIndian Rupees One Lakh Seventy Three Thousand Five Hundred Only\n | Taxable Value | IGST | Total\n | Rate | Amount | Tax Amount\n | 1,47,032.50 | 18% | 26,465.85 | 26,465.85\nTotal: 1,47,032.50 |  | 26,465.85\nTax Amount (in words) : Indian Rupees Twenty Six Thousand Four Hundred Sixty Five and Eighty Five paise Only\nThis is a Computer Generated Invoice"
+}

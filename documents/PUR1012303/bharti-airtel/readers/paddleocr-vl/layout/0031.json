@@ -1,0 +1,734 @@
+{
+ "answer_key": "a18f9de3e290371395133beb8a42c1b34c0e5e952fc77229f72b149e94a57d03",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    70.78,
+    130.05,
+    115.65,
+    141.57
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "2. Price"
+  },
+  {
+   "bbox": [
+    70.06,
+    141.81,
+    533.87,
+    194.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "The rental charges payable for Providing up to 1 Gbps internet connectivity with Distributed Denial of Service (DDOS) mitigation Services of 10 Gbps on cloud and 1 Gbps on premise at Data Center @Chennai & Disaster Recovery Site @Mumbai in steps of incremental speeds of 700 Mbps, 800 Mbps and upto 1 Gbps is as follows: -"
+  },
+  {
+   "bbox": [
+    68.14,
+    416.55,
+    533.15,
+    497.65
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "*- Based on the utilization of links, M/s Airtel Limited will be intimated to upgrade the links to next bandwidth based on the bank's requirement. Upgradation of links to be completed within 1 week from the date of receiving request from bank. Contract Period mentioned above for each bandwidth is only to arrive uniqueness in the reverse auction price amongst the bidders. Bank reserves the right to avail internet links of any of the aforementioned bandwidth without having any limitations on time period subject to the contract period of 3 years."
+  },
+  {
+   "bbox": [
+    68.14,
+    510.85,
+    528.6,
+    551.16
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "# Price is inclusive of all charges but exclusive of GST. TDS if any, will be deducted from the payment.\nInstallation and equipment charges to be included in the above annual charges. Bank will not pay one time charges and costs towards equipments separately."
+  },
+  {
+   "bbox": [
+    68.38,
+    564.36,
+    260.82,
+    577.08
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "3. Time frame for completion of project"
+  },
+  {
+   "bbox": [
+    67.42,
+    578.04,
+    532.91,
+    645.22
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "The links are to be commissioned within 8 weeks from the date of issue of purchase order. If the commissioning is delayed beyond the timelines, a penalty of Rs. 10,000/- per week or part thereof will be charged and recovered from subsequent payments. If the link is not commissioned within 10 weeks, it may lead to termination of entire contract under Termination of default. The monitoring and maintenance of links should start from the next day of commissioning."
+  },
+  {
+   "bbox": [
+    67.9,
+    658.66,
+    167.0,
+    670.66
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "4. Place of Delivery"
+  },
+  {
+   "bbox": [
+    67.66,
+    671.62,
+    308.33,
+    684.33
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Links should be commissioned at following locations."
+  },
+  {
+   "bbox": [
+    68.62,
+    686.25,
+    127.89,
+    697.29
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "DC Address:"
+  },
+  {
+   "bbox": [
+    68.62,
+    698.97,
+    227.47,
+    711.45
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Indian Bank DC, 4, Sivananda Salai,"
+  },
+  {
+   "bbox": [
+    68.38,
+    712.41,
+    241.38,
+    724.89
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Ground Floor, Network Room, Rack A,"
+  },
+  {
+   "bbox": [
+    69.1,
+    725.84,
+    152.84,
+    737.84
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Chennai - 600002"
+  },
+  {
+   "bbox": [
+    68.62,
+    739.28,
+    128.13,
+    750.56
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "DR Address:\nIndian Bank DR Site, CtrlS Data Centers Limited"
+  },
+  {
+   "bbox": [
+    67.42,
+    752.0,
+    282.17,
+    764.48
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": ""
+  },
+  {
+   "bbox": [
+    16.32,
+    742.64,
+    111.81,
+    815.59
+   ],
+   "id": "p015",
+   "label": "seal",
+   "order": 15,
+   "text": "NDANK\nCO.CA/C.O./\n/JCHENNAI600014"
+  },
+  {
+   "bbox": [
+    341.68,
+    26.39,
+    531.71,
+    51.83
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "HO: Information Technology Department\nDate :- 03.03.2023"
+  },
+  {
+   "bbox": [
+    72.7,
+    29.75,
+    156.68,
+    46.55
+   ],
+   "id": "p017",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    71.74,
+    49.43,
+    234.42,
+    61.67
+   ],
+   "id": "p018",
+   "label": "header",
+   "order": null,
+   "text": "CO/ITD/CNW/PO/1883/PO1/2022-23"
+  },
+  {
+   "bbox": [
+    84.22,
+    71.98,
+    539.63,
+    115.18
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": " | installed in Bank DC and DR. Bank will provide required rack space and power.\n25 | On Premise solution should be minimum EAL 2 or above (Common Criteria Certification) certified."
+  },
+  {
+   "bbox": [
+    71.02,
+    194.6,
+    537.47,
+    388.96
+   ],
+   "id": "p020",
+   "label": "table",
+   "order": null,
+   "text": "S.No | Proposed Bandwidth | DDOS mitigation services requirement | Duration $^{*}$ (a) | Per month Charges for 2 links (1 each at DC & DR locations) in Rs. (Excl of GST) (b) | Total Charges in Rs. (Excl of GST), $C=a \\times b$\n1 | Providing 700 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services. | 10 Gbps on cloud and 1 Gbps on premise - Both the locations | 6 Months |  | \n2 | Providing 800 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services. | 6 Months |  | \n3 | Providing 1 Gbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services. | 2 Years | 11,20,833.33 | 2,69,00,000\nTotal charges for 2 links (1 each at DC & DR locations) for 3 years in Rs. (Excl of GST) (d) | 3,94,00,000"
+  },
+  {
+   "bbox": [
+    70.3,
+    389.92,
+    428.78,
+    402.87
+   ],
+   "id": "p021",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Total Cost (d)= Rs.3,94,00,000 (Rupees Three Crores and ninety-four lakhs only)"
+  },
+  {
+   "bbox": [
+    265.38,
+    714.81,
+    333.28,
+    765.68
+   ],
+   "id": "p022",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    276.18,
+    799.75,
+    323.44,
+    811.27
+   ],
+   "id": "p023",
+   "label": "number",
+   "order": null,
+   "text": "Page 4 of 9"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c67699a4fac9451c7af72868f8d06835d02eceb5fb16200b149a8f1f4d15d25a",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    72.7,
+    29.75,
+    156.68,
+    46.55
+   ],
+   "label": "header_image",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    71.74,
+    49.43,
+    234.42,
+    61.67
+   ],
+   "label": "header",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    341.68,
+    26.39,
+    531.71,
+    51.83
+   ],
+   "label": "header",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    446.29,
+    41.03,
+    532.43,
+    52.55
+   ],
+   "label": "header",
+   "score": 0.638
+  },
+  {
+   "bbox": [
+    84.22,
+    71.98,
+    539.63,
+    115.18
+   ],
+   "label": "table",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    70.78,
+    130.05,
+    115.65,
+    141.57
+   ],
+   "label": "paragraph_title",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    70.06,
+    141.81,
+    533.87,
+    194.36
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    71.02,
+    194.6,
+    537.47,
+    388.96
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    70.3,
+    389.92,
+    428.78,
+    402.87
+   ],
+   "label": "vision_footnote",
+   "score": 0.908
+  },
+  {
+   "bbox": [
+    68.14,
+    416.55,
+    533.15,
+    497.65
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    68.14,
+    510.85,
+    528.6,
+    551.16
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    68.38,
+    564.36,
+    260.82,
+    577.08
+   ],
+   "label": "paragraph_title",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    67.42,
+    578.04,
+    532.91,
+    645.22
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    67.9,
+    658.66,
+    167.0,
+    670.66
+   ],
+   "label": "paragraph_title",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    67.66,
+    671.62,
+    308.33,
+    684.33
+   ],
+   "label": "text",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    68.62,
+    686.25,
+    127.89,
+    697.29
+   ],
+   "label": "text",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    68.62,
+    698.97,
+    227.47,
+    711.45
+   ],
+   "label": "text",
+   "score": 0.824
+  },
+  {
+   "bbox": [
+    68.38,
+    712.41,
+    241.38,
+    724.89
+   ],
+   "label": "text",
+   "score": 0.842
+  },
+  {
+   "bbox": [
+    69.1,
+    725.84,
+    152.84,
+    737.84
+   ],
+   "label": "text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    68.62,
+    739.28,
+    128.13,
+    750.56
+   ],
+   "label": "text",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    67.42,
+    752.0,
+    282.17,
+    764.48
+   ],
+   "label": "text",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    265.38,
+    714.81,
+    333.28,
+    765.68
+   ],
+   "label": "image",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    16.32,
+    742.64,
+    111.81,
+    815.59
+   ],
+   "label": "seal",
+   "score": 0.908
+  },
+  {
+   "bbox": [
+    276.18,
+    799.75,
+    323.44,
+    811.27
+   ],
+   "label": "number",
+   "score": 0.953
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 31,
+ "page_id": "c5fbca510b61714a-p0031",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    84.22,
+    71.98,
+    539.63,
+    115.18
+   ],
+   "block": "p019",
+   "html": "<table><tr><td></td><td>installed in Bank DC and DR. Bank will provide required rack space and power.</td></tr><tr><td>25</td><td>On Premise solution should be minimum EAL 2 or above (Common Criteria Certification) certified.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "installed in Bank DC and DR. Bank will provide required rack space and power."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "On Premise solution should be minimum EAL 2 or above (Common Criteria Certification) certified."
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    71.02,
+    194.6,
+    537.47,
+    388.96
+   ],
+   "block": "p020",
+   "html": "<table><tr><td>S.No</td><td>Proposed Bandwidth</td><td>DDOS mitigation services requirement</td><td>Duration  $^{*}$ (a)</td><td>Per month Charges for 2 links (1 each at DC &amp; DR locations) in Rs. (Excl of GST) (b)</td><td>Total Charges in Rs. (Excl of GST),  $C=a \\times b$</td></tr><tr><td>1</td><td>Providing 700 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services.</td><td rowspan=\"3\">10 Gbps on cloud and 1 Gbps on premise - Both the locations</td><td>6 Months</td><td></td><td></td></tr><tr><td>2</td><td>Providing 800 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services.</td><td>6 Months</td><td></td><td></td></tr><tr><td>3</td><td>Providing 1 Gbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services.</td><td>2 Years</td><td>11,20,833.33</td><td>2,69,00,000</td></tr><tr><td colspan=\"5\">Total charges for 2 links (1 each at DC &amp; DR locations) for 3 years in Rs. (Excl of GST) (d)</td><td>3,94,00,000</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proposed Bandwidth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DDOS mitigation services requirement"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Duration $^{*}$ (a)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Per month Charges for 2 links (1 each at DC & DR locations) in Rs. (Excl of GST) (b)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Charges in Rs. (Excl of GST), $C=a \\times b$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Providing 700 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "10 Gbps on cloud and 1 Gbps on premise - Both the locations"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6 Months"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Providing 800 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6 Months"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Providing 1 Gbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Years"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,20,833.33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,69,00,000"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Total charges for 2 links (1 each at DC & DR locations) for 3 years in Rs. (Excl of GST) (d)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,94,00,000"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "2. Price\nThe rental charges payable for Providing up to 1 Gbps internet connectivity with Distributed Denial of Service (DDOS) mitigation Services of 10 Gbps on cloud and 1 Gbps on premise at Data Center @Chennai & Disaster Recovery Site @Mumbai in steps of incremental speeds of 700 Mbps, 800 Mbps and upto 1 Gbps is as follows: -\n*- Based on the utilization of links, M/s Airtel Limited will be intimated to upgrade the links to next bandwidth based on the bank's requirement. Upgradation of links to be completed within 1 week from the date of receiving request from bank. Contract Period mentioned above for each bandwidth is only to arrive uniqueness in the reverse auction price amongst the bidders. Bank reserves the right to avail internet links of any of the aforementioned bandwidth without having any limitations on time period subject to the contract period of 3 years.\n# Price is inclusive of all charges but exclusive of GST. TDS if any, will be deducted from the payment.\nInstallation and equipment charges to be included in the above annual charges. Bank will not pay one time charges and costs towards equipments separately.\n3. Time frame for completion of project\nThe links are to be commissioned within 8 weeks from the date of issue of purchase order. If the commissioning is delayed beyond the timelines, a penalty of Rs. 10,000/- per week or part thereof will be charged and recovered from subsequent payments. If the link is not commissioned within 10 weeks, it may lead to termination of entire contract under Termination of default. The monitoring and maintenance of links should start from the next day of commissioning.\n4. Place of Delivery\nLinks should be commissioned at following locations.\nDC Address:\nIndian Bank DC, 4, Sivananda Salai,\nGround Floor, Network Room, Rack A,\nChennai - 600002\nDR Address:\nIndian Bank DR Site, CtrlS Data Centers Limited\n\nNDANK\nCO.CA/C.O./\n/JCHENNAI600014\nHO: Information Technology Department\nDate :- 03.03.2023\n\nCO/ITD/CNW/PO/1883/PO1/2022-23\n | installed in Bank DC and DR. Bank will provide required rack space and power.\n25 | On Premise solution should be minimum EAL 2 or above (Common Criteria Certification) certified.\nS.No | Proposed Bandwidth | DDOS mitigation services requirement | Duration $^{*}$ (a) | Per month Charges for 2 links (1 each at DC & DR locations) in Rs. (Excl of GST) (b) | Total Charges in Rs. (Excl of GST), $C=a \\times b$\n1 | Providing 700 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services. | 10 Gbps on cloud and 1 Gbps on premise - Both the locations | 6 Months |  | \n2 | Providing 800 Mbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services. | 6 Months |  | \n3 | Providing 1 Gbps internet connectivity at DC @Chennai and DR Site @Mumbai along with DDOS Services. | 2 Years | 11,20,833.33 | 2,69,00,000\nTotal charges for 2 links (1 each at DC & DR locations) for 3 years in Rs. (Excl of GST) (d) | 3,94,00,000\nTotal Cost (d)= Rs.3,94,00,000 (Rupees Three Crores and ninety-four lakhs only)\n\nPage 4 of 9"
+}

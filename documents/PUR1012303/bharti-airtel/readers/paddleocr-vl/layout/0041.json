@@ -1,0 +1,1694 @@
+{
+ "answer_key": "7021146df4f37d57397e8aadf830d42a4bc883f60d3f041d650ffd479045a5cb",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    475.2,
+    65.28,
+    547.44,
+    78.24
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure-I"
+  },
+  {
+   "bbox": [
+    54.96,
+    92.16,
+    562.32,
+    736.32
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "SN | Particulars | Location | Qty. | Annual Unit OPEX Price (Rs.) | Total Annual OPEX Price in (Rs) Excluding GST (<4> * <5>) | GST @ 18% (in Rs.) on Column(6) | Total Annual OPEX Price (in Rs) including GST (<6> + <7>) | 5 Yrs OPEX Price including GST (in Rs) (<8> * 5)\n<1> | <2> | <3> | <4> | <5> | <6> | <7> | <8> | <9>\n1 | Project Manager | SHQ | 1 |  |  |  |  | \n2 | NMS Administrator | SHQ | 1 |  |  |  |  | \n3 | Security Administrator | SHQ | 1 |  |  |  |  | \n4 | Network Administrator | SHQ | 4 |  |  |  |  | \n5 | Helpdesk | SHQ | 4 |  |  |  |  | \n6 | Managed MPLS Link | SHQ | 1 |  |  |  |  | \n7 | Internet Link | SHQ | 1 | 10,500,000.00 | 10,500,000.00 | 1,890,000.00 | 12,390,000.00 | 61,950,000.00\n8 | Firewall UTM (NGFW) | SHQ | 2 |  |  |  |  | \n9 | APT Solution | SHQ | 2 |  |  |  |  | \n10 | Internet Router | SHQ | 2 | 1,111,620.00 | 2,223,240.00 | 400,183.20 | 2,623,423.20 | 13,117,116.00\n11 | MPLS Link Router | SHQ | 2 |  |  |  |  | \n12 | Switch L3 | SHQ | 2 |  |  |  |  | \n13 | NMS Solution Cost (Server & License) | SHQ | 1 |  |  |  |  | \n14 | Proxy Solution | SHQ | 1 |  |  |  |  | \n15 | Any other supporting Cost | SHQ | 1 |  |  |  |  | \n16 | Managed MPLS Link | DHQ | 75 |  |  |  |  | \n17 | Router | DHQ | 75 |  |  |  |  | \n18 | Switch | DHQ | 75 |  |  |  |  | \n19 | Cost for UPS, earthling, Cased Racks Security etc. | DHQ | 75 |  |  |  |  | \n20 | any other supporting Cost | DHQ | 75 |  |  |  |  | \n21 | Managed MPLS Link | TIQ | 235 |  |  |  |  | \n22 | Router | THQ | 235 |  |  |  |  | \n23 | Switch | THQ | 235 |  |  |  |  | \n24 | Cost for UPS, earthing, Cased Racks Security etc. | THQ | 235 |  |  |  |  | \n25 | any other supporting Cost | THQ | 235 |  |  |  |  | \n26 | Managed MPLS Link | BHQ | 574 |  |  |  |  | \n27 | Router | BHQ | 574 |  |  |  |  | \n28 | Switch | BHQ | 574 |  |  |  |  | \n29 | Cost for UPS, earthling, Cased Racks Security etc. | BHQ | 574 |  |  |  |  | \n30 | any other supporting Cost | BHQ | 574 |  |  |  |  | \nGrand Total | 2,790,004,561.00"
+  },
+  {
+   "bbox": [
+    389.28,
+    745.44,
+    484.56,
+    818.88
+   ],
+   "id": "p003",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "7024ff79943fd8f99d7275860f060e659d3069eedf1585f4dfc54551b7f317fb",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    475.2,
+    65.28,
+    547.44,
+    78.24
+   ],
+   "label": "text",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    54.96,
+    92.16,
+    562.32,
+    736.32
+   ],
+   "label": "table",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    505.44,
+    121.92,
+    540.0,
+    132.24
+   ],
+   "label": "inline_formula",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    214.8,
+    719.52,
+    300.24,
+    729.6
+   ],
+   "label": "footer",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    390.0,
+    745.2,
+    462.96,
+    770.16
+   ],
+   "label": "footer",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    389.28,
+    745.44,
+    484.56,
+    818.88
+   ],
+   "label": "footer_image",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    397.2,
+    773.28,
+    480.96,
+    787.44
+   ],
+   "label": "footer",
+   "score": 0.363
+  },
+  {
+   "bbox": [
+    392.64,
+    771.84,
+    483.84,
+    817.92
+   ],
+   "label": "footer",
+   "score": 0.65
+  },
+  {
+   "bbox": [
+    419.04,
+    805.68,
+    461.28,
+    817.68
+   ],
+   "label": "footer",
+   "score": 0.358
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 41,
+ "page_id": "c5fbca510b61714a-p0041",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    54.96,
+    92.16,
+    562.32,
+    736.32
+   ],
+   "block": "p002",
+   "html": "<table><tr><td>SN</td><td>Particulars</td><td>Location</td><td>Qty.</td><td>Annual Unit OPEX Price (Rs.)</td><td>Total Annual OPEX Price in (Rs) Excluding GST (&lt;4&gt; * &lt;5&gt;)</td><td>GST @ 18% (in Rs.) on Column(6)</td><td>Total Annual OPEX Price (in Rs) including GST (&lt;6&gt; + &lt;7&gt;)</td><td>5 Yrs OPEX Price including GST (in Rs) (&lt;8&gt; * 5)</td></tr><tr><td>&lt;1&gt;</td><td>&lt;2&gt;</td><td>&lt;3&gt;</td><td>&lt;4&gt;</td><td>&lt;5&gt;</td><td>&lt;6&gt;</td><td>&lt;7&gt;</td><td>&lt;8&gt;</td><td>&lt;9&gt;</td></tr><tr><td>1</td><td>Project Manager</td><td>SHQ</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td>NMS Administrator</td><td>SHQ</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td>Security Administrator</td><td>SHQ</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td>Network Administrator</td><td>SHQ</td><td>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td>Helpdesk</td><td>SHQ</td><td>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td>Managed MPLS Link</td><td>SHQ</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>7</td><td>Internet Link</td><td>SHQ</td><td>1</td><td>10,500,000.00</td><td>10,500,000.00</td><td>1,890,000.00</td><td>12,390,000.00</td><td>61,950,000.00</td></tr><tr><td>8</td><td>Firewall UTM (NGFW)</td><td>SHQ</td><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>9</td><td>APT Solution</td><td>SHQ</td><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>10</td><td>Internet Router</td><td>SHQ</td><td>2</td><td>1,111,620.00</td><td>2,223,240.00</td><td>400,183.20</td><td>2,623,423.20</td><td>13,117,116.00</td></tr><tr><td>11</td><td>MPLS Link Router</td><td>SHQ</td><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>12</td><td>Switch L3</td><td>SHQ</td><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>13</td><td>NMS Solution Cost (Server &amp; License)</td><td>SHQ</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>14</td><td>Proxy Solution</td><td>SHQ</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>15</td><td>Any other supporting Cost</td><td>SHQ</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>16</td><td>Managed MPLS Link</td><td>DHQ</td><td>75</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>17</td><td>Router</td><td>DHQ</td><td>75</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>18</td><td>Switch</td><td>DHQ</td><td>75</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>19</td><td>Cost for UPS, earthling, Cased Racks Security etc.</td><td>DHQ</td><td>75</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>20</td><td>any other supporting Cost</td><td>DHQ</td><td>75</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>21</td><td>Managed MPLS Link</td><td>TIQ</td><td>235</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>22</td><td>Router</td><td>THQ</td><td>235</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>23</td><td>Switch</td><td>THQ</td><td>235</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>24</td><td>Cost for UPS, earthing, Cased Racks Security etc.</td><td>THQ</td><td>235</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>25</td><td>any other supporting Cost</td><td>THQ</td><td>235</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>26</td><td>Managed MPLS Link</td><td>BHQ</td><td>574</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>27</td><td>Router</td><td>BHQ</td><td>574</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>28</td><td>Switch</td><td>BHQ</td><td>574</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>29</td><td>Cost for UPS, earthling, Cased Racks Security etc.</td><td>BHQ</td><td>574</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>30</td><td>any other supporting Cost</td><td>BHQ</td><td>574</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"8\">Grand Total</td><td>2,790,004,561.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Annual Unit OPEX Price (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Annual OPEX Price in (Rs) Excluding GST (<4> * <5>)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST @ 18% (in Rs.) on Column(6)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Annual OPEX Price (in Rs) including GST (<6> + <7>)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 Yrs OPEX Price including GST (in Rs) (<8> * 5)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<1>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<2>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<3>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<4>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<5>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<6>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<7>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<8>"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<9>"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Project Manager"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NMS Administrator"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Security Administrator"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Network Administrator"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Helpdesk"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Managed MPLS Link"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Internet Link"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,500,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,500,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,890,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,390,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "61,950,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Firewall UTM (NGFW)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "APT Solution"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Internet Router"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,111,620.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,223,240.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400,183.20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,623,423.20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,117,116.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MPLS Link Router"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Switch L3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NMS Solution Cost (Server & License)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proxy Solution"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Any other supporting Cost"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Managed MPLS Link"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Router"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Switch"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cost for UPS, earthling, Cased Racks Security etc."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "any other supporting Cost"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Managed MPLS Link"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TIQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Router"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Switch"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cost for UPS, earthing, Cased Racks Security etc."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "any other supporting Cost"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Managed MPLS Link"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "574"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Router"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "574"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Switch"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "574"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cost for UPS, earthling, Cased Racks Security etc."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "574"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "any other supporting Cost"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BHQ"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "574"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Grand Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,790,004,561.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure-I\nSN | Particulars | Location | Qty. | Annual Unit OPEX Price (Rs.) | Total Annual OPEX Price in (Rs) Excluding GST (<4> * <5>) | GST @ 18% (in Rs.) on Column(6) | Total Annual OPEX Price (in Rs) including GST (<6> + <7>) | 5 Yrs OPEX Price including GST (in Rs) (<8> * 5)\n<1> | <2> | <3> | <4> | <5> | <6> | <7> | <8> | <9>\n1 | Project Manager | SHQ | 1 |  |  |  |  | \n2 | NMS Administrator | SHQ | 1 |  |  |  |  | \n3 | Security Administrator | SHQ | 1 |  |  |  |  | \n4 | Network Administrator | SHQ | 4 |  |  |  |  | \n5 | Helpdesk | SHQ | 4 |  |  |  |  | \n6 | Managed MPLS Link | SHQ | 1 |  |  |  |  | \n7 | Internet Link | SHQ | 1 | 10,500,000.00 | 10,500,000.00 | 1,890,000.00 | 12,390,000.00 | 61,950,000.00\n8 | Firewall UTM (NGFW) | SHQ | 2 |  |  |  |  | \n9 | APT Solution | SHQ | 2 |  |  |  |  | \n10 | Internet Router | SHQ | 2 | 1,111,620.00 | 2,223,240.00 | 400,183.20 | 2,623,423.20 | 13,117,116.00\n11 | MPLS Link Router | SHQ | 2 |  |  |  |  | \n12 | Switch L3 | SHQ | 2 |  |  |  |  | \n13 | NMS Solution Cost (Server & License) | SHQ | 1 |  |  |  |  | \n14 | Proxy Solution | SHQ | 1 |  |  |  |  | \n15 | Any other supporting Cost | SHQ | 1 |  |  |  |  | \n16 | Managed MPLS Link | DHQ | 75 |  |  |  |  | \n17 | Router | DHQ | 75 |  |  |  |  | \n18 | Switch | DHQ | 75 |  |  |  |  | \n19 | Cost for UPS, earthling, Cased Racks Security etc. | DHQ | 75 |  |  |  |  | \n20 | any other supporting Cost | DHQ | 75 |  |  |  |  | \n21 | Managed MPLS Link | TIQ | 235 |  |  |  |  | \n22 | Router | THQ | 235 |  |  |  |  | \n23 | Switch | THQ | 235 |  |  |  |  | \n24 | Cost for UPS, earthing, Cased Racks Security etc. | THQ | 235 |  |  |  |  | \n25 | any other supporting Cost | THQ | 235 |  |  |  |  | \n26 | Managed MPLS Link | BHQ | 574 |  |  |  |  | \n27 | Router | BHQ | 574 |  |  |  |  | \n28 | Switch | BHQ | 574 |  |  |  |  | \n29 | Cost for UPS, earthling, Cased Racks Security etc. | BHQ | 574 |  |  |  |  | \n30 | any other supporting Cost | BHQ | 574 |  |  |  |  | \nGrand Total | 2,790,004,561.00\n"
+}

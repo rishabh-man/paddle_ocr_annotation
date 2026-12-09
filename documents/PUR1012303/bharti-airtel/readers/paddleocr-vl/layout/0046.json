@@ -1,0 +1,615 @@
+{
+ "answer_key": "19ba0716e6de4b4edcf2f22d85a50c269ee6be059de26a72e7cae9c02e7dfc0d",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    193.14,
+    135.57,
+    403.54,
+    149.49
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Contract Agreement /SLA -Terms & Conditions"
+  },
+  {
+   "bbox": [
+    69.1,
+    165.81,
+    186.9,
+    178.77
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "a) Licensing Requirements"
+  },
+  {
+   "bbox": [
+    70.3,
+    189.56,
+    494.71,
+    205.64
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Bidder is responsible for meeting all licensing requirement as part of service/ solution requested."
+  },
+  {
+   "bbox": [
+    70.06,
+    218.36,
+    204.41,
+    231.56
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "b) Performance Requirements"
+  },
+  {
+   "bbox": [
+    71.98,
+    485.67,
+    192.66,
+    498.87
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "c) Scalability Requirements"
+  },
+  {
+   "bbox": [
+    71.26,
+    508.7,
+    531.18,
+    550.7
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Bank may change the bandwidth requirement (both upward and downward). The bidder should have the capability to do so. The payment will be made as per agreed rate for revised bandwidth for actual period."
+  },
+  {
+   "bbox": [
+    72.7,
+    562.45,
+    179.46,
+    575.65
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "d) Uptime Requirement"
+  },
+  {
+   "bbox": [
+    71.98,
+    584.53,
+    531.42,
+    616.2
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "The link should have 99.99 % uptime per month/per site. If the uptime is not maintained for any month, the penalty will be charged as under:"
+  },
+  {
+   "bbox": [
+    266.07,
+    715.78,
+    319.33,
+    765.21
+   ],
+   "id": "p009",
+   "label": "seal",
+   "order": 9,
+   "text": "Bharti Airtel Limb\nGur\ni"
+  },
+  {
+   "bbox": [
+    502.87,
+    731.14,
+    589.48,
+    811.77
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "（IT-NETWORKING & MAIL SERVICES）\nSTATE BANK OF INDIA\n1311010016018"
+  },
+  {
+   "bbox": [
+    460.41,
+    108.46,
+    527.58,
+    120.94
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "Annexure II"
+  },
+  {
+   "bbox": [
+    84.69,
+    238.27,
+    529.02,
+    470.79
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "SI No | Details | Specification/Particulars\n1 | Uptime per link for Premium Internet Bandwidth | 99.99% per month\n2 | Latency - Local Lead | < 30 ms\n3 | Packet Delivery Packet drop should not exceed | One out of every one million packets\n4 | Time to Restore | Maximum Time to Restore - 1 hour\n5 | Online Portal for Link Performance / latency / utilization monitoring and reports generation | Real Time\nHourly\nDaily\nWeekly\nMonthly\n6 | Incident Reports | Monthly\n7 | Proactive monitoring InternetLinks end-to-end and Help Desk support | 24x7x365 support\n8 | Dedicated account management team (Provide details of team members) | Single point of contact for service requirements such as ordering, implementation, operations and billing"
+  },
+  {
+   "bbox": [
+    87.57,
+    622.68,
+    487.28,
+    758.26
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "Per Link Uptime per month | Amount payable for supply of Bandwidth/Management and Maintenance\n99.99% and above | 100% of Monthly Bandwidth Charges\n99.95% and above but below 99.99% | 90% of Monthly Bandwidth Charges\n99.50% and above but below 99.95% | 80% of Monthly Bandwidth Charges\n99.00% and above but below 99.50% | 70% of Monthly Bandwidth Charges\n98.50% and above but below 99.00% | nthly Bandwidth Charges\nBelow 98.50% | nthly charges and the Bank also be right to terminate the contract."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "1523e7bd5e623b638b0037f82d77223e3c4dd243a6d77acb75f15b9f397ebde8",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    460.41,
+    108.46,
+    527.58,
+    120.94
+   ],
+   "label": "header",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    193.14,
+    135.57,
+    403.54,
+    149.49
+   ],
+   "label": "doc_title",
+   "score": 0.848
+  },
+  {
+   "bbox": [
+    69.1,
+    165.81,
+    186.9,
+    178.77
+   ],
+   "label": "paragraph_title",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    70.3,
+    189.56,
+    494.71,
+    205.64
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    70.06,
+    218.36,
+    204.41,
+    231.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    84.69,
+    238.27,
+    529.02,
+    470.79
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    71.98,
+    485.67,
+    192.66,
+    498.87
+   ],
+   "label": "paragraph_title",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    71.26,
+    508.7,
+    531.18,
+    550.7
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    72.7,
+    562.45,
+    179.46,
+    575.65
+   ],
+   "label": "paragraph_title",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    71.98,
+    584.53,
+    531.42,
+    616.2
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    87.57,
+    622.68,
+    487.28,
+    758.26
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    266.07,
+    715.78,
+    319.33,
+    765.21
+   ],
+   "label": "seal",
+   "score": 0.561
+  },
+  {
+   "bbox": [
+    502.87,
+    731.14,
+    589.48,
+    811.77
+   ],
+   "label": "seal",
+   "score": 0.966
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 46,
+ "page_id": "c5fbca510b61714a-p0046",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    84.69,
+    238.27,
+    529.02,
+    470.79
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>SI No</td><td>Details</td><td>Specification/Particulars</td></tr><tr><td>1</td><td>Uptime per link for Premium Internet Bandwidth</td><td>99.99% per month</td></tr><tr><td>2</td><td>Latency - Local Lead</td><td>&lt; 30 ms</td></tr><tr><td>3</td><td>Packet Delivery Packet drop should not exceed</td><td>One out of every one million packets</td></tr><tr><td>4</td><td>Time to Restore</td><td>Maximum Time to Restore - 1 hour</td></tr><tr><td rowspan=\"5\">5</td><td rowspan=\"5\">Online Portal for Link Performance / latency / utilization monitoring and reports generation</td><td>Real Time</td></tr><tr><td>Hourly</td></tr><tr><td>Daily</td></tr><tr><td>Weekly</td></tr><tr><td>Monthly</td></tr><tr><td>6</td><td>Incident Reports</td><td>Monthly</td></tr><tr><td>7</td><td>Proactive monitoring InternetLinks end-to-end and Help Desk support</td><td>24x7x365 support</td></tr><tr><td>8</td><td>Dedicated account management team (Provide details of team members)</td><td>Single point of contact for service requirements such as ordering, implementation, operations and billing</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SI No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Details"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Specification/Particulars"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Uptime per link for Premium Internet Bandwidth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "99.99% per month"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Latency - Local Lead"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "< 30 ms"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Packet Delivery Packet drop should not exceed"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "One out of every one million packets"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Time to Restore"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Maximum Time to Restore - 1 hour"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "Online Portal for Link Performance / latency / utilization monitoring and reports generation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Real Time"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hourly"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Daily"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Weekly"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Monthly"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Incident Reports"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Monthly"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proactive monitoring InternetLinks end-to-end and Help Desk support"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24x7x365 support"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dedicated account management team (Provide details of team members)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Single point of contact for service requirements such as ordering, implementation, operations and billing"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    87.57,
+    622.68,
+    487.28,
+    758.26
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>Per Link Uptime per month</td><td>Amount payable for supply of Bandwidth/Management and Maintenance</td></tr><tr><td>99.99% and above</td><td>100% of Monthly Bandwidth Charges</td></tr><tr><td>99.95% and above but below 99.99%</td><td>90% of Monthly Bandwidth Charges</td></tr><tr><td>99.50% and above but below 99.95%</td><td>80% of Monthly Bandwidth Charges</td></tr><tr><td>99.00% and above but below 99.50%</td><td>70% of Monthly Bandwidth Charges</td></tr><tr><td>98.50% and above but below 99.00%</td><td>nthly Bandwidth Charges</td></tr><tr><td>Below 98.50%</td><td>nthly charges and the Bank also be right to terminate the contract.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Per Link Uptime per month"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount payable for supply of Bandwidth/Management and Maintenance"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "99.99% and above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100% of Monthly Bandwidth Charges"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "99.95% and above but below 99.99%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90% of Monthly Bandwidth Charges"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "99.50% and above but below 99.95%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80% of Monthly Bandwidth Charges"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "99.00% and above but below 99.50%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70% of Monthly Bandwidth Charges"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "98.50% and above but below 99.00%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "nthly Bandwidth Charges"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Below 98.50%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "nthly charges and the Bank also be right to terminate the contract."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Contract Agreement /SLA -Terms & Conditions\na) Licensing Requirements\nBidder is responsible for meeting all licensing requirement as part of service/ solution requested.\nb) Performance Requirements\nc) Scalability Requirements\nBank may change the bandwidth requirement (both upward and downward). The bidder should have the capability to do so. The payment will be made as per agreed rate for revised bandwidth for actual period.\nd) Uptime Requirement\nThe link should have 99.99 % uptime per month/per site. If the uptime is not maintained for any month, the penalty will be charged as under:\nBharti Airtel Limb\nGur\ni\n（IT-NETWORKING & MAIL SERVICES）\nSTATE BANK OF INDIA\n1311010016018\nAnnexure II\nSI No | Details | Specification/Particulars\n1 | Uptime per link for Premium Internet Bandwidth | 99.99% per month\n2 | Latency - Local Lead | < 30 ms\n3 | Packet Delivery Packet drop should not exceed | One out of every one million packets\n4 | Time to Restore | Maximum Time to Restore - 1 hour\n5 | Online Portal for Link Performance / latency / utilization monitoring and reports generation | Real Time\nHourly\nDaily\nWeekly\nMonthly\n6 | Incident Reports | Monthly\n7 | Proactive monitoring InternetLinks end-to-end and Help Desk support | 24x7x365 support\n8 | Dedicated account management team (Provide details of team members) | Single point of contact for service requirements such as ordering, implementation, operations and billing\nPer Link Uptime per month | Amount payable for supply of Bandwidth/Management and Maintenance\n99.99% and above | 100% of Monthly Bandwidth Charges\n99.95% and above but below 99.99% | 90% of Monthly Bandwidth Charges\n99.50% and above but below 99.95% | 80% of Monthly Bandwidth Charges\n99.00% and above but below 99.50% | 70% of Monthly Bandwidth Charges\n98.50% and above but below 99.00% | nthly Bandwidth Charges\nBelow 98.50% | nthly charges and the Bank also be right to terminate the contract."
+}

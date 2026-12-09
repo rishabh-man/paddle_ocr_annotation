@@ -1,0 +1,105 @@
+{
+ "answer_key": "ada34939ef59745e419c30f7de236e05f9707beb05bb3ab6a0bd7e3ccd22409a",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    34.08,
+    159.12,
+    176.4,
+    185.76
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "➤ PAN Card Copy"
+  },
+  {
+   "bbox": [
+    341.76,
+    427.92,
+    471.36,
+    520.08
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Gauvev Agroel\nPARTNER"
+  },
+  {
+   "bbox": [
+    241.92,
+    236.64,
+    484.56,
+    423.6
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "729d077738e976fa741a1eba999daa38bb4450345bf116bd93dcb2a82a2c7fd6",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    34.08,
+    159.12,
+    176.4,
+    185.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.605
+  },
+  {
+   "bbox": [
+    241.92,
+    236.64,
+    484.56,
+    423.6
+   ],
+   "label": "image",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    341.76,
+    427.92,
+    471.36,
+    520.08
+   ],
+   "label": "text",
+   "score": 0.783
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 16,
+ "page_id": "8da967d430e3c03d-p0016",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "➤ PAN Card Copy\nGauvev Agroel\nPARTNER\n"
+}

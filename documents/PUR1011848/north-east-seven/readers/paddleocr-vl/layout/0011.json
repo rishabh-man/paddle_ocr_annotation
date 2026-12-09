@@ -1,0 +1,802 @@
+{
+ "answer_key": "2adb86f937de1cee82b7939656f82452a14153ddc807a26e30a7f5938e584369",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    1168.0,
+    451.0,
+    2276.0,
+    605.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    2275.0,
+    1605.0,
+    3016.0,
+    1660.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "As per Trial Balance Produced before us"
+  },
+  {
+   "bbox": [
+    408.0,
+    1695.0,
+    783.0,
+    1801.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Place : Golaghat\nDate : 05.07.2010"
+  },
+  {
+   "bbox": [
+    839.0,
+    1803.0,
+    1372.0,
+    2268.0
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "NORTH EAST SIEVE SISTERS CONST. CO. 4\nTELIGARAM\n4010011"
+  },
+  {
+   "bbox": [
+    964.0,
+    1941.0,
+    1283.0,
+    2111.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "TELEGRAM"
+  },
+  {
+   "bbox": [
+    1558.0,
+    1851.0,
+    2003.0,
+    2287.0
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "*PVAR&ASSOCIATES*\nChartered\nAccountants\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    2370.0,
+    1773.0,
+    2941.0,
+    2173.0
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "er P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd.No.: 005223C\nRuthai\nO.P. Prithani (Partner)\nM.No.94610"
+  },
+  {
+   "bbox": [
+    2490.0,
+    2.0,
+    3179.0,
+    28.0
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    422.0,
+    171.0,
+    1096.0,
+    309.0
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    2516.0,
+    198.0,
+    3019.0,
+    365.0
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "G.F. Road, Bengenakhowa\nGolaghat - 785 702\nPh. No. (03774) 283136"
+  },
+  {
+   "bbox": [
+    1377.0,
+    653.0,
+    2086.0,
+    700.0
+   ],
+   "id": "p011",
+   "label": "figure_title",
+   "order": null,
+   "text": "BALANCE SHEET AS ON 31-03-2009"
+  },
+  {
+   "bbox": [
+    414.0,
+    696.0,
+    3019.0,
+    1562.0
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "LIABILITIES |  | AMOUNT(Rs.) | ASSETS |  | AMOUNT(Rs.)\nPARTNERS' CAPITAL A/C |  |  | FIXED ASSETS |  | \nNaitik Borgahain | 245,850.00 |  | Tools & EquipmentsLYV | 88,623.00 | \nBinod Baruah | 264,540.00 |  | Less: Dep. | 8,862.00 | 79,761.00\nNandeswar Borah | 261,455.00 | 771,845.00 |  |  | \n |  |  | LOANS & ADVANCES |  | \n |  |  | EMD & Security Deposits |  | 98,540.00\nSundry Creditors |  | 164,580.00 |  |  | \n |  |  | CURRENT ASSETS |  | \n |  |  | Bill Receivables |  | 314,850.00\n |  |  | Work-in-Progress |  | 321,750.00\n |  |  | Cash in Hand & Bank |  | 121,524.00\nTOTAL : |  | 936,425.00 | TOTAL : |  | 936,425.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (3509 x 2480)",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "0a3469160d25d234bfa28fbb15237c9ac730289a597ce265ed8e496cfe97b852",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    2490.0,
+    2.0,
+    3179.0,
+    28.0
+   ],
+   "label": "header",
+   "score": 0.348
+  },
+  {
+   "bbox": [
+    422.0,
+    171.0,
+    1096.0,
+    309.0
+   ],
+   "label": "header",
+   "score": 0.806
+  },
+  {
+   "bbox": [
+    2519.0,
+    198.0,
+    3015.0,
+    251.0
+   ],
+   "label": "header",
+   "score": 0.591
+  },
+  {
+   "bbox": [
+    2516.0,
+    198.0,
+    3019.0,
+    365.0
+   ],
+   "label": "header",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    2653.0,
+    264.0,
+    3010.0,
+    312.0
+   ],
+   "label": "header",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    2572.0,
+    311.0,
+    3014.0,
+    364.0
+   ],
+   "label": "header",
+   "score": 0.493
+  },
+  {
+   "bbox": [
+    1168.0,
+    451.0,
+    2276.0,
+    605.0
+   ],
+   "label": "doc_title",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    1377.0,
+    653.0,
+    2086.0,
+    700.0
+   ],
+   "label": "figure_title",
+   "score": 0.638
+  },
+  {
+   "bbox": [
+    414.0,
+    696.0,
+    3019.0,
+    1562.0
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    2275.0,
+    1605.0,
+    3016.0,
+    1660.0
+   ],
+   "label": "text",
+   "score": 0.651
+  },
+  {
+   "bbox": [
+    408.0,
+    1695.0,
+    783.0,
+    1801.0
+   ],
+   "label": "text",
+   "score": 0.753
+  },
+  {
+   "bbox": [
+    839.0,
+    1803.0,
+    1372.0,
+    2268.0
+   ],
+   "label": "seal",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    964.0,
+    1941.0,
+    1283.0,
+    2111.0
+   ],
+   "label": "text",
+   "score": 0.348
+  },
+  {
+   "bbox": [
+    1558.0,
+    1851.0,
+    2003.0,
+    2287.0
+   ],
+   "label": "seal",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    2335.0,
+    1789.0,
+    2926.0,
+    1885.0
+   ],
+   "label": "text",
+   "score": 0.373
+  },
+  {
+   "bbox": [
+    2337.0,
+    1786.0,
+    2930.0,
+    1951.0
+   ],
+   "label": "text",
+   "score": 0.326
+  },
+  {
+   "bbox": [
+    2370.0,
+    1773.0,
+    2941.0,
+    2173.0
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    2536.0,
+    1942.0,
+    2860.0,
+    2058.0
+   ],
+   "label": "text",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    2503.0,
+    2042.0,
+    2922.0,
+    2166.0
+   ],
+   "label": "text",
+   "score": 0.439
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 11,
+ "page_id": "0c73f69a697c5f2a-p0011",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    414.0,
+    696.0,
+    3019.0,
+    1562.0
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>LIABILITIES</td><td></td><td>AMOUNT(Rs.)</td><td>ASSETS</td><td></td><td>AMOUNT(Rs.)</td></tr><tr><td>PARTNERS&#x27; CAPITAL A/C</td><td></td><td></td><td>FIXED ASSETS</td><td></td><td></td></tr><tr><td>Naitik Borgahain</td><td>245,850.00</td><td></td><td>Tools &amp; EquipmentsLYV</td><td>88,623.00</td><td></td></tr><tr><td>Binod Baruah</td><td>264,540.00</td><td></td><td>Less: Dep.</td><td>8,862.00</td><td>79,761.00</td></tr><tr><td>Nandeswar Borah</td><td>261,455.00</td><td>771,845.00</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>LOANS &amp; ADVANCES</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>EMD &amp; Security Deposits</td><td></td><td>98,540.00</td></tr><tr><td>Sundry Creditors</td><td></td><td>164,580.00</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>CURRENT ASSETS</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Bill Receivables</td><td></td><td>314,850.00</td></tr><tr><td></td><td></td><td></td><td>Work-in-Progress</td><td></td><td>321,750.00</td></tr><tr><td></td><td></td><td></td><td>Cash in Hand &amp; Bank</td><td></td><td>121,524.00</td></tr><tr><td>TOTAL :</td><td></td><td>936,425.00</td><td>TOTAL :</td><td></td><td>936,425.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LIABILITIES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTNERS' CAPITAL A/C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIXED ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgahain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "245,850.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tools & EquipmentsLYV"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "88,623.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Baruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "264,540.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less: Dep."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,862.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79,761.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nandeswar Borah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "261,455.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "771,845.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LOANS & ADVANCES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMD & Security Deposits"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "98,540.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sundry Creditors"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "164,580.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CURRENT ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bill Receivables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "314,850.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Work-in-Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "321,750.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash in Hand & Bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "121,524.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "936,425.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "936,425.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM\nGOLAGHAT :: ASSAM\nAs per Trial Balance Produced before us\nPlace : Golaghat\nDate : 05.07.2010\nNORTH EAST SIEVE SISTERS CONST. CO. 4\nTELIGARAM\n4010011\nTELEGRAM\n*PVAR&ASSOCIATES*\nChartered\nAccountants\nGOLAGHAT\ner P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd.No.: 005223C\nRuthai\nO.P. Prithani (Partner)\nM.No.94610\n\nP V A R & Associates\nChartered Accountants\nG.F. Road, Bengenakhowa\nGolaghat - 785 702\nPh. No. (03774) 283136\nBALANCE SHEET AS ON 31-03-2009\nLIABILITIES |  | AMOUNT(Rs.) | ASSETS |  | AMOUNT(Rs.)\nPARTNERS' CAPITAL A/C |  |  | FIXED ASSETS |  | \nNaitik Borgahain | 245,850.00 |  | Tools & EquipmentsLYV | 88,623.00 | \nBinod Baruah | 264,540.00 |  | Less: Dep. | 8,862.00 | 79,761.00\nNandeswar Borah | 261,455.00 | 771,845.00 |  |  | \n |  |  | LOANS & ADVANCES |  | \n |  |  | EMD & Security Deposits |  | 98,540.00\nSundry Creditors |  | 164,580.00 |  |  | \n |  |  | CURRENT ASSETS |  | \n |  |  | Bill Receivables |  | 314,850.00\n |  |  | Work-in-Progress |  | 321,750.00\n |  |  | Cash in Hand & Bank |  | 121,524.00\nTOTAL : |  | 936,425.00 | TOTAL : |  | 936,425.00"
+}

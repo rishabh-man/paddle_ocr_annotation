@@ -1,0 +1,174 @@
+{
+ "answer_key": "20f9bff7ca5183e0adc0be3981d7bd92186a32cd19fae45173beb9efa2cd447e",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    401.15,
+    730.42,
+    479.36,
+    804.81
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "B"
+  },
+  {
+   "bbox": [
+    97.17,
+    757.06,
+    193.61,
+    798.09
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Sylle"
+  },
+  {
+   "bbox": [
+    468.8,
+    0.48,
+    564.53,
+    9.6
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    29.51,
+    20.64,
+    519.91,
+    772.17
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "c) | escalation claims accepted during the previous year."
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Scarned with CamScarner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "1a37464eee92aabf30abdc2cd253843efa0e787405cec63d596a37fe4998cbee",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    468.8,
+    0.48,
+    564.53,
+    9.6
+   ],
+   "label": "header_image",
+   "score": 0.392
+  },
+  {
+   "bbox": [
+    29.51,
+    20.64,
+    519.91,
+    772.17
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    401.15,
+    730.42,
+    479.36,
+    804.81
+   ],
+   "label": "seal",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    97.17,
+    757.06,
+    193.61,
+    798.09
+   ],
+   "label": "text",
+   "score": 0.421
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.901
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 17,
+ "page_id": "85999b0380b67fee-p0017",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    29.51,
+    20.64,
+    519.91,
+    772.17
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>c)</td><td colspan=\"3\">escalation claims accepted during the previous year.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c)"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "escalation claims accepted during the previous year."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "B\nSylle\n\nc) | escalation claims accepted during the previous year.\nScarned with CamScarner"
+}

@@ -1,0 +1,595 @@
+{
+ "answer_key": "5a64643e75a2ad71ef137f66cf29bcc5055f55149e8a761c598e126d84a2e5f3",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    39.36,
+    85.19,
+    423.36,
+    115.18
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    88.56,
+    112.3,
+    340.8,
+    134.14
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(On Bidder's Letter Head)\nENGINEERS & MANUFACTURERS"
+  },
+  {
+   "bbox": [
+    27.84,
+    128.14,
+    338.88,
+    175.42
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "MSME & NSIC REGD. UNIT\nSPECIALIST IN MINING & INDUSTRIALMACHINERIES\nTo,\n& THEIR COMPONENTS ETC.\nCAM Commercial\n18, Netaji Subhas Road\n3rd Floor\nPost Box No. 290\nKolkata - 700 001"
+  },
+  {
+   "bbox": [
+    407.28,
+    109.18,
+    525.12,
+    159.58
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": ""
+  },
+  {
+   "bbox": [
+    26.88,
+    190.53,
+    177.6,
+    215.73
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/s Numaligarh Refinery Limited\nNumaligarh Assam"
+  },
+  {
+   "bbox": [
+    26.4,
+    244.29,
+    68.16,
+    257.24
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Dear Sir,"
+  },
+  {
+   "bbox": [
+    26.16,
+    285.08,
+    539.76,
+    326.11
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "I/We hereby declare that we shall abide by the Code of Integrity for Public Procurement as mentioned under Annexure-I-A of your Tender document; And to the best of my/our knowledge and understanding have no conflict of interest, as mentioned under Annexure-I-A of the Tender."
+  },
+  {
+   "bbox": [
+    26.16,
+    353.47,
+    543.36,
+    381.55
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "The details of any previous transgressions of the code of integrity with any entity in any country during the last three years or of being debarred by any other Procuring Entity are as under:"
+  },
+  {
+   "bbox": [
+    52.56,
+    401.46,
+    67.2,
+    414.18
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "(a)"
+  },
+  {
+   "bbox": [
+    53.04,
+    427.14,
+    67.44,
+    440.34
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "(b)"
+  },
+  {
+   "bbox": [
+    52.8,
+    453.3,
+    67.2,
+    466.25
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "(c)"
+  },
+  {
+   "bbox": [
+    26.4,
+    477.77,
+    159.12,
+    492.89
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "[Write \"NA\" if not applicable]"
+  },
+  {
+   "bbox": [
+    26.16,
+    512.33,
+    539.04,
+    540.4
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "It is understood that any wrong declaration / non-declaration in this context shall make me / my agency / company liable for further action under Holiday Listing procedure of NRL for Breach of the Code of Integrity for Public Procurement."
+  },
+  {
+   "bbox": [
+    26.88,
+    567.04,
+    91.2,
+    581.92
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Thanking you,"
+  },
+  {
+   "bbox": [
+    33.84,
+    656.79,
+    119.04,
+    684.62
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "A.K. Dama.\nName of Bidder"
+  },
+  {
+   "bbox": [
+    376.32,
+    608.07,
+    453.84,
+    673.1
+   ],
+   "id": "p016",
+   "label": "seal",
+   "order": 16,
+   "text": "KOKATA\nERY MART* MODERN M"
+  },
+  {
+   "bbox": [
+    467.28,
+    609.51,
+    542.64,
+    623.43
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Yours Faithfully,"
+  },
+  {
+   "bbox": [
+    341.28,
+    667.11,
+    508.56,
+    691.34
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "(Signature of the authorised signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    408.48,
+    699.5,
+    510.72,
+    714.86
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "A.K. Damcri"
+  },
+  {
+   "bbox": [
+    36.96,
+    29.52,
+    358.32,
+    76.07
+   ],
+   "id": "p020",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011601\nDEW MACHINERY MART"
+  },
+  {
+   "bbox": [
+    395.04,
+    37.19,
+    542.4,
+    82.07
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "Phone : 033 - 4005 3026\nMobile : 98301 45540\n    : 98317 13982\nE-mail : mm_mart@rediffmail.com\n@mexure7.2.1"
+  },
+  {
+   "bbox": [
+    9.6,
+    799.81,
+    48.48,
+    810.84
+   ],
+   "id": "p022",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    416.4,
+    800.05,
+    558.0,
+    811.8
+   ],
+   "id": "p023",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 34 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "565031d9ebf52284dc1c26341eaf0c24192e5e2e1a8691b357e2b8d1307a50ba",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    37.44,
+    39.59,
+    81.12,
+    51.59
+   ],
+   "label": "header",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    36.96,
+    29.52,
+    358.32,
+    76.07
+   ],
+   "label": "header",
+   "score": 0.719
+  },
+  {
+   "bbox": [
+    159.12,
+    24.96,
+    222.24,
+    84.47
+   ],
+   "label": "header_image",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    221.76,
+    39.83,
+    358.8,
+    55.19
+   ],
+   "label": "header",
+   "score": 0.3
+  },
+  {
+   "bbox": [
+    395.04,
+    37.19,
+    542.4,
+    82.07
+   ],
+   "label": "header",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    395.76,
+    69.35,
+    542.16,
+    81.83
+   ],
+   "label": "header",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    39.36,
+    85.19,
+    423.36,
+    115.18
+   ],
+   "label": "doc_title",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    88.56,
+    112.3,
+    340.8,
+    134.14
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    27.84,
+    128.14,
+    338.88,
+    175.42
+   ],
+   "label": "text",
+   "score": 0.559
+  },
+  {
+   "bbox": [
+    407.28,
+    109.18,
+    525.12,
+    159.58
+   ],
+   "label": "text",
+   "score": 0.534
+  },
+  {
+   "bbox": [
+    26.88,
+    190.53,
+    177.6,
+    215.73
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    26.4,
+    244.29,
+    68.16,
+    257.24
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    26.16,
+    285.08,
+    539.76,
+    326.11
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    26.16,
+    353.47,
+    543.36,
+    381.55
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    52.56,
+    401.46,
+    67.2,
+    414.18
+   ],
+   "label": "text",
+   "score": 0.863
+  },
+  {
+   "bbox": [
+    53.04,
+    427.14,
+    67.44,
+    440.34
+   ],
+   "label": "text",
+   "score": 0.851
+  },
+  {
+   "bbox": [
+    52.8,
+    453.3,
+    67.2,
+    466.25
+   ],
+   "label": "text",
+   "score": 0.838
+  },
+  {
+   "bbox": [
+    26.4,
+    477.77,
+    159.12,
+    492.89
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    26.16,
+    512.33,
+    539.04,
+    540.4
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    26.88,
+    567.04,
+    91.2,
+    581.92
+   ],
+   "label": "text",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    33.84,
+    656.79,
+    119.04,
+    684.62
+   ],
+   "label": "text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    376.32,
+    608.07,
+    453.84,
+    673.1
+   ],
+   "label": "seal",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    467.28,
+    609.51,
+    542.64,
+    623.43
+   ],
+   "label": "text",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    341.28,
+    667.11,
+    508.56,
+    691.34
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    408.48,
+    699.5,
+    510.72,
+    714.86
+   ],
+   "label": "text",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    9.6,
+    799.81,
+    48.48,
+    810.84
+   ],
+   "label": "footer",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    416.4,
+    800.05,
+    558.0,
+    811.8
+   ],
+   "label": "footer",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    502.8,
+    800.29,
+    557.76,
+    812.52
+   ],
+   "label": "number",
+   "score": 0.481
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 41,
+ "page_id": "7605d34cd44d7082-p0041",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "Modern Machinery Mart\n(On Bidder's Letter Head)\nENGINEERS & MANUFACTURERS\nMSME & NSIC REGD. UNIT\nSPECIALIST IN MINING & INDUSTRIALMACHINERIES\nTo,\n& THEIR COMPONENTS ETC.\nCAM Commercial\n18, Netaji Subhas Road\n3rd Floor\nPost Box No. 290\nKolkata - 700 001\n\nM/s Numaligarh Refinery Limited\nNumaligarh Assam\nDear Sir,\nI/We hereby declare that we shall abide by the Code of Integrity for Public Procurement as mentioned under Annexure-I-A of your Tender document; And to the best of my/our knowledge and understanding have no conflict of interest, as mentioned under Annexure-I-A of the Tender.\nThe details of any previous transgressions of the code of integrity with any entity in any country during the last three years or of being debarred by any other Procuring Entity are as under:\n(a)\n(b)\n(c)\n[Write \"NA\" if not applicable]\nIt is understood that any wrong declaration / non-declaration in this context shall make me / my agency / company liable for further action under Holiday Listing procedure of NRL for Breach of the Code of Integrity for Public Procurement.\nThanking you,\nA.K. Dama.\nName of Bidder\nKOKATA\nERY MART* MODERN M\nYours Faithfully,\n(Signature of the authorised signatory of bidder with stamp, date & place)\nA.K. Damcri\nJob Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011601\nDEW MACHINERY MART\nPhone : 033 - 4005 3026\nMobile : 98301 45540\n    : 98317 13982\nE-mail : mm_mart@rediffmail.com\n@mexure7.2.1\nSys. Gen.\nTender: PUR1011604 Page 34 of 76"
+}

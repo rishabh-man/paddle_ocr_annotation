@@ -1,0 +1,949 @@
+{
+ "answer_key": "c2d5cc1c134db9d3a3f7b258b1fdf2f89a217bb935853d2b915b29ee730d8e5b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    188.16,
+    99.84,
+    297.84,
+    118.08
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "FORM NO. 3CB"
+  },
+  {
+   "bbox": [
+    195.6,
+    117.36,
+    291.36,
+    131.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "[See rule 6G(1)(b)]"
+  },
+  {
+   "bbox": [
+    42.48,
+    122.16,
+    437.04,
+    153.6
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "[See rule 6G(1)(b)]\nAudit report under section 44AB of the Income-Tax Act, 1951 in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G"
+  },
+  {
+   "bbox": [
+    6.0,
+    151.68,
+    472.56,
+    184.8
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "1. I have examined the Balance Sheet as on 31-MAR-2021, and the Profit and Loss Account for the period beginning from 1-APR-2020 to ending on 31-MAR-2021, attached herewith, of\nM/S B R CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    18.96,
+    181.44,
+    211.92,
+    198.24
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "A T ROAD,BOKAKHAT,BOKAKHAT,GOLAGHAT\nBAN"
+  },
+  {
+   "bbox": [
+    18.96,
+    190.56,
+    111.84,
+    203.28
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "PAN AALFB4612N"
+  },
+  {
+   "bbox": [
+    5.04,
+    210.96,
+    471.84,
+    238.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "2. I certify that the Balance Sheet and the Profit and Loss Account are in agreement with the books of account maintained at the head office at A T ROAD,BOKAKHAT,BOKAKHAT,GOLAGHAT"
+  },
+  {
+   "bbox": [
+    6.48,
+    241.44,
+    344.4,
+    257.52
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "3. (a) I report the following observations/comments/discrepancies/inconsistencies; if any"
+  },
+  {
+   "bbox": [
+    35.04,
+    261.84,
+    387.6,
+    276.48
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "i)Cash in Hand & Stock In trade are taken as correct as certified by the partner of the concern."
+  },
+  {
+   "bbox": [
+    35.04,
+    281.52,
+    428.16,
+    295.68
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "ii)Some of the expenses og general & Administrative nature are supported by firms Internal Voucher only."
+  },
+  {
+   "bbox": [
+    35.76,
+    300.96,
+    472.8,
+    334.08
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "ii)No Provision for Income tax & Deferred Tax has been made as required by AS 22(Accounting for taxes on income). As our audit report relates to books of accounts of only above named business of the assessee,quantification in this regard has not been made."
+  },
+  {
+   "bbox": [
+    20.64,
+    341.04,
+    112.08,
+    352.56
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "(b) Subject to above -"
+  },
+  {
+   "bbox": [
+    33.84,
+    360.24,
+    471.84,
+    382.56
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "(A) I have obtained all the information and explanations which, to the best of my knowledge and belief, were necessary for the purpose of the audit."
+  },
+  {
+   "bbox": [
+    33.6,
+    389.04,
+    471.84,
+    411.6
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "(B) In my opinion, proper books of account have been kept by the head office so far as appears from my examination of the books."
+  },
+  {
+   "bbox": [
+    33.12,
+    418.08,
+    471.84,
+    440.88
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "(C) In my opinion and to the best of my information and according to the explanations given to me, the said accounts, read with notes thereon, if any give a true and fair view:-"
+  },
+  {
+   "bbox": [
+    50.16,
+    446.4,
+    437.04,
+    461.04
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "(i) in the case of the Balance Sheet, of the state of the affairs of the assessee as at 31-MAR-2021; and"
+  },
+  {
+   "bbox": [
+    50.16,
+    465.84,
+    443.04,
+    481.44
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "(ii) in the case of the Profit and Loss Account of the profit of the assessee for the year ended on that date"
+  },
+  {
+   "bbox": [
+    5.76,
+    485.28,
+    433.44,
+    501.12
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "4. The statement of particulars required to be furnished under section 44AB is annexed herewith in Form No. 3CD.\n5. In my opinion and to the best of my information and according to explanations given to me, the particulars given in the said Form No. 3CD are true and correct subject to following observations/qualifications, if any:"
+  },
+  {
+   "bbox": [
+    6.96,
+    504.24,
+    455.52,
+    529.68
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": ""
+  },
+  {
+   "bbox": [
+    8.16,
+    708.24,
+    85.2,
+    719.76
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "Place :GOLAGHAT"
+  },
+  {
+   "bbox": [
+    9.12,
+    718.32,
+    78.0,
+    729.12
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "Date : 10/01/2022"
+  },
+  {
+   "bbox": [
+    8.64,
+    720.0,
+    221.04,
+    738.96
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "IDIN : 22309755AAJQAJ2525 Regi: N.\nDist. Golaghat (Assa)"
+  },
+  {
+   "bbox": [
+    98.88,
+    653.52,
+    194.88,
+    724.8
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "ATTESTED\non to be\nRAJ PRAKASH JA\nNOTARY PUBLIC, BO\nRecd. No: BKT-0"
+  },
+  {
+   "bbox": [
+    183.12,
+    659.52,
+    293.52,
+    721.44
+   ],
+   "id": "p024",
+   "label": "seal",
+   "order": 24,
+   "text": "FN"
+  },
+  {
+   "bbox": [
+    294.48,
+    630.72,
+    418.08,
+    662.88
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "For P V A R AND ASSOCIATES\nChartered Accountant\n(Firm Regn No.: 005223C)"
+  },
+  {
+   "bbox": [
+    312.24,
+    666.0,
+    366.96,
+    689.04
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "Prohese"
+  },
+  {
+   "bbox": [
+    308.88,
+    688.32,
+    403.44,
+    716.88
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "(PRIYA MAHESWARI)\nPARTNER\nMembership No: 309755\nMIS B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    410.16,
+    710.4,
+    507.12,
+    723.36
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": ""
+  },
+  {
+   "bbox": [
+    406.8,
+    715.68,
+    510.96,
+    751.68
+   ],
+   "id": "p029",
+   "label": "text",
+   "order": 29,
+   "text": "PARTNER\nCarragv Agirrel"
+  },
+  {
+   "bbox": [
+    24.24,
+    14.16,
+    175.44,
+    51.6
+   ],
+   "id": "p030",
+   "label": "header",
+   "order": null,
+   "text": "AR AND ASSOCIATES\nered Accountant"
+  },
+  {
+   "bbox": [
+    220.32,
+    26.16,
+    284.16,
+    76.56
+   ],
+   "id": "p031",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    286.8,
+    28.08,
+    470.16,
+    81.6
+   ],
+   "id": "p032",
+   "label": "header",
+   "order": null,
+   "text": "P V A R AND ASSOCIATES,G F\nROAD,BENGENAKHOWA,GOLAGHAT ASSAM\n785621\nPh. 9864125646\ne-mail : priyamaheshwari29@gmail.com"
+  },
+  {
+   "bbox": [
+    17.52,
+    522.72,
+    471.36,
+    632.16
+   ],
+   "id": "p033",
+   "label": "table",
+   "order": null,
+   "text": "SN | Qualification Type | Observations/Qualifications\n1 | Records produced for verification of payments through account payee cheque were not sufficient | The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.\n2 | Proper stock records are not maintained by the assessee. | As explained to us, it is not possible to maintain stock record"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "3bd9f0c482f6aa71073dacd1e92207723cbed18897249c32631f22fb3271584a",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    24.24,
+    14.16,
+    175.44,
+    51.6
+   ],
+   "label": "header",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    24.96,
+    30.96,
+    97.2,
+    47.04
+   ],
+   "label": "header",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    220.32,
+    26.16,
+    284.16,
+    76.56
+   ],
+   "label": "header_image",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    286.8,
+    28.08,
+    470.16,
+    81.6
+   ],
+   "label": "header",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    288.0,
+    64.08,
+    440.16,
+    80.88
+   ],
+   "label": "header",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    188.16,
+    99.84,
+    297.84,
+    118.08
+   ],
+   "label": "doc_title",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    195.6,
+    117.36,
+    291.36,
+    131.52
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    42.48,
+    122.16,
+    437.04,
+    153.6
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    6.0,
+    151.68,
+    472.56,
+    184.8
+   ],
+   "label": "text",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    19.44,
+    172.08,
+    127.44,
+    184.56
+   ],
+   "label": "text",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    18.96,
+    181.44,
+    211.92,
+    198.24
+   ],
+   "label": "text",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    18.96,
+    190.56,
+    111.84,
+    203.28
+   ],
+   "label": "text",
+   "score": 0.624
+  },
+  {
+   "bbox": [
+    5.04,
+    210.96,
+    471.84,
+    238.56
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    6.48,
+    241.44,
+    344.4,
+    257.52
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    35.04,
+    261.84,
+    387.6,
+    276.48
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    35.04,
+    281.52,
+    428.16,
+    295.68
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    35.76,
+    300.96,
+    472.8,
+    334.08
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    20.64,
+    341.04,
+    112.08,
+    352.56
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    33.84,
+    360.24,
+    471.84,
+    382.56
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    33.6,
+    389.04,
+    471.84,
+    411.6
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    33.12,
+    418.08,
+    471.84,
+    440.88
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    50.16,
+    446.4,
+    437.04,
+    461.04
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    50.16,
+    465.84,
+    443.04,
+    481.44
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    5.76,
+    485.28,
+    433.44,
+    501.12
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    6.96,
+    504.24,
+    455.52,
+    529.68
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    17.52,
+    522.72,
+    471.36,
+    632.16
+   ],
+   "label": "table",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    8.16,
+    708.24,
+    85.2,
+    719.76
+   ],
+   "label": "text",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    99.84,
+    655.92,
+    179.76,
+    700.8
+   ],
+   "label": "text",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    9.12,
+    718.32,
+    78.0,
+    729.12
+   ],
+   "label": "text",
+   "score": 0.808
+  },
+  {
+   "bbox": [
+    8.64,
+    723.84,
+    128.4,
+    737.28
+   ],
+   "label": "text",
+   "score": 0.555
+  },
+  {
+   "bbox": [
+    112.56,
+    690.0,
+    196.8,
+    704.4
+   ],
+   "label": "text",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    8.64,
+    720.0,
+    221.04,
+    738.96
+   ],
+   "label": "text",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    98.88,
+    653.52,
+    194.88,
+    724.8
+   ],
+   "label": "text",
+   "score": 0.44
+  },
+  {
+   "bbox": [
+    110.4,
+    705.6,
+    195.84,
+    720.96
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    294.72,
+    630.0,
+    418.32,
+    642.48
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    183.12,
+    659.52,
+    293.52,
+    721.44
+   ],
+   "label": "seal",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    294.48,
+    630.72,
+    418.08,
+    662.88
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    312.24,
+    666.0,
+    366.96,
+    689.04
+   ],
+   "label": "text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    312.96,
+    688.08,
+    401.04,
+    704.16
+   ],
+   "label": "text",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    308.88,
+    688.32,
+    403.44,
+    716.88
+   ],
+   "label": "text",
+   "score": 0.643
+  },
+  {
+   "bbox": [
+    335.52,
+    699.36,
+    378.48,
+    709.44
+   ],
+   "label": "text",
+   "score": 0.421
+  },
+  {
+   "bbox": [
+    307.68,
+    707.04,
+    404.88,
+    718.8
+   ],
+   "label": "text",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    410.16,
+    710.4,
+    507.12,
+    723.36
+   ],
+   "label": "text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    406.8,
+    715.68,
+    510.96,
+    751.68
+   ],
+   "label": "text",
+   "score": 0.549
+  },
+  {
+   "bbox": [
+    473.28,
+    734.64,
+    510.0,
+    742.8
+   ],
+   "label": "footer",
+   "score": 0.491
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 124,
+ "page_id": "8da967d430e3c03d-p0124",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    17.52,
+    522.72,
+    471.36,
+    632.16
+   ],
+   "block": "p033",
+   "html": "<table><tr><td>SN</td><td>Qualification Type</td><td>Observations/Qualifications</td></tr><tr><td>1</td><td>Records produced for verification of payments through account payee cheque were not sufficient</td><td>The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.</td></tr><tr><td>2</td><td>Proper stock records are not maintained by the assessee.</td><td>As explained to us, it is not possible to maintain stock record</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qualification Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Observations/Qualifications"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Records produced for verification of payments through account payee cheque were not sufficient"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proper stock records are not maintained by the assessee."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As explained to us, it is not possible to maintain stock record"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "FORM NO. 3CB\n[See rule 6G(1)(b)]\n[See rule 6G(1)(b)]\nAudit report under section 44AB of the Income-Tax Act, 1951 in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G\n1. I have examined the Balance Sheet as on 31-MAR-2021, and the Profit and Loss Account for the period beginning from 1-APR-2020 to ending on 31-MAR-2021, attached herewith, of\nM/S B R CONSTRUCTION\nA T ROAD,BOKAKHAT,BOKAKHAT,GOLAGHAT\nBAN\nPAN AALFB4612N\n2. I certify that the Balance Sheet and the Profit and Loss Account are in agreement with the books of account maintained at the head office at A T ROAD,BOKAKHAT,BOKAKHAT,GOLAGHAT\n3. (a) I report the following observations/comments/discrepancies/inconsistencies; if any\ni)Cash in Hand & Stock In trade are taken as correct as certified by the partner of the concern.\nii)Some of the expenses og general & Administrative nature are supported by firms Internal Voucher only.\nii)No Provision for Income tax & Deferred Tax has been made as required by AS 22(Accounting for taxes on income). As our audit report relates to books of accounts of only above named business of the assessee,quantification in this regard has not been made.\n(b) Subject to above -\n(A) I have obtained all the information and explanations which, to the best of my knowledge and belief, were necessary for the purpose of the audit.\n(B) In my opinion, proper books of account have been kept by the head office so far as appears from my examination of the books.\n(C) In my opinion and to the best of my information and according to the explanations given to me, the said accounts, read with notes thereon, if any give a true and fair view:-\n(i) in the case of the Balance Sheet, of the state of the affairs of the assessee as at 31-MAR-2021; and\n(ii) in the case of the Profit and Loss Account of the profit of the assessee for the year ended on that date\n4. The statement of particulars required to be furnished under section 44AB is annexed herewith in Form No. 3CD.\n5. In my opinion and to the best of my information and according to explanations given to me, the particulars given in the said Form No. 3CD are true and correct subject to following observations/qualifications, if any:\n\nPlace :GOLAGHAT\nDate : 10/01/2022\nIDIN : 22309755AAJQAJ2525 Regi: N.\nDist. Golaghat (Assa)\nATTESTED\non to be\nRAJ PRAKASH JA\nNOTARY PUBLIC, BO\nRecd. No: BKT-0\nFN\nFor P V A R AND ASSOCIATES\nChartered Accountant\n(Firm Regn No.: 005223C)\nProhese\n(PRIYA MAHESWARI)\nPARTNER\nMembership No: 309755\nMIS B.R. CONSTRUCTION\n\nPARTNER\nCarragv Agirrel\nAR AND ASSOCIATES\nered Accountant\n\nP V A R AND ASSOCIATES,G F\nROAD,BENGENAKHOWA,GOLAGHAT ASSAM\n785621\nPh. 9864125646\ne-mail : priyamaheshwari29@gmail.com\nSN | Qualification Type | Observations/Qualifications\n1 | Records produced for verification of payments through account payee cheque were not sufficient | The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.\n2 | Proper stock records are not maintained by the assessee. | As explained to us, it is not possible to maintain stock record"
+}

@@ -1,0 +1,1505 @@
+{
+ "answer_key": "cdca4080915e870e137614de69adfdce28e3c0e568039f22d5fdb41b4d09ecb1",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    405.84,
+    41.04,
+    474.72,
+    48.48
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "1934, 11월 26일 옥천시 32번"
+  },
+  {
+   "bbox": [
+    392.4,
+    49.92,
+    486.72,
+    56.4
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "2023年1月1日星期日"
+  },
+  {
+   "bbox": [
+    232.56,
+    68.4,
+    286.8,
+    106.32
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "MSME"
+  },
+  {
+   "bbox": [
+    300.72,
+    77.04,
+    405.84,
+    91.2
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Udyog Aadhaar"
+  },
+  {
+   "bbox": [
+    459.84,
+    87.84,
+    490.56,
+    93.84
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "THRU"
+  },
+  {
+   "bbox": [
+    181.2,
+    179.52,
+    339.36,
+    189.6
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "Udyog Aadhaar Registration Certificate"
+  },
+  {
+   "bbox": [
+    11.28,
+    214.56,
+    86.4,
+    223.44
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "Location of Plant Details"
+  },
+  {
+   "bbox": [
+    166.8,
+    15.12,
+    353.52,
+    56.16
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "भारत सरकार\nGovt. of India\nसूक्ष्म, लागू और महत्व अध्यम मंत्रालय\nMINISTRY OF MICRO, SMALL & MEDIUM ENTERPRISES"
+  },
+  {
+   "bbox": [
+    30.24,
+    16.32,
+    60.0,
+    59.52
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    394.32,
+    17.28,
+    482.64,
+    39.36
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    12.96,
+    67.68,
+    65.04,
+    96.72
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    457.2,
+    70.08,
+    507.36,
+    96.0
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    144.48,
+    77.52,
+    220.8,
+    89.04
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "उद्योग आधार"
+  },
+  {
+   "bbox": [
+    10.8,
+    112.8,
+    506.4,
+    173.28
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": " | Type of Enterprise | Micro | Small | Medium\nManufacturing | A | B | C\nServices | D | E | F\nLIAN | AS1200000121\nGM-DIC - GOLAGHAT"
+  },
+  {
+   "bbox": [
+    10.32,
+    191.76,
+    228.96,
+    214.56
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    11.28,
+    225.36,
+    509.04,
+    245.04
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Flat/Door/Block No. | Name of Premises/Building Village | Road/Street/ Lane | Area/Locality | City | Pin | State | District | \n1 | 30 | Ward No. 1, Uday Negor | NH 37 | Bokhatat | Golaghat | 785612 | ASSAM | OOLACHAT"
+  },
+  {
+   "bbox": [
+    10.56,
+    246.72,
+    509.76,
+    333.36
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "Official Address of Enterprise | WARD NO.1, UDAY NAGAR, PO BOKAKHAT\nDistrict | GCLAGHAT | State | ASSAM | PIN | 785612\nMobile No: | 9438154314 | Email: | br.constructions1@gmail.com\nDate of commencement | 15/01/2012 |  |  |  |  | \nMajor Activity | SERVICE3 |  |  |  |  | \nEnterprise Type | Small |  |  |  |  | \nPrevious Registration details if any | EM-2: 18182201457 |  |  |  |  | "
+  },
+  {
+   "bbox": [
+    10.32,
+    328.8,
+    121.68,
+    337.68
+   ],
+   "id": "p018",
+   "label": "figure_title",
+   "order": null,
+   "text": "National Industry Classification Code"
+  },
+  {
+   "bbox": [
+    8.64,
+    339.84,
+    511.68,
+    726.24
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "BN | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit Code | Activity Type\n1 | 17 - Manufacture of paper and paper products | 1702 - Manufacture of corrugated paper and paperboard and containers of paper and paperboard | 17022 - Manufacture of corrugated paper board containers | Manufacturing\n2 | 18 - Printing and reproduction of recorded media | 1811 - Printing | 18115 - Printing directly onto textiles, flexographic plastic, glass, metal, wood and ceramics | Manufacturing\n3 | 20 - Manufacture of chemicals and chemical products | 2012 - Manufacture of fertilizers and nitrogen compounds | 20123 - Manufacture of associated nitrogen products (nitric and sulphonibic acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium) | Manufacturing\n4 | 22 - Manufacture of rubber and plastics products | 2220 - Manufacture of plastics products | 22203 - Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, carboys, bottles etc) | Manufacturing\n5 | 24 - Manufacture of basic metals | 2410 - Manufacture of basic iron and steel | 24109 - Manufacture of other basic iron and steel n. e.c | Manufacturing\n6 | 24 - Manufacture of basic metals | 2420 - Manufacture of basic precious and other non-ferrous metals | 24202 - Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys | Manufacturing\n7 | 25 - Manufacture of fabricated metal products, except machinery and equipment | 2511 - Manufacture of structural metal products | 25112 - Manufacture of metal frameworks or skeletons for construction and parts thereof (flowers, meats, trusses, bridges etc.) | Manufacturing\n8 | 26 - Manufacture of computer, electronic and optical products | 2610 - Manufacture of electronic components | 26109 - Manufacture of other electronic components n. e.c | Manufacturing\n9 | 27 - Manufacture of electrical equipment | 2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27102 - Manufacture of electric power distribution transformers, arc-welding transformers, fluorescent ballasts, transmission and distribution voltage regulators | Manufacturing\n10 | 27 - Manufacture of electrical equipment | 2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27104 - Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits in g. switches, fuses, voltage limiters, surge suppressors, junction boxes etc.) for a voltage exceeding 1000 volts, similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors | Manufacturing\n11 | 27 - Manufacture of electrical equipment | 2720 - Manufacture of batteries and accumulators | 27201 - Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide, silver oxide or other material | Manufacturing\n12 | 27 - Manufacture of electrical equipment | 2732 - Manufacture of other electronic and electric wires and cables | 27320 - Manufacture of other electronic and electric wires and cables (insulated wire and cable made of steel, copper, aluminium) | Manufacturing\n13 | 27 - Manufacture of electrical equipment | 2740 - Manufacture of electric lighting equipment | 27400 - Manufacture of electric lighting equipment | Manufacturing\n14 | 33 - Repair and installation of machinery and equipment | 3314 - Repair of electrical equipment | 33140 - Repair of electrical equipment | Manufacturing\n15 |  |  | 33190 - Repair of other equipment | Manufacturing"
+  },
+  {
+   "bbox": [
+    360.48,
+    727.44,
+    446.16,
+    760.32
+   ],
+   "id": "p020",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    364.8,
+    727.92,
+    443.04,
+    735.6
+   ],
+   "id": "p021",
+   "label": "footer",
+   "order": null,
+   "text": "www.cnki.net"
+  },
+  {
+   "bbox": [
+    0.96,
+    767.28,
+    362.16,
+    779.04
+   ],
+   "id": "p022",
+   "label": "footer",
+   "order": null,
+   "text": "https://udyamregistration.gov.in/UA/PrintAssistAcknowledgment.aspx"
+  },
+  {
+   "bbox": [
+    453.84,
+    767.28,
+    515.76,
+    778.08
+   ],
+   "id": "p023",
+   "label": "footer",
+   "order": null,
+   "text": "20-10-2020"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "fd66b58c2069b3b2c6af1d8d142e559a6ca28b8836e96c7b1328504be39d5fb5",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    30.24,
+    16.32,
+    60.0,
+    59.52
+   ],
+   "label": "header_image",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    239.04,
+    15.6,
+    280.56,
+    24.96
+   ],
+   "label": "header",
+   "score": 0.779
+  },
+  {
+   "bbox": [
+    232.8,
+    24.48,
+    286.8,
+    34.08
+   ],
+   "label": "header",
+   "score": 0.766
+  },
+  {
+   "bbox": [
+    166.8,
+    15.12,
+    353.52,
+    56.16
+   ],
+   "label": "header",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    194.64,
+    34.8,
+    325.44,
+    44.88
+   ],
+   "label": "header",
+   "score": 0.803
+  },
+  {
+   "bbox": [
+    168.24,
+    45.6,
+    351.84,
+    55.44
+   ],
+   "label": "header",
+   "score": 0.784
+  },
+  {
+   "bbox": [
+    394.32,
+    17.28,
+    482.64,
+    39.36
+   ],
+   "label": "header_image",
+   "score": 0.796
+  },
+  {
+   "bbox": [
+    405.84,
+    41.04,
+    474.72,
+    48.48
+   ],
+   "label": "text",
+   "score": 0.582
+  },
+  {
+   "bbox": [
+    392.4,
+    49.92,
+    486.72,
+    56.4
+   ],
+   "label": "text",
+   "score": 0.735
+  },
+  {
+   "bbox": [
+    12.96,
+    67.68,
+    65.04,
+    96.72
+   ],
+   "label": "header_image",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    144.48,
+    77.52,
+    220.8,
+    89.04
+   ],
+   "label": "header",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    232.56,
+    68.4,
+    286.8,
+    106.32
+   ],
+   "label": "seal",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    300.72,
+    77.04,
+    405.84,
+    91.2
+   ],
+   "label": "paragraph_title",
+   "score": 0.547
+  },
+  {
+   "bbox": [
+    458.4,
+    73.92,
+    493.92,
+    88.8
+   ],
+   "label": "image",
+   "score": 0.407
+  },
+  {
+   "bbox": [
+    457.2,
+    70.08,
+    507.36,
+    96.0
+   ],
+   "label": "image",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    459.84,
+    87.84,
+    490.56,
+    93.84
+   ],
+   "label": "text",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    10.8,
+    112.8,
+    506.4,
+    173.28
+   ],
+   "label": "table",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    104.16,
+    130.56,
+    123.36,
+    152.88
+   ],
+   "label": "image",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    213.84,
+    113.76,
+    505.92,
+    171.36
+   ],
+   "label": "table",
+   "score": 0.727
+  },
+  {
+   "bbox": [
+    181.2,
+    179.52,
+    339.36,
+    189.6
+   ],
+   "label": "paragraph_title",
+   "score": 0.787
+  },
+  {
+   "bbox": [
+    10.32,
+    191.76,
+    228.96,
+    214.56
+   ],
+   "label": "table",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    11.28,
+    214.56,
+    86.4,
+    223.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.437
+  },
+  {
+   "bbox": [
+    11.28,
+    225.36,
+    509.04,
+    245.04
+   ],
+   "label": "table",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    10.56,
+    246.72,
+    509.76,
+    333.36
+   ],
+   "label": "table",
+   "score": 0.577
+  },
+  {
+   "bbox": [
+    10.32,
+    328.8,
+    121.68,
+    337.68
+   ],
+   "label": "figure_title",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    8.64,
+    339.84,
+    511.68,
+    726.24
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    364.8,
+    727.92,
+    443.04,
+    735.6
+   ],
+   "label": "footer",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    360.48,
+    727.44,
+    446.16,
+    760.32
+   ],
+   "label": "image",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    0.96,
+    767.28,
+    362.16,
+    779.04
+   ],
+   "label": "footer",
+   "score": 0.834
+  },
+  {
+   "bbox": [
+    453.84,
+    767.28,
+    515.76,
+    778.08
+   ],
+   "label": "footer",
+   "score": 0.842
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 131,
+ "page_id": "8da967d430e3c03d-p0131",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    10.8,
+    112.8,
+    506.4,
+    173.28
+   ],
+   "block": "p014",
+   "html": "<table><tr><td rowspan=\"5\"><img src=\"imgs/img_in_image_box_434_544_514_637.jpg\" alt=\"Image\"\" /></td><td>Type of Enterprise</td><td>Micro</td><td>Small</td><td>Medium</td></tr><tr><td>Manufacturing</td><td>A</td><td>B</td><td>C</td></tr><tr><td>Services</td><td>D</td><td>E</td><td>F</td></tr><tr><td>LIAN</td><td colspan=\"3\">AS1200000121</td></tr><tr><td colspan=\"4\">GM-DIC - GOLAGHAT</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Enterprise"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Micro"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Small"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Medium"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LIAN"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "AS1200000121"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "GM-DIC - GOLAGHAT"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    10.32,
+    191.76,
+    228.96,
+    214.56
+   ],
+   "block": "p015",
+   "html": "Udyog Andhaar Number\nAS12E0000121\nName of Enterprise\nB.R. CONSTRUCTION",
+   "rows": []
+  },
+  {
+   "bbox": [
+    11.28,
+    225.36,
+    509.04,
+    245.04
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Flat/Door/Block No.</td><td>Name of Premises/Building Village</td><td>Road/Street/ Lane</td><td>Area/Locality</td><td>City</td><td>Pin</td><td>State</td><td>District</td><td></td></tr><tr><td>1</td><td>30</td><td>Ward No. 1, Uday Negor</td><td>NH 37</td><td>Bokhatat</td><td>Golaghat</td><td>785612</td><td>ASSAM</td><td>OOLACHAT</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Flat/Door/Block No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Premises/Building Village"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road/Street/ Lane"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Area/Locality"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pin"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ward No. 1, Uday Negor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NH 37"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bokhatat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Golaghat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "785612"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "OOLACHAT"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    10.56,
+    246.72,
+    509.76,
+    333.36
+   ],
+   "block": "p017",
+   "html": "<table><tr><td rowspan=\"3\">Official Address of Enterprise</td><td colspan=\"6\">WARD NO.1, UDAY NAGAR, PO BOKAKHAT</td></tr><tr><td>District</td><td>GCLAGHAT</td><td>State</td><td>ASSAM</td><td>PIN</td><td>785612</td></tr><tr><td>Mobile No:</td><td>9438154314</td><td>Email:</td><td colspan=\"3\">br.constructions1@gmail.com</td></tr><tr><td>Date of commencement</td><td>15/01/2012</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Major Activity</td><td>SERVICE3</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Enterprise Type</td><td>Small</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Previous Registration details if any</td><td>EM-2: 18182201457</td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "Official Address of Enterprise"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "WARD NO.1, UDAY NAGAR, PO BOKAKHAT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GCLAGHAT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "785612"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile No:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9438154314"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email:"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "br.constructions1@gmail.com"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of commencement"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/01/2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Major Activity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SERVICE3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Enterprise Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Small"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Previous Registration details if any"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EM-2: 18182201457"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    8.64,
+    339.84,
+    511.68,
+    726.24
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>BN</td><td>NIC 2 Digit</td><td>NIC 4 Digit</td><td>NIC 5 Digit Code</td><td>Activity Type</td></tr><tr><td>1</td><td>17 - Manufacture of paper and paper products</td><td>1702 - Manufacture of corrugated paper and paperboard and containers of paper and paperboard</td><td>17022 - Manufacture of corrugated paper board containers</td><td>Manufacturing</td></tr><tr><td>2</td><td>18 - Printing and reproduction of recorded media</td><td>1811 - Printing</td><td>18115 - Printing directly onto textiles, flexographic plastic, glass, metal, wood and ceramics</td><td>Manufacturing</td></tr><tr><td>3</td><td>20 - Manufacture of chemicals and chemical products</td><td>2012 - Manufacture of fertilizers and nitrogen compounds</td><td>20123 - Manufacture of associated nitrogen products (nitric and sulphonibic acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium)</td><td>Manufacturing</td></tr><tr><td>4</td><td>22 - Manufacture of rubber and plastics products</td><td>2220 - Manufacture of plastics products</td><td>22203 - Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, carboys, bottles etc)</td><td>Manufacturing</td></tr><tr><td>5</td><td>24 - Manufacture of basic metals</td><td>2410 - Manufacture of basic iron and steel</td><td>24109 - Manufacture of other basic iron and steel n. e.c</td><td>Manufacturing</td></tr><tr><td>6</td><td>24 - Manufacture of basic metals</td><td>2420 - Manufacture of basic precious and other non-ferrous metals</td><td>24202 - Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys</td><td>Manufacturing</td></tr><tr><td>7</td><td>25 - Manufacture of fabricated metal products, except machinery and equipment</td><td>2511 - Manufacture of structural metal products</td><td>25112 - Manufacture of metal frameworks or skeletons for construction and parts thereof (flowers, meats, trusses, bridges etc.)</td><td>Manufacturing</td></tr><tr><td>8</td><td>26 - Manufacture of computer, electronic and optical products</td><td>2610 - Manufacture of electronic components</td><td>26109 - Manufacture of other electronic components n. e.c</td><td>Manufacturing</td></tr><tr><td>9</td><td>27 - Manufacture of electrical equipment</td><td>2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus</td><td>27102 - Manufacture of electric power distribution transformers, arc-welding transformers, fluorescent ballasts, transmission and distribution voltage regulators</td><td>Manufacturing</td></tr><tr><td>10</td><td>27 - Manufacture of electrical equipment</td><td>2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus</td><td>27104 - Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits in g. switches, fuses, voltage limiters, surge suppressors, junction boxes etc.) for a voltage exceeding 1000 volts, similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors</td><td>Manufacturing</td></tr><tr><td>11</td><td>27 - Manufacture of electrical equipment</td><td>2720 - Manufacture of batteries and accumulators</td><td>27201 - Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide, silver oxide or other material</td><td>Manufacturing</td></tr><tr><td>12</td><td>27 - Manufacture of electrical equipment</td><td>2732 - Manufacture of other electronic and electric wires and cables</td><td>27320 - Manufacture of other electronic and electric wires and cables (insulated wire and cable made of steel, copper, aluminium)</td><td>Manufacturing</td></tr><tr><td>13</td><td>27 - Manufacture of electrical equipment</td><td>2740 - Manufacture of electric lighting equipment</td><td>27400 - Manufacture of electric lighting equipment</td><td>Manufacturing</td></tr><tr><td>14</td><td>33 - Repair and installation of machinery and equipment</td><td>3314 - Repair of electrical equipment</td><td>33140 - Repair of electrical equipment</td><td>Manufacturing</td></tr><tr><td>15</td><td></td><td></td><td>33190 - Repair of other equipment</td><td>Manufacturing</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 2 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 4 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 5 Digit Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Activity Type"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17 - Manufacture of paper and paper products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1702 - Manufacture of corrugated paper and paperboard and containers of paper and paperboard"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17022 - Manufacture of corrugated paper board containers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18 - Printing and reproduction of recorded media"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1811 - Printing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18115 - Printing directly onto textiles, flexographic plastic, glass, metal, wood and ceramics"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20 - Manufacture of chemicals and chemical products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2012 - Manufacture of fertilizers and nitrogen compounds"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20123 - Manufacture of associated nitrogen products (nitric and sulphonibic acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22 - Manufacture of rubber and plastics products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2220 - Manufacture of plastics products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22203 - Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, carboys, bottles etc)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24 - Manufacture of basic metals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2410 - Manufacture of basic iron and steel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24109 - Manufacture of other basic iron and steel n. e.c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24 - Manufacture of basic metals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2420 - Manufacture of basic precious and other non-ferrous metals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24202 - Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25 - Manufacture of fabricated metal products, except machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2511 - Manufacture of structural metal products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25112 - Manufacture of metal frameworks or skeletons for construction and parts thereof (flowers, meats, trusses, bridges etc.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26 - Manufacture of computer, electronic and optical products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2610 - Manufacture of electronic components"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26109 - Manufacture of other electronic components n. e.c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27 - Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27102 - Manufacture of electric power distribution transformers, arc-welding transformers, fluorescent ballasts, transmission and distribution voltage regulators"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27 - Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27104 - Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits in g. switches, fuses, voltage limiters, surge suppressors, junction boxes etc.) for a voltage exceeding 1000 volts, similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27 - Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2720 - Manufacture of batteries and accumulators"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27201 - Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide, silver oxide or other material"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27 - Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2732 - Manufacture of other electronic and electric wires and cables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27320 - Manufacture of other electronic and electric wires and cables (insulated wire and cable made of steel, copper, aluminium)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27 - Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2740 - Manufacture of electric lighting equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27400 - Manufacture of electric lighting equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33 - Repair and installation of machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3314 - Repair of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33140 - Repair of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33190 - Repair of other equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "1934, 11월 26일 옥천시 32번\n2023年1月1日星期日\nMSME\nUdyog Aadhaar\nTHRU\nUdyog Aadhaar Registration Certificate\nLocation of Plant Details\nभारत सरकार\nGovt. of India\nसूक्ष्म, लागू और महत्व अध्यम मंत्रालय\nMINISTRY OF MICRO, SMALL & MEDIUM ENTERPRISES\n\n\n\n\nउद्योग आधार\n | Type of Enterprise | Micro | Small | Medium\nManufacturing | A | B | C\nServices | D | E | F\nLIAN | AS1200000121\nGM-DIC - GOLAGHAT\n\nFlat/Door/Block No. | Name of Premises/Building Village | Road/Street/ Lane | Area/Locality | City | Pin | State | District | \n1 | 30 | Ward No. 1, Uday Negor | NH 37 | Bokhatat | Golaghat | 785612 | ASSAM | OOLACHAT\nOfficial Address of Enterprise | WARD NO.1, UDAY NAGAR, PO BOKAKHAT\nDistrict | GCLAGHAT | State | ASSAM | PIN | 785612\nMobile No: | 9438154314 | Email: | br.constructions1@gmail.com\nDate of commencement | 15/01/2012 |  |  |  |  | \nMajor Activity | SERVICE3 |  |  |  |  | \nEnterprise Type | Small |  |  |  |  | \nPrevious Registration details if any | EM-2: 18182201457 |  |  |  |  | \nNational Industry Classification Code\nBN | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit Code | Activity Type\n1 | 17 - Manufacture of paper and paper products | 1702 - Manufacture of corrugated paper and paperboard and containers of paper and paperboard | 17022 - Manufacture of corrugated paper board containers | Manufacturing\n2 | 18 - Printing and reproduction of recorded media | 1811 - Printing | 18115 - Printing directly onto textiles, flexographic plastic, glass, metal, wood and ceramics | Manufacturing\n3 | 20 - Manufacture of chemicals and chemical products | 2012 - Manufacture of fertilizers and nitrogen compounds | 20123 - Manufacture of associated nitrogen products (nitric and sulphonibic acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium) | Manufacturing\n4 | 22 - Manufacture of rubber and plastics products | 2220 - Manufacture of plastics products | 22203 - Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, carboys, bottles etc) | Manufacturing\n5 | 24 - Manufacture of basic metals | 2410 - Manufacture of basic iron and steel | 24109 - Manufacture of other basic iron and steel n. e.c | Manufacturing\n6 | 24 - Manufacture of basic metals | 2420 - Manufacture of basic precious and other non-ferrous metals | 24202 - Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys | Manufacturing\n7 | 25 - Manufacture of fabricated metal products, except machinery and equipment | 2511 - Manufacture of structural metal products | 25112 - Manufacture of metal frameworks or skeletons for construction and parts thereof (flowers, meats, trusses, bridges etc.) | Manufacturing\n8 | 26 - Manufacture of computer, electronic and optical products | 2610 - Manufacture of electronic components | 26109 - Manufacture of other electronic components n. e.c | Manufacturing\n9 | 27 - Manufacture of electrical equipment | 2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27102 - Manufacture of electric power distribution transformers, arc-welding transformers, fluorescent ballasts, transmission and distribution voltage regulators | Manufacturing\n10 | 27 - Manufacture of electrical equipment | 2710 - Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27104 - Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits in g. switches, fuses, voltage limiters, surge suppressors, junction boxes etc.) for a voltage exceeding 1000 volts, similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors | Manufacturing\n11 | 27 - Manufacture of electrical equipment | 2720 - Manufacture of batteries and accumulators | 27201 - Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide, silver oxide or other material | Manufacturing\n12 | 27 - Manufacture of electrical equipment | 2732 - Manufacture of other electronic and electric wires and cables | 27320 - Manufacture of other electronic and electric wires and cables (insulated wire and cable made of steel, copper, aluminium) | Manufacturing\n13 | 27 - Manufacture of electrical equipment | 2740 - Manufacture of electric lighting equipment | 27400 - Manufacture of electric lighting equipment | Manufacturing\n14 | 33 - Repair and installation of machinery and equipment | 3314 - Repair of electrical equipment | 33140 - Repair of electrical equipment | Manufacturing\n15 |  |  | 33190 - Repair of other equipment | Manufacturing\n\nwww.cnki.net\nhttps://udyamregistration.gov.in/UA/PrintAssistAcknowledgment.aspx\n20-10-2020"
+}

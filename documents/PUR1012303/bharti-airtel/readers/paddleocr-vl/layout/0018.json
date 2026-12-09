@@ -1,0 +1,544 @@
+{
+ "answer_key": "5974d7670a14af941cb8d08c58e1c53b8dda6ca8772b8170be445b8aeeb58a05",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    37.67,
+    57.59,
+    364.68,
+    71.75
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer"
+  },
+  {
+   "bbox": [
+    38.15,
+    141.33,
+    325.57,
+    155.49
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "अतिरिक्त विशिष्टि दस्तावेज /Additional Specification Documents"
+  },
+  {
+   "bbox": [
+    37.67,
+    187.88,
+    365.4,
+    202.52
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "परेषिती/रिपोर्टिंग अधिकारी /Consignees/Reporting Officer and Quantity"
+  },
+  {
+   "bbox": [
+    38.39,
+    342.41,
+    526.62,
+    383.69
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Internet Bandwidth And Replication Service - Internet Leased Line; Government Service Provider, Private Service Provider; Class A; National Long Distance (NLD); Item No 20 One Time Cost For Installation And Commissioning Of 1 Gbps ILL (1 )"
+  },
+  {
+   "bbox": [
+    37.91,
+    393.29,
+    242.08,
+    407.44
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "तकनीकी विशिष्टियाँ /Technical Specifications"
+  },
+  {
+   "bbox": [
+    40.31,
+    83.5,
+    554.21,
+    119.5
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer | No"
+  },
+  {
+   "bbox": [
+    39.59,
+    212.6,
+    553.25,
+    332.82
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "क्र.सं./S.No. | परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer | पता/Address | संसाधनों की मात्रा / Number of Links | अतिरिक्त आवश्यकता /Additional Requirement\n1 | Prem Kumar Pandey | 785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562 | 1 | • Number of months for which service is required : 60"
+  },
+  {
+   "bbox": [
+    40.07,
+    417.28,
+    553.97,
+    780.57
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "विवरण/ Specification | मूल्य/ Values\nकोर / Core\nType of Service | Internet Leased Line\nTypes of Service providers | Government Service provider , Private Service provider\nLicense of Internet lease line (ILL) | Class A\nLicense of Lease Line (LL/PP) | National long Distance (NLD)\nBandwidth Capacity ( In Mbps) | Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL\nDDOS with Internet Lease line Services | NO\nLatency within India | Less than 60 ms\nLatency outside India | Less than 180 ms\nPacket Drop ( In percentage ) | less than 1\nType of Media | Fibre\nLink Type( Manageability) | Managed\nStatic IP required ( For ILL) | 64\nRouter/ Networking Accessories | Provided by Seller\nएडऑन /Addon(s)"
+  },
+  {
+   "bbox": [
+    345.72,
+    792.81,
+    413.14,
+    839.6
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    551.57,
+    812.25,
+    566.69,
+    820.64
+   ],
+   "id": "p010",
+   "label": "number",
+   "order": null,
+   "text": "5 / 8"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "327cd7d7520df80fe55ac3014df0e0aafc3751eeafb7c5b3e5b5da984f9ac740",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    37.67,
+    57.59,
+    364.68,
+    71.75
+   ],
+   "label": "text",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    40.31,
+    83.5,
+    554.21,
+    119.5
+   ],
+   "label": "table",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    38.15,
+    141.33,
+    325.57,
+    155.49
+   ],
+   "label": "text",
+   "score": 0.863
+  },
+  {
+   "bbox": [
+    37.67,
+    187.88,
+    365.4,
+    202.52
+   ],
+   "label": "text",
+   "score": 0.782
+  },
+  {
+   "bbox": [
+    39.59,
+    212.6,
+    553.25,
+    332.82
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    38.39,
+    342.41,
+    526.62,
+    383.69
+   ],
+   "label": "text",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    37.91,
+    393.29,
+    242.08,
+    407.44
+   ],
+   "label": "text",
+   "score": 0.581
+  },
+  {
+   "bbox": [
+    40.07,
+    417.28,
+    553.97,
+    780.57
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    345.72,
+    792.81,
+    413.14,
+    839.6
+   ],
+   "label": "footer_image",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    551.57,
+    812.25,
+    566.69,
+    820.64
+   ],
+   "label": "number",
+   "score": 0.962
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 18,
+ "page_id": "c5fbca510b61714a-p0018",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    40.31,
+    83.5,
+    554.21,
+    119.5
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer</td><td>No</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    39.59,
+    212.6,
+    553.25,
+    332.82
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>क्र.सं./S.No.</td><td>परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer</td><td>पता/Address</td><td>संसाधनों की मात्रा / Number of Links</td><td>अतिरिक्त आवश्यकता /Additional Requirement</td></tr><tr><td>1</td><td>Prem Kumar Pandey</td><td>785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562</td><td>1</td><td>• Number of months for which service is required : 60</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "क्र.सं./S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता/Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संसाधनों की मात्रा / Number of Links"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "अतिरिक्त आवश्यकता /Additional Requirement"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Prem Kumar Pandey"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "• Number of months for which service is required : 60"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    40.07,
+    417.28,
+    553.97,
+    780.57
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>विवरण/ Specification</td><td>मूल्य/ Values</td></tr><tr><td colspan=\"2\">कोर / Core</td></tr><tr><td>Type of Service</td><td>Internet Leased Line</td></tr><tr><td>Types of Service providers</td><td>Government Service provider , Private Service provider</td></tr><tr><td>License of Internet lease line (ILL)</td><td>Class A</td></tr><tr><td>License of Lease Line (LL/PP)</td><td>National long Distance (NLD)</td></tr><tr><td>Bandwidth Capacity ( In Mbps)</td><td>Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL</td></tr><tr><td>DDOS with Internet Lease line Services</td><td>NO</td></tr><tr><td>Latency within India</td><td>Less than 60 ms</td></tr><tr><td>Latency outside India</td><td>Less than 180 ms</td></tr><tr><td>Packet Drop ( In percentage )</td><td>less than 1</td></tr><tr><td>Type of Media</td><td>Fibre</td></tr><tr><td>Link Type( Manageability)</td><td>Managed</td></tr><tr><td>Static IP required ( For ILL)</td><td>64</td></tr><tr><td>Router/ Networking Accessories</td><td>Provided by Seller</td></tr><tr><td colspan=\"2\">एडऑन /Addon(s)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विवरण/ Specification"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्य/ Values"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "कोर / Core"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Service"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Internet Leased Line"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Types of Service providers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Government Service provider , Private Service provider"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "License of Internet lease line (ILL)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Class A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "License of Lease Line (LL/PP)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "National long Distance (NLD)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth Capacity ( In Mbps)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DDOS with Internet Lease line Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Latency within India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less than 60 ms"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Latency outside India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less than 180 ms"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Packet Drop ( In percentage )"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "less than 1"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Media"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fibre"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Link Type( Manageability)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Managed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Static IP required ( For ILL)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Router/ Networking Accessories"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provided by Seller"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "एडऑन /Addon(s)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer\nअतिरिक्त विशिष्टि दस्तावेज /Additional Specification Documents\nपरेषिती/रिपोर्टिंग अधिकारी /Consignees/Reporting Officer and Quantity\nInternet Bandwidth And Replication Service - Internet Leased Line; Government Service Provider, Private Service Provider; Class A; National Long Distance (NLD); Item No 20 One Time Cost For Installation And Commissioning Of 1 Gbps ILL (1 )\nतकनीकी विशिष्टियाँ /Technical Specifications\nक्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer | No\nक्र.सं./S.No. | परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer | पता/Address | संसाधनों की मात्रा / Number of Links | अतिरिक्त आवश्यकता /Additional Requirement\n1 | Prem Kumar Pandey | 785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562 | 1 | • Number of months for which service is required : 60\nविवरण/ Specification | मूल्य/ Values\nकोर / Core\nType of Service | Internet Leased Line\nTypes of Service providers | Government Service provider , Private Service provider\nLicense of Internet lease line (ILL) | Class A\nLicense of Lease Line (LL/PP) | National long Distance (NLD)\nBandwidth Capacity ( In Mbps) | Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL\nDDOS with Internet Lease line Services | NO\nLatency within India | Less than 60 ms\nLatency outside India | Less than 180 ms\nPacket Drop ( In percentage ) | less than 1\nType of Media | Fibre\nLink Type( Manageability) | Managed\nStatic IP required ( For ILL) | 64\nRouter/ Networking Accessories | Provided by Seller\nएडऑन /Addon(s)\n\n5 / 8"
+}

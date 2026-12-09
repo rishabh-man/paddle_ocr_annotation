@@ -1,0 +1,1079 @@
+{
+ "answer_key": "f0cb474c1f1fed25c0f95d53525f4666764820279167e01ba16075ac0deba27b",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    49.92,
+    40.55,
+    317.28,
+    69.58
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Name of Assessee\nFather's Name\nSURAJIT MAHANTA\nLAKSHMI KANTA MAHANTA"
+  },
+  {
+   "bbox": [
+    49.44,
+    71.98,
+    229.44,
+    108.7
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Address\nStatus\nIndividual\nWard"
+  },
+  {
+   "bbox": [
+    348.72,
+    83.5,
+    529.44,
+    138.93
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Assessment Year\n2023-2024\nYear Ended\n31.3.2023\nDate of Birth\n03/05/1966\nGender\nMale"
+  },
+  {
+   "bbox": [
+    48.72,
+    123.09,
+    534.0,
+    222.43
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Residential Status\nResident\nGender\nMale\nParticular of Business\nWhole Sale cum Retail\nNature of Business\nWHOLESALE AND RETAIL TRADE-Wholesale of other products n.e.c(09027)\nStock Valuation Method\nMarket Price\nFiling Status\nOriginal\nLast Year Return Filed u/s\nNormal\nAadhaar No:\n367237253723\nMobile No Linked with"
+  },
+  {
+   "bbox": [
+    302.4,
+    207.56,
+    407.28,
+    232.51
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Mobile No Linked with\nAadhaar:"
+  },
+  {
+   "bbox": [
+    50.16,
+    230.11,
+    481.44,
+    258.66
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Bank Name\nSTATE BANK OF INDIA, CHANDMARI,REGALIA COMPLEX, A/C NO:10029433110 ,Type: Saving ,IFSC: SBIN0013248"
+  },
+  {
+   "bbox": [
+    49.92,
+    256.02,
+    76.08,
+    269.46
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Tele:"
+  },
+  {
+   "bbox": [
+    156.0,
+    280.26,
+    434.4,
+    295.14
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "Computation of Total Income [As per Normal Provisions]"
+  },
+  {
+   "bbox": [
+    48.96,
+    414.39,
+    197.04,
+    429.75
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Profit as per Profit and Loss a/c"
+  },
+  {
+   "bbox": [
+    47.76,
+    441.98,
+    542.64,
+    459.74
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Income from Other Sources (Chapter IV F) 2040"
+  },
+  {
+   "bbox": [
+    471.84,
+    651.94,
+    543.12,
+    694.65
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "121685\n421103\n421100"
+  },
+  {
+   "bbox": [
+    49.44,
+    665.38,
+    117.12,
+    678.33
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Total Income"
+  },
+  {
+   "bbox": [
+    49.92,
+    681.69,
+    429.84,
+    708.09
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Round off u/s 288 A\nAdjusted total income (ATI) is not more than Rs. 20 lakh hence AMT not applicable."
+  },
+  {
+   "bbox": [
+    481.2,
+    728.24,
+    520.8,
+    760.4
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "I am"
+  },
+  {
+   "bbox": [
+    431.76,
+    758.72,
+    557.04,
+    807.67
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    523.2,
+    20.88,
+    568.56,
+    75.82
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    48.24,
+    304.01,
+    540.96,
+    321.77
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "Income from House Property (Chapter IV C) | -150002"
+  },
+  {
+   "bbox": [
+    48.96,
+    330.41,
+    540.0,
+    365.2
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "Self Occupied Property | \nInterest u/s 24(b) (150002) | -150002"
+  },
+  {
+   "bbox": [
+    48.72,
+    373.36,
+    541.92,
+    402.87
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "Income from Business or Profession (Chapter IV D) |  | 690750\nIncome u/s 44AD | 690750 | "
+  },
+  {
+   "bbox": [
+    48.48,
+    469.1,
+    542.88,
+    515.41
+   ],
+   "id": "p020",
+   "label": "table",
+   "order": null,
+   "text": "Interest From Saving Bank A/c | 2040 | \nGross Total Income |  | 542788"
+  },
+  {
+   "bbox": [
+    49.2,
+    526.93,
+    544.08,
+    655.06
+   ],
+   "id": "p021",
+   "label": "table",
+   "order": null,
+   "text": "Less: Deductions (Chapter VI-A) |  | \nu/s 80C |  | \nFive Year FDR | 114645 | \n |  | 114645\nu/s 80TTA (Interest From Saving Bank Account.) |  | 2040\nu/s 80D |  | \nOwn Family Preventive Health Checkup | 5000 | \nTotal Payment Rs. | 5000 | \n |  | 5000"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3472,
+  "sha256": "f0fdc9e59b1701585c84c874c8db527f632c345f2fa27194936afef694cfe04d",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    523.2,
+    20.88,
+    568.56,
+    75.82
+   ],
+   "label": "image",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    49.92,
+    40.55,
+    317.28,
+    69.58
+   ],
+   "label": "text",
+   "score": 0.442
+  },
+  {
+   "bbox": [
+    49.44,
+    71.98,
+    229.44,
+    108.7
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    179.76,
+    82.78,
+    226.8,
+    96.22
+   ],
+   "label": "text",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    348.72,
+    83.5,
+    529.44,
+    138.93
+   ],
+   "label": "text",
+   "score": 0.468
+  },
+  {
+   "bbox": [
+    48.72,
+    123.09,
+    534.0,
+    222.43
+   ],
+   "label": "text",
+   "score": 0.625
+  },
+  {
+   "bbox": [
+    50.16,
+    189.32,
+    250.8,
+    220.51
+   ],
+   "label": "text",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    50.4,
+    230.83,
+    107.52,
+    244.75
+   ],
+   "label": "text",
+   "score": 0.405
+  },
+  {
+   "bbox": [
+    302.4,
+    207.56,
+    407.28,
+    232.51
+   ],
+   "label": "text",
+   "score": 0.411
+  },
+  {
+   "bbox": [
+    50.16,
+    230.11,
+    481.44,
+    258.66
+   ],
+   "label": "text",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    49.92,
+    256.02,
+    76.08,
+    269.46
+   ],
+   "label": "text",
+   "score": 0.631
+  },
+  {
+   "bbox": [
+    156.0,
+    280.26,
+    434.4,
+    295.14
+   ],
+   "label": "paragraph_title",
+   "score": 0.697
+  },
+  {
+   "bbox": [
+    48.24,
+    304.01,
+    540.96,
+    321.77
+   ],
+   "label": "table",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    49.2,
+    304.49,
+    264.0,
+    319.61
+   ],
+   "label": "text",
+   "score": 0.599
+  },
+  {
+   "bbox": [
+    499.68,
+    306.89,
+    541.2,
+    320.57
+   ],
+   "label": "text",
+   "score": 0.377
+  },
+  {
+   "bbox": [
+    48.96,
+    330.41,
+    540.0,
+    365.2
+   ],
+   "label": "table",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    48.96,
+    332.09,
+    174.48,
+    360.88
+   ],
+   "label": "text",
+   "score": 0.546
+  },
+  {
+   "bbox": [
+    393.12,
+    347.2,
+    466.08,
+    363.04
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    420.24,
+    347.68,
+    465.12,
+    362.08
+   ],
+   "label": "text",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    48.72,
+    373.36,
+    541.92,
+    402.87
+   ],
+   "label": "table",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    48.72,
+    372.88,
+    300.72,
+    402.15
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    503.28,
+    375.52,
+    541.44,
+    389.44
+   ],
+   "label": "text",
+   "score": 0.433
+  },
+  {
+   "bbox": [
+    425.04,
+    388.96,
+    464.16,
+    403.35
+   ],
+   "label": "text",
+   "score": 0.426
+  },
+  {
+   "bbox": [
+    48.96,
+    414.39,
+    197.04,
+    429.75
+   ],
+   "label": "text",
+   "score": 0.499
+  },
+  {
+   "bbox": [
+    48.48,
+    442.22,
+    256.8,
+    457.82
+   ],
+   "label": "text",
+   "score": 0.663
+  },
+  {
+   "bbox": [
+    47.76,
+    441.98,
+    542.64,
+    459.74
+   ],
+   "label": "text",
+   "score": 0.402
+  },
+  {
+   "bbox": [
+    512.88,
+    445.34,
+    540.72,
+    458.54
+   ],
+   "label": "text",
+   "score": 0.373
+  },
+  {
+   "bbox": [
+    48.96,
+    470.06,
+    192.72,
+    485.18
+   ],
+   "label": "text",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    435.12,
+    472.7,
+    464.16,
+    486.37
+   ],
+   "label": "text",
+   "score": 0.419
+  },
+  {
+   "bbox": [
+    48.48,
+    469.1,
+    542.88,
+    515.41
+   ],
+   "label": "table",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    48.96,
+    498.61,
+    148.8,
+    513.01
+   ],
+   "label": "text",
+   "score": 0.648
+  },
+  {
+   "bbox": [
+    502.56,
+    501.49,
+    541.2,
+    514.45
+   ],
+   "label": "text",
+   "score": 0.447
+  },
+  {
+   "bbox": [
+    48.72,
+    497.65,
+    542.88,
+    515.17
+   ],
+   "label": "table",
+   "score": 0.358
+  },
+  {
+   "bbox": [
+    48.24,
+    525.97,
+    209.76,
+    568.68
+   ],
+   "label": "text",
+   "score": 0.378
+  },
+  {
+   "bbox": [
+    346.32,
+    555.72,
+    384.96,
+    568.68
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    49.2,
+    526.93,
+    544.08,
+    655.06
+   ],
+   "label": "table",
+   "score": 0.376
+  },
+  {
+   "bbox": [
+    424.56,
+    569.16,
+    463.68,
+    596.75
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    48.72,
+    594.11,
+    233.76,
+    639.22
+   ],
+   "label": "text",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    355.44,
+    610.19,
+    387.36,
+    637.3
+   ],
+   "label": "text",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    435.84,
+    638.74,
+    464.4,
+    651.94
+   ],
+   "label": "text",
+   "score": 0.389
+  },
+  {
+   "bbox": [
+    471.84,
+    651.94,
+    543.12,
+    694.65
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    49.44,
+    665.38,
+    117.12,
+    678.33
+   ],
+   "label": "text",
+   "score": 0.472
+  },
+  {
+   "bbox": [
+    500.16,
+    652.66,
+    542.4,
+    694.41
+   ],
+   "label": "text",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    49.68,
+    679.29,
+    143.28,
+    691.77
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    49.92,
+    681.69,
+    429.84,
+    708.09
+   ],
+   "label": "text",
+   "score": 0.65
+  },
+  {
+   "bbox": [
+    481.2,
+    728.24,
+    520.8,
+    760.4
+   ],
+   "label": "text",
+   "score": 0.791
+  },
+  {
+   "bbox": [
+    431.76,
+    758.72,
+    557.04,
+    807.67
+   ],
+   "label": "text",
+   "score": 0.927
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 39,
+ "page_id": "54a05e0e1699993a-p0039",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    48.24,
+    304.01,
+    540.96,
+    321.77
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>Income from House Property (Chapter IV C)</td><td>-150002</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income from House Property (Chapter IV C)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-150002"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    48.96,
+    330.41,
+    540.0,
+    365.2
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>Self Occupied Property</td><td></td></tr><tr><td>Interest u/s 24(b) (150002)</td><td>-150002</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Self Occupied Property"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest u/s 24(b) (150002)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-150002"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    48.72,
+    373.36,
+    541.92,
+    402.87
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>Income from Business or Profession (Chapter IV D)</td><td></td><td>690750</td></tr><tr><td>Income u/s 44AD</td><td>690750</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income from Business or Profession (Chapter IV D)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690750"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income u/s 44AD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690750"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    48.48,
+    469.1,
+    542.88,
+    515.41
+   ],
+   "block": "p020",
+   "html": "<table><tr><td>Interest From Saving Bank A/c</td><td>2040</td><td></td></tr><tr><td>Gross Total Income</td><td></td><td>542788</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest From Saving Bank A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2040"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "542788"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    49.2,
+    526.93,
+    544.08,
+    655.06
+   ],
+   "block": "p021",
+   "html": "<table><tr><td>Less: Deductions (Chapter VI-A)</td><td></td><td></td></tr><tr><td>u/s 80C</td><td></td><td></td></tr><tr><td>Five Year FDR</td><td>114645</td><td></td></tr><tr><td></td><td></td><td>114645</td></tr><tr><td>u/s 80TTA (Interest From Saving Bank Account.)</td><td></td><td>2040</td></tr><tr><td>u/s 80D</td><td></td><td></td></tr><tr><td>Own Family Preventive Health Checkup</td><td>5000</td><td></td></tr><tr><td>Total Payment Rs.</td><td>5000</td><td></td></tr><tr><td></td><td></td><td>5000</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less: Deductions (Chapter VI-A)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "u/s 80C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Five Year FDR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "114645"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "114645"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "u/s 80TTA (Interest From Saving Bank Account.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2040"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "u/s 80D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Own Family Preventive Health Checkup"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Payment Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5000"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Name of Assessee\nFather's Name\nSURAJIT MAHANTA\nLAKSHMI KANTA MAHANTA\nAddress\nStatus\nIndividual\nWard\nAssessment Year\n2023-2024\nYear Ended\n31.3.2023\nDate of Birth\n03/05/1966\nGender\nMale\nResidential Status\nResident\nGender\nMale\nParticular of Business\nWhole Sale cum Retail\nNature of Business\nWHOLESALE AND RETAIL TRADE-Wholesale of other products n.e.c(09027)\nStock Valuation Method\nMarket Price\nFiling Status\nOriginal\nLast Year Return Filed u/s\nNormal\nAadhaar No:\n367237253723\nMobile No Linked with\nMobile No Linked with\nAadhaar:\nBank Name\nSTATE BANK OF INDIA, CHANDMARI,REGALIA COMPLEX, A/C NO:10029433110 ,Type: Saving ,IFSC: SBIN0013248\nTele:\nComputation of Total Income [As per Normal Provisions]\nProfit as per Profit and Loss a/c\nIncome from Other Sources (Chapter IV F) 2040\n121685\n421103\n421100\nTotal Income\nRound off u/s 288 A\nAdjusted total income (ATI) is not more than Rs. 20 lakh hence AMT not applicable.\nI am\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nIncome from House Property (Chapter IV C) | -150002\nSelf Occupied Property | \nInterest u/s 24(b) (150002) | -150002\nIncome from Business or Profession (Chapter IV D) |  | 690750\nIncome u/s 44AD | 690750 | \nInterest From Saving Bank A/c | 2040 | \nGross Total Income |  | 542788\nLess: Deductions (Chapter VI-A) |  | \nu/s 80C |  | \nFive Year FDR | 114645 | \n |  | 114645\nu/s 80TTA (Interest From Saving Bank Account.) |  | 2040\nu/s 80D |  | \nOwn Family Preventive Health Checkup | 5000 | \nTotal Payment Rs. | 5000 | \n |  | 5000"
+}

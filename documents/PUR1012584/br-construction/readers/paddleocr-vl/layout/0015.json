@@ -1,0 +1,562 @@
+{
+ "answer_key": "368de38bf5ff99cd4e1fceecc232667986d3ee2afe38e5fdf71c746fd47587b7",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    166.08,
+    66.0,
+    330.48,
+    80.4
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "GOVERNMENT OF ASSAM"
+  },
+  {
+   "bbox": [
+    39.84,
+    79.44,
+    441.84,
+    96.0
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "OFFICE OF THE REGISTRAR OF FIRMS & SOCIETIES, ASSAM, GUWAHATI"
+  },
+  {
+   "bbox": [
+    280.32,
+    34.32,
+    358.32,
+    123.84
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "SSAM\nCIETIES ASSA"
+  },
+  {
+   "bbox": [
+    8.88,
+    101.28,
+    461.04,
+    136.56
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Memo NRF.282/2014-15/ 6/2 F.S. Dated Guwahati, the 14/10/2014.\nCERTIFIED COPY OF REGISTRAR OF FIRMS, ASSAM\n[400]"
+  },
+  {
+   "bbox": [
+    9.6,
+    148.56,
+    305.52,
+    161.76
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Number of the Firms on the Register: RF/GOLA/168/A/09 OF 2014-2015"
+  },
+  {
+   "bbox": [
+    10.32,
+    162.0,
+    456.72,
+    223.2
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Name of the Firm:- M/S B.R. CONSTRUCTION (Contractual work i.e. Civil electrical engineering mechanics)\nDate of Establishment:- 06-01-2012 and order supplier etc. and doing such other business or business/\nDuration of the Firm:- Unlimited\nHow Dissolved:-"
+  },
+  {
+   "bbox": [
+    10.56,
+    214.56,
+    79.68,
+    227.04
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "How Dissolved -"
+  },
+  {
+   "bbox": [
+    11.76,
+    227.76,
+    478.32,
+    699.84
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Serial No. of documents 1 | Date of filling or registration 14-10-2014 | Description of documents filled the statement on Form No. 1 under section 50 the I.P. Act, 1942\nName and address of the partners and date of joining or changes\nSl. No. | Name | Address permanent | Date of joining | Date of changes\n1. | Sri Gaurav AgarwalS/o Lt. Debi Prasad Agarwal | Hospital Road, Bokakhal TownDist. Golaghat, Assam | 06-01-2012 | \n2. | Smt Santa Devi AgarwalWb Lt. Debi Prasad Agarwal | -OO- | -OO- | \nPlace of Business | Principal place | Other place | Date of closing or opening\n | Hospital Road,Bokakhal TownDist. Golaghat, Assam |  | Nil | (N. Chakravart) Signature of the Registrar ofGaurav AgarwalFirms\nRecording of changes of constitution or dissolution andalso withdrawal of Minor Partners | REMARKS | \n |  | Registrar of Firms, Assam,Disput, Guwahari"
+  },
+  {
+   "bbox": [
+    20.16,
+    689.28,
+    456.0,
+    705.6
+   ],
+   "id": "p009",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "N.B. Registered number of the firm should not be stated as Govt registered. It is registered under the P. Act 1932."
+  },
+  {
+   "bbox": [
+    17.52,
+    709.92,
+    204.48,
+    723.12
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Assam Govt. Press Regd. No. 91/13 - U5-5-000"
+  },
+  {
+   "bbox": [
+    335.76,
+    719.28,
+    446.88,
+    767.28
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "9a21a35ede2dff4aa6601c1f8e8e55c053054c59a2e892f43c8067055591bf61",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    166.08,
+    66.0,
+    330.48,
+    80.4
+   ],
+   "label": "doc_title",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    39.84,
+    79.44,
+    441.84,
+    96.0
+   ],
+   "label": "doc_title",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    280.32,
+    34.32,
+    358.32,
+    123.84
+   ],
+   "label": "seal",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    8.16,
+    105.36,
+    347.28,
+    120.24
+   ],
+   "label": "text",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    8.88,
+    101.28,
+    461.04,
+    136.56
+   ],
+   "label": "text",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    381.36,
+    96.72,
+    462.0,
+    129.84
+   ],
+   "label": "text",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    118.8,
+    122.4,
+    362.64,
+    136.32
+   ],
+   "label": "text",
+   "score": 0.515
+  },
+  {
+   "bbox": [
+    9.6,
+    148.56,
+    305.52,
+    161.76
+   ],
+   "label": "text",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    10.32,
+    162.0,
+    456.72,
+    223.2
+   ],
+   "label": "text",
+   "score": 0.72
+  },
+  {
+   "bbox": [
+    10.56,
+    214.56,
+    79.68,
+    227.04
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    11.76,
+    227.76,
+    478.32,
+    699.84
+   ],
+   "label": "table",
+   "score": 0.802
+  },
+  {
+   "bbox": [
+    15.84,
+    492.72,
+    477.84,
+    617.28
+   ],
+   "label": "table",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    357.12,
+    537.36,
+    477.12,
+    588.0
+   ],
+   "label": "seal",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    145.92,
+    619.2,
+    248.88,
+    688.32
+   ],
+   "label": "image",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    363.36,
+    613.68,
+    456.48,
+    660.48
+   ],
+   "label": "image",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    363.36,
+    662.88,
+    472.08,
+    687.12
+   ],
+   "label": "text",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    20.16,
+    689.28,
+    456.0,
+    705.6
+   ],
+   "label": "vision_footnote",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    17.52,
+    709.92,
+    204.48,
+    723.12
+   ],
+   "label": "footer",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    335.76,
+    719.28,
+    446.88,
+    767.28
+   ],
+   "label": "footer_image",
+   "score": 0.723
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 15,
+ "page_id": "8da967d430e3c03d-p0015",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    11.76,
+    227.76,
+    478.32,
+    699.84
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>Serial No. of documents 1</td><td colspan=\"2\">Date of filling or registration 14-10-2014</td><td colspan=\"3\">Description of documents filled the statement on Form No. 1 under section 50 the I.P. Act, 1942</td></tr><tr><td colspan=\"6\">Name and address of the partners and date of joining or changes</td></tr><tr><td>Sl. No.</td><td>Name</td><td>Address permanent</td><td>Date of joining</td><td colspan=\"2\">Date of changes</td></tr><tr><td>1.</td><td>Sri Gaurav AgarwalS/o Lt. Debi Prasad Agarwal</td><td>Hospital Road, Bokakhal TownDist. Golaghat, Assam</td><td>06-01-2012</td><td colspan=\"2\"></td></tr><tr><td>2.</td><td>Smt Santa Devi AgarwalWb Lt. Debi Prasad Agarwal</td><td>-OO-</td><td>-OO-</td><td colspan=\"2\"></td></tr><tr><td>Place of Business</td><td>Principal place</td><td>Other place</td><td colspan=\"3\">Date of closing or opening</td></tr><tr><td></td><td>Hospital Road,Bokakhal TownDist. Golaghat, Assam</td><td></td><td>Nil</td><td colspan=\"2\"><img src=\"imgs/img_in_seal_box_1488_2239_1988_2450.jpg\" alt=\"Image\"\" />\n\n(N. Chakravart)\n\nSignature of the Registrar ofGaurav AgarwalFirms</td></tr><tr><td colspan=\"2\">Recording of changes of constitution or dissolution andalso withdrawal of Minor Partners</td><td>REMARKS</td><td colspan=\"3\"></td></tr><tr><td colspan=\"3\"><img src=\"imgs/img_in_image_box_608_2580_1037_2868.jpg\" alt=\"Image\"\" /></td><td></td><td colspan=\"2\"><img src=\"imgs/img_in_image_box_1514_2557_1902_2752.jpg\" alt=\"Image\"\" />Registrar of Firms, Assam,Disput, Guwahari</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Serial No. of documents 1"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date of filling or registration 14-10-2014"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Description of documents filled the statement on Form No. 1 under section 50 the I.P. Act, 1942"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Name and address of the partners and date of joining or changes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address permanent"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of joining"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date of changes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sri Gaurav AgarwalS/o Lt. Debi Prasad Agarwal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hospital Road, Bokakhal TownDist. Golaghat, Assam"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "06-01-2012"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Smt Santa Devi AgarwalWb Lt. Debi Prasad Agarwal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-OO-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-OO-"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Place of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Principal place"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other place"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Date of closing or opening"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hospital Road,Bokakhal TownDist. Golaghat, Assam"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nil"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "(N. Chakravart) Signature of the Registrar ofGaurav AgarwalFirms"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Recording of changes of constitution or dissolution andalso withdrawal of Minor Partners"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "REMARKS"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Registrar of Firms, Assam,Disput, Guwahari"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "GOVERNMENT OF ASSAM\nOFFICE OF THE REGISTRAR OF FIRMS & SOCIETIES, ASSAM, GUWAHATI\nSSAM\nCIETIES ASSA\nMemo NRF.282/2014-15/ 6/2 F.S. Dated Guwahati, the 14/10/2014.\nCERTIFIED COPY OF REGISTRAR OF FIRMS, ASSAM\n[400]\nNumber of the Firms on the Register: RF/GOLA/168/A/09 OF 2014-2015\nName of the Firm:- M/S B.R. CONSTRUCTION (Contractual work i.e. Civil electrical engineering mechanics)\nDate of Establishment:- 06-01-2012 and order supplier etc. and doing such other business or business/\nDuration of the Firm:- Unlimited\nHow Dissolved:-\nHow Dissolved -\nSerial No. of documents 1 | Date of filling or registration 14-10-2014 | Description of documents filled the statement on Form No. 1 under section 50 the I.P. Act, 1942\nName and address of the partners and date of joining or changes\nSl. No. | Name | Address permanent | Date of joining | Date of changes\n1. | Sri Gaurav AgarwalS/o Lt. Debi Prasad Agarwal | Hospital Road, Bokakhal TownDist. Golaghat, Assam | 06-01-2012 | \n2. | Smt Santa Devi AgarwalWb Lt. Debi Prasad Agarwal | -OO- | -OO- | \nPlace of Business | Principal place | Other place | Date of closing or opening\n | Hospital Road,Bokakhal TownDist. Golaghat, Assam |  | Nil | (N. Chakravart) Signature of the Registrar ofGaurav AgarwalFirms\nRecording of changes of constitution or dissolution andalso withdrawal of Minor Partners | REMARKS | \n |  | Registrar of Firms, Assam,Disput, Guwahari\nN.B. Registered number of the firm should not be stated as Govt registered. It is registered under the P. Act 1932.\nAssam Govt. Press Regd. No. 91/13 - U5-5-000\n"
+}

@@ -1,0 +1,870 @@
+{
+ "answer_key": "e1d57be712d18fd2d79ae653ec5174efab40178fcc84f568310ca4ee0eae2a36",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    37.19,
+    138.21,
+    132.2,
+    153.33
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Sources of Fund"
+  },
+  {
+   "bbox": [
+    52.3,
+    236.36,
+    99.33,
+    250.99
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "TOTAL (I)"
+  },
+  {
+   "bbox": [
+    36.95,
+    260.35,
+    145.87,
+    274.51
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "II Application of Fund"
+  },
+  {
+   "bbox": [
+    51.1,
+    502.94,
+    294.86,
+    519.98
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Significant Accounting Policies & Note on accounts"
+  },
+  {
+   "bbox": [
+    144.19,
+    552.14,
+    269.19,
+    568.21
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For DIPAK KUMAR DEKA"
+  },
+  {
+   "bbox": [
+    36.23,
+    663.71,
+    129.56,
+    692.51
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "PLACE:- DERGAON\nDATE:-22-09-2023"
+  },
+  {
+   "bbox": [
+    285.02,
+    626.52,
+    368.04,
+    707.39
+   ],
+   "id": "p007",
+   "label": "seal",
+   "order": 7,
+   "text": "S KANZ\nPIG\nDEHAN\n(ASSA)\nKEDO"
+  },
+  {
+   "bbox": [
+    364.44,
+    555.01,
+    564.53,
+    598.93
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "As per Our Annexed Report of Even Date\nFor Mayank Somani & Co\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    463.76,
+    601.81,
+    577.01,
+    641.88
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Jinnak 22/19/94"
+  },
+  {
+   "bbox": [
+    411.94,
+    640.2,
+    564.77,
+    697.31
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "CA Mayank Somani\nProprietor\nMembership No. 066959\nFirm Registration No. 328645E"
+  },
+  {
+   "bbox": [
+    245.2,
+    745.54,
+    345.48,
+    780.81
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Proprietor\nThe Diary of Xuan Dao\nForfeiture, Lehrbuch\nGlasgow, 1841"
+  },
+  {
+   "bbox": [
+    194.57,
+    67.19,
+    404.5,
+    95.26
+   ],
+   "id": "p012",
+   "label": "figure_title",
+   "order": null,
+   "text": "DIPAK KUMAR DEKA\nBALANCE SHEET AS ON 31ST MARCH 2023"
+  },
+  {
+   "bbox": [
+    50.62,
+    91.18,
+    565.97,
+    133.41
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | SCHEDULE | 31.03.2023 Amount | 31.03.2022 Amount\nRs | P | Rs | P"
+  },
+  {
+   "bbox": [
+    50.62,
+    161.73,
+    567.17,
+    181.41
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "13899734.64 | 12471031.45"
+  },
+  {
+   "bbox": [
+    52.06,
+    186.92,
+    568.37,
+    242.59
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "Loan Fund |  |  | \nSecured Loan | A | 22894601.09 | 7873160.46\nUnsecured Loan | A | 23480168.00 | 24484168.00\n |  | 60274503.73 | 44828359.91"
+  },
+  {
+   "bbox": [
+    50.62,
+    283.39,
+    567.65,
+    328.26
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Fixed Assets | B | 18995208.79 | 10802593.79\nInvestment | C | 11798556.59 | 7917433.09"
+  },
+  {
+   "bbox": [
+    51.34,
+    340.74,
+    565.97,
+    416.08
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "Current Assets, Loans & Advances | D | 32415587.84 | 32027931.21\nLess: Current Liabilities & Provisions | E | 2934849.49 | 5919598.18\nNet Current Assets (D-E) |  |  | 29480738.35"
+  },
+  {
+   "bbox": [
+    51.1,
+    453.27,
+    566.93,
+    502.22
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "Misc Expenditure to the extent of not w/off | 0.00 | 0.00\nTOTAL (II) | 60274503.73 | 44828359.91"
+  },
+  {
+   "bbox": [
+    175.62,
+    572.77,
+    279.03,
+    666.59
+   ],
+   "id": "p019",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    383.15,
+    820.16,
+    479.36,
+    830.48
+   ],
+   "id": "p020",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "a01425baa5284f0095497399079f27e3d1fdbd6d2fec6a15e1daaa152e49cb14",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    194.57,
+    67.19,
+    404.5,
+    95.26
+   ],
+   "label": "figure_title",
+   "score": 0.718
+  },
+  {
+   "bbox": [
+    50.62,
+    91.18,
+    565.97,
+    133.41
+   ],
+   "label": "table",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    37.19,
+    138.21,
+    132.2,
+    153.33
+   ],
+   "label": "paragraph_title",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    50.62,
+    161.73,
+    567.17,
+    181.41
+   ],
+   "label": "table",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    52.06,
+    186.92,
+    568.37,
+    242.59
+   ],
+   "label": "table",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    52.3,
+    236.36,
+    99.33,
+    250.99
+   ],
+   "label": "paragraph_title",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    36.95,
+    260.35,
+    145.87,
+    274.51
+   ],
+   "label": "paragraph_title",
+   "score": 0.828
+  },
+  {
+   "bbox": [
+    50.62,
+    283.39,
+    567.65,
+    328.26
+   ],
+   "label": "table",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    51.34,
+    340.74,
+    565.97,
+    416.08
+   ],
+   "label": "table",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    50.62,
+    392.81,
+    566.45,
+    419.68
+   ],
+   "label": "table",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    50.86,
+    453.03,
+    239.2,
+    470.31
+   ],
+   "label": "text",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    51.1,
+    453.27,
+    566.93,
+    502.22
+   ],
+   "label": "table",
+   "score": 0.778
+  },
+  {
+   "bbox": [
+    51.34,
+    477.03,
+    102.21,
+    492.63
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    51.1,
+    502.94,
+    294.86,
+    519.98
+   ],
+   "label": "text",
+   "score": 0.58
+  },
+  {
+   "bbox": [
+    144.19,
+    552.14,
+    269.19,
+    568.21
+   ],
+   "label": "text",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    175.62,
+    572.77,
+    279.03,
+    666.59
+   ],
+   "label": "image",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    36.23,
+    663.71,
+    129.56,
+    692.51
+   ],
+   "label": "text",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    285.02,
+    626.52,
+    368.04,
+    707.39
+   ],
+   "label": "seal",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    364.44,
+    555.01,
+    564.53,
+    598.93
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    463.76,
+    601.81,
+    577.01,
+    641.88
+   ],
+   "label": "text",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    411.94,
+    640.2,
+    564.77,
+    697.31
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    245.2,
+    745.54,
+    345.48,
+    780.81
+   ],
+   "label": "text",
+   "score": 0.426
+  },
+  {
+   "bbox": [
+    383.15,
+    820.16,
+    479.36,
+    830.48
+   ],
+   "label": "footer",
+   "score": 0.93
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 31,
+ "page_id": "85999b0380b67fee-p0031",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    50.62,
+    91.18,
+    565.97,
+    133.41
+   ],
+   "block": "p013",
+   "html": "<table><tr><td rowspan=\"2\">PARTICULARS</td><td rowspan=\"2\">SCHEDULE</td><td colspan=\"2\">31.03.2023 Amount</td><td colspan=\"2\">31.03.2022 Amount</td></tr><tr><td>Rs</td><td>P</td><td>Rs</td><td>P</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "SCHEDULE"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "31.03.2023 Amount"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "31.03.2022 Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    50.62,
+    161.73,
+    567.17,
+    181.41
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>13899734.64</td><td>12471031.45</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13899734.64"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12471031.45"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    52.06,
+    186.92,
+    568.37,
+    242.59
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>Loan Fund</td><td></td><td></td><td></td></tr><tr><td>Secured Loan</td><td>A</td><td>22894601.09</td><td>7873160.46</td></tr><tr><td>Unsecured Loan</td><td>A</td><td>23480168.00</td><td>24484168.00</td></tr><tr><td></td><td></td><td>60274503.73</td><td>44828359.91</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loan Fund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Secured Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22894601.09"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7873160.46"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unsecured Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23480168.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24484168.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60274503.73"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44828359.91"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    50.62,
+    283.39,
+    567.65,
+    328.26
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Fixed Assets</td><td>B</td><td>18995208.79</td><td>10802593.79</td></tr><tr><td>Investment</td><td>C</td><td>11798556.59</td><td>7917433.09</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fixed Assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18995208.79"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10802593.79"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Investment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11798556.59"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7917433.09"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    51.34,
+    340.74,
+    565.97,
+    416.08
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>Current Assets, Loans &amp; Advances</td><td>D</td><td>32415587.84</td><td>32027931.21</td></tr><tr><td>Less: Current Liabilities &amp; Provisions</td><td>E</td><td>2934849.49</td><td>5919598.18</td></tr><tr><td>Net Current Assets (D-E)</td><td></td><td></td><td>29480738.35</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current Assets, Loans & Advances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32415587.84"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32027931.21"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less: Current Liabilities & Provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2934849.49"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5919598.18"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Current Assets (D-E)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29480738.35"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    51.1,
+    453.27,
+    566.93,
+    502.22
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>Misc Expenditure to the extent of not w/off</td><td>0.00</td><td>0.00</td></tr><tr><td>TOTAL (II)</td><td>60274503.73</td><td>44828359.91</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Misc Expenditure to the extent of not w/off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (II)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60274503.73"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44828359.91"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Sources of Fund\nTOTAL (I)\nII Application of Fund\nSignificant Accounting Policies & Note on accounts\nFor DIPAK KUMAR DEKA\nPLACE:- DERGAON\nDATE:-22-09-2023\nS KANZ\nPIG\nDEHAN\n(ASSA)\nKEDO\nAs per Our Annexed Report of Even Date\nFor Mayank Somani & Co\nChartered Accountants\nJinnak 22/19/94\nCA Mayank Somani\nProprietor\nMembership No. 066959\nFirm Registration No. 328645E\nProprietor\nThe Diary of Xuan Dao\nForfeiture, Lehrbuch\nGlasgow, 1841\nDIPAK KUMAR DEKA\nBALANCE SHEET AS ON 31ST MARCH 2023\nPARTICULARS | SCHEDULE | 31.03.2023 Amount | 31.03.2022 Amount\nRs | P | Rs | P\n13899734.64 | 12471031.45\nLoan Fund |  |  | \nSecured Loan | A | 22894601.09 | 7873160.46\nUnsecured Loan | A | 23480168.00 | 24484168.00\n |  | 60274503.73 | 44828359.91\nFixed Assets | B | 18995208.79 | 10802593.79\nInvestment | C | 11798556.59 | 7917433.09\nCurrent Assets, Loans & Advances | D | 32415587.84 | 32027931.21\nLess: Current Liabilities & Provisions | E | 2934849.49 | 5919598.18\nNet Current Assets (D-E) |  |  | 29480738.35\nMisc Expenditure to the extent of not w/off | 0.00 | 0.00\nTOTAL (II) | 60274503.73 | 44828359.91\n\nScanned with CamScanner"
+}

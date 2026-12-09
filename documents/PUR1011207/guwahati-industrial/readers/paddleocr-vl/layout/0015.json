@@ -1,0 +1,369 @@
+{
+ "answer_key": "c6e5009a1ced69898097beb9e52ef18ec65bc2dac0fd6bcd265445004e7e09ad",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    8.4,
+    84.7,
+    502.46,
+    120.21
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Job Name: Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No :PUR1011207"
+  },
+  {
+   "bbox": [
+    8.88,
+    110.86,
+    140.61,
+    124.29
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NRL Tender No.: PUR1011207"
+  },
+  {
+   "bbox": [
+    365.69,
+    139.17,
+    437.91,
+    152.61
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Annexure 6.1"
+  },
+  {
+   "bbox": [
+    158.61,
+    160.53,
+    353.93,
+    175.4
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Code Of Integrity In Public Procurement"
+  },
+  {
+   "bbox": [
+    43.43,
+    191.24,
+    468.87,
+    247.39
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "1. The bidders/ suppliers should sign a declaration about abiding by a Code of Integrity for Public Procurement in bid documents as per format provided below. In case of any transgression of this code, the bidder is liable for punitive actions such as cancellation of bids / contracts, holiday listing, and so on."
+  },
+  {
+   "bbox": [
+    43.67,
+    259.14,
+    469.83,
+    314.81
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "2 Code of Integrity for Public Procurement: Procuring authorities as well as bidders, suppliers, contractors and consultants should observe the highest standard of ethics and should not indulge in the following prohibited practices, either directly or indirectly, at any stage during the procurement process or during execution of resultant contracts:"
+  },
+  {
+   "bbox": [
+    71.75,
+    327.77,
+    471.75,
+    370.72
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "i) \"Corrupt practice\": making offers, solicitation or acceptance of bribe, rewards or gifts or any material benefit, in exchange for an unfair advantage in the procurement process or to otherwise influence the procurement process or contract execution;"
+  },
+  {
+   "bbox": [
+    71.27,
+    391.6,
+    472.7,
+    448.94
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "ii) \"Fraudulent practice\": any omission or misrepresentation that may mislead or attempt to mislead so that financial or other benefits may be obtained or an obligation avoided. This includes making false declaration or providing false information for participation in a tender process or to secure a contract or in execution of the contract;"
+  },
+  {
+   "bbox": [
+    71.27,
+    468.62,
+    471.99,
+    537.96
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "iii) \"Anti-competitive practice\": any collusion, bid rigging or anti-competitive arrangement, or any other practice coming under the purview of The Competition Act, 2002, between two or more bidders, with or without the knowledge of the procuring entity, that may impair the transparency, fairness and the progress of the procurement process or to establish bid prices at artificial, non-competitive levels;"
+  },
+  {
+   "bbox": [
+    71.51,
+    558.36,
+    475.82,
+    600.59
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "iv) \"Coercive practice\": harming or threatening to harm, persons or their property to influence their participation in the procurement process or affect the execution of a contract;\nv) \"Conflict of interest\": participation by a bidding firm or any of its affiliates that are either involved in the consultancy contract to which this procurement is linked (except the procurement is a continuation of the firm's earlier consultancy services); or if they are part of more than one bid in the procurement; or if the bidding firm or their personnel have financial or business relationships with any official of procuring entity who are directly related to tender or execution process of the contract or such official has any personal interest in the bidding firm; or improper use of information obtained by the (prospective) bidder from the procuring entity with an intent to gain unfair advantage in the procurement process or for personal gain."
+  },
+  {
+   "bbox": [
+    71.27,
+    622.43,
+    471.99,
+    745.76
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": ""
+  },
+  {
+   "bbox": [
+    414.16,
+    753.2,
+    538.69,
+    807.91
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    532.69,
+    8.64,
+    563.89,
+    50.15
+   ],
+   "id": "p013",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    465.03,
+    730.16,
+    537.49,
+    760.64
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    560.77,
+    809.59,
+    565.81,
+    817.5
+   ],
+   "id": "p015",
+   "label": "number",
+   "order": null,
+   "text": "ᠪᠤᠯ"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3477,
+  "sha256": "333fe68d6d238ee1bc0b0c98861cc0540101e60621f93565f8f593ac59745e62",
+  "variant": "original",
+  "width_px": 2488
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    532.69,
+    8.64,
+    563.89,
+    50.15
+   ],
+   "label": "header_image",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    8.4,
+    84.7,
+    502.46,
+    120.21
+   ],
+   "label": "text",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    8.88,
+    110.86,
+    140.61,
+    124.29
+   ],
+   "label": "text",
+   "score": 0.402
+  },
+  {
+   "bbox": [
+    365.69,
+    139.17,
+    437.91,
+    152.61
+   ],
+   "label": "text",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    158.61,
+    160.53,
+    353.93,
+    175.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.839
+  },
+  {
+   "bbox": [
+    43.43,
+    191.24,
+    468.87,
+    247.39
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    43.67,
+    259.14,
+    469.83,
+    314.81
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    71.75,
+    327.77,
+    471.75,
+    370.72
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    71.27,
+    391.6,
+    472.7,
+    448.94
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    71.27,
+    468.62,
+    471.99,
+    537.96
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    71.51,
+    558.36,
+    475.82,
+    600.59
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    71.27,
+    622.43,
+    471.99,
+    745.76
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    465.03,
+    730.16,
+    537.49,
+    760.64
+   ],
+   "label": "image",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    414.16,
+    753.2,
+    538.69,
+    807.91
+   ],
+   "label": "text",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    560.77,
+    809.59,
+    565.81,
+    817.5
+   ],
+   "label": "number",
+   "score": 0.408
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 15,
+ "page_id": "54a05e0e1699993a-p0015",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "Job Name: Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No :PUR1011207\nNRL Tender No.: PUR1011207\nAnnexure 6.1\nCode Of Integrity In Public Procurement\n1. The bidders/ suppliers should sign a declaration about abiding by a Code of Integrity for Public Procurement in bid documents as per format provided below. In case of any transgression of this code, the bidder is liable for punitive actions such as cancellation of bids / contracts, holiday listing, and so on.\n2 Code of Integrity for Public Procurement: Procuring authorities as well as bidders, suppliers, contractors and consultants should observe the highest standard of ethics and should not indulge in the following prohibited practices, either directly or indirectly, at any stage during the procurement process or during execution of resultant contracts:\ni) \"Corrupt practice\": making offers, solicitation or acceptance of bribe, rewards or gifts or any material benefit, in exchange for an unfair advantage in the procurement process or to otherwise influence the procurement process or contract execution;\nii) \"Fraudulent practice\": any omission or misrepresentation that may mislead or attempt to mislead so that financial or other benefits may be obtained or an obligation avoided. This includes making false declaration or providing false information for participation in a tender process or to secure a contract or in execution of the contract;\niii) \"Anti-competitive practice\": any collusion, bid rigging or anti-competitive arrangement, or any other practice coming under the purview of The Competition Act, 2002, between two or more bidders, with or without the knowledge of the procuring entity, that may impair the transparency, fairness and the progress of the procurement process or to establish bid prices at artificial, non-competitive levels;\niv) \"Coercive practice\": harming or threatening to harm, persons or their property to influence their participation in the procurement process or affect the execution of a contract;\nv) \"Conflict of interest\": participation by a bidding firm or any of its affiliates that are either involved in the consultancy contract to which this procurement is linked (except the procurement is a continuation of the firm's earlier consultancy services); or if they are part of more than one bid in the procurement; or if the bidding firm or their personnel have financial or business relationships with any official of procuring entity who are directly related to tender or execution process of the contract or such official has any personal interest in the bidding firm; or improper use of information obtained by the (prospective) bidder from the procuring entity with an intent to gain unfair advantage in the procurement process or for personal gain.\n\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\n\nᠪᠤᠯ"
+}

@@ -1,0 +1,521 @@
+{
+ "answer_key": "3ca56034310abd3ffca929d3c10cba96af29330f94742b4c62a40df652df3240",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    846.0,
+    236.0,
+    1936.0,
+    305.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO."
+  },
+  {
+   "bbox": [
+    1133.0,
+    293.0,
+    1650.0,
+    348.0
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "TELGARAM :: KANAIGHAT"
+  },
+  {
+   "bbox": [
+    1174.0,
+    342.0,
+    1612.0,
+    394.0
+   ],
+   "id": "p003",
+   "label": "doc_title",
+   "order": 3,
+   "text": "GOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    72.0,
+    416.0,
+    1753.0,
+    493.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "SCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2011"
+  },
+  {
+   "bbox": [
+    69.0,
+    515.0,
+    697.0,
+    571.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "SCHEDULE \"2\" : FIXED ASSETS"
+  },
+  {
+   "bbox": [
+    870.0,
+    1464.0,
+    1314.0,
+    1912.0
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "NORTH EAST SEVEN SISTERS CONC.\nNORTHEAST SEVEN SISTERS CONC."
+  },
+  {
+   "bbox": [
+    877.0,
+    1604.0,
+    1310.0,
+    1690.0
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "SEI"
+  },
+  {
+   "bbox": [
+    1709.0,
+    1618.0,
+    1798.0,
+    1769.0
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "40"
+  },
+  {
+   "bbox": [
+    1661.0,
+    1659.0,
+    2236.0,
+    1767.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Chartered Accountants\nCHAS"
+  },
+  {
+   "bbox": [
+    1821.0,
+    1496.0,
+    2264.0,
+    1925.0
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "Chartered\nAccountants\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    58.0,
+    615.0,
+    2709.0,
+    1192.0
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Rate of Depreciation | WDV as on 31.03.2010 | ADDITION | Total | Depreciation | WDV as on 31.03.2011\nBefore 30.09.2010 | After 01.10.2010\nGrinding Machine | 15% | - | 201,455.00 | - | 201,455.00 | 30,218.00 | 171,237.00\nTools & equipments | 15% | - | 251,450.00 | - | 251,450.00 | 37,718.00 | 213,732.00\nWelding Machine | 15% | - | 412,545.00 | - | 412,545.00 | 61,882.00 | 350,663.00\nTOTAL |  | - | 412,545.00 |  | 865,450.00 | 129,818.00 | 735,632.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (3509 x 2480)",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "2217c8863a6d1957dce2382ea6ca8c9ec4e895a96d3d8be66d9b5c7534476e4f",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    846.0,
+    236.0,
+    1936.0,
+    305.0
+   ],
+   "label": "doc_title",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    1133.0,
+    293.0,
+    1650.0,
+    348.0
+   ],
+   "label": "doc_title",
+   "score": 0.414
+  },
+  {
+   "bbox": [
+    1174.0,
+    342.0,
+    1612.0,
+    394.0
+   ],
+   "label": "doc_title",
+   "score": 0.529
+  },
+  {
+   "bbox": [
+    72.0,
+    416.0,
+    1753.0,
+    493.0
+   ],
+   "label": "text",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    69.0,
+    515.0,
+    697.0,
+    571.0
+   ],
+   "label": "text",
+   "score": 0.746
+  },
+  {
+   "bbox": [
+    58.0,
+    615.0,
+    2709.0,
+    1192.0
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    870.0,
+    1464.0,
+    1314.0,
+    1912.0
+   ],
+   "label": "seal",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    877.0,
+    1604.0,
+    1310.0,
+    1690.0
+   ],
+   "label": "text",
+   "score": 0.432
+  },
+  {
+   "bbox": [
+    1709.0,
+    1618.0,
+    1798.0,
+    1769.0
+   ],
+   "label": "text",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    1661.0,
+    1659.0,
+    2236.0,
+    1767.0
+   ],
+   "label": "text",
+   "score": 0.609
+  },
+  {
+   "bbox": [
+    1821.0,
+    1496.0,
+    2264.0,
+    1925.0
+   ],
+   "label": "seal",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    1884.0,
+    1675.0,
+    2169.0,
+    1763.0
+   ],
+   "label": "text",
+   "score": 0.338
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 18,
+ "page_id": "0c73f69a697c5f2a-p0018",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    58.0,
+    615.0,
+    2709.0,
+    1192.0
+   ],
+   "block": "p011",
+   "html": "<table><tr><td rowspan=\"2\">Particulars</td><td rowspan=\"2\">Rate of Depreciation</td><td rowspan=\"2\">WDV as on 31.03.2010</td><td colspan=\"2\">ADDITION</td><td rowspan=\"2\">Total</td><td rowspan=\"2\">Depreciation</td><td rowspan=\"2\">WDV as on 31.03.2011</td></tr><tr><td>Before 30.09.2010</td><td>After 01.10.2010</td></tr><tr><td>Grinding Machine</td><td>15%</td><td>-</td><td>201,455.00</td><td>-</td><td>201,455.00</td><td>30,218.00</td><td>171,237.00</td></tr><tr><td>Tools &amp; equipments</td><td>15%</td><td>-</td><td>251,450.00</td><td>-</td><td>251,450.00</td><td>37,718.00</td><td>213,732.00</td></tr><tr><td>Welding Machine</td><td>15%</td><td>-</td><td>412,545.00</td><td>-</td><td>412,545.00</td><td>61,882.00</td><td>350,663.00</td></tr><tr><td>TOTAL</td><td></td><td>-</td><td>412,545.00</td><td></td><td>865,450.00</td><td>129,818.00</td><td>735,632.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Rate of Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "WDV as on 31.03.2010"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "ADDITION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "WDV as on 31.03.2011"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Before 30.09.2010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "After 01.10.2010"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Grinding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "201,455.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "201,455.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30,218.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "171,237.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tools & equipments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "251,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "251,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37,718.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "213,732.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Welding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "412,545.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "412,545.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "61,882.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "350,663.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "412,545.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "865,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129,818.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "735,632.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nSCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2011\nSCHEDULE \"2\" : FIXED ASSETS\nNORTH EAST SEVEN SISTERS CONC.\nNORTHEAST SEVEN SISTERS CONC.\nSEI\n40\nChartered Accountants\nCHAS\nChartered\nAccountants\nGOLAGHAT\nParticulars | Rate of Depreciation | WDV as on 31.03.2010 | ADDITION | Total | Depreciation | WDV as on 31.03.2011\nBefore 30.09.2010 | After 01.10.2010\nGrinding Machine | 15% | - | 201,455.00 | - | 201,455.00 | 30,218.00 | 171,237.00\nTools & equipments | 15% | - | 251,450.00 | - | 251,450.00 | 37,718.00 | 213,732.00\nWelding Machine | 15% | - | 412,545.00 | - | 412,545.00 | 61,882.00 | 350,663.00\nTOTAL |  | - | 412,545.00 |  | 865,450.00 | 129,818.00 | 735,632.00"
+}

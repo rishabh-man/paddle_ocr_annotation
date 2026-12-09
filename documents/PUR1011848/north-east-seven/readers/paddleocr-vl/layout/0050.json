@@ -1,0 +1,225 @@
+{
+ "answer_key": "923ca1a2c17c08df00e80c92e6416ad45483cc22b5f3016143427c916e1d41f3",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    355.08,
+    70.31,
+    469.04,
+    265.15
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "vande. Su. Du.\nSri. Bimrod Balch-\nSri. Nath Bagh"
+  },
+  {
+   "bbox": [
+    135.79,
+    273.31,
+    478.88,
+    353.69
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(2) SRI NAITIK BORGOHAIN, S/O.- Lt. Ranjan Borgohain, R/O.- Bokakhat, Nahorjan Tiniali, P.O.- Bokakhat, Dist.- Golaghat, Assam, (hereinafter referred to as \"THE CONTINUING PARTNER\") of THE SECOND PART."
+  },
+  {
+   "bbox": [
+    132.68,
+    363.05,
+    475.76,
+    502.22
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "WHEREAS by and under the Indenture of Partnership dated 21st day of May, 2010, the parties hereto were carrying on the partnership business of \"contract works, constructions works and supply of materials\" under the Firm name and style of \"NORTH EAST SEVEN SISTERS' CONSTRUCTION CO. (NESSCCO)\" having its principal place of business at Telgaram, P.O-Kanaighat, Dist.- Golaghat, Assam, vide Deed No.- 107/24, duly executed before the Sub-Register, Golaghat."
+  },
+  {
+   "bbox": [
+    129.56,
+    511.58,
+    470.72,
+    611.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "AND WHEREAS the party hereto of the One part expressed his desire to retire on and with effect from 18th day of August, 2023, from the said Partnership of leaving the party hereto of the Second part as the sole and absolute owner/s of all the Assets and Liabilities of the said partnership including the Goodwill thereof."
+  },
+  {
+   "bbox": [
+    126.92,
+    619.8,
+    469.04,
+    659.63
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "AND WHEREAS the party hereto of the Second part has agreed for the Retirement of the party hereto of the One Part."
+  },
+  {
+   "bbox": [
+    125.0,
+    668.75,
+    468.32,
+    726.58
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "AND WHEREAS the party hereto has expressed his desire to record the terms and conditions of Retirement of the party hereto of the One part into writing."
+  },
+  {
+   "bbox": [
+    296.54,
+    248.35,
+    324.13,
+    264.67
+   ],
+   "id": "p007",
+   "label": "figure_title",
+   "order": null,
+   "text": "(P/2)"
+  },
+  {
+   "bbox": [
+    408.58,
+    738.58,
+    464.24,
+    754.18
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Contd...P/3"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "800420d892124d832968d42c4d4f9d585311fa4bd61464a501f8411bc8c4eb50",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    355.08,
+    70.31,
+    469.04,
+    265.15
+   ],
+   "label": "doc_title",
+   "score": 0.846
+  },
+  {
+   "bbox": [
+    296.54,
+    248.35,
+    324.13,
+    264.67
+   ],
+   "label": "figure_title",
+   "score": 0.581
+  },
+  {
+   "bbox": [
+    135.79,
+    273.31,
+    478.88,
+    353.69
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    132.68,
+    363.05,
+    475.76,
+    502.22
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    129.56,
+    511.58,
+    470.72,
+    611.88
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    280.47,
+    527.9,
+    308.54,
+    546.14
+   ],
+   "label": "inline_formula",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    126.92,
+    619.8,
+    469.04,
+    659.63
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    125.0,
+    668.75,
+    468.32,
+    726.58
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    408.58,
+    738.58,
+    464.24,
+    754.18
+   ],
+   "label": "footer",
+   "score": 0.886
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 50,
+ "page_id": "0c73f69a697c5f2a-p0050",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "vande. Su. Du.\nSri. Bimrod Balch-\nSri. Nath Bagh\n(2) SRI NAITIK BORGOHAIN, S/O.- Lt. Ranjan Borgohain, R/O.- Bokakhat, Nahorjan Tiniali, P.O.- Bokakhat, Dist.- Golaghat, Assam, (hereinafter referred to as \"THE CONTINUING PARTNER\") of THE SECOND PART.\nWHEREAS by and under the Indenture of Partnership dated 21st day of May, 2010, the parties hereto were carrying on the partnership business of \"contract works, constructions works and supply of materials\" under the Firm name and style of \"NORTH EAST SEVEN SISTERS' CONSTRUCTION CO. (NESSCCO)\" having its principal place of business at Telgaram, P.O-Kanaighat, Dist.- Golaghat, Assam, vide Deed No.- 107/24, duly executed before the Sub-Register, Golaghat.\nAND WHEREAS the party hereto of the One part expressed his desire to retire on and with effect from 18th day of August, 2023, from the said Partnership of leaving the party hereto of the Second part as the sole and absolute owner/s of all the Assets and Liabilities of the said partnership including the Goodwill thereof.\nAND WHEREAS the party hereto of the Second part has agreed for the Retirement of the party hereto of the One Part.\nAND WHEREAS the party hereto has expressed his desire to record the terms and conditions of Retirement of the party hereto of the One part into writing.\n(P/2)\nContd...P/3"
+}

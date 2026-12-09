@@ -1,0 +1,948 @@
+{
+ "answer_key": "7f1ab2b1dce0bd12d018b89cf25e1cc8d19656fd8c702d9692bfc1aed5f5287b",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    57.34,
+    719.86,
+    346.2,
+    762.1
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "41 Please furnish the details of demand raised or round issued during the previous year under any tax laws other than the tax Act, 1961 and Wealth tax Act, 1957 along with details of relevant proceedings."
+  },
+  {
+   "bbox": [
+    359.4,
+    706.91,
+    437.13,
+    783.93
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": ".T.R.O\nFMD.D.\n(WANGYING)\n(CSIN)\nFMD \nFCC CO�"
+  },
+  {
+   "bbox": [
+    144.91,
+    755.14,
+    237.28,
+    793.05
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "OK~"
+  },
+  {
+   "bbox": [
+    59.02,
+    15.6,
+    561.65,
+    715.3
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": " |  | SHLD05053G | 26Q | 31-Jan-2023 | 31-Jan-2023 | Yes |  |  | \nc) | whether the assessee is liable to pay interest under section 201(1A)/206C(7) if yes, please furnish: | Yes |  |  |  | \nTax deduction and collection Account Number (TAN) | Amount of interest under section 201(1A)/206C(7) is payable | Amount paid out of column (2) | date of payment\nSHLD05053G | 72 | 72 | 30-May-2023\nSHLD05053G | 42 | 42 | 30-Jan-2023\n35 | a) | In the case of a trading concern, give quantitative details of principal items of goods traded :\nItem Name | Unit | opening stock | purchases during the previous year | sales during the previous year | closing stock | closing stock | shortage / excess, if any\nNA |  |  |  |  |  |  | \nb) | In the case of a manufacturing concern, give quantitative details of the principal items of raw materials, finished products and by-products :\nA Raw Materials :\nItem Name | Unit | opening stock | purchases during the previous year | sales during the previous year | closing stock | closing stock | shortage / excess, if any\nNA |  |  |  |  |  |  | \nB | Finished products :\nItem Name | Unit | opening stock | purchases during the previous year | sales during the previous year | closing stock | closing stock | shortage / excess, if any\nNA |  |  |  |  |  |  | \n36 | A | Whether the assessee has received any amount in the nature of dividends as referred to in sub-Clause ( e ) of clause(22) of section 2\nAmount Received(in Rs) | Date of receipt | Remarks if any:\n |  | \n37 | A | Whether any cost audit was carried out, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the cost auditor.\n38 | A | Whether any audit was conducted under the Central Excise Act, 1944, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor.\n39 | A | Whether any audit was conducted under section 72A of the Finance Act,1994 in relation to valuation of taxable services, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor.\n40 | A | Details regarding turnover, gross profit, etc., for the previous year and preceding previous year:\nParticulars | Previous Year | % | Preceding previous Year | %\nTotal turnover of the assessee |  | 32565415 |  | 32827465\nGross profit/turnover | 6278067 | 32565415 | 16.21 | 3406778 | 32827465 | 10.38\nNet profit/turnover | 766323 | 32565415 | 2.35 | 820955 | 32827465 | 2.50\nStock-in-trade/turnover | 16238570 | 32565415 | 49.85 | 16775306 | 32827465 | 51.10\nMaterial consumed/finished goods produced |  |  |  |  |  | "
+  },
+  {
+   "bbox": [
+    383.39,
+    820.16,
+    479.36,
+    830.0
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "20ad8aadde419ac47512010c778429d2f9d258fd9087e7d86e38430889eb621d",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    59.02,
+    15.6,
+    561.65,
+    715.3
+   ],
+   "label": "table",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    58.54,
+    605.64,
+    543.9,
+    722.74
+   ],
+   "label": "table",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    57.34,
+    719.86,
+    346.2,
+    762.1
+   ],
+   "label": "text",
+   "score": 0.434
+  },
+  {
+   "bbox": [
+    359.4,
+    706.91,
+    437.13,
+    783.93
+   ],
+   "label": "seal",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    144.91,
+    755.14,
+    237.28,
+    793.05
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    383.39,
+    820.16,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.957
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 26,
+ "page_id": "85999b0380b67fee-p0026",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    59.02,
+    15.6,
+    561.65,
+    715.3
+   ],
+   "block": "p004",
+   "html": "<table><tr><td rowspan=\"5\"></td><td></td><td>SHLD05053G</td><td>26Q</td><td>31-Jan-2023</td><td>31-Jan-2023</td><td>Yes</td><td></td><td></td><td></td></tr><tr><td rowspan=\"4\">c)</td><td colspan=\"3\">whether the assessee is liable to pay interest under section 201(1A)/206C(7) if yes, please furnish:</td><td>Yes</td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">Tax deduction and collection Account Number (TAN)</td><td colspan=\"2\">Amount of interest under section 201(1A)/206C(7) is payable</td><td colspan=\"2\">Amount paid out of column (2)</td><td colspan=\"2\">date of payment</td></tr><tr><td colspan=\"2\">SHLD05053G</td><td>72</td><td>72</td><td colspan=\"4\">30-May-2023</td></tr><tr><td colspan=\"2\">SHLD05053G</td><td>42</td><td>42</td><td colspan=\"4\">30-Jan-2023</td></tr><tr><td rowspan=\"10\">35</td><td rowspan=\"3\">a)</td><td colspan=\"8\">In the case of a trading concern, give quantitative details of principal items of goods traded :</td></tr><tr><td>Item Name</td><td>Unit</td><td>opening stock</td><td>purchases during the previous year</td><td>sales during the previous year</td><td>closing stock</td><td>closing stock</td><td>shortage / excess, if any</td></tr><tr><td>NA</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"4\">b)</td><td colspan=\"8\">In the case of a manufacturing concern, give quantitative details of the principal items of raw materials, finished products and by-products :</td></tr><tr><td colspan=\"8\">A Raw Materials :</td></tr><tr><td>Item Name</td><td>Unit</td><td>opening stock</td><td>purchases during the previous year</td><td>sales during the previous year</td><td>closing stock</td><td>closing stock</td><td>shortage / excess, if any</td></tr><tr><td>NA</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">B</td><td colspan=\"8\">Finished products :</td></tr><tr><td>Item Name</td><td>Unit</td><td>opening stock</td><td>purchases during the previous year</td><td>sales during the previous year</td><td>closing stock</td><td>closing stock</td><td>shortage / excess, if any</td></tr><tr><td>NA</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">36</td><td rowspan=\"3\">A</td><td colspan=\"8\">Whether the assessee has received any amount in the nature of dividends as referred to in sub-Clause ( e ) of clause(22) of section 2</td></tr><tr><td>Amount Received(in Rs)</td><td colspan=\"2\">Date of receipt</td><td colspan=\"5\">Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td colspan=\"5\"></td></tr><tr><td>37</td><td>A</td><td colspan=\"8\">Whether any cost audit was carried out, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the cost auditor.</td></tr><tr><td>38</td><td>A</td><td colspan=\"8\">Whether any audit was conducted under the Central Excise Act, 1944, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor.</td></tr><tr><td>39</td><td>A</td><td colspan=\"8\">Whether any audit was conducted under section 72A of the Finance Act,1994 in relation to valuation of taxable services, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor.</td></tr><tr><td rowspan=\"7\">40</td><td rowspan=\"7\">A</td><td colspan=\"8\">Details regarding turnover, gross profit, etc., for the previous year and preceding previous year:</td></tr><tr><td>Particulars</td><td colspan=\"2\">Previous Year</td><td>%</td><td colspan=\"2\">Preceding previous Year</td><td colspan=\"2\">%</td></tr><tr><td>Total turnover of the assessee</td><td colspan=\"2\"></td><td>32565415</td><td colspan=\"2\"></td><td colspan=\"2\">32827465</td></tr><tr><td>Gross profit/turnover</td><td colspan=\"2\">6278067</td><td>32565415</td><td>16.21</td><td>3406778</td><td>32827465</td><td>10.38</td></tr><tr><td>Net profit/turnover</td><td colspan=\"2\">766323</td><td>32565415</td><td>2.35</td><td>820955</td><td>32827465</td><td>2.50</td></tr><tr><td>Stock-in-trade/turnover</td><td colspan=\"2\">16238570</td><td>32565415</td><td>49.85</td><td>16775306</td><td>32827465</td><td>51.10</td></tr><tr><td>Material consumed/finished goods produced</td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLD05053G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26Q"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-Jan-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-Jan-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "c)"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "whether the assessee is liable to pay interest under section 201(1A)/206C(7) if yes, please furnish:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Tax deduction and collection Account Number (TAN)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount of interest under section 201(1A)/206C(7) is payable"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount paid out of column (2)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "date of payment"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "SHLD05053G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "72"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "72"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "30-May-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "SHLD05053G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "30-Jan-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 10,
+      "text": "35"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "a)"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "In the case of a trading concern, give quantitative details of principal items of goods traded :"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "opening stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "purchases during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "sales during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "closing stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "closing stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "shortage / excess, if any"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "b)"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "In the case of a manufacturing concern, give quantitative details of the principal items of raw materials, finished products and by-products :"
+     }
+    ],
+    [
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "A Raw Materials :"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "opening stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "purchases during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "sales during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "closing stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "closing stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "shortage / excess, if any"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "B"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Finished products :"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "opening stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "purchases during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "sales during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "closing stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "closing stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "shortage / excess, if any"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "36"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "A"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Whether the assessee has received any amount in the nature of dividends as referred to in sub-Clause ( e ) of clause(22) of section 2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount Received(in Rs)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date of receipt"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Whether any cost audit was carried out, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the cost auditor."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Whether any audit was conducted under the Central Excise Act, 1944, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Whether any audit was conducted under section 72A of the Finance Act,1994 in relation to valuation of taxable services, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 7,
+      "text": "40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 7,
+      "text": "A"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Details regarding turnover, gross profit, etc., for the previous year and preceding previous year:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Previous Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "%"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Preceding previous Year"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total turnover of the assessee"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32565415"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "32827465"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross profit/turnover"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "6278067"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32565415"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16.21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3406778"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32827465"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.38"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net profit/turnover"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "766323"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32565415"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.35"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "820955"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32827465"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.50"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Stock-in-trade/turnover"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "16238570"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32565415"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49.85"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16775306"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32827465"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51.10"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Material consumed/finished goods produced"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "41 Please furnish the details of demand raised or round issued during the previous year under any tax laws other than the tax Act, 1961 and Wealth tax Act, 1957 along with details of relevant proceedings.\n.T.R.O\nFMD.D.\n(WANGYING)\n(CSIN)\nFMD \nFCC CO�\nOK~\n |  | SHLD05053G | 26Q | 31-Jan-2023 | 31-Jan-2023 | Yes |  |  | \nc) | whether the assessee is liable to pay interest under section 201(1A)/206C(7) if yes, please furnish: | Yes |  |  |  | \nTax deduction and collection Account Number (TAN) | Amount of interest under section 201(1A)/206C(7) is payable | Amount paid out of column (2) | date of payment\nSHLD05053G | 72 | 72 | 30-May-2023\nSHLD05053G | 42 | 42 | 30-Jan-2023\n35 | a) | In the case of a trading concern, give quantitative details of principal items of goods traded :\nItem Name | Unit | opening stock | purchases during the previous year | sales during the previous year | closing stock | closing stock | shortage / excess, if any\nNA |  |  |  |  |  |  | \nb) | In the case of a manufacturing concern, give quantitative details of the principal items of raw materials, finished products and by-products :\nA Raw Materials :\nItem Name | Unit | opening stock | purchases during the previous year | sales during the previous year | closing stock | closing stock | shortage / excess, if any\nNA |  |  |  |  |  |  | \nB | Finished products :\nItem Name | Unit | opening stock | purchases during the previous year | sales during the previous year | closing stock | closing stock | shortage / excess, if any\nNA |  |  |  |  |  |  | \n36 | A | Whether the assessee has received any amount in the nature of dividends as referred to in sub-Clause ( e ) of clause(22) of section 2\nAmount Received(in Rs) | Date of receipt | Remarks if any:\n |  | \n37 | A | Whether any cost audit was carried out, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the cost auditor.\n38 | A | Whether any audit was conducted under the Central Excise Act, 1944, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor.\n39 | A | Whether any audit was conducted under section 72A of the Finance Act,1994 in relation to valuation of taxable services, if yes, give the details, if any, of disqualification or disagreement on any matter/item/value/quantity as may be reported/identified by the auditor.\n40 | A | Details regarding turnover, gross profit, etc., for the previous year and preceding previous year:\nParticulars | Previous Year | % | Preceding previous Year | %\nTotal turnover of the assessee |  | 32565415 |  | 32827465\nGross profit/turnover | 6278067 | 32565415 | 16.21 | 3406778 | 32827465 | 10.38\nNet profit/turnover | 766323 | 32565415 | 2.35 | 820955 | 32827465 | 2.50\nStock-in-trade/turnover | 16238570 | 32565415 | 49.85 | 16775306 | 32827465 | 51.10\nMaterial consumed/finished goods produced |  |  |  |  |  | \nScanned with CamScanner"
+}

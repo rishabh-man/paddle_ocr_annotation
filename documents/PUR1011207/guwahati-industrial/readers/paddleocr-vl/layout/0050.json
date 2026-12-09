@@ -1,0 +1,554 @@
+{
+ "answer_key": "fe04a6bb11f56512dd49c6b7d4cd8066fa3f1ff3f61b1f41e13051a3a6d06950",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    144.48,
+    123.11,
+    425.04,
+    163.19
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S GUWAHATI INDUSTRIAL ART\nPROP.- SURAJIT MAHANTA\nG N B ROAD SILPUKHURI, GUWAHATI-781003 (ASSAM)"
+  },
+  {
+   "bbox": [
+    116.88,
+    171.11,
+    451.68,
+    199.43
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "TRADING AND PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED\n31ST MARCH 2025"
+  },
+  {
+   "bbox": [
+    446.16,
+    511.64,
+    515.76,
+    525.8
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Contd........(2)"
+  },
+  {
+   "bbox": [
+    461.52,
+    557.24,
+    511.92,
+    591.08
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "John"
+  },
+  {
+   "bbox": [
+    421.92,
+    589.16,
+    545.52,
+    646.51
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    530.4,
+    10.32,
+    577.44,
+    78.23
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    51.12,
+    206.39,
+    519.12,
+    503.24
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Particular | Amount | Particular | Amount\nTo, Opening Stock | 3021540.00 | By, Sales | 7052180.00\nTo, Purchase | 4857910.00 | By, Closing Stock | 3625800.00\nTo, Gross Profit | 2798530.00 |  | \n | 10677980.00 |  | 10677980.00\nTo, Staff Salary | 402150.00 | By, Gross Profit | 2798530.00\nTo, Telephone Expenses | 20210.00 |  | \nTo, Electric Expenses | 38547.00 |  | \nTo, Misc. Business Expenses | 685480.00 |  | \nTo, Travelling Expenses | 225000.00 |  | \nTo, Bank Interest & Charges | 632500.00 |  | \nTo, Depreciation | 119495.00 |  | \nTo, Net Profit | 675148.00 |  | \n | 2798530.00 |  | 2798530.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3479,
+  "sha256": "843809a4454573a350a5e9fbc558bc30ceb03a3b168189be7b4e2251a7c835dd",
+  "variant": "original",
+  "width_px": 2490
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    530.4,
+    10.32,
+    577.44,
+    78.23
+   ],
+   "label": "header_image",
+   "score": 0.516
+  },
+  {
+   "bbox": [
+    144.48,
+    123.11,
+    425.04,
+    163.19
+   ],
+   "label": "doc_title",
+   "score": 0.797
+  },
+  {
+   "bbox": [
+    116.88,
+    171.11,
+    451.68,
+    199.43
+   ],
+   "label": "text",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    51.12,
+    206.39,
+    519.12,
+    503.24
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    446.16,
+    511.64,
+    515.76,
+    525.8
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    461.52,
+    557.24,
+    511.92,
+    591.08
+   ],
+   "label": "text",
+   "score": 0.863
+  },
+  {
+   "bbox": [
+    420.72,
+    588.44,
+    545.04,
+    609.32
+   ],
+   "label": "text",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    444.72,
+    605.0,
+    522.0,
+    619.64
+   ],
+   "label": "text",
+   "score": 0.49
+  },
+  {
+   "bbox": [
+    421.92,
+    589.16,
+    545.52,
+    646.51
+   ],
+   "label": "text",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    428.4,
+    614.84,
+    538.8,
+    633.79
+   ],
+   "label": "text",
+   "score": 0.399
+  },
+  {
+   "bbox": [
+    435.36,
+    626.59,
+    534.96,
+    644.59
+   ],
+   "label": "text",
+   "score": 0.461
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 50,
+ "page_id": "54a05e0e1699993a-p0050",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    51.12,
+    206.39,
+    519.12,
+    503.24
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Particular</td><td>Amount</td><td>Particular</td><td>Amount</td></tr><tr><td>To, Opening Stock</td><td>3021540.00</td><td>By, Sales</td><td>7052180.00</td></tr><tr><td>To, Purchase</td><td>4857910.00</td><td>By, Closing Stock</td><td>3625800.00</td></tr><tr><td>To, Gross Profit</td><td>2798530.00</td><td></td><td></td></tr><tr><td></td><td>10677980.00</td><td></td><td>10677980.00</td></tr><tr><td>To, Staff Salary</td><td>402150.00</td><td>By, Gross Profit</td><td>2798530.00</td></tr><tr><td>To, Telephone Expenses</td><td>20210.00</td><td></td><td></td></tr><tr><td>To, Electric Expenses</td><td>38547.00</td><td></td><td></td></tr><tr><td>To, Misc. Business Expenses</td><td>685480.00</td><td></td><td></td></tr><tr><td>To, Travelling Expenses</td><td>225000.00</td><td></td><td></td></tr><tr><td>To, Bank Interest &amp; Charges</td><td>632500.00</td><td></td><td></td></tr><tr><td>To, Depreciation</td><td>119495.00</td><td></td><td></td></tr><tr><td>To, Net Profit</td><td>675148.00</td><td></td><td></td></tr><tr><td></td><td>2798530.00</td><td></td><td>2798530.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particular"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particular"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Opening Stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3021540.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By, Sales"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7052180.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Purchase"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4857910.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By, Closing Stock"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3625800.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Gross Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2798530.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10677980.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10677980.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Staff Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "402150.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By, Gross Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2798530.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Telephone Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20210.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Electric Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38547.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Misc. Business Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "685480.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Travelling Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "225000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Bank Interest & Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "632500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "119495.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To, Net Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "675148.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2798530.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2798530.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "M/S GUWAHATI INDUSTRIAL ART\nPROP.- SURAJIT MAHANTA\nG N B ROAD SILPUKHURI, GUWAHATI-781003 (ASSAM)\nTRADING AND PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED\n31ST MARCH 2025\nContd........(2)\nJohn\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nParticular | Amount | Particular | Amount\nTo, Opening Stock | 3021540.00 | By, Sales | 7052180.00\nTo, Purchase | 4857910.00 | By, Closing Stock | 3625800.00\nTo, Gross Profit | 2798530.00 |  | \n | 10677980.00 |  | 10677980.00\nTo, Staff Salary | 402150.00 | By, Gross Profit | 2798530.00\nTo, Telephone Expenses | 20210.00 |  | \nTo, Electric Expenses | 38547.00 |  | \nTo, Misc. Business Expenses | 685480.00 |  | \nTo, Travelling Expenses | 225000.00 |  | \nTo, Bank Interest & Charges | 632500.00 |  | \nTo, Depreciation | 119495.00 |  | \nTo, Net Profit | 675148.00 |  | \n | 2798530.00 |  | 2798530.00"
+}

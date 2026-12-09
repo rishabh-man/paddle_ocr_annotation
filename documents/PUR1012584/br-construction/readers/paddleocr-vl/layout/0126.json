@@ -1,0 +1,1441 @@
+{
+ "answer_key": "9de05e922add610ba870aa1e0573eb1eaf9b45e8f7cddb0a2c632ef90f2f666c",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    202.08,
+    52.08,
+    308.16,
+    86.4
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S B.R. CONSTRUCTION\nP.O. BOKAKHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    117.84,
+    90.96,
+    388.56,
+    104.88
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "TRADING ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH 2021"
+  },
+  {
+   "bbox": [
+    34.56,
+    701.28,
+    108.72,
+    716.16
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Dated : 10.01.2022"
+  },
+  {
+   "bbox": [
+    34.8,
+    704.4,
+    173.04,
+    726.24
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "UDIN:22309755AAJQAJ2525"
+  },
+  {
+   "bbox": [
+    73.92,
+    721.2,
+    179.04,
+    765.6
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/S B.R. CONSTRUCTION\nGarnagel\nPARTNER"
+  },
+  {
+   "bbox": [
+    193.68,
+    685.92,
+    301.44,
+    742.08
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "P V A R H A S S O C I A T E S\nFR N 0052230\nCH A R T F R A L A C C O U N T A N C T"
+  },
+  {
+   "bbox": [
+    334.08,
+    726.96,
+    461.52,
+    739.92
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "C. A. Priya Maheswari (Partner)"
+  },
+  {
+   "bbox": [
+    375.36,
+    15.36,
+    479.52,
+    38.64
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "G. F. Road, Bengenaknowa\nGolaghat. Ph no. 283136"
+  },
+  {
+   "bbox": [
+    56.88,
+    16.56,
+    162.0,
+    24.24
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "R a ACOUAILO"
+  },
+  {
+   "bbox": [
+    60.96,
+    24.96,
+    170.16,
+    36.96
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Chartered Accountants"
+  },
+  {
+   "bbox": [
+    24.72,
+    112.56,
+    479.76,
+    208.8
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | CONTRACT ACCOUNT | AMOUNT(Rs.)\nAMOUNT(Rs.) | PARTICULARS\nTo Works-in-Progress | 65,29,750.00 | By Receipts from Contract | 3,68,84,558.73\nTo Materials | 2,94,42,631.13 | - Works Contract\nTo Labour Wages & Salary | 87,62,930.24 | By Work in Progress | 1,15,54,850.00\nTo Gross Profit | 37,04,097.36\nTOTAL : | 4,84,39,408.73 | TOTAL : | 4,84,39,408.73"
+  },
+  {
+   "bbox": [
+    107.52,
+    223.92,
+    400.08,
+    239.04
+   ],
+   "id": "p012",
+   "label": "figure_title",
+   "order": null,
+   "text": "PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2021"
+  },
+  {
+   "bbox": [
+    26.88,
+    230.4,
+    478.8,
+    487.44
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Audit Fee | 25,000.00 | By Gross Profit from Trading A/c | 37,04,097.36\nTo Bank Charges | 2,546.00 | 4,98,304.13\nTo EPF | 6,84,529.00 | By Sweep & FD Interest Receipt | 22,840.00\nTo EPF Arrear | 66,249.00 | By Income Tax Refund Interest | \nTo ESI | 32,819.00 |  | \nTo Accounting Charges | 36,000.00 |  | \nTo Depriciation | 1,20,337.00 |  | \nTo Fuel & Diesel | 1,42,655.00 |  | \nTo GST Late Fees | 63,800.00 |  | \nTo Insurance Exp | 23,465.99 |  | \nTo Interest on Unsecured Loan | 2,91,439.00 |  | \nTo Labour Welfare | 1,71,674.00 |  | \nTo Misc. Expenses | 866.00 |  | \nTo Office Rent | 36,729.00 |  | \nTo Repairing & Maintenance | 64,899.34 |  | \nTo Rounded Off | 25.74 |  | \nTo Tender Expenses | 3,360.00 |  | \nTo Telephone Bill | 9,267.40 |  | \nTo Travelling Exp. | 22,587.00 |  | \nTo Net Profit | 24,26,993.02 |  | \nTOTAL : | 42,25,241.49 | TOTAL : | 42,25,241.49"
+  },
+  {
+   "bbox": [
+    76.56,
+    480.96,
+    434.88,
+    508.08
+   ],
+   "id": "p014",
+   "label": "figure_title",
+   "order": null,
+   "text": "PROFIT & LOSS APPROPRIATION ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2021"
+  },
+  {
+   "bbox": [
+    32.88,
+    488.16,
+    520.8,
+    686.64
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Provision for Income Tax | 5,76,261.00 | By Gross Profit from P/L A/c | 24,26,993.02\nTo Remuneration to Partner : |  |  | \nGaurav Agarwalla | 3,60,000.00 |  | \nSarita Agarwalla | - | 3,60,000.00 | \nTo Interest to Partners |  |  | \nSarita Agarwalla | 2,07,895.00 |  | \nGaurav Agarwalla | 12,108.00 | 2,20,003.00 | \nTo Profit Transferred to |  |  | \nGaurav Agarwalla | 6,35,364.51 |  | \nSarita Agarwalla | 6,35,364.51 | 12,70,729.02 | \n |  | TOTAL : | 24,26,993.02\nTOTAL : | 24,26,993.02 |  | "
+  },
+  {
+   "bbox": [
+    484.32,
+    642.72,
+    522.24,
+    666.72
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    301.44,
+    664.56,
+    524.16,
+    737.52
+   ],
+   "id": "p017",
+   "label": "footer",
+   "order": null,
+   "text": "Signed in terms of attached report on even date\nP V A R & ASSOCIATES PUBLIC, Bokom\nChartered Accountants Regd. No. BKT-01\nFirm Regd. No : 005223C Dist. Golaghat (As\nBokakhat\nPrabheswari\nC. A. Priva Maheswari (Bodana)"
+  },
+  {
+   "bbox": [
+    34.08,
+    691.68,
+    100.08,
+    706.56
+   ],
+   "id": "p018",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Place : Golaghat"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "285261008fa28b01f052381723f52247afd12ccf9545b39e3ccfdb5344ef64b8",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    56.88,
+    16.56,
+    162.0,
+    24.24
+   ],
+   "label": "header",
+   "score": 0.772
+  },
+  {
+   "bbox": [
+    60.96,
+    24.96,
+    170.16,
+    36.96
+   ],
+   "label": "header",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    375.6,
+    16.08,
+    478.8,
+    25.44
+   ],
+   "label": "header",
+   "score": 0.627
+  },
+  {
+   "bbox": [
+    375.36,
+    15.36,
+    479.52,
+    38.64
+   ],
+   "label": "header",
+   "score": 0.76
+  },
+  {
+   "bbox": [
+    385.44,
+    26.16,
+    479.04,
+    37.92
+   ],
+   "label": "header",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    202.08,
+    52.08,
+    308.16,
+    86.4
+   ],
+   "label": "doc_title",
+   "score": 0.545
+  },
+  {
+   "bbox": [
+    117.84,
+    90.96,
+    388.56,
+    104.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.485
+  },
+  {
+   "bbox": [
+    24.72,
+    112.56,
+    479.76,
+    208.8
+   ],
+   "label": "table",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    107.52,
+    223.92,
+    400.08,
+    239.04
+   ],
+   "label": "figure_title",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    26.88,
+    230.4,
+    478.8,
+    487.44
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    76.56,
+    480.96,
+    434.88,
+    508.08
+   ],
+   "label": "figure_title",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    32.88,
+    488.16,
+    520.8,
+    686.64
+   ],
+   "label": "table",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    34.08,
+    691.68,
+    100.08,
+    706.56
+   ],
+   "label": "vision_footnote",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    34.56,
+    701.28,
+    108.72,
+    716.16
+   ],
+   "label": "text",
+   "score": 0.711
+  },
+  {
+   "bbox": [
+    34.8,
+    704.4,
+    173.04,
+    726.24
+   ],
+   "label": "text",
+   "score": 0.843
+  },
+  {
+   "bbox": [
+    78.96,
+    720.0,
+    175.68,
+    734.16
+   ],
+   "label": "text",
+   "score": 0.432
+  },
+  {
+   "bbox": [
+    73.92,
+    721.2,
+    179.04,
+    765.6
+   ],
+   "label": "text",
+   "score": 0.504
+  },
+  {
+   "bbox": [
+    83.28,
+    725.76,
+    167.52,
+    751.2
+   ],
+   "label": "text",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    82.08,
+    744.48,
+    179.52,
+    756.24
+   ],
+   "label": "text",
+   "score": 0.388
+  },
+  {
+   "bbox": [
+    141.36,
+    744.96,
+    178.56,
+    754.08
+   ],
+   "label": "text",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    193.68,
+    685.92,
+    301.44,
+    742.08
+   ],
+   "label": "seal",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    354.72,
+    667.68,
+    524.16,
+    727.68
+   ],
+   "label": "text",
+   "score": 0.41
+  },
+  {
+   "bbox": [
+    301.44,
+    664.56,
+    524.16,
+    737.52
+   ],
+   "label": "footer",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    356.4,
+    711.36,
+    415.2,
+    727.44
+   ],
+   "label": "text",
+   "score": 0.498
+  },
+  {
+   "bbox": [
+    334.08,
+    726.96,
+    461.52,
+    739.92
+   ],
+   "label": "text",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    484.32,
+    642.72,
+    522.24,
+    666.72
+   ],
+   "label": "image",
+   "score": 0.507
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 126,
+ "page_id": "8da967d430e3c03d-p0126",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    24.72,
+    112.56,
+    479.76,
+    208.8
+   ],
+   "block": "p011",
+   "html": "<table><tr><td rowspan=\"2\">PARTICULARS</td><td colspan=\"2\">CONTRACT ACCOUNT</td><td rowspan=\"2\">AMOUNT(Rs.)</td></tr><tr><td>AMOUNT(Rs.)</td><td>PARTICULARS</td></tr><tr><td>To Works-in-Progress</td><td>65,29,750.00</td><td>By Receipts from Contract</td><td rowspan=\"2\">3,68,84,558.73</td></tr><tr><td>To Materials</td><td>2,94,42,631.13</td><td>- Works Contract</td></tr><tr><td>To Labour Wages &amp; Salary</td><td>87,62,930.24</td><td rowspan=\"2\">By Work in Progress</td><td rowspan=\"2\">1,15,54,850.00</td></tr><tr><td>To Gross Profit</td><td>37,04,097.36</td></tr><tr><td>TOTAL :</td><td>4,84,39,408.73</td><td>TOTAL :</td><td>4,84,39,408.73</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "CONTRACT ACCOUNT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Works-in-Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "65,29,750.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Receipts from Contract"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "3,68,84,558.73"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Materials"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,94,42,631.13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Works Contract"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Labour Wages & Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "87,62,930.24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "By Work in Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "1,15,54,850.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Gross Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37,04,097.36"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,84,39,408.73"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,84,39,408.73"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    26.88,
+    230.4,
+    478.8,
+    487.44
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Audit Fee</td><td>25,000.00</td><td rowspan=\"2\">By Gross Profit from Trading A/c</td><td>37,04,097.36</td></tr><tr><td>To Bank Charges</td><td>2,546.00</td><td>4,98,304.13</td></tr><tr><td>To EPF</td><td>6,84,529.00</td><td>By Sweep &amp; FD Interest Receipt</td><td>22,840.00</td></tr><tr><td>To EPF Arrear</td><td>66,249.00</td><td>By Income Tax Refund Interest</td><td></td></tr><tr><td>To ESI</td><td>32,819.00</td><td></td><td></td></tr><tr><td>To Accounting Charges</td><td>36,000.00</td><td></td><td></td></tr><tr><td>To Depriciation</td><td>1,20,337.00</td><td></td><td></td></tr><tr><td>To Fuel &amp; Diesel</td><td>1,42,655.00</td><td></td><td></td></tr><tr><td>To GST Late Fees</td><td>63,800.00</td><td></td><td></td></tr><tr><td>To Insurance Exp</td><td>23,465.99</td><td></td><td></td></tr><tr><td>To Interest on Unsecured Loan</td><td>2,91,439.00</td><td></td><td></td></tr><tr><td>To Labour Welfare</td><td>1,71,674.00</td><td></td><td></td></tr><tr><td>To Misc. Expenses</td><td>866.00</td><td></td><td></td></tr><tr><td>To Office Rent</td><td>36,729.00</td><td></td><td></td></tr><tr><td>To Repairing &amp; Maintenance</td><td>64,899.34</td><td></td><td></td></tr><tr><td>To Rounded Off</td><td>25.74</td><td></td><td></td></tr><tr><td>To Tender Expenses</td><td>3,360.00</td><td></td><td></td></tr><tr><td>To Telephone Bill</td><td>9,267.40</td><td></td><td></td></tr><tr><td>To Travelling Exp.</td><td>22,587.00</td><td></td><td></td></tr><tr><td>To Net Profit</td><td>24,26,993.02</td><td></td><td></td></tr><tr><td>TOTAL :</td><td>42,25,241.49</td><td>TOTAL :</td><td>42,25,241.49</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Audit Fee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "By Gross Profit from Trading A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37,04,097.36"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Bank Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,546.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,98,304.13"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To EPF"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,84,529.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Sweep & FD Interest Receipt"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22,840.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To EPF Arrear"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66,249.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Income Tax Refund Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To ESI"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32,819.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Accounting Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Depriciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,20,337.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Fuel & Diesel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,42,655.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To GST Late Fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "63,800.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Insurance Exp"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,465.99"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Interest on Unsecured Loan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,91,439.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Labour Welfare"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,71,674.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Misc. Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "866.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Office Rent"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36,729.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Repairing & Maintenance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,899.34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Rounded Off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25.74"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Tender Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,360.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Telephone Bill"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,267.40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Travelling Exp."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22,587.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Net Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24,26,993.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,25,241.49"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,25,241.49"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    32.88,
+    488.16,
+    520.8,
+    686.64
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Provision for Income Tax</td><td>5,76,261.00</td><td>By Gross Profit from P/L A/c</td><td>24,26,993.02</td></tr><tr><td>To Remuneration to Partner :</td><td></td><td></td><td></td></tr><tr><td>Gaurav Agarwalla</td><td>3,60,000.00</td><td></td><td></td></tr><tr><td>Sarita Agarwalla</td><td>-</td><td>3,60,000.00</td><td></td></tr><tr><td>To Interest to Partners</td><td></td><td></td><td></td></tr><tr><td>Sarita Agarwalla</td><td>2,07,895.00</td><td></td><td></td></tr><tr><td>Gaurav Agarwalla</td><td>12,108.00</td><td>2,20,003.00</td><td></td></tr><tr><td>To Profit Transferred to</td><td></td><td></td><td></td></tr><tr><td>Gaurav Agarwalla</td><td>6,35,364.51</td><td></td><td></td></tr><tr><td>Sarita Agarwalla</td><td>6,35,364.51</td><td>12,70,729.02</td><td></td></tr><tr><td></td><td></td><td>TOTAL :</td><td>24,26,993.02</td></tr><tr><td>TOTAL :</td><td>24,26,993.02</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Provision for Income Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,76,261.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Gross Profit from P/L A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24,26,993.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Remuneration to Partner :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gaurav Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,60,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sarita Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,60,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Interest to Partners"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sarita Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,07,895.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gaurav Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,108.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,20,003.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Profit Transferred to"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gaurav Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,35,364.51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sarita Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,35,364.51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,70,729.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24,26,993.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24,26,993.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "M/S B.R. CONSTRUCTION\nP.O. BOKAKHAT\nGOLAGHAT :: ASSAM\nTRADING ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH 2021\nDated : 10.01.2022\nUDIN:22309755AAJQAJ2525\nM/S B.R. CONSTRUCTION\nGarnagel\nPARTNER\nP V A R H A S S O C I A T E S\nFR N 0052230\nCH A R T F R A L A C C O U N T A N C T\nC. A. Priya Maheswari (Partner)\nG. F. Road, Bengenaknowa\nGolaghat. Ph no. 283136\nR a ACOUAILO\nChartered Accountants\nPARTICULARS | CONTRACT ACCOUNT | AMOUNT(Rs.)\nAMOUNT(Rs.) | PARTICULARS\nTo Works-in-Progress | 65,29,750.00 | By Receipts from Contract | 3,68,84,558.73\nTo Materials | 2,94,42,631.13 | - Works Contract\nTo Labour Wages & Salary | 87,62,930.24 | By Work in Progress | 1,15,54,850.00\nTo Gross Profit | 37,04,097.36\nTOTAL : | 4,84,39,408.73 | TOTAL : | 4,84,39,408.73\nPROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2021\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Audit Fee | 25,000.00 | By Gross Profit from Trading A/c | 37,04,097.36\nTo Bank Charges | 2,546.00 | 4,98,304.13\nTo EPF | 6,84,529.00 | By Sweep & FD Interest Receipt | 22,840.00\nTo EPF Arrear | 66,249.00 | By Income Tax Refund Interest | \nTo ESI | 32,819.00 |  | \nTo Accounting Charges | 36,000.00 |  | \nTo Depriciation | 1,20,337.00 |  | \nTo Fuel & Diesel | 1,42,655.00 |  | \nTo GST Late Fees | 63,800.00 |  | \nTo Insurance Exp | 23,465.99 |  | \nTo Interest on Unsecured Loan | 2,91,439.00 |  | \nTo Labour Welfare | 1,71,674.00 |  | \nTo Misc. Expenses | 866.00 |  | \nTo Office Rent | 36,729.00 |  | \nTo Repairing & Maintenance | 64,899.34 |  | \nTo Rounded Off | 25.74 |  | \nTo Tender Expenses | 3,360.00 |  | \nTo Telephone Bill | 9,267.40 |  | \nTo Travelling Exp. | 22,587.00 |  | \nTo Net Profit | 24,26,993.02 |  | \nTOTAL : | 42,25,241.49 | TOTAL : | 42,25,241.49\nPROFIT & LOSS APPROPRIATION ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2021\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Provision for Income Tax | 5,76,261.00 | By Gross Profit from P/L A/c | 24,26,993.02\nTo Remuneration to Partner : |  |  | \nGaurav Agarwalla | 3,60,000.00 |  | \nSarita Agarwalla | - | 3,60,000.00 | \nTo Interest to Partners |  |  | \nSarita Agarwalla | 2,07,895.00 |  | \nGaurav Agarwalla | 12,108.00 | 2,20,003.00 | \nTo Profit Transferred to |  |  | \nGaurav Agarwalla | 6,35,364.51 |  | \nSarita Agarwalla | 6,35,364.51 | 12,70,729.02 | \n |  | TOTAL : | 24,26,993.02\nTOTAL : | 24,26,993.02 |  | \n\nSigned in terms of attached report on even date\nP V A R & ASSOCIATES PUBLIC, Bokom\nChartered Accountants Regd. No. BKT-01\nFirm Regd. No : 005223C Dist. Golaghat (As\nBokakhat\nPrabheswari\nC. A. Priva Maheswari (Bodana)\nPlace : Golaghat"
+}

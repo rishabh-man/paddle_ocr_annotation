@@ -1,0 +1,440 @@
+{
+ "answer_key": "d0629b1c7bfa94773cf627c25eb482d77cac3fc67f00c3ce6845a49f8a74ccde",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    233.02,
+    190.79,
+    332.13,
+    235.42
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "ANNEXURE 6.1\nFORM A"
+  },
+  {
+   "bbox": [
+    18.48,
+    240.46,
+    309.81,
+    262.3
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "10,\nCGM (Commercial) Numaligarh Refinery Limited Numaligarh, Assam."
+  },
+  {
+   "bbox": [
+    18.48,
+    269.26,
+    145.43,
+    283.66
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Sub: Certificate of Compliance"
+  },
+  {
+   "bbox": [
+    20.64,
+    292.3,
+    255.57,
+    306.46
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Bidder's Details :M/S GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    377.48,
+    679.87,
+    531.79,
+    735.31
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati-781003\nSignature of Authorized Signatory :"
+  },
+  {
+   "bbox": [
+    372.2,
+    742.51,
+    543.31,
+    757.15
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Name of Signatory : SURAJIT MAHANTA"
+  },
+  {
+   "bbox": [
+    375.56,
+    765.31,
+    510.67,
+    779.7
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Designation :PROPRIETOR"
+  },
+  {
+   "bbox": [
+    520.27,
+    14.4,
+    556.98,
+    60.96
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    151.18,
+    19.2,
+    429.08,
+    75.83
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "GUWAHATI INDUSTRIAL ART\nG.N.B. ROAD, NEAR GUWAHATI CLUB, GUWAHATI-781003 (ASSAM)\nPHONE Nos. +91 70021 07177, +91 98643 58658\ne-mail : gyindart@gmail.com"
+  },
+  {
+   "bbox": [
+    19.2,
+    327.1,
+    551.7,
+    676.03
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Sl. | Bidder's Undertaking | Please put Yes (✓) or No (X), as applicable\n1 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country\". | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n2 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.\" | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n3 | (A) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.\" | ✓\n(B) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.\" [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X"
+  },
+  {
+   "bbox": [
+    16.08,
+    718.03,
+    98.39,
+    754.75
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Place :GUWAHATI\nDate :26.05.2026"
+  },
+  {
+   "bbox": [
+    377.24,
+    788.34,
+    473.71,
+    802.74
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "i\nSeal of the Company"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3484,
+  "sha256": "5c851b45c11e4a2427b6db1a38973c72fbc5039ef3dd8a05774d73908dbe8ac5",
+  "variant": "original",
+  "width_px": 2489
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    151.18,
+    19.2,
+    429.08,
+    75.83
+   ],
+   "label": "header",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    520.27,
+    14.4,
+    556.98,
+    60.96
+   ],
+   "label": "header_image",
+   "score": 0.603
+  },
+  {
+   "bbox": [
+    233.02,
+    190.79,
+    332.13,
+    235.42
+   ],
+   "label": "doc_title",
+   "score": 0.886
+  },
+  {
+   "bbox": [
+    18.48,
+    240.46,
+    309.81,
+    262.3
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    18.48,
+    269.26,
+    145.43,
+    283.66
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    20.64,
+    292.3,
+    255.57,
+    306.46
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    19.2,
+    327.1,
+    551.7,
+    676.03
+   ],
+   "label": "table",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    16.8,
+    718.51,
+    98.63,
+    732.67
+   ],
+   "label": "footer",
+   "score": 0.632
+  },
+  {
+   "bbox": [
+    16.08,
+    718.03,
+    98.39,
+    754.75
+   ],
+   "label": "footer",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    17.04,
+    741.55,
+    86.63,
+    754.99
+   ],
+   "label": "footer",
+   "score": 0.452
+  },
+  {
+   "bbox": [
+    377.48,
+    679.87,
+    531.79,
+    735.31
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    372.2,
+    742.51,
+    543.31,
+    757.15
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    375.56,
+    765.31,
+    510.67,
+    779.7
+   ],
+   "label": "text",
+   "score": 0.865
+  },
+  {
+   "bbox": [
+    377.24,
+    788.34,
+    473.71,
+    802.74
+   ],
+   "label": "footer",
+   "score": 0.755
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 14,
+ "page_id": "54a05e0e1699993a-p0014",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    19.2,
+    327.1,
+    551.7,
+    676.03
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Sl.</td><td>Bidder&#x27;s Undertaking</td><td>Please put Yes (✓) or No (X), as applicable</td></tr><tr><td rowspan=\"2\">1</td><td>(A) &quot;I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country&quot;.</td><td>✓</td></tr><tr><td>(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td>X</td></tr><tr><td rowspan=\"2\">2</td><td>(A) &quot;I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.&quot;</td><td>✓</td></tr><tr><td>(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td>X</td></tr><tr><td rowspan=\"2\">3</td><td>(A) &quot;I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.&quot;</td><td>✓</td></tr><tr><td>(B) &quot;I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.&quot; [If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td>X</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder's Undertaking"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Please put Yes (✓) or No (X), as applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country\"."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "X"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.\""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "X"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.\""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.\" [If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "X"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "ANNEXURE 6.1\nFORM A\n10,\nCGM (Commercial) Numaligarh Refinery Limited Numaligarh, Assam.\nSub: Certificate of Compliance\nBidder's Details :M/S GUWAHATI INDUSTRIAL ART\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati-781003\nSignature of Authorized Signatory :\nName of Signatory : SURAJIT MAHANTA\nDesignation :PROPRIETOR\n\nGUWAHATI INDUSTRIAL ART\nG.N.B. ROAD, NEAR GUWAHATI CLUB, GUWAHATI-781003 (ASSAM)\nPHONE Nos. +91 70021 07177, +91 98643 58658\ne-mail : gyindart@gmail.com\nSl. | Bidder's Undertaking | Please put Yes (✓) or No (X), as applicable\n1 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country\". | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n2 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.\" | ✓\n(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\n3 | (A) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.\" | ✓\n(B) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.\" [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | X\nPlace :GUWAHATI\nDate :26.05.2026\ni\nSeal of the Company"
+}

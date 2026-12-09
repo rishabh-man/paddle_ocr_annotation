@@ -1,0 +1,778 @@
+{
+ "answer_key": "a0da55ec9166392db1a6742db52476b1f2647925a282280a5a48c6c3003f4756",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    191.04,
+    148.08,
+    312.48,
+    161.76
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Schedule of Rates"
+  },
+  {
+   "bbox": [
+    43.2,
+    166.08,
+    332.88,
+    181.92
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Plant: 9800 ,Bongaigaon Refinery GSTIN: 18AAACI1681G1Z0"
+  },
+  {
+   "bbox": [
+    46.56,
+    245.76,
+    416.16,
+    262.56
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "WORX ORDER ITEM 00010 SUPPLY OF ELECTRICAL EQUIPMNETS AND ACCE"
+  },
+  {
+   "bbox": [
+    49.68,
+    287.04,
+    117.36,
+    307.92
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "HV/ LV PANELS"
+  },
+  {
+   "bbox": [
+    51.84,
+    316.8,
+    78.72,
+    326.64
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "00020"
+  },
+  {
+   "bbox": [
+    52.32,
+    320.64,
+    247.44,
+    437.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "00020 2.000\nSupply of New 6.6 kV Isolator panel\n(CSS-01-MV-01) as per various parts of\ndoc. no. 6684-ELT-G00-EC-0036\n(TECHNICAL SPECIFICATIONS # HIGHVOLTAGE\nSWITCHGEAR PANELS) and Part-IIA-1\n(DESIGN DATA SHEET)Vendor to provide\ntools, tackles and accessories along\nwith the panel asfollows :Breaker\nracking handles (1 No.)Manual spring\ncharging handles (1 No.)Panel door keys\n(1 No.)Earthing Discharge Rod (2 No.)"
+  },
+  {
+   "bbox": [
+    58.08,
+    444.96,
+    84.96,
+    453.6
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "00030"
+  },
+  {
+   "bbox": [
+    216.0,
+    446.64,
+    242.64,
+    455.52
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "1.000"
+  },
+  {
+   "bbox": [
+    58.08,
+    450.72,
+    250.56,
+    551.52
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "1.000\n11 kV Isolator panel as per various parts of doc. no.6684-ELT-G00-EC-0036 (TECHNICAL SPECIFICATIONS # HIGH VOLTAGE SWITCHGEARPANELS) and Part-IIA-2 (DESIGN DATA SHEET)Alongwith TOOLS & TACKLE/ Accessories as follows:Breaker racking handles (1 No.)Manual spring charging handles (1 No.)Panel door keys (1 No.)Earthing Discharge Rod (2 No.)"
+  },
+  {
+   "bbox": [
+    62.64,
+    559.92,
+    88.32,
+    568.8
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "00040"
+  },
+  {
+   "bbox": [
+    218.88,
+    560.16,
+    244.32,
+    568.8
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "1.000"
+  },
+  {
+   "bbox": [
+    62.4,
+    564.72,
+    246.24,
+    664.08
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Supply of Low Voltage Switchgear Panel (PCC-01) as per various parts ofdoc.\nno. 6684-ELT-G00-EC-0037 (TECHNICAL SPECIFICATIONS # LOW VOLTAGESWITCHGEAR PANELS), including dummy panel/s, as required. The vendor shall provide the following items and accessories as follows:-Licensed copy of the relay operating software Accessories as follows :Breaker racking handles (1"
+  },
+  {
+   "bbox": [
+    262.8,
+    560.64,
+    275.76,
+    569.52
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "EA"
+  },
+  {
+   "bbox": [
+    274.08,
+    561.84,
+    359.28,
+    637.68
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "4,079,465.9\nRs.FORTY LAC\nSEVENTY-NINE\nTHOUSAND FOUR\nHUNDRED\nSIXTY-FIVE &\nPAISE\nNINETY-SIX ONLY\n4,079,465.96\nRs.FORTY LAC\nSEVENTY-NINE\nTHOUSAND FOUR\nHUNDRED\nSIXTY-FIVE &\nPAISE\nNINETY-SIX ONLY"
+  },
+  {
+   "bbox": [
+    361.92,
+    562.08,
+    444.0,
+    637.2
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": ""
+  },
+  {
+   "bbox": [
+    196.32,
+    679.44,
+    305.04,
+    720.72
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "RAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokekhat Regd. No: 6KT-01\nAnakkhat, Dist. Gotaghat (Assar"
+  },
+  {
+   "bbox": [
+    423.12,
+    675.36,
+    450.0,
+    684.72
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "page 5"
+  },
+  {
+   "bbox": [
+    258.24,
+    320.4,
+    271.68,
+    329.28
+   ],
+   "id": "p018",
+   "label": "paragraph_title",
+   "order": 18,
+   "text": "EA"
+  },
+  {
+   "bbox": [
+    269.28,
+    318.96,
+    443.52,
+    398.64
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "598,124.54    1,196,249.08\n    Rs.FIVE LAC    Rs.ELEVEN LAC\n    NINETY-EIGHT    NINETY-SIX\n    THOUSAND ONE    THOUSAND TWO\n    HUNDRED    HUNDRED\nTWENTY-FOUR &    FORTY-NINE &\n    PAISE    PAISE EIGHT ONLY\nFIFTY-FOUR ONLY"
+  },
+  {
+   "bbox": [
+    261.12,
+    445.68,
+    442.32,
+    524.64
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "EA 743,208.33 743,208.33\nRs.SEVEN LAC Rs.SEVEN LAC\nFORTY-THREE FORTY-THREE\nTHOUSAND TWO THOUSAND TWO\nHUNDRED EIGHT & HUNDRED EIGHT &\nPAISE PAISE\nTHIRTY-THREE THIRTY-THREE\nONLY ONLY"
+  },
+  {
+   "bbox": [
+    39.6,
+    94.8,
+    161.76,
+    117.84
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "Vendor No. 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    311.28,
+    100.08,
+    378.72,
+    120.48
+   ],
+   "id": "p022",
+   "label": "header",
+   "order": null,
+   "text": "M.O. No.: 24976712\nDate:12.01.2017"
+  },
+  {
+   "bbox": [
+    44.88,
+    196.56,
+    438.0,
+    220.8
+   ],
+   "id": "p023",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    246.72,
+    655.2,
+    302.4,
+    679.2
+   ],
+   "id": "p024",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    320.16,
+    679.68,
+    386.16,
+    695.28
+   ],
+   "id": "p025",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    59.76,
+    688.08,
+    157.2,
+    734.64
+   ],
+   "id": "p026",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "0e67bb1896df6fbb2ad2a97a378709499d5ea4396049f7d4f3bf65e054e623aa",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    183.6,
+    200.88,
+    225.84,
+    211.44
+   ],
+   "label": "text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    40.32,
+    95.04,
+    108.96,
+    104.64
+   ],
+   "label": "header",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    39.6,
+    94.8,
+    161.76,
+    117.84
+   ],
+   "label": "header",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    311.28,
+    100.08,
+    378.72,
+    120.48
+   ],
+   "label": "header",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    191.04,
+    148.08,
+    312.48,
+    161.76
+   ],
+   "label": "doc_title",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    43.2,
+    166.08,
+    332.88,
+    181.92
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    44.88,
+    196.56,
+    438.0,
+    220.8
+   ],
+   "label": "table",
+   "score": 0.727
+  },
+  {
+   "bbox": [
+    404.16,
+    201.12,
+    437.28,
+    210.96
+   ],
+   "label": "text",
+   "score": 0.469
+  },
+  {
+   "bbox": [
+    46.56,
+    245.76,
+    416.16,
+    262.56
+   ],
+   "label": "text",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    50.4,
+    287.76,
+    78.0,
+    296.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    49.68,
+    287.04,
+    117.36,
+    307.92
+   ],
+   "label": "text",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    51.84,
+    316.8,
+    78.72,
+    326.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.658
+  },
+  {
+   "bbox": [
+    52.32,
+    320.64,
+    247.44,
+    437.52
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    58.08,
+    444.96,
+    84.96,
+    453.6
+   ],
+   "label": "paragraph_title",
+   "score": 0.772
+  },
+  {
+   "bbox": [
+    216.0,
+    446.64,
+    242.64,
+    455.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.58
+  },
+  {
+   "bbox": [
+    58.08,
+    450.72,
+    250.56,
+    551.52
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    62.64,
+    559.92,
+    88.32,
+    568.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.798
+  },
+  {
+   "bbox": [
+    218.88,
+    560.16,
+    244.32,
+    568.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.535
+  },
+  {
+   "bbox": [
+    62.4,
+    564.72,
+    246.24,
+    664.08
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    262.8,
+    560.64,
+    275.76,
+    569.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.834
+  },
+  {
+   "bbox": [
+    274.08,
+    561.84,
+    359.28,
+    637.68
+   ],
+   "label": "text",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    361.92,
+    562.08,
+    444.0,
+    637.2
+   ],
+   "label": "text",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    246.72,
+    655.2,
+    302.4,
+    679.2
+   ],
+   "label": "image",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    59.76,
+    688.08,
+    157.2,
+    734.64
+   ],
+   "label": "image",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    196.32,
+    679.44,
+    305.04,
+    720.72
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    320.16,
+    679.68,
+    386.16,
+    695.28
+   ],
+   "label": "image",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    423.12,
+    675.36,
+    450.0,
+    684.72
+   ],
+   "label": "text",
+   "score": 0.563
+  },
+  {
+   "bbox": [
+    258.24,
+    320.4,
+    271.68,
+    329.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.802
+  },
+  {
+   "bbox": [
+    270.72,
+    320.64,
+    349.2,
+    399.6
+   ],
+   "label": "text",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    269.28,
+    318.96,
+    443.52,
+    398.64
+   ],
+   "label": "text",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    354.0,
+    319.44,
+    444.72,
+    390.96
+   ],
+   "label": "text",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    261.12,
+    446.88,
+    274.08,
+    455.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.852
+  },
+  {
+   "bbox": [
+    266.16,
+    447.84,
+    351.84,
+    523.44
+   ],
+   "label": "text",
+   "score": 0.503
+  },
+  {
+   "bbox": [
+    261.12,
+    445.68,
+    442.32,
+    524.64
+   ],
+   "label": "text",
+   "score": 0.639
+  },
+  {
+   "bbox": [
+    360.96,
+    447.12,
+    444.24,
+    523.68
+   ],
+   "label": "text",
+   "score": 0.522
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 35,
+ "page_id": "8da967d430e3c03d-p0035",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    44.88,
+    196.56,
+    438.0,
+    220.8
+   ],
+   "block": "p023",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Schedule of Rates\nPlant: 9800 ,Bongaigaon Refinery GSTIN: 18AAACI1681G1Z0\nWORX ORDER ITEM 00010 SUPPLY OF ELECTRICAL EQUIPMNETS AND ACCE\nHV/ LV PANELS\n00020\n00020 2.000\nSupply of New 6.6 kV Isolator panel\n(CSS-01-MV-01) as per various parts of\ndoc. no. 6684-ELT-G00-EC-0036\n(TECHNICAL SPECIFICATIONS # HIGHVOLTAGE\nSWITCHGEAR PANELS) and Part-IIA-1\n(DESIGN DATA SHEET)Vendor to provide\ntools, tackles and accessories along\nwith the panel asfollows :Breaker\nracking handles (1 No.)Manual spring\ncharging handles (1 No.)Panel door keys\n(1 No.)Earthing Discharge Rod (2 No.)\n00030\n1.000\n1.000\n11 kV Isolator panel as per various parts of doc. no.6684-ELT-G00-EC-0036 (TECHNICAL SPECIFICATIONS # HIGH VOLTAGE SWITCHGEARPANELS) and Part-IIA-2 (DESIGN DATA SHEET)Alongwith TOOLS & TACKLE/ Accessories as follows:Breaker racking handles (1 No.)Manual spring charging handles (1 No.)Panel door keys (1 No.)Earthing Discharge Rod (2 No.)\n00040\n1.000\nSupply of Low Voltage Switchgear Panel (PCC-01) as per various parts ofdoc.\nno. 6684-ELT-G00-EC-0037 (TECHNICAL SPECIFICATIONS # LOW VOLTAGESWITCHGEAR PANELS), including dummy panel/s, as required. The vendor shall provide the following items and accessories as follows:-Licensed copy of the relay operating software Accessories as follows :Breaker racking handles (1\nEA\n4,079,465.9\nRs.FORTY LAC\nSEVENTY-NINE\nTHOUSAND FOUR\nHUNDRED\nSIXTY-FIVE &\nPAISE\nNINETY-SIX ONLY\n4,079,465.96\nRs.FORTY LAC\nSEVENTY-NINE\nTHOUSAND FOUR\nHUNDRED\nSIXTY-FIVE &\nPAISE\nNINETY-SIX ONLY\n\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokekhat Regd. No: 6KT-01\nAnakkhat, Dist. Gotaghat (Assar\npage 5\nEA\n598,124.54    1,196,249.08\n    Rs.FIVE LAC    Rs.ELEVEN LAC\n    NINETY-EIGHT    NINETY-SIX\n    THOUSAND ONE    THOUSAND TWO\n    HUNDRED    HUNDRED\nTWENTY-FOUR &    FORTY-NINE &\n    PAISE    PAISE EIGHT ONLY\nFIFTY-FOUR ONLY\nEA 743,208.33 743,208.33\nRs.SEVEN LAC Rs.SEVEN LAC\nFORTY-THREE FORTY-THREE\nTHOUSAND TWO THOUSAND TWO\nHUNDRED EIGHT & HUNDRED EIGHT &\nPAISE PAISE\nTHIRTY-THREE THIRTY-THREE\nONLY ONLY\nVendor No. 11106446\nContractor Name: B.R. CONSTRUCTION\nM.O. No.: 24976712\nDate:12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n\n\n"
+}

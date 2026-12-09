@@ -1,0 +1,433 @@
+{
+ "answer_key": "98e7156dad06d65c0f3009002d94ee627dc0b3e9c4d57b4110f4504764ba96cb",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    176.16,
+    107.49,
+    444.0,
+    168.43
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Government of India\nMinistry of Communications & Information Technology\nDepartment of Telecommunications\nSanchar Bhawan, 20 Ashoka Road, New Delhi – 110 001\n( LR Cell )"
+  },
+  {
+   "bbox": [
+    127.2,
+    180.43,
+    239.52,
+    194.34
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "No.815-15/2002-LR (Pt.)"
+  },
+  {
+   "bbox": [
+    366.24,
+    180.67,
+    462.96,
+    194.34
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Dated 19.05.2004"
+  },
+  {
+   "bbox": [
+    127.2,
+    208.98,
+    141.6,
+    221.93
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "To"
+  },
+  {
+   "bbox": [
+    186.96,
+    231.53,
+    342.0,
+    280.95
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/s. Bharti Infotel Limited\nQutab Ambience (at Qutab Minar),\nMehrauli Road,\nNew Delhi ~ 110030."
+  },
+  {
+   "bbox": [
+    128.64,
+    301.59,
+    170.64,
+    316.22
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "Subject:"
+  },
+  {
+   "bbox": [
+    187.2,
+    300.63,
+    497.76,
+    350.77
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Merger of Bharti Broadband Networks Ltd. and Bharti Telesonic Ltd. into Bharti Telenet Ltd. as per scheme of amalgamation approved by Hon’ble High Court of Delhi and change of name of Bharti Telenet Ltd. into Bharti Infotel Ltd."
+  },
+  {
+   "bbox": [
+    129.12,
+    359.17,
+    498.48,
+    430.19
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "With reference to the subject mentioned above, the undersigned is directed to state that the amalgamation of M/s. Bharti Broadband Networks Ltd. and Bharti Telesonic Ltd. into Bharti Telenet Ltd., as approved by Hon’ble High Court of Delhi has been taken on record. Also the change of name of the company from M/s. Bharti Telenet Ltd. to M/s. Bharti Infotel Ltd. has been taken on record.\n( Rittl Pande )\nAsstt. Director General (LR-I)\nTel. No.23036165"
+  },
+  {
+   "bbox": [
+    357.6,
+    465.22,
+    498.72,
+    498.57
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": ""
+  },
+  {
+   "bbox": [
+    131.52,
+    516.08,
+    174.48,
+    528.56
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "Copy to:-"
+  },
+  {
+   "bbox": [
+    161.52,
+    537.2,
+    258.0,
+    548.47
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "1. DDG (LF), DOT"
+  },
+  {
+   "bbox": [
+    161.52,
+    548.71,
+    244.56,
+    559.51
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "2. CMD, BSNL"
+  },
+  {
+   "bbox": [
+    161.52,
+    558.55,
+    247.92,
+    569.35
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "3 CMD, MTNL."
+  },
+  {
+   "bbox": [
+    161.28,
+    568.15,
+    290.4,
+    580.86
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "4. Wireless Advisor, WPC"
+  },
+  {
+   "bbox": [
+    219.84,
+    69.1,
+    251.76,
+    77.74
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": " $  \\frac{1}{2}  $"
+  },
+  {
+   "bbox": [
+    449.76,
+    433.55,
+    478.8,
+    464.26
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    235.2,
+    716.18,
+    303.12,
+    765.85
+   ],
+   "id": "p017",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3301,
+  "sha256": "4f8250d91337f3b611e15c49a4c12cc8e88511288a5e55f49469afa23bc1481b",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    219.84,
+    69.1,
+    251.76,
+    77.74
+   ],
+   "label": "header",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    176.16,
+    107.49,
+    444.0,
+    168.43
+   ],
+   "label": "doc_title",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    127.2,
+    180.43,
+    239.52,
+    194.34
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    366.24,
+    180.67,
+    462.96,
+    194.34
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    127.2,
+    208.98,
+    141.6,
+    221.93
+   ],
+   "label": "paragraph_title",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    186.96,
+    231.53,
+    342.0,
+    280.95
+   ],
+   "label": "text",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    128.64,
+    301.59,
+    170.64,
+    316.22
+   ],
+   "label": "paragraph_title",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    187.2,
+    300.63,
+    497.76,
+    350.77
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    129.12,
+    359.17,
+    498.48,
+    430.19
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    449.76,
+    433.55,
+    478.8,
+    464.26
+   ],
+   "label": "image",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    432.24,
+    462.1,
+    497.76,
+    475.06
+   ],
+   "label": "text",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    357.6,
+    465.22,
+    498.72,
+    498.57
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    416.88,
+    486.09,
+    498.72,
+    497.85
+   ],
+   "label": "text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    131.52,
+    516.08,
+    174.48,
+    528.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.79
+  },
+  {
+   "bbox": [
+    161.52,
+    537.2,
+    258.0,
+    548.47
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    161.52,
+    548.71,
+    244.56,
+    559.51
+   ],
+   "label": "text",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    161.52,
+    558.55,
+    247.92,
+    569.35
+   ],
+   "label": "text",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    161.28,
+    568.15,
+    290.4,
+    580.86
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    235.2,
+    716.18,
+    303.12,
+    765.85
+   ],
+   "label": "footer_image",
+   "score": 0.794
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 221,
+ "page_id": "c5fbca510b61714a-p0221",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Government of India\nMinistry of Communications & Information Technology\nDepartment of Telecommunications\nSanchar Bhawan, 20 Ashoka Road, New Delhi – 110 001\n( LR Cell )\nNo.815-15/2002-LR (Pt.)\nDated 19.05.2004\nTo\nM/s. Bharti Infotel Limited\nQutab Ambience (at Qutab Minar),\nMehrauli Road,\nNew Delhi ~ 110030.\nSubject:\nMerger of Bharti Broadband Networks Ltd. and Bharti Telesonic Ltd. into Bharti Telenet Ltd. as per scheme of amalgamation approved by Hon’ble High Court of Delhi and change of name of Bharti Telenet Ltd. into Bharti Infotel Ltd.\nWith reference to the subject mentioned above, the undersigned is directed to state that the amalgamation of M/s. Bharti Broadband Networks Ltd. and Bharti Telesonic Ltd. into Bharti Telenet Ltd., as approved by Hon’ble High Court of Delhi has been taken on record. Also the change of name of the company from M/s. Bharti Telenet Ltd. to M/s. Bharti Infotel Ltd. has been taken on record.\n( Rittl Pande )\nAsstt. Director General (LR-I)\nTel. No.23036165\n\nCopy to:-\n1. DDG (LF), DOT\n2. CMD, BSNL\n3 CMD, MTNL.\n4. Wireless Advisor, WPC\n $  \\frac{1}{2}  $\n\n"
+}

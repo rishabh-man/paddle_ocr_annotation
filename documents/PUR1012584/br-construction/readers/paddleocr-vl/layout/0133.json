@@ -1,0 +1,987 @@
+{
+ "answer_key": "95887f0066755607acaa371d200b6459e36473ccbd455281519dc765902ad73b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    50.88,
+    39.12,
+    187.92,
+    153.36
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "NOTARY\nMOHENDRA\nNATH SAIKIA\nArea. Guaghat Dist\nRegt.No.GLT-02\nGOVT. OF ASSAM"
+  },
+  {
+   "bbox": [
+    170.16,
+    112.08,
+    390.72,
+    161.52
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "GOVERNMENT OF ASSAM\nOFFICE OF THE GENERAL MANAGER\nDISTRICT INDUSTRIES & COMMERCE CENTRE : GOLAGHAT\nCERTIFICATE OF INSURANCE (EMPIRE)"
+  },
+  {
+   "bbox": [
+    208.56,
+    152.64,
+    353.52,
+    167.76
+   ],
+   "id": "p003",
+   "label": "doc_title",
+   "order": 3,
+   "text": "CERTIFICATE OF ISSUANCE (EM Part 2)"
+  },
+  {
+   "bbox": [
+    68.88,
+    180.0,
+    221.04,
+    196.8
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "No: DICG/GOLAGHAT/EM(PT-2)/01457/2013"
+  },
+  {
+   "bbox": [
+    396.48,
+    189.36,
+    486.96,
+    202.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "DICC, Golaghat, 30-04-2015"
+  },
+  {
+   "bbox": [
+    67.44,
+    200.16,
+    486.72,
+    239.28
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "B.R. CONSTRUCTION has field Memorandum for a Services Enterprise at Bokakhat, Bokakhat, Dist-Golaghat for the item/items indicated below and the activities has commenced from 15/01/2012 as stated in Form and allocated Entrepreneurs Memorandum No as below."
+  },
+  {
+   "bbox": [
+    79.68,
+    237.6,
+    127.2,
+    249.12
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Date of Issue"
+  },
+  {
+   "bbox": [
+    79.44,
+    249.12,
+    140.64,
+    260.4
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Nature of Activity"
+  },
+  {
+   "bbox": [
+    79.2,
+    258.24,
+    154.8,
+    270.48
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Category of Enterprise"
+  },
+  {
+   "bbox": [
+    79.44,
+    267.84,
+    184.32,
+    280.32
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Entrepreneurs: Memorandum No"
+  },
+  {
+   "bbox": [
+    277.68,
+    244.56,
+    315.36,
+    255.12
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "30-04-2015"
+  },
+  {
+   "bbox": [
+    277.44,
+    255.12,
+    305.52,
+    264.48
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Serviços"
+  },
+  {
+   "bbox": [
+    276.72,
+    264.0,
+    298.32,
+    273.12
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Small"
+  },
+  {
+   "bbox": [
+    276.96,
+    272.88,
+    320.64,
+    283.68
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "18182201457"
+  },
+  {
+   "bbox": [
+    67.2,
+    285.84,
+    231.36,
+    301.2
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Details of item/items manufactured/service provided:"
+  },
+  {
+   "bbox": [
+    65.52,
+    408.96,
+    238.08,
+    421.68
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "List of Plants & Machinery Enclosed in a Separate Sheet"
+  },
+  {
+   "bbox": [
+    63.84,
+    427.68,
+    477.12,
+    449.04
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Note: The issue of this article is subject to the following text: The article"
+  },
+  {
+   "bbox": [
+    62.4,
+    510.0,
+    121.44,
+    531.12
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Date: 30-04-2015\nPlace: Golaghat"
+  },
+  {
+   "bbox": [
+    364.32,
+    468.24,
+    479.76,
+    541.2
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "General Manager\nGeneral Commerce Centre\nDistrict of Columbia,\nDistrict of Columbia"
+  },
+  {
+   "bbox": [
+    62.4,
+    539.04,
+    76.56,
+    546.72
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "1. In any case of any change in the information, any point of this place is in the hands of the office of District Industries Centre (Schedule 1, point 5)\n2. In case of changes in investment in Plato & Machinery or in equations, the enterprise who has already filed Enterprise's Memorandum should inform its District Industries Centre of the same way writing these results of the change in investment (Schedule 1, point 10)\n3. Advice to the Office of the Chief Secretary for the various activities under State Control Government"
+  },
+  {
+   "bbox": [
+    61.2,
+    544.08,
+    474.0,
+    576.48
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": ""
+  },
+  {
+   "bbox": [
+    62.16,
+    582.24,
+    312.72,
+    592.56
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Additional Information as to date of issuance of the acknowledgment of Part-II of EM:"
+  },
+  {
+   "bbox": [
+    72.96,
+    597.84,
+    204.0,
+    608.4
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "1. Investment in Equipments (in Rupees)"
+  },
+  {
+   "bbox": [
+    72.48,
+    609.36,
+    129.36,
+    618.96
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "2. Employment"
+  },
+  {
+   "bbox": [
+    72.48,
+    617.28,
+    216.72,
+    629.04
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "3 Proprietor/Partner/Director/Contact Person"
+  },
+  {
+   "bbox": [
+    299.28,
+    598.08,
+    337.68,
+    608.16
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "4773443.00"
+  },
+  {
+   "bbox": [
+    298.56,
+    606.96,
+    450.0,
+    637.68
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "(Management 10, Supervisory 5, Workers 10) Nos.\nMr. Gautav Agarwal (Managing Partner)\nScrita Agarwal (Partner)"
+  },
+  {
+   "bbox": [
+    322.56,
+    716.16,
+    422.4,
+    766.08
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": "N/S B.R. CONSTRUCTION\nGuaranteed\nPARTNER"
+  },
+  {
+   "bbox": [
+    213.12,
+    44.4,
+    356.4,
+    69.6
+   ],
+   "id": "p029",
+   "label": "header",
+   "order": null,
+   "text": "S12014405115"
+  },
+  {
+   "bbox": [
+    276.48,
+    78.0,
+    298.8,
+    107.76
+   ],
+   "id": "p030",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    66.0,
+    304.8,
+    480.96,
+    408.48
+   ],
+   "id": "p031",
+   "label": "table",
+   "order": null,
+   "text": "Sl no. | Items of manufacture type of service to be rendered | Capacity in case of manufacture\n1 | Supply, Installing, Testing & Commissioning, Fabrication, Construction & Operation | 500 Nos.\n2 | All type of electrical, Civil, Mechanical repairing & maintenance and music services | 40 Nos.\n3 | DG Set hiring, repairing & rewinding of motors and upkeepment & House keeping | 1000 Nos.\n4 | Erection & Commissioning electrical panel board | 200 Nos.\n5 | Electrical & Instrumentation engineering services including OFC | 50 Nos.\n6 | Overhauling of high mass lighting transformers | 100 Nos."
+  },
+  {
+   "bbox": [
+    61.92,
+    455.28,
+    480.0,
+    542.4
+   ],
+   "id": "p032",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    186.0,
+    630.48,
+    275.76,
+    702.48
+   ],
+   "id": "p033",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "efe4ce142d9246dced7bbef7c6baf5b165008b18dc6fef82720accbca946007e",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    50.88,
+    39.12,
+    187.92,
+    153.36
+   ],
+   "label": "seal",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    213.84,
+    51.12,
+    262.8,
+    69.12
+   ],
+   "label": "header",
+   "score": 0.463
+  },
+  {
+   "bbox": [
+    213.12,
+    44.4,
+    356.4,
+    69.6
+   ],
+   "label": "header",
+   "score": 0.689
+  },
+  {
+   "bbox": [
+    271.92,
+    47.28,
+    323.04,
+    65.76
+   ],
+   "label": "header",
+   "score": 0.549
+  },
+  {
+   "bbox": [
+    329.52,
+    43.2,
+    356.4,
+    66.0
+   ],
+   "label": "header",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    276.48,
+    78.0,
+    298.8,
+    107.76
+   ],
+   "label": "header_image",
+   "score": 0.763
+  },
+  {
+   "bbox": [
+    237.36,
+    111.36,
+    334.8,
+    124.32
+   ],
+   "label": "text",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    170.16,
+    112.08,
+    390.72,
+    161.52
+   ],
+   "label": "doc_title",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    208.56,
+    152.64,
+    353.52,
+    167.76
+   ],
+   "label": "doc_title",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    68.88,
+    180.0,
+    221.04,
+    196.8
+   ],
+   "label": "text",
+   "score": 0.746
+  },
+  {
+   "bbox": [
+    396.48,
+    189.36,
+    486.96,
+    202.32
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    67.44,
+    200.16,
+    486.72,
+    239.28
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    79.68,
+    237.6,
+    127.2,
+    249.12
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    79.44,
+    249.12,
+    140.64,
+    260.4
+   ],
+   "label": "text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    79.2,
+    258.24,
+    154.8,
+    270.48
+   ],
+   "label": "text",
+   "score": 0.864
+  },
+  {
+   "bbox": [
+    79.44,
+    267.84,
+    184.32,
+    280.32
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    277.68,
+    244.56,
+    315.36,
+    255.12
+   ],
+   "label": "text",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    277.44,
+    255.12,
+    305.52,
+    264.48
+   ],
+   "label": "text",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    276.72,
+    264.0,
+    298.32,
+    273.12
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    276.96,
+    272.88,
+    320.64,
+    283.68
+   ],
+   "label": "text",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    67.2,
+    285.84,
+    231.36,
+    301.2
+   ],
+   "label": "text",
+   "score": 0.793
+  },
+  {
+   "bbox": [
+    66.0,
+    304.8,
+    480.96,
+    408.48
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    65.52,
+    408.96,
+    238.08,
+    421.68
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    63.84,
+    427.68,
+    477.12,
+    449.04
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    61.92,
+    455.28,
+    480.0,
+    542.4
+   ],
+   "label": "image",
+   "score": 0.537
+  },
+  {
+   "bbox": [
+    63.12,
+    510.72,
+    121.44,
+    520.32
+   ],
+   "label": "text",
+   "score": 0.584
+  },
+  {
+   "bbox": [
+    62.4,
+    510.0,
+    121.44,
+    531.12
+   ],
+   "label": "text",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    63.12,
+    521.04,
+    115.68,
+    531.12
+   ],
+   "label": "text",
+   "score": 0.473
+  },
+  {
+   "bbox": [
+    364.32,
+    468.24,
+    479.76,
+    541.2
+   ],
+   "label": "text",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    62.4,
+    539.04,
+    76.56,
+    546.72
+   ],
+   "label": "text",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    61.2,
+    544.08,
+    474.0,
+    576.48
+   ],
+   "label": "text",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    61.92,
+    568.08,
+    319.44,
+    576.96
+   ],
+   "label": "text",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    62.16,
+    582.24,
+    312.72,
+    592.56
+   ],
+   "label": "text",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    72.96,
+    597.84,
+    204.0,
+    608.4
+   ],
+   "label": "text",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    72.48,
+    609.36,
+    129.36,
+    618.96
+   ],
+   "label": "text",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    72.48,
+    617.28,
+    216.72,
+    629.04
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    186.0,
+    630.48,
+    275.76,
+    702.48
+   ],
+   "label": "image",
+   "score": 0.522
+  },
+  {
+   "bbox": [
+    299.28,
+    598.08,
+    337.68,
+    608.16
+   ],
+   "label": "text",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    298.56,
+    606.96,
+    450.0,
+    637.68
+   ],
+   "label": "text",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    299.04,
+    618.72,
+    421.44,
+    637.92
+   ],
+   "label": "text",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    299.28,
+    627.6,
+    378.24,
+    637.68
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    322.56,
+    716.16,
+    422.4,
+    766.08
+   ],
+   "label": "text",
+   "score": 0.86
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 133,
+ "page_id": "8da967d430e3c03d-p0133",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    66.0,
+    304.8,
+    480.96,
+    408.48
+   ],
+   "block": "p031",
+   "html": "<table><tr><td>Sl no.</td><td>Items of manufacture type of service to be rendered</td><td>Capacity in case of manufacture</td></tr><tr><td>1</td><td>Supply, Installing, Testing &amp; Commissioning, Fabrication, Construction &amp; Operation</td><td>500 Nos.</td></tr><tr><td>2</td><td>All type of electrical, Civil, Mechanical repairing &amp; maintenance and music services</td><td>40 Nos.</td></tr><tr><td>3</td><td>DG Set hiring, repairing &amp; rewinding of motors and upkeepment &amp; House keeping</td><td>1000 Nos.</td></tr><tr><td>4</td><td>Erection &amp; Commissioning electrical panel board</td><td>200 Nos.</td></tr><tr><td>5</td><td>Electrical &amp; Instrumentation engineering services including OFC</td><td>50 Nos.</td></tr><tr><td>6</td><td>Overhauling of high mass lighting transformers</td><td>100 Nos.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl no."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Items of manufacture type of service to be rendered"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capacity in case of manufacture"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply, Installing, Testing & Commissioning, Fabrication, Construction & Operation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "500 Nos."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "All type of electrical, Civil, Mechanical repairing & maintenance and music services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40 Nos."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DG Set hiring, repairing & rewinding of motors and upkeepment & House keeping"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1000 Nos."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Erection & Commissioning electrical panel board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200 Nos."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical & Instrumentation engineering services including OFC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50 Nos."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Overhauling of high mass lighting transformers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100 Nos."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "NOTARY\nMOHENDRA\nNATH SAIKIA\nArea. Guaghat Dist\nRegt.No.GLT-02\nGOVT. OF ASSAM\nGOVERNMENT OF ASSAM\nOFFICE OF THE GENERAL MANAGER\nDISTRICT INDUSTRIES & COMMERCE CENTRE : GOLAGHAT\nCERTIFICATE OF INSURANCE (EMPIRE)\nCERTIFICATE OF ISSUANCE (EM Part 2)\nNo: DICG/GOLAGHAT/EM(PT-2)/01457/2013\nDICC, Golaghat, 30-04-2015\nB.R. CONSTRUCTION has field Memorandum for a Services Enterprise at Bokakhat, Bokakhat, Dist-Golaghat for the item/items indicated below and the activities has commenced from 15/01/2012 as stated in Form and allocated Entrepreneurs Memorandum No as below.\nDate of Issue\nNature of Activity\nCategory of Enterprise\nEntrepreneurs: Memorandum No\n30-04-2015\nServiços\nSmall\n18182201457\nDetails of item/items manufactured/service provided:\nList of Plants & Machinery Enclosed in a Separate Sheet\nNote: The issue of this article is subject to the following text: The article\nDate: 30-04-2015\nPlace: Golaghat\nGeneral Manager\nGeneral Commerce Centre\nDistrict of Columbia,\nDistrict of Columbia\n1. In any case of any change in the information, any point of this place is in the hands of the office of District Industries Centre (Schedule 1, point 5)\n2. In case of changes in investment in Plato & Machinery or in equations, the enterprise who has already filed Enterprise's Memorandum should inform its District Industries Centre of the same way writing these results of the change in investment (Schedule 1, point 10)\n3. Advice to the Office of the Chief Secretary for the various activities under State Control Government\n\nAdditional Information as to date of issuance of the acknowledgment of Part-II of EM:\n1. Investment in Equipments (in Rupees)\n2. Employment\n3 Proprietor/Partner/Director/Contact Person\n4773443.00\n(Management 10, Supervisory 5, Workers 10) Nos.\nMr. Gautav Agarwal (Managing Partner)\nScrita Agarwal (Partner)\nN/S B.R. CONSTRUCTION\nGuaranteed\nPARTNER\nS12014405115\n\nSl no. | Items of manufacture type of service to be rendered | Capacity in case of manufacture\n1 | Supply, Installing, Testing & Commissioning, Fabrication, Construction & Operation | 500 Nos.\n2 | All type of electrical, Civil, Mechanical repairing & maintenance and music services | 40 Nos.\n3 | DG Set hiring, repairing & rewinding of motors and upkeepment & House keeping | 1000 Nos.\n4 | Erection & Commissioning electrical panel board | 200 Nos.\n5 | Electrical & Instrumentation engineering services including OFC | 50 Nos.\n6 | Overhauling of high mass lighting transformers | 100 Nos.\n\n"
+}

@@ -1,0 +1,862 @@
+{
+ "answer_key": "e45b2a2e903f7322b64a289d9923e2daf2cc4196605bf609fe09a98ac1a5dee8",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    34.55,
+    176.13,
+    558.29,
+    198.68
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Gross Total Income\n69,20,617"
+  },
+  {
+   "bbox": [
+    36.71,
+    260.59,
+    521.34,
+    287.47
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Round off u/s 288 A 69,\nDeduction u/s 10AA,35AD, 80H to 80RRB (except sec.80P) not claimed hence AMT not applicable."
+  },
+  {
+   "bbox": [
+    39.83,
+    501.26,
+    307.58,
+    521.9
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Tax calculation on Normal income of Rs 69,20,620/-"
+  },
+  {
+   "bbox": [
+    39.83,
+    531.26,
+    308.78,
+    551.42
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Tax on (7,00,000 -3,00,000) = 4,00,000 @5% = 20,000"
+  },
+  {
+   "bbox": [
+    40.07,
+    546.62,
+    322.93,
+    566.05
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Tax on 7,00,001 To 10,00,000= 3,00,000 @10%= 30,000"
+  },
+  {
+   "bbox": [
+    39.59,
+    561.49,
+    327.49,
+    580.69
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Tax on 10,00,001 To 12,00,000= 2,00,000 @15%= 30,000"
+  },
+  {
+   "bbox": [
+    40.07,
+    576.61,
+    328.69,
+    595.57
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Tax on 12,00,001 To 15,00,000= 3,00,000 @20%= 60,000"
+  },
+  {
+   "bbox": [
+    39.83,
+    591.25,
+    345.96,
+    611.4
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Tax on 15,00,001 to 69,20,620= 54,20,620 @30%= 16,26,186"
+  },
+  {
+   "bbox": [
+    39.59,
+    609.48,
+    155.23,
+    626.52
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Total Tax = 17,66,186"
+  },
+  {
+   "bbox": [
+    38.87,
+    740.74,
+    482.0,
+    761.86
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Prepaid taxes (Advance tax and Self assessment tax)26 AS Import Date:05 Sep 2025"
+  },
+  {
+   "bbox": [
+    36.23,
+    28.31,
+    559.01,
+    65.27
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA | A.Y. 2025-2026 | PAN : AGFPD5109G | Code : DIPAKDE\n |  |  | "
+  },
+  {
+   "bbox": [
+    32.87,
+    69.35,
+    560.45,
+    93.1
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Income from Other Sources (Chapter IV F) | 9,90,544"
+  },
+  {
+   "bbox": [
+    33.83,
+    98.86,
+    556.61,
+    162.21
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "Interest From Saving Bank A/c (as per Annexure) | 97,826\nInterest on F.D.R. (as per Annexure) | 3,65,868\nRent on plant and machinery | 5,26,850\n | 9,90,544"
+  },
+  {
+   "bbox": [
+    38.39,
+    307.14,
+    458.01,
+    488.55
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "Tax Due (Exemption Limit Rs. 300000) | 17,66,186\nSurcharge @10% | 1,76,619\n | 19,42,805\nHealth & Education Cess (HEC) @ 4.00% | 77,712\n | 20,20,517\nT.D.S./T.C.S | 10,83,301\n | 9,37,216\nInterest u/s 234 A/B/C | 1,12,929\n | 10,50,145\nRound off u/s 288B | 10,50,145\nDeposit u/s 140A | 10,50,145\nTax Payable | 0"
+  },
+  {
+   "bbox": [
+    39.59,
+    519.26,
+    172.26,
+    536.78
+   ],
+   "id": "p015",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Exemption Limit :3,00,000"
+  },
+  {
+   "bbox": [
+    37.91,
+    651.0,
+    556.13,
+    703.55
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Interest Charged | (Rs.) | T.D.S./T.C.S. From | (Rs.)\nu/s 234B (7 Month) | 65,604 | Non-Salary (as per Annexure) | 10,25,478\nu/s 234C | 47,325 | T.C.S. (as per Annexure) | 57,823"
+  },
+  {
+   "bbox": [
+    39.11,
+    699.95,
+    192.9,
+    715.54
+   ],
+   "id": "p017",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "(4,215+12,651+21,087+9,372)"
+  },
+  {
+   "bbox": [
+    40.07,
+    709.31,
+    460.41,
+    730.66
+   ],
+   "id": "p018",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Interest calculated up to October, 2025, Due Date for filing of Return October 31, 2025"
+  },
+  {
+   "bbox": [
+    531.66,
+    769.29,
+    568.85,
+    784.89
+   ],
+   "id": "p019",
+   "label": "number",
+   "order": null,
+   "text": "Page 2"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "65f2781296f946706826c11a1f3de0a491b7980880da7e01685baeefc20eecd0",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.71,
+    28.55,
+    523.02,
+    47.99
+   ],
+   "label": "header",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    36.23,
+    28.31,
+    559.01,
+    65.27
+   ],
+   "label": "table",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    32.87,
+    69.35,
+    560.45,
+    93.1
+   ],
+   "label": "table",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    33.83,
+    98.86,
+    556.61,
+    162.21
+   ],
+   "label": "table",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    34.55,
+    176.13,
+    558.29,
+    198.68
+   ],
+   "label": "text",
+   "score": 0.425
+  },
+  {
+   "bbox": [
+    36.95,
+    351.29,
+    442.89,
+    376.97
+   ],
+   "label": "text",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    39.59,
+    380.81,
+    451.77,
+    403.6
+   ],
+   "label": "text",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    36.71,
+    260.59,
+    521.34,
+    287.47
+   ],
+   "label": "text",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    38.39,
+    307.14,
+    458.01,
+    488.55
+   ],
+   "label": "table",
+   "score": 0.864
+  },
+  {
+   "bbox": [
+    39.83,
+    501.26,
+    307.58,
+    521.9
+   ],
+   "label": "text",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    39.59,
+    519.26,
+    172.26,
+    536.78
+   ],
+   "label": "vision_footnote",
+   "score": 0.57
+  },
+  {
+   "bbox": [
+    39.83,
+    531.26,
+    308.78,
+    551.42
+   ],
+   "label": "text",
+   "score": 0.695
+  },
+  {
+   "bbox": [
+    40.07,
+    546.62,
+    322.93,
+    566.05
+   ],
+   "label": "text",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    39.59,
+    561.49,
+    327.49,
+    580.69
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    40.07,
+    576.61,
+    328.69,
+    595.57
+   ],
+   "label": "text",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    39.83,
+    591.25,
+    345.96,
+    611.4
+   ],
+   "label": "text",
+   "score": 0.818
+  },
+  {
+   "bbox": [
+    39.59,
+    609.48,
+    155.23,
+    626.52
+   ],
+   "label": "text",
+   "score": 0.509
+  },
+  {
+   "bbox": [
+    37.91,
+    651.0,
+    556.13,
+    703.55
+   ],
+   "label": "table",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    39.11,
+    699.95,
+    192.9,
+    715.54
+   ],
+   "label": "vision_footnote",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    40.07,
+    709.31,
+    460.41,
+    730.66
+   ],
+   "label": "vision_footnote",
+   "score": 0.855
+  },
+  {
+   "bbox": [
+    38.87,
+    740.74,
+    482.0,
+    761.86
+   ],
+   "label": "text",
+   "score": 0.524
+  },
+  {
+   "bbox": [
+    531.66,
+    769.29,
+    568.85,
+    784.89
+   ],
+   "label": "number",
+   "score": 0.936
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 74,
+ "page_id": "85999b0380b67fee-p0074",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    36.23,
+    28.31,
+    559.01,
+    65.27
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>NAME OF ASSESSEE : DIPAK KUMAR DEKA</td><td>A.Y. 2025-2026</td><td>PAN : AGFPD5109G</td><td>Code : DIPAKDE</td></tr><tr><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A.Y. 2025-2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN : AGFPD5109G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Code : DIPAKDE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    32.87,
+    69.35,
+    560.45,
+    93.1
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Income from Other Sources (Chapter IV F)</td><td>9,90,544</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income from Other Sources (Chapter IV F)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,90,544"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    33.83,
+    98.86,
+    556.61,
+    162.21
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>Interest From Saving Bank A/c (as per Annexure)</td><td>97,826</td></tr><tr><td>Interest on F.D.R. (as per Annexure)</td><td>3,65,868</td></tr><tr><td>Rent on plant and machinery</td><td>5,26,850</td></tr><tr><td></td><td>9,90,544</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest From Saving Bank A/c (as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "97,826"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on F.D.R. (as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,65,868"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent on plant and machinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,26,850"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,90,544"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    38.39,
+    307.14,
+    458.01,
+    488.55
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>Tax Due (Exemption Limit Rs. 300000)</td><td>17,66,186</td></tr><tr><td>Surcharge @10%</td><td>1,76,619</td></tr><tr><td></td><td>19,42,805</td></tr><tr><td>Health &amp; Education Cess (HEC) @ 4.00%</td><td>77,712</td></tr><tr><td></td><td>20,20,517</td></tr><tr><td>T.D.S./T.C.S</td><td>10,83,301</td></tr><tr><td></td><td>9,37,216</td></tr><tr><td>Interest u/s 234 A/B/C</td><td>1,12,929</td></tr><tr><td></td><td>10,50,145</td></tr><tr><td>Round off u/s 288B</td><td>10,50,145</td></tr><tr><td>Deposit u/s 140A</td><td>10,50,145</td></tr><tr><td>Tax Payable</td><td>0</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Due (Exemption Limit Rs. 300000)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,66,186"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Surcharge @10%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,76,619"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19,42,805"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Health & Education Cess (HEC) @ 4.00%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77,712"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,20,517"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.D.S./T.C.S"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,83,301"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,37,216"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest u/s 234 A/B/C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,12,929"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,50,145"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Round off u/s 288B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,50,145"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deposit u/s 140A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,50,145"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.91,
+    651.0,
+    556.13,
+    703.55
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Interest Charged</td><td>(Rs.)</td><td>T.D.S./T.C.S. From</td><td>(Rs.)</td></tr><tr><td>u/s 234B (7 Month)</td><td>65,604</td><td>Non-Salary (as per Annexure)</td><td>10,25,478</td></tr><tr><td>u/s 234C</td><td>47,325</td><td>T.C.S. (as per Annexure)</td><td>57,823</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest Charged"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.D.S./T.C.S. From"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "u/s 234B (7 Month)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "65,604"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-Salary (as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,25,478"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "u/s 234C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47,325"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.C.S. (as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57,823"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Gross Total Income\n69,20,617\nRound off u/s 288 A 69,\nDeduction u/s 10AA,35AD, 80H to 80RRB (except sec.80P) not claimed hence AMT not applicable.\nTax calculation on Normal income of Rs 69,20,620/-\nTax on (7,00,000 -3,00,000) = 4,00,000 @5% = 20,000\nTax on 7,00,001 To 10,00,000= 3,00,000 @10%= 30,000\nTax on 10,00,001 To 12,00,000= 2,00,000 @15%= 30,000\nTax on 12,00,001 To 15,00,000= 3,00,000 @20%= 60,000\nTax on 15,00,001 to 69,20,620= 54,20,620 @30%= 16,26,186\nTotal Tax = 17,66,186\nPrepaid taxes (Advance tax and Self assessment tax)26 AS Import Date:05 Sep 2025\nNAME OF ASSESSEE : DIPAK KUMAR DEKA | A.Y. 2025-2026 | PAN : AGFPD5109G | Code : DIPAKDE\n |  |  | \nIncome from Other Sources (Chapter IV F) | 9,90,544\nInterest From Saving Bank A/c (as per Annexure) | 97,826\nInterest on F.D.R. (as per Annexure) | 3,65,868\nRent on plant and machinery | 5,26,850\n | 9,90,544\nTax Due (Exemption Limit Rs. 300000) | 17,66,186\nSurcharge @10% | 1,76,619\n | 19,42,805\nHealth & Education Cess (HEC) @ 4.00% | 77,712\n | 20,20,517\nT.D.S./T.C.S | 10,83,301\n | 9,37,216\nInterest u/s 234 A/B/C | 1,12,929\n | 10,50,145\nRound off u/s 288B | 10,50,145\nDeposit u/s 140A | 10,50,145\nTax Payable | 0\nExemption Limit :3,00,000\nInterest Charged | (Rs.) | T.D.S./T.C.S. From | (Rs.)\nu/s 234B (7 Month) | 65,604 | Non-Salary (as per Annexure) | 10,25,478\nu/s 234C | 47,325 | T.C.S. (as per Annexure) | 57,823\n(4,215+12,651+21,087+9,372)\nInterest calculated up to October, 2025, Due Date for filing of Return October 31, 2025\nPage 2"
+}

@@ -1,0 +1,1097 @@
+{
+ "answer_key": "fdf2faa7b96f42769824dba9e2b770f07c42651a588fef92950973377210b448",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    50.39,
+    227.04,
+    289.17,
+    283.2
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Tax calculation on Normal income of Rs 421100/-\nExemption Limit :250000\nTax on (421100-250000) =171100 @5% = 8555\nTotal Tax = 8555"
+  },
+  {
+   "bbox": [
+    50.39,
+    309.6,
+    146.87,
+    322.8
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "T.D.S./ T.C.S. From"
+  },
+  {
+   "bbox": [
+    51.11,
+    323.28,
+    435.32,
+    354.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Non-Salary(as per Annexure) 819\nInterest calculated upto September,2023, Due Date for filing of Return July 31, 2023"
+  },
+  {
+   "bbox": [
+    442.52,
+    752.4,
+    565.14,
+    813.12
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    526.75,
+    12.0,
+    574.5,
+    59.76
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    52.07,
+    38.64,
+    469.87,
+    51.6
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSES: SURAJIT MAHANTA A.Y. 2023-2024 PAN: AIGPM1020J Code:07"
+  },
+  {
+   "bbox": [
+    49.2,
+    60.72,
+    445.16,
+    212.88
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Tax Due | 8555\nRebate u/s 87A | 8555\n | 0\nT.D.S./T.C.S | 819\n | -819\nFee for default in furnishing return of income u/s | 1000\n234F | \n | 181\nRound off u/s 288B | 180\nDeposit u/s 140A | 180\nTax Payable | 0"
+  },
+  {
+   "bbox": [
+    50.87,
+    354.96,
+    429.32,
+    460.56
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Income Declared u/s 44 AD\nGross Receipts/Turnover (Other than ECS/Cheque/DD) | 0.00 | \nGross Receipts/Turnover (ECS/Cheque/DD Mode) | 7674853.00 | \nGross Receipts/Turnover (Total) | 7674853.00 | \nBook Profit | 690750.00 | 9.00 %\nDeemed Profit(Other than ECS/Cheque/DD) | 0.00 | 8.00 %\nDeemed Profit(ECS/Cheque/DD Mode) | 460491.18 | 6.00 %\nNet Profit Declared | 690750.00 | 9.00 %"
+  },
+  {
+   "bbox": [
+    51.59,
+    486.96,
+    459.55,
+    499.92
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "Prepaid taxes (Advance tax and Self assessment tax)26 AS Import Date:21 Sep 2023"
+  },
+  {
+   "bbox": [
+    51.35,
+    500.16,
+    540.67,
+    544.08
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Sr.No. | BSR Code | Date | Challan No | Bank Name & Branch | Amount\n1 | 0002271 | 23/09/2023 | 02906 |  | 180\n | Total |  |  |  | 180"
+  },
+  {
+   "bbox": [
+    52.07,
+    544.08,
+    228.94,
+    554.4
+   ],
+   "id": "p011",
+   "label": "figure_title",
+   "order": null,
+   "text": "Statement of Current Year Loss Adjustment"
+  },
+  {
+   "bbox": [
+    51.59,
+    547.68,
+    541.87,
+    710.88
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Statement of Current Year Loss Adjustment\nHead/Source of Income | Current Year Income | House Property Loss of the Current Year Set off | Business Loss of the Current Year Set off | Other Sources Loss of the Current Year Set off | Current Year Income Remaining after Set off\nLoss to be adjusted |  | 150002 |  |  | \nHouse Property | NIL |  | NIL | NIL | NIL\nBusiness | 690750 | 150002 |  | NIL | 540748\nSpeculation Business | NIL | NIL | NIL | NIL | NIL\nShort term Capital Gain | NIL | NIL | NIL | NIL | NIL\nLong term Capital Gain | NIL | NIL | NIL | NIL | NIL\nOther Sources | 2040 | NIL | NIL |  | 2040\nTotal Loss Set off |  | 150002 | NIL | NIL | \nLoss Remaining after set off |  | NIL | NIL | NIL | "
+  },
+  {
+   "bbox": [
+    508.51,
+    717.12,
+    541.87,
+    729.36
+   ],
+   "id": "p013",
+   "label": "number",
+   "order": null,
+   "text": "Page 2"
+  },
+  {
+   "bbox": [
+    486.19,
+    733.2,
+    560.82,
+    767.52
+   ],
+   "id": "p014",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3480,
+  "sha256": "2d0912d6a156b86478cc4183dc903c2d17372e1cfbfc14ae5c7758d7ba53c4d5",
+  "variant": "original",
+  "width_px": 2494
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    52.07,
+    38.64,
+    469.87,
+    51.6
+   ],
+   "label": "header",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    526.75,
+    12.0,
+    574.5,
+    59.76
+   ],
+   "label": "header_image",
+   "score": 0.664
+  },
+  {
+   "bbox": [
+    49.2,
+    60.72,
+    445.16,
+    212.88
+   ],
+   "label": "table",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    50.39,
+    227.28,
+    290.85,
+    240.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    50.39,
+    227.04,
+    289.17,
+    283.2
+   ],
+   "label": "text",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    50.39,
+    309.6,
+    146.87,
+    322.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.88
+  },
+  {
+   "bbox": [
+    51.11,
+    323.28,
+    435.32,
+    354.0
+   ],
+   "label": "text",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    50.87,
+    354.96,
+    429.32,
+    460.56
+   ],
+   "label": "table",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    51.59,
+    486.96,
+    459.55,
+    499.92
+   ],
+   "label": "figure_title",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    51.35,
+    500.16,
+    540.67,
+    544.08
+   ],
+   "label": "table",
+   "score": 0.689
+  },
+  {
+   "bbox": [
+    94.31,
+    530.64,
+    123.59,
+    542.4
+   ],
+   "label": "figure_title",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    52.07,
+    544.08,
+    228.94,
+    554.4
+   ],
+   "label": "figure_title",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    51.59,
+    547.68,
+    541.87,
+    710.88
+   ],
+   "label": "table",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    508.51,
+    717.12,
+    541.87,
+    729.36
+   ],
+   "label": "number",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    486.19,
+    733.2,
+    560.82,
+    767.52
+   ],
+   "label": "footer_image",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    442.52,
+    752.4,
+    565.14,
+    813.12
+   ],
+   "label": "text",
+   "score": 0.672
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 62,
+ "page_id": "54a05e0e1699993a-p0062",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    49.2,
+    60.72,
+    445.16,
+    212.88
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Tax Due</td><td>8555</td></tr><tr><td>Rebate u/s 87A</td><td>8555</td></tr><tr><td></td><td>0</td></tr><tr><td>T.D.S./T.C.S</td><td>819</td></tr><tr><td></td><td>-819</td></tr><tr><td>Fee for default in furnishing return of income u/s</td><td>1000</td></tr><tr><td>234F</td><td></td></tr><tr><td></td><td>181</td></tr><tr><td>Round off u/s 288B</td><td>180</td></tr><tr><td>Deposit u/s 140A</td><td>180</td></tr><tr><td>Tax Payable</td><td>0</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Due"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8555"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rebate u/s 87A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8555"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.D.S./T.C.S"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "819"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-819"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fee for default in furnishing return of income u/s"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "234F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "181"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Round off u/s 288B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "180"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deposit u/s 140A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "180"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    50.87,
+    354.96,
+    429.32,
+    460.56
+   ],
+   "block": "p008",
+   "html": "<table><tr><td colspan=\"3\">Income Declared u/s 44 AD</td></tr><tr><td>Gross Receipts/Turnover (Other than ECS/Cheque/DD)</td><td>0.00</td><td></td></tr><tr><td>Gross Receipts/Turnover (ECS/Cheque/DD Mode)</td><td>7674853.00</td><td></td></tr><tr><td>Gross Receipts/Turnover (Total)</td><td>7674853.00</td><td></td></tr><tr><td>Book Profit</td><td>690750.00</td><td>9.00 %</td></tr><tr><td>Deemed Profit(Other than ECS/Cheque/DD)</td><td>0.00</td><td>8.00 %</td></tr><tr><td>Deemed Profit(ECS/Cheque/DD Mode)</td><td>460491.18</td><td>6.00 %</td></tr><tr><td>Net Profit Declared</td><td>690750.00</td><td>9.00 %</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Income Declared u/s 44 AD"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Receipts/Turnover (Other than ECS/Cheque/DD)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Receipts/Turnover (ECS/Cheque/DD Mode)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7674853.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Receipts/Turnover (Total)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7674853.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Book Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690750.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9.00 %"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deemed Profit(Other than ECS/Cheque/DD)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8.00 %"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deemed Profit(ECS/Cheque/DD Mode)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "460491.18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6.00 %"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Profit Declared"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690750.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9.00 %"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    51.35,
+    500.16,
+    540.67,
+    544.08
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Sr.No.</td><td>BSR Code</td><td>Date</td><td>Challan No</td><td>Bank Name &amp; Branch</td><td>Amount</td></tr><tr><td>1</td><td>0002271</td><td>23/09/2023</td><td>02906</td><td></td><td>180</td></tr><tr><td></td><td>Total</td><td></td><td></td><td></td><td>180</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BSR Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Challan No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank Name & Branch"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0002271"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23/09/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "02906"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "180"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "180"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    51.59,
+    547.68,
+    541.87,
+    710.88
+   ],
+   "block": "p012",
+   "html": "<table><tr><td colspan=\"6\">Statement of Current Year Loss Adjustment</td></tr><tr><td>Head/Source of Income</td><td>Current Year Income</td><td>House Property Loss of the Current Year Set off</td><td>Business Loss of the Current Year Set off</td><td>Other Sources Loss of the Current Year Set off</td><td>Current Year Income Remaining after Set off</td></tr><tr><td>Loss to be adjusted</td><td></td><td>150002</td><td></td><td></td><td></td></tr><tr><td>House Property</td><td>NIL</td><td></td><td>NIL</td><td>NIL</td><td>NIL</td></tr><tr><td>Business</td><td>690750</td><td>150002</td><td></td><td>NIL</td><td>540748</td></tr><tr><td>Speculation Business</td><td>NIL</td><td>NIL</td><td>NIL</td><td>NIL</td><td>NIL</td></tr><tr><td>Short term Capital Gain</td><td>NIL</td><td>NIL</td><td>NIL</td><td>NIL</td><td>NIL</td></tr><tr><td>Long term Capital Gain</td><td>NIL</td><td>NIL</td><td>NIL</td><td>NIL</td><td>NIL</td></tr><tr><td>Other Sources</td><td>2040</td><td>NIL</td><td>NIL</td><td></td><td>2040</td></tr><tr><td>Total Loss Set off</td><td></td><td>150002</td><td>NIL</td><td>NIL</td><td></td></tr><tr><td>Loss Remaining after set off</td><td></td><td>NIL</td><td>NIL</td><td>NIL</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Statement of Current Year Loss Adjustment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Head/Source of Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current Year Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "House Property Loss of the Current Year Set off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business Loss of the Current Year Set off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Sources Loss of the Current Year Set off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current Year Income Remaining after Set off"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loss to be adjusted"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150002"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "House Property"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690750"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150002"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "540748"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Speculation Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Short term Capital Gain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Long term Capital Gain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Sources"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2040"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2040"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Loss Set off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150002"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loss Remaining after set off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Tax calculation on Normal income of Rs 421100/-\nExemption Limit :250000\nTax on (421100-250000) =171100 @5% = 8555\nTotal Tax = 8555\nT.D.S./ T.C.S. From\nNon-Salary(as per Annexure) 819\nInterest calculated upto September,2023, Due Date for filing of Return July 31, 2023\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nNAME OF ASSES: SURAJIT MAHANTA A.Y. 2023-2024 PAN: AIGPM1020J Code:07\nTax Due | 8555\nRebate u/s 87A | 8555\n | 0\nT.D.S./T.C.S | 819\n | -819\nFee for default in furnishing return of income u/s | 1000\n234F | \n | 181\nRound off u/s 288B | 180\nDeposit u/s 140A | 180\nTax Payable | 0\nIncome Declared u/s 44 AD\nGross Receipts/Turnover (Other than ECS/Cheque/DD) | 0.00 | \nGross Receipts/Turnover (ECS/Cheque/DD Mode) | 7674853.00 | \nGross Receipts/Turnover (Total) | 7674853.00 | \nBook Profit | 690750.00 | 9.00 %\nDeemed Profit(Other than ECS/Cheque/DD) | 0.00 | 8.00 %\nDeemed Profit(ECS/Cheque/DD Mode) | 460491.18 | 6.00 %\nNet Profit Declared | 690750.00 | 9.00 %\nPrepaid taxes (Advance tax and Self assessment tax)26 AS Import Date:21 Sep 2023\nSr.No. | BSR Code | Date | Challan No | Bank Name & Branch | Amount\n1 | 0002271 | 23/09/2023 | 02906 |  | 180\n | Total |  |  |  | 180\nStatement of Current Year Loss Adjustment\nStatement of Current Year Loss Adjustment\nHead/Source of Income | Current Year Income | House Property Loss of the Current Year Set off | Business Loss of the Current Year Set off | Other Sources Loss of the Current Year Set off | Current Year Income Remaining after Set off\nLoss to be adjusted |  | 150002 |  |  | \nHouse Property | NIL |  | NIL | NIL | NIL\nBusiness | 690750 | 150002 |  | NIL | 540748\nSpeculation Business | NIL | NIL | NIL | NIL | NIL\nShort term Capital Gain | NIL | NIL | NIL | NIL | NIL\nLong term Capital Gain | NIL | NIL | NIL | NIL | NIL\nOther Sources | 2040 | NIL | NIL |  | 2040\nTotal Loss Set off |  | 150002 | NIL | NIL | \nLoss Remaining after set off |  | NIL | NIL | NIL | \nPage 2\n"
+}

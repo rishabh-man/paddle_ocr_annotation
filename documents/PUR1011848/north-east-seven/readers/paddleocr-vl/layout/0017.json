@@ -1,0 +1,802 @@
+{
+ "answer_key": "fc3487a866b578591ab44b7d37eb60f6f0b3568029f796797d8e8e32e997824e",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    171.3,
+    121.9,
+    445.77,
+    160.29
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    78.69,
+    171.33,
+    499.51,
+    185.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "SCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2011"
+  },
+  {
+   "bbox": [
+    78.69,
+    196.28,
+    315.97,
+    209.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "SCHEDULE \"1\" : PARTNERS CAPITAL ACCOUNT"
+  },
+  {
+   "bbox": [
+    156.67,
+    678.83,
+    268.23,
+    787.53
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "NORTH EAST SEVEN SISTERS CONS. CO."
+  },
+  {
+   "bbox": [
+    363.24,
+    668.75,
+    479.36,
+    771.69
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "PVAR ASSOCIATES\nChartered\nAccountants\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    351.0,
+    711.22,
+    456.33,
+    733.3
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Chartered Accountants"
+  },
+  {
+   "bbox": [
+    267.27,
+    223.16,
+    348.84,
+    233.48
+   ],
+   "id": "p007",
+   "label": "figure_title",
+   "order": null,
+   "text": "BINOD BARUAH"
+  },
+  {
+   "bbox": [
+    77.25,
+    232.28,
+    538.14,
+    349.85
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Drawings | 50,000.00 | By Balance b/d | 75,854.00\nTo Balance c/d | 397,806.02 | By Interest on Capitals | 33,102.00\n |  | By Salary to Partners | 54,000.00\n |  | By Investment | 250,000.00\n |  | By Share Profit | 34,850.02\nTOTAL : | 447,806.02 | TOTAL : | 447,806.02"
+  },
+  {
+   "bbox": [
+    255.99,
+    361.61,
+    357.48,
+    372.41
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "NAITIK BORGOHAIN"
+  },
+  {
+   "bbox": [
+    76.29,
+    370.25,
+    536.7,
+    489.27
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Drawings | 235,000.00 | By Balance b/d | 75,854.00\nTo Balance c/d | 397,806.02 | By Interest on Capitals | 33,102.00\n |  | By Salary to Partners | 54,000.00\n |  | By investment | 435,000.00\n |  | By Share Profit | 34,850.02\nTOTAL : | 235,000.00 |  | 632,806.02"
+  },
+  {
+   "bbox": [
+    254.79,
+    512.78,
+    355.8,
+    523.82
+   ],
+   "id": "p011",
+   "label": "figure_title",
+   "order": null,
+   "text": "NANDESWAR BORA"
+  },
+  {
+   "bbox": [
+    75.09,
+    521.66,
+    535.74,
+    627.96
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Drawings | - | By Balance b/d | 75,854.00\nTo Balance c/d | 397,806.02 | By Interest on Capitals | 33,102.00\n |  | By Salary to Partners | 54,000.00\n |  | By Investment | 200,000.00\n |  | By Share Profit | 34,850.02\nTOTAL : | 397,806.02 | TOTAL : | 397,806.02"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "1909233578add40c76854cdd8efa33dfdd43437337ee5fc2010dffccb0091658",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    171.3,
+    121.9,
+    445.77,
+    160.29
+   ],
+   "label": "doc_title",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    78.69,
+    171.33,
+    499.51,
+    185.0
+   ],
+   "label": "text",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    78.69,
+    196.28,
+    315.97,
+    209.48
+   ],
+   "label": "text",
+   "score": 0.841
+  },
+  {
+   "bbox": [
+    267.27,
+    223.16,
+    348.84,
+    233.48
+   ],
+   "label": "figure_title",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    77.25,
+    232.28,
+    538.14,
+    349.85
+   ],
+   "label": "table",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    255.99,
+    361.61,
+    357.48,
+    372.41
+   ],
+   "label": "figure_title",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    76.29,
+    370.25,
+    536.7,
+    489.27
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    254.79,
+    512.78,
+    355.8,
+    523.82
+   ],
+   "label": "figure_title",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    75.09,
+    521.66,
+    535.74,
+    627.96
+   ],
+   "label": "table",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    156.67,
+    678.83,
+    268.23,
+    787.53
+   ],
+   "label": "seal",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    363.24,
+    668.75,
+    479.36,
+    771.69
+   ],
+   "label": "seal",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    351.0,
+    711.22,
+    456.33,
+    733.3
+   ],
+   "label": "text",
+   "score": 0.665
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 17,
+ "page_id": "0c73f69a697c5f2a-p0017",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    77.25,
+    232.28,
+    538.14,
+    349.85
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Drawings</td><td>50,000.00</td><td>By Balance b/d</td><td>75,854.00</td></tr><tr><td>To Balance c/d</td><td>397,806.02</td><td>By Interest on Capitals</td><td>33,102.00</td></tr><tr><td></td><td></td><td>By Salary to Partners</td><td>54,000.00</td></tr><tr><td></td><td></td><td>By Investment</td><td>250,000.00</td></tr><tr><td></td><td></td><td>By Share Profit</td><td>34,850.02</td></tr><tr><td>TOTAL :</td><td>447,806.02</td><td>TOTAL :</td><td>447,806.02</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Drawings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Balance b/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75,854.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Balance c/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "397,806.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Interest on Capitals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33,102.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Salary to Partners"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Investment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Share Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34,850.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "447,806.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "447,806.02"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    76.29,
+    370.25,
+    536.7,
+    489.27
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Drawings</td><td>235,000.00</td><td>By Balance b/d</td><td>75,854.00</td></tr><tr><td>To Balance c/d</td><td>397,806.02</td><td>By Interest on Capitals</td><td>33,102.00</td></tr><tr><td></td><td></td><td>By Salary to Partners</td><td>54,000.00</td></tr><tr><td></td><td></td><td>By investment</td><td>435,000.00</td></tr><tr><td></td><td></td><td>By Share Profit</td><td>34,850.02</td></tr><tr><td>TOTAL :</td><td>235,000.00</td><td></td><td>632,806.02</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Drawings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Balance b/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75,854.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Balance c/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "397,806.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Interest on Capitals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33,102.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Salary to Partners"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By investment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "435,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Share Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34,850.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "632,806.02"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    75.09,
+    521.66,
+    535.74,
+    627.96
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Drawings</td><td>-</td><td>By Balance b/d</td><td>75,854.00</td></tr><tr><td>To Balance c/d</td><td>397,806.02</td><td>By Interest on Capitals</td><td>33,102.00</td></tr><tr><td></td><td></td><td>By Salary to Partners</td><td>54,000.00</td></tr><tr><td></td><td></td><td>By Investment</td><td>200,000.00</td></tr><tr><td></td><td></td><td>By Share Profit</td><td>34,850.02</td></tr><tr><td>TOTAL :</td><td>397,806.02</td><td>TOTAL :</td><td>397,806.02</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Drawings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Balance b/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75,854.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Balance c/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "397,806.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Interest on Capitals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33,102.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Salary to Partners"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Investment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Share Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34,850.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "397,806.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "397,806.02"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nSCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2011\nSCHEDULE \"1\" : PARTNERS CAPITAL ACCOUNT\nNORTH EAST SEVEN SISTERS CONS. CO.\nPVAR ASSOCIATES\nChartered\nAccountants\nGOLAGHAT\nChartered Accountants\nBINOD BARUAH\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Drawings | 50,000.00 | By Balance b/d | 75,854.00\nTo Balance c/d | 397,806.02 | By Interest on Capitals | 33,102.00\n |  | By Salary to Partners | 54,000.00\n |  | By Investment | 250,000.00\n |  | By Share Profit | 34,850.02\nTOTAL : | 447,806.02 | TOTAL : | 447,806.02\nNAITIK BORGOHAIN\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Drawings | 235,000.00 | By Balance b/d | 75,854.00\nTo Balance c/d | 397,806.02 | By Interest on Capitals | 33,102.00\n |  | By Salary to Partners | 54,000.00\n |  | By investment | 435,000.00\n |  | By Share Profit | 34,850.02\nTOTAL : | 235,000.00 |  | 632,806.02\nNANDESWAR BORA\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Drawings | - | By Balance b/d | 75,854.00\nTo Balance c/d | 397,806.02 | By Interest on Capitals | 33,102.00\n |  | By Salary to Partners | 54,000.00\n |  | By Investment | 200,000.00\n |  | By Share Profit | 34,850.02\nTOTAL : | 397,806.02 | TOTAL : | 397,806.02"
+}

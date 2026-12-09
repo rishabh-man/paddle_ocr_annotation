@@ -1,0 +1,740 @@
+{
+ "answer_key": "9e5c14583d683d0652f1fa1eb978d18a288a292edd0fab6dd3234a2f62738209",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    180.48,
+    98.4,
+    430.8,
+    112.32
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Indemnity Bond Cum Undertaking Regarding Gst"
+  },
+  {
+   "bbox": [
+    38.4,
+    123.84,
+    258.24,
+    136.8
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Recipient Name: M/s Numaligarh Refinery Limited"
+  },
+  {
+   "bbox": [
+    37.68,
+    252.72,
+    588.0,
+    266.88
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Sub: Payment of GST Amount and filing of GST Return for availing Input Tax Credit (ITC) by Numaligarh Refinery Limited (NRL)."
+  },
+  {
+   "bbox": [
+    38.4,
+    277.2,
+    96.96,
+    288.96
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Sir / Madam,"
+  },
+  {
+   "bbox": [
+    37.92,
+    288.24,
+    569.04,
+    334.8
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "With reference to payment of GST amount and filing of GST Return for availing Input Tax Credit (ITC) by NRL as per eligibility provisions for the identified Invoices raised by us, we, M/s Bharti Airtel Limited, having our Registered Office at Airtel Centre, Plot No. 16, Udyog Vihar, Phase-IV, Gurugram – 122015 possessing GST Identification No. 18AAACB2894G1ZM hereby declare and undertake as follows:"
+  },
+  {
+   "bbox": [
+    69.12,
+    347.76,
+    454.56,
+    359.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "1. We have disclosed all the facts relating to our firm to M/s Numaligarh Refinery Limited"
+  },
+  {
+   "bbox": [
+    70.08,
+    359.76,
+    565.2,
+    382.8
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "2. We hereby agreed and undertake to file GSTR-1 on time i.e. 11th of the next month so that NRL can take Input Tax Credit by matching GSTR-2A."
+  },
+  {
+   "bbox": [
+    70.32,
+    383.04,
+    556.8,
+    406.8
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "3. We hereby declare that we shall deposit GST for the related invoices by 20th of the succeeding month as per the provision of GST law (or within due date as per GST laws)."
+  },
+  {
+   "bbox": [
+    70.8,
+    406.56,
+    555.6,
+    429.6
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "4. We hereby declare that we will file GSTR 3B related to all invoices in time i.e. 20th of the next month (or within due date as per GST laws)."
+  },
+  {
+   "bbox": [
+    70.32,
+    430.32,
+    324.72,
+    442.08
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "5. We hereby agree and undertake to indemnify as under: -"
+  },
+  {
+   "bbox": [
+    82.8,
+    453.84,
+    554.4,
+    478.08
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "• The Firm / Company shall take all necessary safeguards to ensure availing of ITC for all invoices raised on NRL without any financial loss to NRL."
+  },
+  {
+   "bbox": [
+    83.28,
+    479.76,
+    559.44,
+    529.92
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "• In case of rejection of ITC by the concerned Tax Authority, for non-payment of GST amount by us or for any other reasons attributable to us, we hereby undertake and agree to indemnify NRL in full against all consequences, liabilities of any kind whatsoever directly arising from denial of ITC which includes interest and penalty arising out of such irregular availment of ITC by you opined by GST Authority."
+  },
+  {
+   "bbox": [
+    83.28,
+    531.12,
+    568.08,
+    568.56
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "• We hereby agree and confirm that, any breach of the above indemnification or undertakings shall be construed as breach of the terms and conditions for reimbursement of GST and NRL shall be at liberty to take such action against us including recovering of reimbursed GST amount from"
+  },
+  {
+   "bbox": [
+    83.76,
+    569.04,
+    371.52,
+    581.04
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "I. Any of our Bank Guarantee executed in your favour, if any,"
+  },
+  {
+   "bbox": [
+    83.52,
+    581.52,
+    355.2,
+    593.28
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "II.      ii. Security Deposit paid for any of your work, if any or"
+  },
+  {
+   "bbox": [
+    83.28,
+    594.48,
+    358.56,
+    606.96
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "III. Other unpaid invoices, if any of us raised with recipient"
+  },
+  {
+   "bbox": [
+    19.92,
+    628.32,
+    140.64,
+    653.76
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    20.16,
+    681.36,
+    249.12,
+    744.48
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": ""
+  },
+  {
+   "bbox": [
+    494.88,
+    4.08,
+    577.92,
+    69.12
+   ],
+   "id": "p019",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.48,
+    27.12,
+    130.56,
+    76.32
+   ],
+   "id": "p020",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.52,
+    53.04,
+    242.16,
+    78.72
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    504.24,
+    85.44,
+    573.36,
+    98.88
+   ],
+   "id": "p022",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 10"
+  },
+  {
+   "bbox": [
+    39.12,
+    146.64,
+    601.44,
+    242.16
+   ],
+   "id": "p023",
+   "label": "table",
+   "order": null,
+   "text": "State | NRL GSTIN | Address:\nAssam | 18AAACN6984B1ZD | NRP Complex, NRL site, Numaligarh, Golaghat, Assam-785699\nWest Bengal | 19AAACN6984B1ZB | Fourth floor, plot no.31, Bharat Bhawan, 118 Prince Gulam Md.Shah Road, Golf Green, Kolkata, West Bengal-700095\nDelhi | 07AAACN6984B2ZF | 6th Floor, 15-17, Tolstoy house, Tolstoy Marg, New Delhi-110001"
+  },
+  {
+   "bbox": [
+    178.8,
+    632.88,
+    246.24,
+    679.2
+   ],
+   "id": "p024",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.12,
+    756.0,
+    507.12,
+    777.36
+   ],
+   "id": "p025",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "ce729d06594e6f1ef7e3aa69f29c53a1111d38c0c57c6229729b97453c6da272",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    37.68,
+    26.64,
+    104.64,
+    36.24
+   ],
+   "label": "header",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    36.48,
+    27.12,
+    130.56,
+    76.32
+   ],
+   "label": "header",
+   "score": 0.742
+  },
+  {
+   "bbox": [
+    37.44,
+    60.48,
+    115.68,
+    68.88
+   ],
+   "label": "header",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    37.44,
+    68.64,
+    92.88,
+    77.28
+   ],
+   "label": "header",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    155.52,
+    53.04,
+    242.16,
+    78.72
+   ],
+   "label": "header",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    494.88,
+    4.08,
+    577.92,
+    69.12
+   ],
+   "label": "header_image",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    504.24,
+    85.44,
+    573.36,
+    98.88
+   ],
+   "label": "header",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    180.48,
+    98.4,
+    430.8,
+    112.32
+   ],
+   "label": "doc_title",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    38.4,
+    123.84,
+    258.24,
+    136.8
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    39.12,
+    146.64,
+    601.44,
+    242.16
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    37.68,
+    252.72,
+    588.0,
+    266.88
+   ],
+   "label": "text",
+   "score": 0.818
+  },
+  {
+   "bbox": [
+    38.4,
+    277.2,
+    96.96,
+    288.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.764
+  },
+  {
+   "bbox": [
+    37.92,
+    288.24,
+    569.04,
+    334.8
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    38.64,
+    324.72,
+    310.32,
+    336.24
+   ],
+   "label": "text",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    69.12,
+    347.76,
+    454.56,
+    359.52
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    70.08,
+    359.76,
+    565.2,
+    382.8
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    70.32,
+    383.04,
+    556.8,
+    406.8
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    70.8,
+    406.56,
+    555.6,
+    429.6
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    70.32,
+    430.32,
+    324.72,
+    442.08
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    82.8,
+    453.84,
+    554.4,
+    478.08
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    83.28,
+    479.76,
+    559.44,
+    529.92
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    83.28,
+    531.12,
+    568.08,
+    568.56
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    83.76,
+    569.04,
+    371.52,
+    581.04
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    83.52,
+    581.52,
+    355.2,
+    593.28
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    83.28,
+    594.48,
+    358.56,
+    606.96
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    19.92,
+    628.32,
+    140.64,
+    653.76
+   ],
+   "label": "text",
+   "score": 0.744
+  },
+  {
+   "bbox": [
+    178.8,
+    632.88,
+    246.24,
+    679.2
+   ],
+   "label": "image",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    20.4,
+    679.44,
+    121.2,
+    692.4
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    20.16,
+    681.36,
+    249.12,
+    744.48
+   ],
+   "label": "text",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    20.88,
+    731.28,
+    109.2,
+    744.0
+   ],
+   "label": "text",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    45.6,
+    756.0,
+    394.08,
+    766.08
+   ],
+   "label": "footer",
+   "score": 0.425
+  },
+  {
+   "bbox": [
+    45.12,
+    756.0,
+    507.12,
+    777.36
+   ],
+   "label": "footer",
+   "score": 0.881
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 238,
+ "page_id": "c5fbca510b61714a-p0238",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    39.12,
+    146.64,
+    601.44,
+    242.16
+   ],
+   "block": "p023",
+   "html": "<table><tr><td>State</td><td>NRL GSTIN</td><td>Address:</td></tr><tr><td>Assam</td><td>18AAACN6984B1ZD</td><td>NRP Complex, NRL site, Numaligarh, Golaghat, Assam-785699</td></tr><tr><td>West Bengal</td><td>19AAACN6984B1ZB</td><td>Fourth floor, plot no.31, Bharat Bhawan, 118 Prince Gulam Md.Shah Road, Golf Green, Kolkata, West Bengal-700095</td></tr><tr><td>Delhi</td><td>07AAACN6984B2ZF</td><td>6th Floor, 15-17, Tolstoy house, Tolstoy Marg, New Delhi-110001</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL GSTIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18AAACN6984B1ZD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRP Complex, NRL site, Numaligarh, Golaghat, Assam-785699"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "West Bengal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19AAACN6984B1ZB"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fourth floor, plot no.31, Bharat Bhawan, 118 Prince Gulam Md.Shah Road, Golf Green, Kolkata, West Bengal-700095"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Delhi"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "07AAACN6984B2ZF"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6th Floor, 15-17, Tolstoy house, Tolstoy Marg, New Delhi-110001"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Indemnity Bond Cum Undertaking Regarding Gst\nRecipient Name: M/s Numaligarh Refinery Limited\nSub: Payment of GST Amount and filing of GST Return for availing Input Tax Credit (ITC) by Numaligarh Refinery Limited (NRL).\nSir / Madam,\nWith reference to payment of GST amount and filing of GST Return for availing Input Tax Credit (ITC) by NRL as per eligibility provisions for the identified Invoices raised by us, we, M/s Bharti Airtel Limited, having our Registered Office at Airtel Centre, Plot No. 16, Udyog Vihar, Phase-IV, Gurugram – 122015 possessing GST Identification No. 18AAACB2894G1ZM hereby declare and undertake as follows:\n1. We have disclosed all the facts relating to our firm to M/s Numaligarh Refinery Limited\n2. We hereby agreed and undertake to file GSTR-1 on time i.e. 11th of the next month so that NRL can take Input Tax Credit by matching GSTR-2A.\n3. We hereby declare that we shall deposit GST for the related invoices by 20th of the succeeding month as per the provision of GST law (or within due date as per GST laws).\n4. We hereby declare that we will file GSTR 3B related to all invoices in time i.e. 20th of the next month (or within due date as per GST laws).\n5. We hereby agree and undertake to indemnify as under: -\n• The Firm / Company shall take all necessary safeguards to ensure availing of ITC for all invoices raised on NRL without any financial loss to NRL.\n• In case of rejection of ITC by the concerned Tax Authority, for non-payment of GST amount by us or for any other reasons attributable to us, we hereby undertake and agree to indemnify NRL in full against all consequences, liabilities of any kind whatsoever directly arising from denial of ITC which includes interest and penalty arising out of such irregular availment of ITC by you opined by GST Authority.\n• We hereby agree and confirm that, any breach of the above indemnification or undertakings shall be construed as breach of the terms and conditions for reimbursement of GST and NRL shall be at liberty to take such action against us including recovering of reimbursed GST amount from\nI. Any of our Bank Guarantee executed in your favour, if any,\nII.      ii. Security Deposit paid for any of your work, if any or\nIII. Other unpaid invoices, if any of us raised with recipient\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nAnnexure 10\nState | NRL GSTIN | Address:\nAssam | 18AAACN6984B1ZD | NRP Complex, NRL site, Numaligarh, Golaghat, Assam-785699\nWest Bengal | 19AAACN6984B1ZB | Fourth floor, plot no.31, Bharat Bhawan, 118 Prince Gulam Md.Shah Road, Golf Green, Kolkata, West Bengal-700095\nDelhi | 07AAACN6984B2ZF | 6th Floor, 15-17, Tolstoy house, Tolstoy Marg, New Delhi-110001\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+}

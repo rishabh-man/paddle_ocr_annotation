@@ -1,0 +1,742 @@
+{
+ "answer_key": "ff3730e02ef39de8ac9bec925195b011602db058020f366a918f5921da3caeaa",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    393.12,
+    574.56,
+    498.24,
+    587.52
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "For B.R.Construction"
+  },
+  {
+   "bbox": [
+    412.8,
+    14.88,
+    524.64,
+    54.72
+   ],
+   "id": "p002",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    35.52,
+    27.12,
+    342.96,
+    42.0
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Civil & Electrical Contractors and Order Suppliers"
+  },
+  {
+   "bbox": [
+    21.6,
+    54.0,
+    168.24,
+    83.76
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Head Office : Hospital Road | Bokakhat\nDist. Golaghat | Assam - 785612\nPhone : 03776 269302"
+  },
+  {
+   "bbox": [
+    184.32,
+    54.0,
+    341.52,
+    83.76
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Branch Office : R.R.B. Road | Haibargaon\nNagaon | Assam-785002\nPh. : 0376 225127"
+  },
+  {
+   "bbox": [
+    210.48,
+    126.0,
+    321.84,
+    140.64
+   ],
+   "id": "p006",
+   "label": "figure_title",
+   "order": null,
+   "text": "List of Key Person"
+  },
+  {
+   "bbox": [
+    13.2,
+    153.84,
+    519.36,
+    494.64
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Sl.No | Name | Designation | Experience\n1 | Mr. Gaurav Agarwal | Partner & Head | 7 Yrs\n2 | Mr. Sunil Jitani | Administrative Officer | 15 yrs\n3 | Mr. Nabadev Sharma | Site-in-Charge/Project engineer | 40 yrs and above\n4 | Mr. Jitesh Agarwal | QAP Engineer(B.E) | 3 yrs\n5 | Mr. Anish Todi | Designing Engineer | 3 Yrs\n6 | Mr. Akitur Rahman | Electrical Engineer(B.E) | 15 Yrs\n | Mr. Ratul Kakati | Project Engineer (B.E) | 12 Yrs\n7 | Mr. Nikhil Kumar | Electrical Engineer(B.E) | 7 yrs\n8 | Mr. Ajay Mittal | Site-Supervisor | 4 yrs\n9 | Mr. Asim Kumar | Safety Supv. | 3 Yrs\n10 | Miss Reena Bordoloi | Electrical Supv | 8 yrs\n11 | Mr. Hansadhar Das | Electrical Supv. | 15 yrs\n12 | Mr. Ramu Saha | Technical Supv. | 15 Yrs\n13 | Mr. Priya Moni Das | Supervisor | 15 yrs\n14 | Mr. Mahadev barman | Office Assistant/Store in charge | 10 yrs\n15 | Mr. Satnarayan Agarwal | Accountant | 10 yrs\n16 | Mr. Rahul Goel | Purchasing Manager | 5 yrs\n17 | Mr. Hari Das Barman | Site-in-Charge | 20 Yrs\n |  |  | \n |  |  | "
+  },
+  {
+   "bbox": [
+    412.08,
+    757.2,
+    523.92,
+    767.04
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "br.constructions1@gmail.com"
+  },
+  {
+   "bbox": [
+    9.12,
+    757.44,
+    78.24,
+    767.52
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Licence No. 2368"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "8a90f78998d7324aa4fd360eb910af28b348169ae5c088c7502e01f21ed43978",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    31.92,
+    25.68,
+    53.04,
+    41.76
+   ],
+   "label": "header_image",
+   "score": 0.423
+  },
+  {
+   "bbox": [
+    35.52,
+    27.12,
+    342.96,
+    42.0
+   ],
+   "label": "header",
+   "score": 0.708
+  },
+  {
+   "bbox": [
+    21.6,
+    54.0,
+    168.24,
+    83.76
+   ],
+   "label": "header",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    184.32,
+    54.0,
+    341.52,
+    83.76
+   ],
+   "label": "header",
+   "score": 0.807
+  },
+  {
+   "bbox": [
+    452.64,
+    22.32,
+    486.96,
+    36.48
+   ],
+   "label": "header",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    412.8,
+    14.88,
+    524.64,
+    54.72
+   ],
+   "label": "header_image",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    413.28,
+    39.84,
+    523.92,
+    54.24
+   ],
+   "label": "header",
+   "score": 0.827
+  },
+  {
+   "bbox": [
+    210.48,
+    126.0,
+    321.84,
+    140.64
+   ],
+   "label": "figure_title",
+   "score": 0.825
+  },
+  {
+   "bbox": [
+    13.2,
+    153.84,
+    519.36,
+    494.64
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    393.12,
+    574.56,
+    498.24,
+    587.52
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    9.12,
+    757.44,
+    78.24,
+    767.52
+   ],
+   "label": "footer",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    412.08,
+    757.2,
+    523.92,
+    767.04
+   ],
+   "label": "footer",
+   "score": 0.95
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 135,
+ "page_id": "8da967d430e3c03d-p0135",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    13.2,
+    153.84,
+    519.36,
+    494.64
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Sl.No</td><td>Name</td><td>Designation</td><td>Experience</td></tr><tr><td>1</td><td>Mr. Gaurav Agarwal</td><td>Partner &amp; Head</td><td>7 Yrs</td></tr><tr><td>2</td><td>Mr. Sunil Jitani</td><td>Administrative Officer</td><td>15 yrs</td></tr><tr><td>3</td><td>Mr. Nabadev Sharma</td><td>Site-in-Charge/Project engineer</td><td>40 yrs and above</td></tr><tr><td>4</td><td>Mr. Jitesh Agarwal</td><td>QAP Engineer(B.E)</td><td>3 yrs</td></tr><tr><td>5</td><td>Mr. Anish Todi</td><td>Designing Engineer</td><td>3 Yrs</td></tr><tr><td>6</td><td>Mr. Akitur Rahman</td><td>Electrical Engineer(B.E)</td><td>15 Yrs</td></tr><tr><td></td><td>Mr. Ratul Kakati</td><td>Project Engineer (B.E)</td><td>12 Yrs</td></tr><tr><td>7</td><td>Mr. Nikhil Kumar</td><td>Electrical Engineer(B.E)</td><td>7 yrs</td></tr><tr><td>8</td><td>Mr. Ajay Mittal</td><td>Site-Supervisor</td><td>4 yrs</td></tr><tr><td>9</td><td>Mr. Asim Kumar</td><td>Safety Supv.</td><td>3 Yrs</td></tr><tr><td>10</td><td>Miss Reena Bordoloi</td><td>Electrical Supv</td><td>8 yrs</td></tr><tr><td>11</td><td>Mr. Hansadhar Das</td><td>Electrical Supv.</td><td>15 yrs</td></tr><tr><td>12</td><td>Mr. Ramu Saha</td><td>Technical Supv.</td><td>15 Yrs</td></tr><tr><td>13</td><td>Mr. Priya Moni Das</td><td>Supervisor</td><td>15 yrs</td></tr><tr><td>14</td><td>Mr. Mahadev barman</td><td>Office Assistant/Store in charge</td><td>10 yrs</td></tr><tr><td>15</td><td>Mr. Satnarayan Agarwal</td><td>Accountant</td><td>10 yrs</td></tr><tr><td>16</td><td>Mr. Rahul Goel</td><td>Purchasing Manager</td><td>5 yrs</td></tr><tr><td>17</td><td>Mr. Hari Das Barman</td><td>Site-in-Charge</td><td>20 Yrs</td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Experience"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Gaurav Agarwal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Partner & Head"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7 Yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Sunil Jitani"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Administrative Officer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Nabadev Sharma"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Site-in-Charge/Project engineer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40 yrs and above"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Jitesh Agarwal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "QAP Engineer(B.E)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Anish Todi"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designing Engineer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3 Yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Akitur Rahman"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical Engineer(B.E)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15 Yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Ratul Kakati"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Project Engineer (B.E)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12 Yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Nikhil Kumar"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical Engineer(B.E)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Ajay Mittal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Site-Supervisor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Asim Kumar"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Safety Supv."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3 Yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Miss Reena Bordoloi"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical Supv"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Hansadhar Das"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical Supv."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Ramu Saha"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Technical Supv."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15 Yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Priya Moni Das"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supervisor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Mahadev barman"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Office Assistant/Store in charge"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Satnarayan Agarwal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Accountant"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Rahul Goel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Purchasing Manager"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mr. Hari Das Barman"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Site-in-Charge"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20 Yrs"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "For B.R.Construction\n\nCivil & Electrical Contractors and Order Suppliers\nHead Office : Hospital Road | Bokakhat\nDist. Golaghat | Assam - 785612\nPhone : 03776 269302\nBranch Office : R.R.B. Road | Haibargaon\nNagaon | Assam-785002\nPh. : 0376 225127\nList of Key Person\nSl.No | Name | Designation | Experience\n1 | Mr. Gaurav Agarwal | Partner & Head | 7 Yrs\n2 | Mr. Sunil Jitani | Administrative Officer | 15 yrs\n3 | Mr. Nabadev Sharma | Site-in-Charge/Project engineer | 40 yrs and above\n4 | Mr. Jitesh Agarwal | QAP Engineer(B.E) | 3 yrs\n5 | Mr. Anish Todi | Designing Engineer | 3 Yrs\n6 | Mr. Akitur Rahman | Electrical Engineer(B.E) | 15 Yrs\n | Mr. Ratul Kakati | Project Engineer (B.E) | 12 Yrs\n7 | Mr. Nikhil Kumar | Electrical Engineer(B.E) | 7 yrs\n8 | Mr. Ajay Mittal | Site-Supervisor | 4 yrs\n9 | Mr. Asim Kumar | Safety Supv. | 3 Yrs\n10 | Miss Reena Bordoloi | Electrical Supv | 8 yrs\n11 | Mr. Hansadhar Das | Electrical Supv. | 15 yrs\n12 | Mr. Ramu Saha | Technical Supv. | 15 Yrs\n13 | Mr. Priya Moni Das | Supervisor | 15 yrs\n14 | Mr. Mahadev barman | Office Assistant/Store in charge | 10 yrs\n15 | Mr. Satnarayan Agarwal | Accountant | 10 yrs\n16 | Mr. Rahul Goel | Purchasing Manager | 5 yrs\n17 | Mr. Hari Das Barman | Site-in-Charge | 20 Yrs\n |  |  | \n |  |  | \nbr.constructions1@gmail.com\nLicence No. 2368"
+}

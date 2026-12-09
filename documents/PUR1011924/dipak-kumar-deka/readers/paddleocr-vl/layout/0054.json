@@ -1,0 +1,798 @@
+{
+ "answer_key": "aab23839d02d7742fa48bca2fee5b54bd9aebc2bfaf48c437ee38e0c5eb37101",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    232.48,
+    744.34,
+    298.46,
+    804.09
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "V"
+  },
+  {
+   "bbox": [
+    298.46,
+    740.02,
+    381.95,
+    820.88
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "MAYANK SCHIANI CO\nPHG JAD\nDERGI USI\n(ASSAM)\nCHARTERED ACCUARIANTS"
+  },
+  {
+   "bbox": [
+    8.64,
+    9.12,
+    570.29,
+    753.46
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " |  |  |  |  |  |  |  |  |  |  |  | \nb) | not paid on or before the aforesaid date. | Nil\nNature of Liability | Amount | Remarks if any: | Section\n |  |  | \nii | State whether sales tax,goods & service Tax, customs duty, excise duty or any other indirect tax,levy,cess,impost etc.is passed through the profits and loss account. | Yes (GST and Professional Tax passed through Profits and loss Account )\n27 | a) | Amount of Central Value Added Tax credits availed of or utilised during the previous year and its treatment in the profit and loss account and treatment of outstanding Central Value Added Tax credits in the accounts. | No\nb) | Particulars of income or expenditure of prior period credited or debited to the profit and loss account. | NA\nType | Particulars | Amount | Prior period to which it relates(Year in yyyy-yy format) | Remarks if any:\n |  |  |  | \n28 | Whether during the previous year the assessee has received any property, being share of a company not being a company in which the public are substantially interested, without consideration or for inadequate consideration as referred to in section 56(2)(vila), if yes, please furnish the details of the same. | NA\nName of the person from which shares received | PAN of the person | Aadhaar no | Name of the company whose shares are received | CIN of the company | No. of Shares Received | Amount of consideration on paid | Fair Market value of the shares | Remarks if any:\n |  |  |  |  |  |  |  | \n29 | Whether during the previous year the assessee received any consideration for issue of shares which exceeds the fair market value of the shares as referred to in section 56(2)(vlib), if yes, please furnish the details of the same. | NA\nName of the person from whom consideration received for issue of shares | PAN of the person | Aadhaar no | No. of Shares issued | Amount of consideration on received | Fair Market value of the shares | Remarks if any:\n |  |  |  |  |  | \n29 | A | Whether any amount is to be included as Income Chargeable under the head income from other sources as referred to in clause (ix) of sub section 2 of section 56 | NA\nNature of Income | Amount | Remarks if any:\n29 | B | Whether any amount is to be included as Income chargeable under the head Income from other sources as referred to in clause (x) of sub section 2 of section 56 | NA\nNature of Income | Amount | Remarks if any:\n30 | Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque. [Section 69D] | No\nName of the person from whom amount borrowed on hundi | Amount of the person | PAN of the person | Aadhaar no | Country | Address Line 1 | Address Line 2 | City or Town or District | Locality or Area | Post Office | Date of Borrowing | Amount due including interest\nDate of Repayment\n30 | A | Whether primary adjustments to transfer price, as referred to in sub section (1) of section 62CE, has been made during the previous year? | NA"
+  },
+  {
+   "bbox": [
+    496.39,
+    769.29,
+    563.81,
+    794.25
+   ],
+   "id": "p004",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    470.72,
+    796.41,
+    559.49,
+    826.88
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Propnetor\nMrs Dipak Kumar Daka\nPurabangla, Lekubulan\nSolaghat Attam, T.T.T."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "dd9fff3854a4951ab3c0848ff678b6c9efbc85367ccbc9ac6f5687ee1938d5f3",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    8.64,
+    9.12,
+    570.29,
+    753.46
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    232.48,
+    744.34,
+    298.46,
+    804.09
+   ],
+   "label": "seal",
+   "score": 0.608
+  },
+  {
+   "bbox": [
+    298.46,
+    740.02,
+    381.95,
+    820.88
+   ],
+   "label": "seal",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    496.39,
+    769.29,
+    563.81,
+    794.25
+   ],
+   "label": "footer_image",
+   "score": 0.438
+  },
+  {
+   "bbox": [
+    498.79,
+    795.21,
+    534.06,
+    804.57
+   ],
+   "label": "footer",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    470.72,
+    796.41,
+    559.49,
+    826.88
+   ],
+   "label": "footer",
+   "score": 0.816
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 54,
+ "page_id": "85999b0380b67fee-p0054",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    8.64,
+    9.12,
+    570.29,
+    753.46
+   ],
+   "block": "p003",
+   "html": "<table><tr><td rowspan=\"4\"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">b)</td><td colspan=\"4\">not paid on or before the aforesaid date.</td><td colspan=\"7\">Nil</td></tr><tr><td colspan=\"3\">Nature of Liability</td><td>Amount</td><td colspan=\"4\">Remarks if any:</td><td colspan=\"3\">Section</td></tr><tr><td colspan=\"3\"></td><td></td><td colspan=\"4\"></td><td colspan=\"3\"></td></tr><tr><td>ii</td><td colspan=\"5\">State whether sales tax,goods &amp; service Tax, customs duty, excise duty or any other indirect tax,levy,cess,impost etc.is passed through the profits and loss account.</td><td colspan=\"7\">Yes (GST and Professional Tax passed through Profits and loss Account )</td></tr><tr><td rowspan=\"4\">27</td><td>a)</td><td colspan=\"4\">Amount of Central Value Added Tax credits availed of or utilised during the previous year and its treatment in the profit and loss account and treatment of outstanding Central Value Added Tax credits in the accounts.</td><td colspan=\"7\">No</td></tr><tr><td rowspan=\"3\">b)</td><td colspan=\"4\">Particulars of income or expenditure of prior period credited or debited to the profit and loss account.</td><td colspan=\"7\">NA</td></tr><tr><td>Type</td><td colspan=\"3\">Particulars</td><td colspan=\"3\">Amount</td><td colspan=\"3\">Prior period to which it relates(Year in yyyy-yy format)</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"3\"></td><td></td></tr><tr><td rowspan=\"3\">28</td><td colspan=\"5\">Whether during the previous year the assessee has received any property, being share of a company not being a company in which the public are substantially interested, without consideration or for inadequate consideration as referred to in section 56(2)(vila), if yes, please furnish the details of the same.</td><td colspan=\"7\">NA</td></tr><tr><td>Name of the person from which shares received</td><td>PAN of the person</td><td>Aadhaar no</td><td colspan=\"2\">Name of the company whose shares are received</td><td colspan=\"2\">CIN of the company</td><td>No. of Shares Received</td><td colspan=\"2\">Amount of consideration on paid</td><td>Fair Market value of the shares</td><td>Remarks if any:</td></tr><tr><td></td><td></td><td></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td></td></tr><tr><td rowspan=\"3\">29</td><td colspan=\"5\">Whether during the previous year the assessee received any consideration for issue of shares which exceeds the fair market value of the shares as referred to in section 56(2)(vlib), if yes, please furnish the details of the same.</td><td colspan=\"7\">NA</td></tr><tr><td>Name of the person from whom consideration received for issue of shares</td><td>PAN of the person</td><td>Aadhaar no</td><td colspan=\"2\">No. of Shares issued</td><td colspan=\"2\">Amount of consideration on received</td><td colspan=\"2\">Fair Market value of the shares</td><td colspan=\"3\">Remarks if any:</td></tr><tr><td></td><td></td><td></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"3\"></td></tr><tr><td rowspan=\"2\">29</td><td>A</td><td colspan=\"4\">Whether any amount is to be included as Income Chargeable under the head income from other sources as referred to in clause (ix) of sub section 2 of section 56</td><td colspan=\"7\">NA</td></tr><tr><td colspan=\"4\">Nature of Income</td><td colspan=\"3\">Amount</td><td colspan=\"5\">Remarks if any:</td></tr><tr><td rowspan=\"2\">29</td><td>B</td><td colspan=\"4\">Whether any amount is to be included as Income chargeable under the head Income from other sources as referred to in clause (x) of sub section 2 of section 56</td><td colspan=\"7\">NA</td></tr><tr><td colspan=\"4\">Nature of Income</td><td colspan=\"3\">Amount</td><td colspan=\"5\">Remarks if any:</td></tr><tr><td rowspan=\"3\">30</td><td colspan=\"5\">Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque. [Section 69D]</td><td colspan=\"7\">No</td></tr><tr><td rowspan=\"2\">Name of the person from whom amount borrowed on hundi</td><td rowspan=\"2\">Amount of the person</td><td rowspan=\"2\">PAN of the person</td><td rowspan=\"2\">Aadhaar no</td><td rowspan=\"2\">Country</td><td rowspan=\"2\">Address Line 1</td><td rowspan=\"2\">Address Line 2</td><td rowspan=\"2\">City or Town or District</td><td rowspan=\"2\">Locality or Area</td><td rowspan=\"2\">Post Office</td><td rowspan=\"2\">Date of Borrowing</td><td>Amount due including interest</td></tr><tr><td>Date of Repayment</td></tr><tr><td>30</td><td>A</td><td colspan=\"5\">Whether primary adjustments to transfer price, as referred to in sub section (1) of section 62CE, has been made during the previous year?</td><td colspan=\"6\">NA</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "b)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "not paid on or before the aforesaid date."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Nature of Liability"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Section"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ii"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "State whether sales tax,goods & service Tax, customs duty, excise duty or any other indirect tax,levy,cess,impost etc.is passed through the profits and loss account."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Yes (GST and Professional Tax passed through Profits and loss Account )"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Amount of Central Value Added Tax credits availed of or utilised during the previous year and its treatment in the profit and loss account and treatment of outstanding Central Value Added Tax credits in the accounts."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "b)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Particulars of income or expenditure of prior period credited or debited to the profit and loss account."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Prior period to which it relates(Year in yyyy-yy format)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "28"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether during the previous year the assessee has received any property, being share of a company not being a company in which the public are substantially interested, without consideration or for inadequate consideration as referred to in section 56(2)(vila), if yes, please furnish the details of the same."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the person from which shares received"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the person"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of the company whose shares are received"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "CIN of the company"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. of Shares Received"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount of consideration on paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fair Market value of the shares"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "29"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether during the previous year the assessee received any consideration for issue of shares which exceeds the fair market value of the shares as referred to in section 56(2)(vlib), if yes, please furnish the details of the same."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the person from whom consideration received for issue of shares"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the person"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "No. of Shares issued"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount of consideration on received"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Fair Market value of the shares"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Whether any amount is to be included as Income Chargeable under the head income from other sources as referred to in clause (ix) of sub section 2 of section 56"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Nature of Income"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Whether any amount is to be included as Income chargeable under the head Income from other sources as referred to in clause (x) of sub section 2 of section 56"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Nature of Income"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "30"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque. [Section 69D]"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Name of the person from whom amount borrowed on hundi"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Amount of the person"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "PAN of the person"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Date of Borrowing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount due including interest"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Repayment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether primary adjustments to transfer price, as referred to in sub section (1) of section 62CE, has been made during the previous year?"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "V\nMAYANK SCHIANI CO\nPHG JAD\nDERGI USI\n(ASSAM)\nCHARTERED ACCUARIANTS\n |  |  |  |  |  |  |  |  |  |  |  | \nb) | not paid on or before the aforesaid date. | Nil\nNature of Liability | Amount | Remarks if any: | Section\n |  |  | \nii | State whether sales tax,goods & service Tax, customs duty, excise duty or any other indirect tax,levy,cess,impost etc.is passed through the profits and loss account. | Yes (GST and Professional Tax passed through Profits and loss Account )\n27 | a) | Amount of Central Value Added Tax credits availed of or utilised during the previous year and its treatment in the profit and loss account and treatment of outstanding Central Value Added Tax credits in the accounts. | No\nb) | Particulars of income or expenditure of prior period credited or debited to the profit and loss account. | NA\nType | Particulars | Amount | Prior period to which it relates(Year in yyyy-yy format) | Remarks if any:\n |  |  |  | \n28 | Whether during the previous year the assessee has received any property, being share of a company not being a company in which the public are substantially interested, without consideration or for inadequate consideration as referred to in section 56(2)(vila), if yes, please furnish the details of the same. | NA\nName of the person from which shares received | PAN of the person | Aadhaar no | Name of the company whose shares are received | CIN of the company | No. of Shares Received | Amount of consideration on paid | Fair Market value of the shares | Remarks if any:\n |  |  |  |  |  |  |  | \n29 | Whether during the previous year the assessee received any consideration for issue of shares which exceeds the fair market value of the shares as referred to in section 56(2)(vlib), if yes, please furnish the details of the same. | NA\nName of the person from whom consideration received for issue of shares | PAN of the person | Aadhaar no | No. of Shares issued | Amount of consideration on received | Fair Market value of the shares | Remarks if any:\n |  |  |  |  |  | \n29 | A | Whether any amount is to be included as Income Chargeable under the head income from other sources as referred to in clause (ix) of sub section 2 of section 56 | NA\nNature of Income | Amount | Remarks if any:\n29 | B | Whether any amount is to be included as Income chargeable under the head Income from other sources as referred to in clause (x) of sub section 2 of section 56 | NA\nNature of Income | Amount | Remarks if any:\n30 | Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque. [Section 69D] | No\nName of the person from whom amount borrowed on hundi | Amount of the person | PAN of the person | Aadhaar no | Country | Address Line 1 | Address Line 2 | City or Town or District | Locality or Area | Post Office | Date of Borrowing | Amount due including interest\nDate of Repayment\n30 | A | Whether primary adjustments to transfer price, as referred to in sub section (1) of section 62CE, has been made during the previous year? | NA\n\nPropnetor\nMrs Dipak Kumar Daka\nPurabangla, Lekubulan\nSolaghat Attam, T.T.T."
+}

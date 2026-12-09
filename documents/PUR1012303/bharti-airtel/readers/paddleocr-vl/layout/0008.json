@@ -1,0 +1,781 @@
+{
+ "answer_key": "2a93b136337158329493908751898332986c59a8f2d92f5ccbf3aecb01a611fc",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    40.08,
+    95.76,
+    61.92,
+    106.8
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "i"
+  },
+  {
+   "bbox": [
+    217.44,
+    86.4,
+    389.76,
+    119.76
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "Indian-Non Judicial Stamp\nHaryana Government"
+  },
+  {
+   "bbox": [
+    278.64,
+    123.12,
+    328.08,
+    130.56
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    462.72,
+    107.52,
+    549.84,
+    120.24
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Date : 16/05/2023"
+  },
+  {
+   "bbox": [
+    44.16,
+    141.84,
+    187.44,
+    154.8
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Certificate No. G0P2023E33"
+  },
+  {
+   "bbox": [
+    44.64,
+    167.04,
+    178.8,
+    180.48
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "GRN No. 102388718"
+  },
+  {
+   "bbox": [
+    277.2,
+    190.32,
+    334.08,
+    203.04
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Deponent"
+  },
+  {
+   "bbox": [
+    399.36,
+    134.88,
+    510.48,
+    147.84
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Stamp Duty Paid : ₹ 101"
+  },
+  {
+   "bbox": [
+    400.8,
+    156.0,
+    427.68,
+    165.84
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "(Rs. Only)"
+  },
+  {
+   "bbox": [
+    400.56,
+    169.44,
+    495.36,
+    181.92
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Penalty : ₹ 0"
+  },
+  {
+   "bbox": [
+    400.56,
+    184.56,
+    437.28,
+    193.92
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "(Rs Zero Only)"
+  },
+  {
+   "bbox": [
+    35.76,
+    209.04,
+    181.92,
+    221.52
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Name : Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    35.04,
+    223.68,
+    441.6,
+    238.56
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "H.No/Floor : 16 Sector/Ward : Na Landmark : Udyog vihar ph 4"
+  },
+  {
+   "bbox": [
+    36.72,
+    240.48,
+    141.6,
+    253.68
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "iCity/Village : Gurugram"
+  },
+  {
+   "bbox": [
+    36.96,
+    256.32,
+    141.6,
+    269.28
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Phone : 85*****95"
+  },
+  {
+   "bbox": [
+    180.48,
+    241.44,
+    273.36,
+    253.68
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "i\nDistrict : Gurugram"
+  },
+  {
+   "bbox": [
+    330.24,
+    241.44,
+    405.84,
+    253.2
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "State : Haryana"
+  },
+  {
+   "bbox": [
+    38.88,
+    308.88,
+    365.76,
+    322.08
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Purpose : POWER OF ATTORNEY to be submitted at Concerned office"
+  },
+  {
+   "bbox": [
+    71.04,
+    359.04,
+    535.92,
+    370.56
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "The authenticity of this document can be verified by scanning this QrCode Through smart phone or on the website https://egrashry.nic.in"
+  },
+  {
+   "bbox": [
+    243.12,
+    380.16,
+    347.04,
+    393.12
+   ],
+   "id": "p020",
+   "label": "paragraph_title",
+   "order": 20,
+   "text": "i\nPOWER OF ATTORNEY"
+  },
+  {
+   "bbox": [
+    63.84,
+    401.52,
+    525.84,
+    522.0
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "KNOW ALL MEN BY THESE PRESENTS THAT I, Mr. Gopal Vittal, Managing Director & CEO of Bharti Airtel Limited, a company incorporated under the Companies Act 1956 and having its Registered Office at Airtel Center, Plot No. 16, Udyog Vihar, Phase IV, Gurugram – 122015 (hereinafter referred to as \"the Company\") pursuant to the powers conferred on me by Power of Attorney dated March 1st 2013 hereby nominate, constitute and appoint, Mr. Soumen Ray Chief Financial Officer of Bharti Airtel Limited, so long as he is in the service of the Company, as true and lawful attorney of the Company (hereinafter referred to as \"the Attorney\") to do, execute and perform, for and on behalf of the Company, all or any of the following acts, deeds, matters and things namely:"
+  },
+  {
+   "bbox": [
+    82.32,
+    529.68,
+    526.32,
+    644.4
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "1. To pay all taxes, rates, assessments, charges and outgoings whatsoever due and payable or to become due and payable on account of the Company to any Statutory Authorities and to receive refunds thereof and to sign and file the appropriate returns, other relevant documents as may be required for the purpose of goods and service tax, income tax, sales tax, octroi duty, customs duty or any other duties, taxes and levies of whatsoever nature and to appear before all goods and service tax, income tax, Sales tax, Customs and Excise authorities, Controller of imports and exports and other officer and authorities and represent the case of the company before them and make all petitions, applications in regard to any of the matters enumerated herein."
+  },
+  {
+   "bbox": [
+    83.28,
+    657.12,
+    525.84,
+    701.04
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "2. To make, submit applications/forms/papers and documents for compliance of all applicable legislations and to comply with various applicable statutory enactments, such as Gratuity Act, Provident Fund Act, Shops and Establishment Act, TRAI Act, Indian Telegraph Act, Employees State"
+  },
+  {
+   "bbox": [
+    384.48,
+    707.52,
+    497.28,
+    812.64
+   ],
+   "id": "p024",
+   "label": "seal",
+   "order": 24,
+   "text": "NOTARY\nRAM NIWAS MALIK\nGURUGRAM\nReg.No.8224\nGOVT. OF INDIA"
+  },
+  {
+   "bbox": [
+    396.72,
+    77.28,
+    431.04,
+    120.72
+   ],
+   "id": "p025",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    175.68,
+    77.76,
+    210.24,
+    121.2
+   ],
+   "id": "p026",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    219.84,
+    138.0,
+    304.08,
+    158.64
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    219.84,
+    167.52,
+    296.88,
+    186.72
+   ],
+   "id": "p028",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    406.56,
+    256.32,
+    457.2,
+    307.2
+   ],
+   "id": "p029",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    155.76,
+    729.36,
+    200.88,
+    796.08
+   ],
+   "id": "p030",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    299.76,
+    736.32,
+    330.0,
+    775.68
+   ],
+   "id": "p031",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "a84978d13efdfa11f55b95a29812124c6d9215125874e2df391b4b87a608a4b6",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    40.08,
+    95.76,
+    61.92,
+    106.8
+   ],
+   "label": "text",
+   "score": 0.79
+  },
+  {
+   "bbox": [
+    175.68,
+    77.76,
+    210.24,
+    121.2
+   ],
+   "label": "image",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    217.44,
+    86.4,
+    389.76,
+    119.76
+   ],
+   "label": "doc_title",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    278.64,
+    123.12,
+    328.08,
+    130.56
+   ],
+   "label": "text",
+   "score": 0.372
+  },
+  {
+   "bbox": [
+    396.72,
+    77.28,
+    431.04,
+    120.72
+   ],
+   "label": "image",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    462.72,
+    107.52,
+    549.84,
+    120.24
+   ],
+   "label": "text",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    44.16,
+    141.84,
+    187.44,
+    154.8
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    44.64,
+    167.04,
+    178.8,
+    180.48
+   ],
+   "label": "text",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    219.84,
+    138.0,
+    304.08,
+    158.64
+   ],
+   "label": "image",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    219.84,
+    167.52,
+    296.88,
+    186.72
+   ],
+   "label": "image",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    277.2,
+    190.32,
+    334.08,
+    203.04
+   ],
+   "label": "text",
+   "score": 0.553
+  },
+  {
+   "bbox": [
+    399.36,
+    134.88,
+    510.48,
+    147.84
+   ],
+   "label": "text",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    400.8,
+    156.0,
+    427.68,
+    165.84
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    400.56,
+    169.44,
+    495.36,
+    181.92
+   ],
+   "label": "text",
+   "score": 0.816
+  },
+  {
+   "bbox": [
+    400.56,
+    184.56,
+    437.28,
+    193.92
+   ],
+   "label": "text",
+   "score": 0.753
+  },
+  {
+   "bbox": [
+    35.76,
+    209.04,
+    181.92,
+    221.52
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    36.24,
+    225.36,
+    110.64,
+    238.08
+   ],
+   "label": "text",
+   "score": 0.508
+  },
+  {
+   "bbox": [
+    35.76,
+    225.12,
+    252.96,
+    238.32
+   ],
+   "label": "text",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    35.04,
+    223.68,
+    441.6,
+    238.56
+   ],
+   "label": "text",
+   "score": 0.382
+  },
+  {
+   "bbox": [
+    173.04,
+    225.6,
+    252.72,
+    237.36
+   ],
+   "label": "text",
+   "score": 0.44
+  },
+  {
+   "bbox": [
+    36.72,
+    240.48,
+    141.6,
+    253.68
+   ],
+   "label": "text",
+   "score": 0.58
+  },
+  {
+   "bbox": [
+    36.96,
+    256.32,
+    141.6,
+    269.28
+   ],
+   "label": "text",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    180.48,
+    241.44,
+    273.36,
+    253.68
+   ],
+   "label": "text",
+   "score": 0.486
+  },
+  {
+   "bbox": [
+    312.48,
+    225.12,
+    442.32,
+    237.6
+   ],
+   "label": "text",
+   "score": 0.712
+  },
+  {
+   "bbox": [
+    330.24,
+    241.44,
+    405.84,
+    253.2
+   ],
+   "label": "text",
+   "score": 0.766
+  },
+  {
+   "bbox": [
+    406.56,
+    256.32,
+    457.2,
+    307.2
+   ],
+   "label": "image",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    38.88,
+    308.88,
+    365.76,
+    322.08
+   ],
+   "label": "text",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    71.04,
+    359.04,
+    535.92,
+    370.56
+   ],
+   "label": "text",
+   "score": 0.873
+  },
+  {
+   "bbox": [
+    243.12,
+    380.16,
+    347.04,
+    393.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    63.84,
+    401.52,
+    525.84,
+    522.0
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    258.72,
+    432.72,
+    273.6,
+    445.2
+   ],
+   "label": "inline_formula",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    452.4,
+    446.4,
+    465.12,
+    458.16
+   ],
+   "label": "inline_formula",
+   "score": 0.596
+  },
+  {
+   "bbox": [
+    82.32,
+    529.68,
+    526.32,
+    644.4
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    83.28,
+    657.12,
+    525.84,
+    701.04
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    155.76,
+    729.36,
+    200.88,
+    796.08
+   ],
+   "label": "image",
+   "score": 0.844
+  },
+  {
+   "bbox": [
+    299.76,
+    736.32,
+    330.0,
+    775.68
+   ],
+   "label": "image",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    384.48,
+    707.52,
+    497.28,
+    812.64
+   ],
+   "label": "seal",
+   "score": 0.569
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 8,
+ "page_id": "c5fbca510b61714a-p0008",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "i\nIndian-Non Judicial Stamp\nHaryana Government\n\nDate : 16/05/2023\nCertificate No. G0P2023E33\nGRN No. 102388718\nDeponent\nStamp Duty Paid : ₹ 101\n(Rs. Only)\nPenalty : ₹ 0\n(Rs Zero Only)\nName : Bharti Airtel Limited\nH.No/Floor : 16 Sector/Ward : Na Landmark : Udyog vihar ph 4\niCity/Village : Gurugram\nPhone : 85*****95\ni\nDistrict : Gurugram\nState : Haryana\nPurpose : POWER OF ATTORNEY to be submitted at Concerned office\nThe authenticity of this document can be verified by scanning this QrCode Through smart phone or on the website https://egrashry.nic.in\ni\nPOWER OF ATTORNEY\nKNOW ALL MEN BY THESE PRESENTS THAT I, Mr. Gopal Vittal, Managing Director & CEO of Bharti Airtel Limited, a company incorporated under the Companies Act 1956 and having its Registered Office at Airtel Center, Plot No. 16, Udyog Vihar, Phase IV, Gurugram – 122015 (hereinafter referred to as \"the Company\") pursuant to the powers conferred on me by Power of Attorney dated March 1st 2013 hereby nominate, constitute and appoint, Mr. Soumen Ray Chief Financial Officer of Bharti Airtel Limited, so long as he is in the service of the Company, as true and lawful attorney of the Company (hereinafter referred to as \"the Attorney\") to do, execute and perform, for and on behalf of the Company, all or any of the following acts, deeds, matters and things namely:\n1. To pay all taxes, rates, assessments, charges and outgoings whatsoever due and payable or to become due and payable on account of the Company to any Statutory Authorities and to receive refunds thereof and to sign and file the appropriate returns, other relevant documents as may be required for the purpose of goods and service tax, income tax, sales tax, octroi duty, customs duty or any other duties, taxes and levies of whatsoever nature and to appear before all goods and service tax, income tax, Sales tax, Customs and Excise authorities, Controller of imports and exports and other officer and authorities and represent the case of the company before them and make all petitions, applications in regard to any of the matters enumerated herein.\n2. To make, submit applications/forms/papers and documents for compliance of all applicable legislations and to comply with various applicable statutory enactments, such as Gratuity Act, Provident Fund Act, Shops and Establishment Act, TRAI Act, Indian Telegraph Act, Employees State\nNOTARY\nRAM NIWAS MALIK\nGURUGRAM\nReg.No.8224\nGOVT. OF INDIA\n\n\n\n\n\n\n"
+}

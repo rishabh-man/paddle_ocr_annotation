@@ -1,0 +1,1145 @@
+{
+ "answer_key": "40e4095103817e2509ee8c4a6f85a5987f70fc18393e4ca2f16f0ec0b29e6fbf",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    242.08,
+    38.87,
+    313.33,
+    52.55
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "अनुबंध | Contract"
+  },
+  {
+   "bbox": [
+    40.79,
+    99.1,
+    210.65,
+    109.9
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "अनुसूची नाम|Schedule Name:Schedule 1,Schedule 2"
+  },
+  {
+   "bbox": [
+    335.89,
+    59.27,
+    508.15,
+    70.07
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "अनुबंध क्रमांक | Contract No: GEMC-511687741373331"
+  },
+  {
+   "bbox": [
+    336.13,
+    72.47,
+    477.2,
+    82.78
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "अनुबंध तिथि|Generated Date : 14-Nov-2024"
+  },
+  {
+   "bbox": [
+    336.13,
+    85.42,
+    541.26,
+    96.46
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "बोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2024/B/5273543"
+  },
+  {
+   "bbox": [
+    45.82,
+    119.02,
+    168.18,
+    129.82
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "संगठन विवरण | Organisation Details"
+  },
+  {
+   "bbox": [
+    306.86,
+    118.54,
+    404.98,
+    129.58
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "खरीदार विवरण | Buyer Details"
+  },
+  {
+   "bbox": [
+    45.34,
+    202.04,
+    206.57,
+    214.04
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "वित्तीय स्वीकृति विवरण | Financial Approval Detail"
+  },
+  {
+   "bbox": [
+    306.86,
+    202.04,
+    474.08,
+    214.52
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "भुगतान प्राधिकरण विवरण|Paying Authority Details"
+  },
+  {
+   "bbox": [
+    45.34,
+    319.62,
+    140.83,
+    330.9
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "विक्रेता विवरण | Seller Details"
+  },
+  {
+   "bbox": [
+    45.58,
+    436.96,
+    488.48,
+    452.07
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee"
+  },
+  {
+   "bbox": [
+    45.34,
+    460.71,
+    459.69,
+    476.31
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "वितरण निर्देश | Delivery Instructions : Material to be delivered at site within 90 days of GeM contract."
+  },
+  {
+   "bbox": [
+    45.82,
+    485.91,
+    147.55,
+    498.39
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "उत्पाद विवरण | Product Details"
+  },
+  {
+   "bbox": [
+    45.58,
+    786.81,
+    157.63,
+    798.57
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "परेषिती विवरण | Consignee Detail"
+  },
+  {
+   "bbox": [
+    39.83,
+    56.15,
+    111.32,
+    88.54
+   ],
+   "id": "p015",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    116.36,
+    58.55,
+    186.42,
+    90.7
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.58,
+    88.06,
+    112.04,
+    95.02
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "Efficient - Transparent - Inclusive"
+  },
+  {
+   "bbox": [
+    306.38,
+    130.78,
+    514.15,
+    189.32
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "पद| Designation : | Roma Dash\nसंपर्क नंबर|Contact No. : | 0361-2597262-\nईमेल आईडी|Email ID : | buycon25.iocl.ghy@gembuyer.in\nजीएसटीआईएन|GSTIN : | 18AAACI1681G1ZO\nपता|Address : | GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India"
+  },
+  {
+   "bbox": [
+    45.34,
+    132.21,
+    276.39,
+    182.85
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "प्ररूप | Type : | Central PSU\nमंत्रालय | Ministry : | Ministry of Petroleum and Natural Gas\nविभाग | Department : | INDIAN OIL CORPORATION LIMITED\nसंगठन का नाम | Organisation Name : | INDIAN OIL Corporation Limited\nकार्यालय क्षेत्र | Office Zone: | IOCL- Guwahati Refinery"
+  },
+  {
+   "bbox": [
+    305.42,
+    213.32,
+    518.23,
+    292.74
+   ],
+   "id": "p020",
+   "label": "table",
+   "order": null,
+   "text": "Role: | PAO\nभुगतान का तरीका| | Offline\nPayment Mode: | \nपद|Designation : | Ashish Nayak ACO GR\nईमेल आईडी|Email ID : | pay1.igr.as@gembuyer.in\nजीएसटीआईएन|GSTIN : | 18AAACI1681G1ZO\nपता|Address: | GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India"
+  },
+  {
+   "bbox": [
+    45.34,
+    215.0,
+    268.71,
+    267.31
+   ],
+   "id": "p021",
+   "label": "table",
+   "order": null,
+   "text": "आईएफडी सहमति|IFD Concurrence : | No\nप्रशासनिक अनुमोदन का पदनाम| | SMTM(P)\nDesignation of Administrative Approval: | \nवित्तीय अनुमोदन का पदनाम| | SMTM(P)\nDesignation of Financial Approval : | "
+  },
+  {
+   "bbox": [
+    44.86,
+    331.62,
+    329.65,
+    431.68
+   ],
+   "id": "p022",
+   "label": "table",
+   "order": null,
+   "text": "जेम विक्रेता आईडी|GeM Seller ID : | 417E180000630968\nकंपनी का नाम|Company Name : | MODERN MACHINERY MART\nसंपर्क नंबर|Contact No. : | 09831713982\nईमेल आईडी|Email ID : | mm_mart@rediffmail.com\nपता| Address : | 18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -\nएमएसएमई पंजीकरण संख्या|MSME Registration number : | UDYAM-WB-10-0007504\nजीएसटीआईएन|GSTIN: | 19AAEFM9702F1Z8 (B) , (R) , (M)\nएमएसई सामाजिक श्रेणी|MSE Social Category : | General\nएमएसई लिंग श्रेणी|MSE Gender : | Male"
+  },
+  {
+   "bbox": [
+    39.59,
+    500.54,
+    554.45,
+    764.49
+   ],
+   "id": "p023",
+   "label": "table",
+   "order": null,
+   "text": "# | आइटम विवरण|Item Description | आइटम विवरण|Ordered Quantity | इकाई | Unit | इकाई मूल्य (INR)| Unit Price (INR) | कर विभाजन (INR)| Tax Bifurcation (INR) | मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487 | 650 | pieces | 444 | NA | 288,600\n2 | उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487 | 250 | pieces | 694 | NA | 173,500\nकुल ऑर्डर मूल्य |Total Order Value (in INR) | 462,100"
+  },
+  {
+   "bbox": [
+    276.87,
+    804.81,
+    280.95,
+    813.69
+   ],
+   "id": "p024",
+   "label": "number",
+   "order": null,
+   "text": "一"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "264052d546d598488c26e0b18132837b780018039d2e8f613161cacde3e97fef",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    242.08,
+    38.87,
+    313.33,
+    52.55
+   ],
+   "label": "doc_title",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    39.83,
+    56.15,
+    111.32,
+    88.54
+   ],
+   "label": "header_image",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    45.58,
+    88.06,
+    112.04,
+    95.02
+   ],
+   "label": "header",
+   "score": 0.341
+  },
+  {
+   "bbox": [
+    116.36,
+    58.55,
+    186.42,
+    90.7
+   ],
+   "label": "image",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    40.79,
+    99.1,
+    210.65,
+    109.9
+   ],
+   "label": "text",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    335.89,
+    59.27,
+    508.15,
+    70.07
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    336.13,
+    72.47,
+    477.2,
+    82.78
+   ],
+   "label": "text",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    336.13,
+    85.42,
+    541.26,
+    96.46
+   ],
+   "label": "text",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    45.82,
+    119.02,
+    168.18,
+    129.82
+   ],
+   "label": "paragraph_title",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    45.34,
+    132.21,
+    276.39,
+    182.85
+   ],
+   "label": "table",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    306.86,
+    118.54,
+    404.98,
+    129.58
+   ],
+   "label": "paragraph_title",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    306.38,
+    130.78,
+    514.15,
+    189.32
+   ],
+   "label": "table",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    45.34,
+    202.04,
+    206.57,
+    214.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    45.34,
+    215.0,
+    268.71,
+    267.31
+   ],
+   "label": "table",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    306.86,
+    202.04,
+    474.08,
+    214.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    305.42,
+    213.32,
+    518.23,
+    292.74
+   ],
+   "label": "table",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    45.34,
+    319.62,
+    140.83,
+    330.9
+   ],
+   "label": "paragraph_title",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    44.86,
+    331.62,
+    329.65,
+    431.68
+   ],
+   "label": "table",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    45.58,
+    436.96,
+    488.48,
+    452.07
+   ],
+   "label": "text",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    45.34,
+    460.71,
+    459.69,
+    476.31
+   ],
+   "label": "text",
+   "score": 0.59
+  },
+  {
+   "bbox": [
+    45.82,
+    485.91,
+    147.55,
+    498.39
+   ],
+   "label": "paragraph_title",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    39.59,
+    500.54,
+    554.45,
+    764.49
+   ],
+   "label": "table",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    42.23,
+    750.1,
+    155.47,
+    760.66
+   ],
+   "label": "text",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    45.58,
+    786.81,
+    157.63,
+    798.57
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    276.87,
+    804.81,
+    280.95,
+    813.69
+   ],
+   "label": "number",
+   "score": 0.42
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 1,
+ "page_id": "7605d34cd44d7082-p0001",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    306.38,
+    130.78,
+    514.15,
+    189.32
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>पद| Designation :</td><td>Roma Dash</td></tr><tr><td>संपर्क नंबर|Contact No. :</td><td>0361-2597262-</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>buycon25.iocl.ghy@gembuyer.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>18AAACI1681G1ZO</td></tr><tr><td>पता|Address :</td><td>GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद| Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Roma Dash"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर|Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0361-2597262-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "buycon25.iocl.ghy@gembuyer.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18AAACI1681G1ZO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.34,
+    132.21,
+    276.39,
+    182.85
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>प्ररूप | Type :</td><td>Central PSU</td></tr><tr><td>मंत्रालय | Ministry :</td><td>Ministry of Petroleum and Natural Gas</td></tr><tr><td>विभाग | Department :</td><td>INDIAN OIL CORPORATION LIMITED</td></tr><tr><td>संगठन का नाम | Organisation Name :</td><td>INDIAN OIL Corporation Limited</td></tr><tr><td>कार्यालय क्षेत्र | Office Zone:</td><td>IOCL- Guwahati Refinery</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "प्ररूप | Type :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Central PSU"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मंत्रालय | Ministry :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ministry of Petroleum and Natural Gas"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विभाग | Department :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INDIAN OIL CORPORATION LIMITED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संगठन का नाम | Organisation Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INDIAN OIL Corporation Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कार्यालय क्षेत्र | Office Zone:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IOCL- Guwahati Refinery"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    305.42,
+    213.32,
+    518.23,
+    292.74
+   ],
+   "block": "p020",
+   "html": "<table><tr><td>Role:</td><td>PAO</td></tr><tr><td>भुगतान का तरीका|</td><td>Offline</td></tr><tr><td>Payment Mode:</td><td></td></tr><tr><td>पद|Designation :</td><td>Ashish Nayak ACO GR</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>pay1.igr.as@gembuyer.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>18AAACI1681G1ZO</td></tr><tr><td>पता|Address:</td><td>GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Role:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "भुगतान का तरीका|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Offline"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment Mode:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद|Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ashish Nayak ACO GR"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pay1.igr.as@gembuyer.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18AAACI1681G1ZO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.34,
+    215.0,
+    268.71,
+    267.31
+   ],
+   "block": "p021",
+   "html": "<table><tr><td>आईएफडी सहमति|IFD Concurrence :</td><td>No</td></tr><tr><td>प्रशासनिक अनुमोदन का पदनाम|</td><td>SMTM(P)</td></tr><tr><td>Designation of Administrative Approval:</td><td></td></tr><tr><td>वित्तीय अनुमोदन का पदनाम|</td><td>SMTM(P)</td></tr><tr><td>Designation of Financial Approval :</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आईएफडी सहमति|IFD Concurrence :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "प्रशासनिक अनुमोदन का पदनाम|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SMTM(P)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation of Administrative Approval:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वित्तीय अनुमोदन का पदनाम|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SMTM(P)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation of Financial Approval :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    44.86,
+    331.62,
+    329.65,
+    431.68
+   ],
+   "block": "p022",
+   "html": "<table><tr><td>जेम विक्रेता आईडी|GeM Seller ID :</td><td>417E180000630968</td></tr><tr><td>कंपनी का नाम|Company Name :</td><td>MODERN MACHINERY MART</td></tr><tr><td>संपर्क नंबर|Contact No. :</td><td>09831713982</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>mm_mart@rediffmail.com</td></tr><tr><td>पता| Address :</td><td>18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -</td></tr><tr><td>एमएसएमई पंजीकरण संख्या|MSME Registration number :</td><td>UDYAM-WB-10-0007504</td></tr><tr><td>जीएसटीआईएन|GSTIN:</td><td>19AAEFM9702F1Z8 (B) , (R) , (M)</td></tr><tr><td>एमएसई सामाजिक श्रेणी|MSE Social Category :</td><td>General</td></tr><tr><td>एमएसई लिंग श्रेणी|MSE Gender :</td><td>Male</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जेम विक्रेता आईडी|GeM Seller ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "417E180000630968"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कंपनी का नाम|Company Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर|Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09831713982"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "mm_mart@rediffmail.com"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता| Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसएमई पंजीकरण संख्या|MSME Registration number :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM-WB-10-0007504"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19AAEFM9702F1Z8 (B) , (R) , (M)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई सामाजिक श्रेणी|MSE Social Category :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "General"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई लिंग श्रेणी|MSE Gender :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    39.59,
+    500.54,
+    554.45,
+    764.49
+   ],
+   "block": "p023",
+   "html": "<table><tr><td>#</td><td>आइटम विवरण|Item Description</td><td>आइटम विवरण|Ordered Quantity</td><td>इकाई | Unit</td><td>इकाई मूल्य (INR)| Unit Price (INR)</td><td>कर विभाजन (INR)| Tax Bifurcation (INR)</td><td>मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)</td></tr><tr><td>1</td><td>उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name &amp; Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487</td><td>650</td><td>pieces</td><td>444</td><td>NA</td><td>288,600</td></tr><tr><td>2</td><td>उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name &amp; Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487</td><td>250</td><td>pieces</td><td>694</td><td>NA</td><td>173,500</td></tr><tr><td colspan=\"6\">कुल ऑर्डर मूल्य |Total Order Value (in INR)</td><td>462,100</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "#"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण|Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण|Ordered Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई | Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई मूल्य (INR)| Unit Price (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कर विभाजन (INR)| Tax Bifurcation (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "650"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "444"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "288,600"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "694"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "173,500"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "कुल ऑर्डर मूल्य |Total Order Value (in INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "462,100"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "अनुबंध | Contract\nअनुसूची नाम|Schedule Name:Schedule 1,Schedule 2\nअनुबंध क्रमांक | Contract No: GEMC-511687741373331\nअनुबंध तिथि|Generated Date : 14-Nov-2024\nबोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2024/B/5273543\nसंगठन विवरण | Organisation Details\nखरीदार विवरण | Buyer Details\nवित्तीय स्वीकृति विवरण | Financial Approval Detail\nभुगतान प्राधिकरण विवरण|Paying Authority Details\nविक्रेता विवरण | Seller Details\n*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee\nवितरण निर्देश | Delivery Instructions : Material to be delivered at site within 90 days of GeM contract.\nउत्पाद विवरण | Product Details\nपरेषिती विवरण | Consignee Detail\n\n\nEfficient - Transparent - Inclusive\nपद| Designation : | Roma Dash\nसंपर्क नंबर|Contact No. : | 0361-2597262-\nईमेल आईडी|Email ID : | buycon25.iocl.ghy@gembuyer.in\nजीएसटीआईएन|GSTIN : | 18AAACI1681G1ZO\nपता|Address : | GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India\nप्ररूप | Type : | Central PSU\nमंत्रालय | Ministry : | Ministry of Petroleum and Natural Gas\nविभाग | Department : | INDIAN OIL CORPORATION LIMITED\nसंगठन का नाम | Organisation Name : | INDIAN OIL Corporation Limited\nकार्यालय क्षेत्र | Office Zone: | IOCL- Guwahati Refinery\nRole: | PAO\nभुगतान का तरीका| | Offline\nPayment Mode: | \nपद|Designation : | Ashish Nayak ACO GR\nईमेल आईडी|Email ID : | pay1.igr.as@gembuyer.in\nजीएसटीआईएन|GSTIN : | 18AAACI1681G1ZO\nपता|Address: | GUWAHATI REFINERY,NOONMATI,GUWAHATI,Kamrup, ASSAM-781020, India\nआईएफडी सहमति|IFD Concurrence : | No\nप्रशासनिक अनुमोदन का पदनाम| | SMTM(P)\nDesignation of Administrative Approval: | \nवित्तीय अनुमोदन का पदनाम| | SMTM(P)\nDesignation of Financial Approval : | \nजेम विक्रेता आईडी|GeM Seller ID : | 417E180000630968\nकंपनी का नाम|Company Name : | MODERN MACHINERY MART\nसंपर्क नंबर|Contact No. : | 09831713982\nईमेल आईडी|Email ID : | mm_mart@rediffmail.com\nपता| Address : | 18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -\nएमएसएमई पंजीकरण संख्या|MSME Registration number : | UDYAM-WB-10-0007504\nजीएसटीआईएन|GSTIN: | 19AAEFM9702F1Z8 (B) , (R) , (M)\nएमएसई सामाजिक श्रेणी|MSE Social Category : | General\nएमएसई लिंग श्रेणी|MSE Gender : | Male\n# | आइटम विवरण|Item Description | आइटम विवरण|Ordered Quantity | इकाई | Unit | इकाई मूल्य (INR)| Unit Price (INR) | कर विभाजन (INR)| Tax Bifurcation (INR) | मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487 | 650 | pieces | 444 | NA | 288,600\n2 | उत्पाद का नाम | Product Name : S-type Valve Key (Size 6 Inch) ब्रांड|Brand : MMM ब्रांड प्रकार|Brand Type : NA कैटलॉग की स्थिति|Catalogue Status: NA कैसे बेचा जा रहा है|Selling As : NA श्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-) मॉडल|Model: S TYPE VALVE एचएसएन कोड|HSN Code: 8487 | 250 | pieces | 694 | NA | 173,500\nकुल ऑर्डर मूल्य |Total Order Value (in INR) | 462,100\n一"
+}

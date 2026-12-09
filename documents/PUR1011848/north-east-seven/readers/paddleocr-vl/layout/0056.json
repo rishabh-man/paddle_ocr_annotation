@@ -1,0 +1,754 @@
+{
+ "answer_key": "6d95b950b319f3bbc7e68b69393d4ef7b83065a865e58271f33ea0076c3de395",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    373.92,
+    93.83,
+    401.04,
+    107.27
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "F-10"
+  },
+  {
+   "bbox": [
+    168.72,
+    119.51,
+    723.6,
+    145.91
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "FORMAT FOR CHARTERED ACCOUNTANT CERTIFICATE/ CERTIFIED PUBLIC ACCOUNTANT (CPA)\nFOR FINANCIAL CAPABILITY OF THE BIDDER"
+  },
+  {
+   "bbox": [
+    166.08,
+    160.54,
+    713.52,
+    189.34
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "We have verified the Audited Financial Statements and other relevant records of M/S North East Seven Sisters Construction Co and certify the following:"
+  },
+  {
+   "bbox": [
+    166.56,
+    197.98,
+    563.52,
+    221.26
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "A. AVERAGE ANNUAL FINANCIAL TURNOVER* DURING THE LAST THREE FINANCIAL YEARS"
+  },
+  {
+   "bbox": [
+    165.12,
+    351.56,
+    555.36,
+    365.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "B. NETWORTH* AS PER LAST AUDITED FINANCIAL STATEMENT:"
+  },
+  {
+   "bbox": [
+    164.88,
+    440.84,
+    592.8,
+    455.95
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "C. WORKING CAPITAL* AS PER LAST AUDITED FINANCIAL STATEMENT:"
+  },
+  {
+   "bbox": [
+    120.48,
+    576.18,
+    257.76,
+    619.62
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Date : 10/01/2026\nPlace : Golaghat\nUDIN : 26309755JLOIRK5647"
+  },
+  {
+   "bbox": [
+    507.12,
+    575.22,
+    627.36,
+    619.14
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "For, P V A R & Associates\nChartered Accountants\nFRN : 005223C"
+  },
+  {
+   "bbox": [
+    477.84,
+    626.82,
+    630.24,
+    696.41
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Praheswari\nCA Priya Maheswari (Partner)\nM. No. 309755"
+  },
+  {
+   "bbox": [
+    374.88,
+    702.65,
+    449.04,
+    742.97
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "PVAR&ASSOCIATES\nFRN-005223C\nCharewoti\nCHARTEREDACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    127.44,
+    764.08,
+    220.32,
+    804.16
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    483.6,
+    768.64,
+    650.4,
+    816.4
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    132.48,
+    840.16,
+    239.52,
+    933.03
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "12/01/2026\nNOTARY"
+  },
+  {
+   "bbox": [
+    250.56,
+    805.36,
+    414.72,
+    968.06
+   ],
+   "id": "p014",
+   "label": "seal",
+   "order": 14,
+   "text": "N O T A R Y\nRAJ PRAKASH\nJAISWAL\nM.COM, LLB\nArea Bokakhat\nRegd. No. BKT-01\nGOVT. OF ASSAM"
+  },
+  {
+   "bbox": [
+    489.84,
+    36.24,
+    640.8,
+    80.15
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "G.F. ROAD, BENGENAKHOWA\nGOLAGHAT-785621\nCONTACT NO. 70025-15692"
+  },
+  {
+   "bbox": [
+    166.08,
+    36.96,
+    308.16,
+    65.27
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & ASSOCIATES\nCHARTERED ACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    217.44,
+    243.82,
+    594.96,
+    340.53
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "Year | Amount (Currency)\nYear 1 : 2022-2023 | 1,14,74,205.83\nYear 2 : 2023-2024 | 3,65,95,172.90\nYear 3 : 2024-2025 | 3,21,05,917.80\nTotal (A) | 8,01,75,296.53\nAverage Annual Financial Turnover during the last three financial years (A/3) | 2,67,25,098.84"
+  },
+  {
+   "bbox": [
+    216.72,
+    385.64,
+    594.72,
+    430.76
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "Description | Year (2024-2025)\n | Amount (Currency)\n1. Net Worth | 21,75,940.95"
+  },
+  {
+   "bbox": [
+    217.92,
+    465.55,
+    594.72,
+    548.58
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "Description | Year (2024-2025)\n | Amount (Currency)\n1. Current Assets | 48,87,764.03\n2. Current Liabilities | 29,20,738.64\n3. Working Capital (Current Assets- Current liabilities) | 19,67,025.39"
+  },
+  {
+   "bbox": [
+    519.12,
+    627.3,
+    628.56,
+    658.01
+   ],
+   "id": "p020",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 4961,
+  "sha256": "3adaf7500ffc4dc944e7fe9869aac24767b1c150afac3adef1ae0e3cf79b780b",
+  "variant": "original",
+  "width_px": 3508
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    222.72,
+    508.03,
+    319.92,
+    520.99
+   ],
+   "label": "text",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    167.04,
+    36.72,
+    280.8,
+    49.2
+   ],
+   "label": "header",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    166.08,
+    36.96,
+    308.16,
+    65.27
+   ],
+   "label": "header",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    489.84,
+    36.24,
+    640.8,
+    80.15
+   ],
+   "label": "header",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    373.92,
+    93.83,
+    401.04,
+    107.27
+   ],
+   "label": "text",
+   "score": 0.529
+  },
+  {
+   "bbox": [
+    168.72,
+    119.51,
+    723.6,
+    145.91
+   ],
+   "label": "doc_title",
+   "score": 0.598
+  },
+  {
+   "bbox": [
+    166.08,
+    160.54,
+    713.52,
+    189.34
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    166.56,
+    197.98,
+    563.52,
+    221.26
+   ],
+   "label": "text",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    217.44,
+    243.82,
+    594.96,
+    340.53
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    165.12,
+    351.56,
+    555.36,
+    365.96
+   ],
+   "label": "text",
+   "score": 0.756
+  },
+  {
+   "bbox": [
+    216.72,
+    385.64,
+    594.72,
+    430.76
+   ],
+   "label": "table",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    446.88,
+    387.32,
+    537.36,
+    427.88
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    164.88,
+    440.84,
+    592.8,
+    455.95
+   ],
+   "label": "text",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    217.92,
+    465.55,
+    594.72,
+    548.58
+   ],
+   "label": "table",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    121.68,
+    575.22,
+    210.48,
+    588.18
+   ],
+   "label": "text",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    121.44,
+    591.3,
+    200.16,
+    604.02
+   ],
+   "label": "text",
+   "score": 0.603
+  },
+  {
+   "bbox": [
+    120.48,
+    576.18,
+    257.76,
+    619.62
+   ],
+   "label": "text",
+   "score": 0.64
+  },
+  {
+   "bbox": [
+    121.68,
+    606.42,
+    257.76,
+    619.86
+   ],
+   "label": "text",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    507.12,
+    575.22,
+    627.36,
+    619.14
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    519.12,
+    627.3,
+    628.56,
+    658.01
+   ],
+   "label": "image",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    477.84,
+    626.82,
+    630.24,
+    696.41
+   ],
+   "label": "text",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    551.52,
+    682.49,
+    628.08,
+    696.17
+   ],
+   "label": "text",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    374.88,
+    702.65,
+    449.04,
+    742.97
+   ],
+   "label": "seal",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    127.44,
+    764.08,
+    220.32,
+    804.16
+   ],
+   "label": "text",
+   "score": 0.542
+  },
+  {
+   "bbox": [
+    483.6,
+    768.64,
+    650.4,
+    816.4
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    132.48,
+    840.16,
+    239.52,
+    933.03
+   ],
+   "label": "text",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    250.56,
+    805.36,
+    414.72,
+    968.06
+   ],
+   "label": "seal",
+   "score": 0.95
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 56,
+ "page_id": "0c73f69a697c5f2a-p0056",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    217.44,
+    243.82,
+    594.96,
+    340.53
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>Year</td><td>Amount (Currency)</td></tr><tr><td>Year 1 : 2022-2023</td><td>1,14,74,205.83</td></tr><tr><td>Year 2 : 2023-2024</td><td>3,65,95,172.90</td></tr><tr><td>Year 3 : 2024-2025</td><td>3,21,05,917.80</td></tr><tr><td>Total (A)</td><td>8,01,75,296.53</td></tr><tr><td>Average Annual Financial Turnover during the last three financial years (A/3)</td><td>2,67,25,098.84</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (Currency)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 1 : 2022-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,14,74,205.83"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 2 : 2023-2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,65,95,172.90"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 3 : 2024-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,21,05,917.80"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (A)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,01,75,296.53"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Average Annual Financial Turnover during the last three financial years (A/3)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,67,25,098.84"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    216.72,
+    385.64,
+    594.72,
+    430.76
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>Description</td><td>Year (2024-2025)</td></tr><tr><td></td><td>Amount (Currency)</td></tr><tr><td>1. Net Worth</td><td>21,75,940.95</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year (2024-2025)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (Currency)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. Net Worth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,75,940.95"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    217.92,
+    465.55,
+    594.72,
+    548.58
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>Description</td><td>Year (2024-2025)</td></tr><tr><td></td><td>Amount (Currency)</td></tr><tr><td>1. Current Assets</td><td>48,87,764.03</td></tr><tr><td>2. Current Liabilities</td><td>29,20,738.64</td></tr><tr><td>3. Working Capital (Current Assets- Current liabilities)</td><td>19,67,025.39</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year (2024-2025)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (Currency)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. Current Assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48,87,764.03"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2. Current Liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,20,738.64"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3. Working Capital (Current Assets- Current liabilities)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19,67,025.39"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "F-10\nFORMAT FOR CHARTERED ACCOUNTANT CERTIFICATE/ CERTIFIED PUBLIC ACCOUNTANT (CPA)\nFOR FINANCIAL CAPABILITY OF THE BIDDER\nWe have verified the Audited Financial Statements and other relevant records of M/S North East Seven Sisters Construction Co and certify the following:\nA. AVERAGE ANNUAL FINANCIAL TURNOVER* DURING THE LAST THREE FINANCIAL YEARS\nB. NETWORTH* AS PER LAST AUDITED FINANCIAL STATEMENT:\nC. WORKING CAPITAL* AS PER LAST AUDITED FINANCIAL STATEMENT:\nDate : 10/01/2026\nPlace : Golaghat\nUDIN : 26309755JLOIRK5647\nFor, P V A R & Associates\nChartered Accountants\nFRN : 005223C\nPraheswari\nCA Priya Maheswari (Partner)\nM. No. 309755\nPVAR&ASSOCIATES\nFRN-005223C\nCharewoti\nCHARTEREDACCOUNTANTS\nATTESTED\nAuthorised Signatory\n12/01/2026\nNOTARY\nN O T A R Y\nRAJ PRAKASH\nJAISWAL\nM.COM, LLB\nArea Bokakhat\nRegd. No. BKT-01\nGOVT. OF ASSAM\nG.F. ROAD, BENGENAKHOWA\nGOLAGHAT-785621\nCONTACT NO. 70025-15692\nP V A R & ASSOCIATES\nCHARTERED ACCOUNTANTS\nYear | Amount (Currency)\nYear 1 : 2022-2023 | 1,14,74,205.83\nYear 2 : 2023-2024 | 3,65,95,172.90\nYear 3 : 2024-2025 | 3,21,05,917.80\nTotal (A) | 8,01,75,296.53\nAverage Annual Financial Turnover during the last three financial years (A/3) | 2,67,25,098.84\nDescription | Year (2024-2025)\n | Amount (Currency)\n1. Net Worth | 21,75,940.95\nDescription | Year (2024-2025)\n | Amount (Currency)\n1. Current Assets | 48,87,764.03\n2. Current Liabilities | 29,20,738.64\n3. Working Capital (Current Assets- Current liabilities) | 19,67,025.39\n"
+}

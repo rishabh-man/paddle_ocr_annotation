@@ -1,0 +1,920 @@
+{
+ "answer_key": "0097b22e9214072ce6942d95b910aed1a55415fa5c7d2f4361f056b08b0f9d90",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    65.04,
+    178.56,
+    258.48,
+    235.2
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "fresh stock of silica gel. Isolation if required shall be done by IOCL. Job complete in all respects with labour, tools and tackles and as per the instruction of E-I-C."
+  },
+  {
+   "bbox": [
+    65.28,
+    244.32,
+    95.28,
+    255.12
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "00990"
+  },
+  {
+   "bbox": [
+    64.32,
+    253.44,
+    267.36,
+    421.68
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "PAINTING OF TRANSFORMER Cleaning of\nsurface, removing of rust andforeign\nmatter, rubbing down thoroughly with\nemery paper, wire brush,washing with\ndegreasing solvent (white spirit) to\nremove grease etc. andpreparation of\nsurface for application of enamel paint\nby spray paintingon transformers and\nits accessories with one coat of ready\nmixed primerand two coats of approved\nquality synthetic enamel paint.The\npaint shallbe suitable for temperature\nof 100 Deg.Cel. The job complete with\nlabourand materials as per direction of\nthe Engineer-in-Charge."
+  },
+  {
+   "bbox": [
+    65.28,
+    430.32,
+    262.08,
+    454.8
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "01000                                    2.000\nTR above 1MVA & including 7.5MVA"
+  },
+  {
+   "bbox": [
+    65.52,
+    506.16,
+    95.52,
+    517.68
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "01010"
+  },
+  {
+   "bbox": [
+    232.56,
+    506.88,
+    259.92,
+    517.44
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "2.000"
+  },
+  {
+   "bbox": [
+    64.8,
+    514.32,
+    266.4,
+    595.92
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Removal of defectice OTI. Supply,\nfitting, connection and commissoingof\ncapillary type OTI (identical to the\none which is to be replaced).Job\nComplete in all respects with labour\nand material and as per the direction of\nEIC."
+  },
+  {
+   "bbox": [
+    337.44,
+    711.84,
+    422.16,
+    756.0
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "WEER CONSTRUCTION\nGround Aqued\nPARTNER"
+  },
+  {
+   "bbox": [
+    65.28,
+    71.28,
+    186.72,
+    92.16
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "Vander No. 1106445\nContractor Name: B.B. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    338.4,
+    71.52,
+    411.36,
+    92.4
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "4.6.1m=124976719\nkwe:12:01:2017"
+  },
+  {
+   "bbox": [
+    65.28,
+    133.2,
+    468.0,
+    163.44
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    282.72,
+    429.6,
+    474.0,
+    498.0
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "EA | 9,407.54 | 10,815.00\n | Rs.NINE | Rs.EIGHTEEN\n | THOUSAND FOUR | THOUSAND EIGHT\n | HUNDRED SEVEN & | HUNDRED FIFTEEN\n | PAISE | & PAISE EIGHT\n | FIFTY-FOUR ONLY | ONLY"
+  },
+  {
+   "bbox": [
+    281.28,
+    504.72,
+    473.28,
+    575.76
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "EA | 9,407.54 | 18,815.08\n | Rs.NINE | Rs.EIGHTEEN\n | THOUSAND FOUR | THOUSAND EIGHT\n | HUNDRED SEVEN & | HUNDRED FIFTEEN\n | PAISE | & PAISE EIGHT\n | FIFTY-FOUR ONLY | ONLY"
+  },
+  {
+   "bbox": [
+    64.8,
+    601.44,
+    477.6,
+    693.12
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "01020 | 2.000 | EA | 12,543.39 | 25,086.78\nRemoval of defectice WII. Supply, fitting, connection and commissioning of capillary type WII (identical to the one which is to be replaced). Job Complete in all respects with labour and material and as per the direction of EIC. | Rs.TWELVE THOUSAND FIVE HUNDRED FORTY-THREE & PAISE THIRTY-NINE ONLY | Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX & PAISE SEVENTY-EIGHT ONLY"
+  },
+  {
+   "bbox": [
+    447.36,
+    716.64,
+    480.0,
+    727.92
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": "23"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "d1c27914799f00b3e1cd834f4e16e5f40d4a1b9e99cd0492b2f904709216edbd",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    66.0,
+    71.76,
+    137.04,
+    81.6
+   ],
+   "label": "header",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    65.28,
+    71.28,
+    186.72,
+    92.16
+   ],
+   "label": "header",
+   "score": 0.908
+  },
+  {
+   "bbox": [
+    338.4,
+    71.52,
+    411.36,
+    92.4
+   ],
+   "label": "header",
+   "score": 0.861
+  },
+  {
+   "bbox": [
+    65.28,
+    133.2,
+    468.0,
+    163.44
+   ],
+   "label": "table",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    433.68,
+    135.84,
+    467.28,
+    146.88
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    65.04,
+    178.56,
+    258.48,
+    235.2
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    65.28,
+    244.32,
+    95.28,
+    255.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.693
+  },
+  {
+   "bbox": [
+    64.32,
+    253.44,
+    267.36,
+    421.68
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    65.76,
+    430.56,
+    95.04,
+    441.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.65
+  },
+  {
+   "bbox": [
+    232.56,
+    430.8,
+    261.12,
+    441.12
+   ],
+   "label": "text",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    65.28,
+    430.32,
+    262.08,
+    454.8
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    66.0,
+    442.56,
+    232.8,
+    454.32
+   ],
+   "label": "text",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    65.52,
+    506.16,
+    95.52,
+    517.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    232.56,
+    506.88,
+    259.92,
+    517.44
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    64.8,
+    514.32,
+    266.4,
+    595.92
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    65.04,
+    606.0,
+    95.04,
+    616.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    232.56,
+    606.24,
+    260.64,
+    616.32
+   ],
+   "label": "text",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    64.56,
+    608.16,
+    266.16,
+    694.08
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    280.08,
+    431.28,
+    294.96,
+    441.84
+   ],
+   "label": "paragraph_title",
+   "score": 0.729
+  },
+  {
+   "bbox": [
+    288.0,
+    437.52,
+    375.12,
+    498.96
+   ],
+   "label": "text",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    282.72,
+    429.6,
+    474.0,
+    498.0
+   ],
+   "label": "table",
+   "score": 0.594
+  },
+  {
+   "bbox": [
+    382.08,
+    432.0,
+    472.56,
+    496.32
+   ],
+   "label": "text",
+   "score": 0.595
+  },
+  {
+   "bbox": [
+    280.56,
+    507.12,
+    294.48,
+    517.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    286.08,
+    510.0,
+    375.12,
+    575.04
+   ],
+   "label": "text",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    281.28,
+    504.72,
+    473.28,
+    575.76
+   ],
+   "label": "table",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    382.08,
+    510.0,
+    467.52,
+    573.6
+   ],
+   "label": "text",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    280.56,
+    606.48,
+    294.24,
+    616.08
+   ],
+   "label": "paragraph_title",
+   "score": 0.655
+  },
+  {
+   "bbox": [
+    280.32,
+    606.48,
+    374.16,
+    683.52
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    64.8,
+    601.44,
+    477.6,
+    693.12
+   ],
+   "label": "table",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    279.12,
+    603.12,
+    474.24,
+    684.48
+   ],
+   "label": "table",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    386.4,
+    606.48,
+    472.32,
+    682.8
+   ],
+   "label": "text",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    340.32,
+    710.4,
+    419.52,
+    723.84
+   ],
+   "label": "text",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    337.44,
+    711.84,
+    422.16,
+    756.0
+   ],
+   "label": "text",
+   "score": 0.848
+  },
+  {
+   "bbox": [
+    447.36,
+    716.64,
+    480.0,
+    727.92
+   ],
+   "label": "footer",
+   "score": 0.483
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 61,
+ "page_id": "8da967d430e3c03d-p0061",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    65.28,
+    133.2,
+    468.0,
+    163.44
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    282.72,
+    429.6,
+    474.0,
+    498.0
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>EA</td><td>9,407.54</td><td>10,815.00</td></tr><tr><td></td><td>Rs.NINE</td><td>Rs.EIGHTEEN</td></tr><tr><td></td><td>THOUSAND FOUR</td><td>THOUSAND EIGHT</td></tr><tr><td></td><td>HUNDRED SEVEN &amp;</td><td>HUNDRED FIFTEEN</td></tr><tr><td></td><td>PAISE</td><td>&amp; PAISE EIGHT</td></tr><tr><td></td><td>FIFTY-FOUR ONLY</td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,407.54"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,815.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.NINE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.EIGHTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND FOUR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED SEVEN &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED FIFTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "& PAISE EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIFTY-FOUR ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    281.28,
+    504.72,
+    473.28,
+    575.76
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>EA</td><td>9,407.54</td><td>18,815.08</td></tr><tr><td></td><td>Rs.NINE</td><td>Rs.EIGHTEEN</td></tr><tr><td></td><td>THOUSAND FOUR</td><td>THOUSAND EIGHT</td></tr><tr><td></td><td>HUNDRED SEVEN &amp;</td><td>HUNDRED FIFTEEN</td></tr><tr><td></td><td>PAISE</td><td>&amp; PAISE EIGHT</td></tr><tr><td></td><td>FIFTY-FOUR ONLY</td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,407.54"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,815.08"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.NINE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.EIGHTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND FOUR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED SEVEN &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED FIFTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "& PAISE EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIFTY-FOUR ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    64.8,
+    601.44,
+    477.6,
+    693.12
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>01020</td><td>2.000</td><td>EA</td><td>12,543.39</td><td>25,086.78</td></tr><tr><td colspan=\"3\">Removal of defectice WII. Supply, fitting, connection and commissioning of capillary type WII (identical to the one which is to be replaced). Job Complete in all respects with labour and material and as per the direction of EIC.</td><td>Rs.TWELVE THOUSAND FIVE HUNDRED FORTY-THREE &amp; PAISE THIRTY-NINE ONLY</td><td>Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX &amp; PAISE SEVENTY-EIGHT ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01020"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,543.39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,086.78"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Removal of defectice WII. Supply, fitting, connection and commissioning of capillary type WII (identical to the one which is to be replaced). Job Complete in all respects with labour and material and as per the direction of EIC."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWELVE THOUSAND FIVE HUNDRED FORTY-THREE & PAISE THIRTY-NINE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX & PAISE SEVENTY-EIGHT ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "fresh stock of silica gel. Isolation if required shall be done by IOCL. Job complete in all respects with labour, tools and tackles and as per the instruction of E-I-C.\n00990\nPAINTING OF TRANSFORMER Cleaning of\nsurface, removing of rust andforeign\nmatter, rubbing down thoroughly with\nemery paper, wire brush,washing with\ndegreasing solvent (white spirit) to\nremove grease etc. andpreparation of\nsurface for application of enamel paint\nby spray paintingon transformers and\nits accessories with one coat of ready\nmixed primerand two coats of approved\nquality synthetic enamel paint.The\npaint shallbe suitable for temperature\nof 100 Deg.Cel. The job complete with\nlabourand materials as per direction of\nthe Engineer-in-Charge.\n01000                                    2.000\nTR above 1MVA & including 7.5MVA\n01010\n2.000\nRemoval of defectice OTI. Supply,\nfitting, connection and commissoingof\ncapillary type OTI (identical to the\none which is to be replaced).Job\nComplete in all respects with labour\nand material and as per the direction of\nEIC.\nWEER CONSTRUCTION\nGround Aqued\nPARTNER\nVander No. 1106445\nContractor Name: B.B. CONSTRUCTION\n4.6.1m=124976719\nkwe:12:01:2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \nEA | 9,407.54 | 10,815.00\n | Rs.NINE | Rs.EIGHTEEN\n | THOUSAND FOUR | THOUSAND EIGHT\n | HUNDRED SEVEN & | HUNDRED FIFTEEN\n | PAISE | & PAISE EIGHT\n | FIFTY-FOUR ONLY | ONLY\nEA | 9,407.54 | 18,815.08\n | Rs.NINE | Rs.EIGHTEEN\n | THOUSAND FOUR | THOUSAND EIGHT\n | HUNDRED SEVEN & | HUNDRED FIFTEEN\n | PAISE | & PAISE EIGHT\n | FIFTY-FOUR ONLY | ONLY\n01020 | 2.000 | EA | 12,543.39 | 25,086.78\nRemoval of defectice WII. Supply, fitting, connection and commissioning of capillary type WII (identical to the one which is to be replaced). Job Complete in all respects with labour and material and as per the direction of EIC. | Rs.TWELVE THOUSAND FIVE HUNDRED FORTY-THREE & PAISE THIRTY-NINE ONLY | Rs.TWENTY-FIVE THOUSAND EIGHTY-SIX & PAISE SEVENTY-EIGHT ONLY\n23"
+}

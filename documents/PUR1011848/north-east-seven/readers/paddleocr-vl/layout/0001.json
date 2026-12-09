@@ -1,0 +1,257 @@
+{
+ "answer_key": "636ebe54b9e10edb5a3ad547e1f6fcedf4cacea51dfa3feb771d9ba85943c4af",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    172.5,
+    215.0,
+    272.07,
+    246.91
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "आयकर विभाग\nINCOME TAX DEPARTMENT"
+  },
+  {
+   "bbox": [
+    177.54,
+    256.51,
+    298.46,
+    278.59
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NORTH EAST SEVEN SISTERS\nCONSTRUCTION CO"
+  },
+  {
+   "bbox": [
+    178.02,
+    298.5,
+    227.2,
+    310.98
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "30/11/2009"
+  },
+  {
+   "bbox": [
+    176.34,
+    314.34,
+    263.19,
+    324.42
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Permanent Account Number"
+  },
+  {
+   "bbox": [
+    179.22,
+    331.86,
+    239.92,
+    344.09
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "AAAHFN5480E"
+  },
+  {
+   "bbox": [
+    321.49,
+    215.24,
+    403.54,
+    244.51
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "'भारत सरकार\nGOVT. OF INDIA"
+  },
+  {
+   "bbox": [
+    287.66,
+    216.92,
+    306.62,
+    248.59
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    341.17,
+    251.95,
+    394.43,
+    302.58
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    389.87,
+    315.54,
+    397.31,
+    342.41
+   ],
+   "id": "p009",
+   "label": "aside_text",
+   "order": null,
+   "text": "31122009"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "f440e14dff0cb959819a176303985567c81859446434aef936c26c8efefd8ebb",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    172.5,
+    215.0,
+    272.07,
+    246.91
+   ],
+   "label": "text",
+   "score": 0.528
+  },
+  {
+   "bbox": [
+    174.9,
+    234.2,
+    271.11,
+    247.15
+   ],
+   "label": "text",
+   "score": 0.348
+  },
+  {
+   "bbox": [
+    287.66,
+    216.92,
+    306.62,
+    248.59
+   ],
+   "label": "image",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    321.49,
+    215.24,
+    403.54,
+    244.51
+   ],
+   "label": "header",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    177.54,
+    256.51,
+    298.46,
+    278.59
+   ],
+   "label": "text",
+   "score": 0.806
+  },
+  {
+   "bbox": [
+    178.02,
+    298.5,
+    227.2,
+    310.98
+   ],
+   "label": "text",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    176.34,
+    314.34,
+    263.19,
+    324.42
+   ],
+   "label": "text",
+   "score": 0.799
+  },
+  {
+   "bbox": [
+    179.22,
+    331.86,
+    239.92,
+    344.09
+   ],
+   "label": "text",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    341.17,
+    251.95,
+    394.43,
+    302.58
+   ],
+   "label": "image",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    389.87,
+    315.54,
+    397.31,
+    342.41
+   ],
+   "label": "aside_text",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    390.83,
+    338.34,
+    396.83,
+    343.61
+   ],
+   "label": "number",
+   "score": 0.679
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 1,
+ "page_id": "0c73f69a697c5f2a-p0001",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "आयकर विभाग\nINCOME TAX DEPARTMENT\nNORTH EAST SEVEN SISTERS\nCONSTRUCTION CO\n30/11/2009\nPermanent Account Number\nAAAHFN5480E\n'भारत सरकार\nGOVT. OF INDIA\n\n\n31122009"
+}

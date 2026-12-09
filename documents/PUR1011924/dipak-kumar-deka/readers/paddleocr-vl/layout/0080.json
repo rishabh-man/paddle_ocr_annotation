@@ -1,0 +1,450 @@
+{
+ "answer_key": "f560f44222243b5ac50aec699f7a2b12e8d9bf51d7db6ac73132ebfc09a6ad14",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    346.68,
+    180.69,
+    559.73,
+    217.64
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Tel:+ 9101317923,9954478561\nEmail:-camayanksomani@gmail.com"
+  },
+  {
+   "bbox": [
+    225.04,
+    231.32,
+    434.25,
+    251.47
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "TURNOVER CERTIFATE"
+  },
+  {
+   "bbox": [
+    100.29,
+    261.79,
+    525.42,
+    351.77
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "This turnover certificate is being issued to Sri Dipak Kumar Deka (PAN No:- AGFPD5109G) Usha Amrit Complex, Pura Bangla, Letekujan,Golaghat-785699, Dist-Golaghat (Assam) , We have been given to understand that the same is required for submission to the Numaligarh Refinery Limited along with tender"
+  },
+  {
+   "bbox": [
+    98.85,
+    472.95,
+    527.58,
+    548.3
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "This certificate has been furnished on the basis of accounts, documents, GST Returns, Relevant records of the respective financial years furnished to us and information & explanations given to us by the proprietor of M/s. Dipak Kumar Deka"
+  },
+  {
+   "bbox": [
+    95.73,
+    653.16,
+    273.99,
+    703.07
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Place: Golaghat\nDate:26-10-2025\nUDIN-25066959BMJFLN3597"
+  },
+  {
+   "bbox": [
+    267.03,
+    588.13,
+    346.68,
+    671.15
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "PHG ROAD\nDERGON 785614\n(ASSAM)\nCHARTERED ACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    364.92,
+    573.73,
+    527.82,
+    622.92
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "For Mayank Somani & Co\nChartered Accountants\nFRN No-328645E"
+  },
+  {
+   "bbox": [
+    389.15,
+    619.56,
+    514.15,
+    656.28
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "26/10/2023"
+  },
+  {
+   "bbox": [
+    366.84,
+    655.08,
+    464.72,
+    702.83
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Mayank Somani\nProprietor\nM No-066959"
+  },
+  {
+   "bbox": [
+    76.05,
+    74.39,
+    140.83,
+    112.54
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    307.1,
+    120.7,
+    562.13,
+    174.93
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "PHG ROAD,DERGAON-785614\nADDL OFFICE- ROYAL ARCADE\n2ND FLOOR, ROOM No- 214, GAR ALI, JORHAT"
+  },
+  {
+   "bbox": [
+    50.86,
+    123.34,
+    228.16,
+    159.09
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "MAYANK SOMANI & CO\nCHARTERED ACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    101.49,
+    374.81,
+    510.79,
+    474.15
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "Financial Year | Gross Turnover\n2020-21 | 4,22,47,249.66\n2021-22 | 3,28,27,465.20\n2022-23 | 3,25,65,415.36\n2023-24 | 4,82,42,615.18\n2024-25 | 3,40,24,064.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "cebe88f60471ebb14e82bdb1868abeeed79d5b334ad810d5f9b0719154ad5e1a",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    76.05,
+    74.39,
+    140.83,
+    112.54
+   ],
+   "label": "header_image",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    50.86,
+    123.34,
+    228.16,
+    159.09
+   ],
+   "label": "header",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    307.1,
+    120.7,
+    562.13,
+    174.93
+   ],
+   "label": "header",
+   "score": 0.846
+  },
+  {
+   "bbox": [
+    346.68,
+    180.69,
+    559.73,
+    217.64
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    225.04,
+    231.32,
+    434.25,
+    251.47
+   ],
+   "label": "paragraph_title",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    100.29,
+    261.79,
+    525.42,
+    351.77
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    101.49,
+    374.81,
+    510.79,
+    474.15
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    98.85,
+    472.95,
+    527.58,
+    548.3
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    96.93,
+    653.88,
+    190.98,
+    671.15
+   ],
+   "label": "text",
+   "score": 0.358
+  },
+  {
+   "bbox": [
+    96.93,
+    669.47,
+    195.29,
+    686.03
+   ],
+   "label": "text",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    95.73,
+    653.16,
+    273.99,
+    703.07
+   ],
+   "label": "text",
+   "score": 0.756
+  },
+  {
+   "bbox": [
+    97.17,
+    684.83,
+    273.51,
+    703.31
+   ],
+   "label": "text",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    267.03,
+    588.13,
+    346.68,
+    671.15
+   ],
+   "label": "seal",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    364.92,
+    573.73,
+    527.82,
+    622.92
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    389.15,
+    619.56,
+    514.15,
+    656.28
+   ],
+   "label": "text",
+   "score": 0.759
+  },
+  {
+   "bbox": [
+    366.84,
+    655.08,
+    464.72,
+    702.83
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    368.28,
+    686.03,
+    453.45,
+    702.83
+   ],
+   "label": "text",
+   "score": 0.322
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 80,
+ "page_id": "85999b0380b67fee-p0080",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    101.49,
+    374.81,
+    510.79,
+    474.15
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>Financial Year</td><td>Gross Turnover</td></tr><tr><td>2020-21</td><td>4,22,47,249.66</td></tr><tr><td>2021-22</td><td>3,28,27,465.20</td></tr><tr><td>2022-23</td><td>3,25,65,415.36</td></tr><tr><td>2023-24</td><td>4,82,42,615.18</td></tr><tr><td>2024-25</td><td>3,40,24,064.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Turnover"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2020-21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,22,47,249.66"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2021-22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,28,27,465.20"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,25,65,415.36"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,82,42,615.18"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2024-25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,40,24,064.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Tel:+ 9101317923,9954478561\nEmail:-camayanksomani@gmail.com\nTURNOVER CERTIFATE\nThis turnover certificate is being issued to Sri Dipak Kumar Deka (PAN No:- AGFPD5109G) Usha Amrit Complex, Pura Bangla, Letekujan,Golaghat-785699, Dist-Golaghat (Assam) , We have been given to understand that the same is required for submission to the Numaligarh Refinery Limited along with tender\nThis certificate has been furnished on the basis of accounts, documents, GST Returns, Relevant records of the respective financial years furnished to us and information & explanations given to us by the proprietor of M/s. Dipak Kumar Deka\nPlace: Golaghat\nDate:26-10-2025\nUDIN-25066959BMJFLN3597\nPHG ROAD\nDERGON 785614\n(ASSAM)\nCHARTERED ACCOUNTANTS\nFor Mayank Somani & Co\nChartered Accountants\nFRN No-328645E\n26/10/2023\nMayank Somani\nProprietor\nM No-066959\n\nPHG ROAD,DERGAON-785614\nADDL OFFICE- ROYAL ARCADE\n2ND FLOOR, ROOM No- 214, GAR ALI, JORHAT\nMAYANK SOMANI & CO\nCHARTERED ACCOUNTANTS\nFinancial Year | Gross Turnover\n2020-21 | 4,22,47,249.66\n2021-22 | 3,28,27,465.20\n2022-23 | 3,25,65,415.36\n2023-24 | 4,82,42,615.18\n2024-25 | 3,40,24,064.00"
+}

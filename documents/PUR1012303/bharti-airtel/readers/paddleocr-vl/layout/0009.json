@@ -1,0 +1,521 @@
+{
+ "answer_key": "ad7699cbea22713011388f887f66520c24938cc4b29f7407d048a3ce5e03aca1",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    103.68,
+    98.88,
+    530.64,
+    126.48
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Insurance Act, etc. and other legislations applicable to the establishment in the ordinary course of business."
+  },
+  {
+   "bbox": [
+    86.64,
+    140.88,
+    531.6,
+    240.96
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "3. To demand collect, receive and give effect to bonafide discharge of, in the name and on behalf of the company, all debts, advances and claims due to the company and to take and use all lawful proceedings and means for recovering all kind of debts and advances and also to institute, defend, conduct, refer to arbitration, terminate or abandon any such actions and other proceeding relating to the property or affairs of the Company or realizations of its decrees of the company or settle any question effecting the company for all or any of the purpose aforesaid to execute and do such instruments and things thought necessary or expedient."
+  },
+  {
+   "bbox": [
+    85.92,
+    254.88,
+    530.64,
+    297.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "4. To withdraw and receive papers, documents or such other instruments from any office, company, department of the Government or any other person of local or public body and proper receipts and discharge thereof in the course of business of the company."
+  },
+  {
+   "bbox": [
+    85.68,
+    311.76,
+    530.4,
+    354.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "5. To make applications for obtaining registration or permission and also to make necessary applications, representations that may be required in the ordinary course of business for the said purpose to various bodies including the following authorities:"
+  },
+  {
+   "bbox": [
+    103.44,
+    354.96,
+    216.24,
+    366.48
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "a. Government of India"
+  },
+  {
+   "bbox": [
+    103.2,
+    367.68,
+    529.68,
+    395.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "b. Department of Telecommunications & allied departments / Bodies / Agencies / MTNL / BSNL etc."
+  },
+  {
+   "bbox": [
+    103.2,
+    396.48,
+    362.64,
+    409.2
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "c. State Governments and State Government Authorities"
+  },
+  {
+   "bbox": [
+    103.44,
+    410.88,
+    242.88,
+    423.12
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "d. The Municipal Corporation"
+  },
+  {
+   "bbox": [
+    103.2,
+    424.8,
+    220.56,
+    436.8
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "e. The Electricity Boards"
+  },
+  {
+   "bbox": [
+    103.2,
+    438.24,
+    397.92,
+    452.4
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "f. The Postal & Telegraph, Telex, Telephones, Fax authorities etc."
+  },
+  {
+   "bbox": [
+    103.44,
+    453.12,
+    227.76,
+    465.6
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "g. Income Tax Authorities"
+  },
+  {
+   "bbox": [
+    103.2,
+    467.04,
+    257.04,
+    479.76
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "h. Commercial Taxes Authorities"
+  },
+  {
+   "bbox": [
+    103.44,
+    481.2,
+    286.8,
+    493.92
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "i. Customs & Central Excise Authorities"
+  },
+  {
+   "bbox": [
+    102.96,
+    495.12,
+    238.8,
+    507.6
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "j. The Reserve Bank of India"
+  },
+  {
+   "bbox": [
+    103.2,
+    509.04,
+    364.08,
+    522.72
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "k. Office of the Directorate General of Foreign Trade and"
+  },
+  {
+   "bbox": [
+    102.96,
+    523.44,
+    258.72,
+    536.64
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "I. Any other Statutory Authority."
+  },
+  {
+   "bbox": [
+    84.48,
+    551.76,
+    530.4,
+    594.0
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "6. To apply for, obtain and renew all licenses, connections, permits, quotas, sanctions, approvals, permissions, etc. from competent authorities as may be necessary or required for the purpose of carrying on trade and/or business of the Company."
+  },
+  {
+   "bbox": [
+    84.24,
+    608.16,
+    529.92,
+    651.36
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "7. To take property on lease/license for and on behalf of the company and to execute the necessary lease deed/license in favour of the lessor or licensor or landlord and to appear before any Registrar or Sub – Registrar or any other registering officer/authority in this regard."
+  },
+  {
+   "bbox": [
+    84.48,
+    665.04,
+    529.44,
+    707.52
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "8. To agree, make, negotiate, sign, execute, modify, declare, undertake etc. all contracts, agreements, deeds, transfers, assignments, instruments and other things, whatsoever, with various authorities, agencies, vendors, agents, distributors, dealers, service providers etc. and"
+  },
+  {
+   "bbox": [
+    375.36,
+    711.6,
+    488.88,
+    821.76
+   ],
+   "id": "p020",
+   "label": "seal",
+   "order": 20,
+   "text": "NOTARY\nRAM NIWAS MALIK\nGURUGRAM\nReg. No. 8224\nGOVT. OF INDIA"
+  },
+  {
+   "bbox": [
+    203.52,
+    721.68,
+    333.36,
+    794.4
+   ],
+   "id": "p021",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "34430a334d98f0a5fd5f6f4f52bea3038ff15d22f95cd0c2e5d6a0bb18c433e9",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    103.68,
+    98.88,
+    530.64,
+    126.48
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    86.64,
+    140.88,
+    531.6,
+    240.96
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    85.92,
+    254.88,
+    530.64,
+    297.84
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    85.68,
+    311.76,
+    530.4,
+    354.0
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    103.44,
+    354.96,
+    216.24,
+    366.48
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    103.2,
+    367.68,
+    529.68,
+    395.52
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    103.2,
+    396.48,
+    362.64,
+    409.2
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    103.44,
+    410.88,
+    242.88,
+    423.12
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    103.2,
+    424.8,
+    220.56,
+    436.8
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    103.2,
+    438.24,
+    397.92,
+    452.4
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    103.44,
+    453.12,
+    227.76,
+    465.6
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    103.2,
+    467.04,
+    257.04,
+    479.76
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    103.44,
+    481.2,
+    286.8,
+    493.92
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    102.96,
+    495.12,
+    238.8,
+    507.6
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    103.2,
+    509.04,
+    364.08,
+    522.72
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    102.96,
+    523.44,
+    258.72,
+    536.64
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    84.48,
+    551.76,
+    530.4,
+    594.0
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    84.24,
+    608.16,
+    529.92,
+    651.36
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    84.48,
+    665.04,
+    529.44,
+    707.52
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    204.0,
+    723.12,
+    239.28,
+    792.48
+   ],
+   "label": "image",
+   "score": 0.866
+  },
+  {
+   "bbox": [
+    203.52,
+    721.68,
+    333.36,
+    794.4
+   ],
+   "label": "image",
+   "score": 0.404
+  },
+  {
+   "bbox": [
+    302.4,
+    726.48,
+    332.64,
+    772.32
+   ],
+   "label": "image",
+   "score": 0.579
+  },
+  {
+   "bbox": [
+    375.36,
+    711.6,
+    488.88,
+    821.76
+   ],
+   "label": "seal",
+   "score": 0.836
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 9,
+ "page_id": "c5fbca510b61714a-p0009",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Insurance Act, etc. and other legislations applicable to the establishment in the ordinary course of business.\n3. To demand collect, receive and give effect to bonafide discharge of, in the name and on behalf of the company, all debts, advances and claims due to the company and to take and use all lawful proceedings and means for recovering all kind of debts and advances and also to institute, defend, conduct, refer to arbitration, terminate or abandon any such actions and other proceeding relating to the property or affairs of the Company or realizations of its decrees of the company or settle any question effecting the company for all or any of the purpose aforesaid to execute and do such instruments and things thought necessary or expedient.\n4. To withdraw and receive papers, documents or such other instruments from any office, company, department of the Government or any other person of local or public body and proper receipts and discharge thereof in the course of business of the company.\n5. To make applications for obtaining registration or permission and also to make necessary applications, representations that may be required in the ordinary course of business for the said purpose to various bodies including the following authorities:\na. Government of India\nb. Department of Telecommunications & allied departments / Bodies / Agencies / MTNL / BSNL etc.\nc. State Governments and State Government Authorities\nd. The Municipal Corporation\ne. The Electricity Boards\nf. The Postal & Telegraph, Telex, Telephones, Fax authorities etc.\ng. Income Tax Authorities\nh. Commercial Taxes Authorities\ni. Customs & Central Excise Authorities\nj. The Reserve Bank of India\nk. Office of the Directorate General of Foreign Trade and\nI. Any other Statutory Authority.\n6. To apply for, obtain and renew all licenses, connections, permits, quotas, sanctions, approvals, permissions, etc. from competent authorities as may be necessary or required for the purpose of carrying on trade and/or business of the Company.\n7. To take property on lease/license for and on behalf of the company and to execute the necessary lease deed/license in favour of the lessor or licensor or landlord and to appear before any Registrar or Sub – Registrar or any other registering officer/authority in this regard.\n8. To agree, make, negotiate, sign, execute, modify, declare, undertake etc. all contracts, agreements, deeds, transfers, assignments, instruments and other things, whatsoever, with various authorities, agencies, vendors, agents, distributors, dealers, service providers etc. and\nNOTARY\nRAM NIWAS MALIK\nGURUGRAM\nReg. No. 8224\nGOVT. OF INDIA\n"
+}

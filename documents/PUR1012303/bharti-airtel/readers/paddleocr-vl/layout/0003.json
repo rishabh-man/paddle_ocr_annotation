@@ -1,0 +1,355 @@
+{
+ "answer_key": "61335924af4d897f6a55097e9ec5e4ab4818ce64de64dab4d3bddb5f677b87c2",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    71.52,
+    78.48,
+    507.36,
+    131.76
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "CERTIFIED TRUE COPY OF THE RESOLUTION PASSED BY THE BOARD OF DIRECTORS OF BHARTI AIRTEL LIMITED IN THEIR MEETING HELD ON FRIDAY, FEBRUARY 01, 2013 AT ASHOKA, AIRTEL CENTRE, B WING - 6TH FLOOR, PLOT NO. 16, UDYOG VIHAR PHASE IV, GURGAON, HARYANA, INDIA."
+  },
+  {
+   "bbox": [
+    71.04,
+    144.96,
+    506.64,
+    172.8
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "\"Resolved that the draft power of attorney to Gopal Vittal, Joint Managing Director, as placed before the Board, be and is hereby approved."
+  },
+  {
+   "bbox": [
+    70.32,
+    182.88,
+    506.64,
+    223.92
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Resolved further that Rajan Bharti Mittal, Director and Mukesh Bhavnani, Group General Counsel & Company Secretary, be and are hereby jointly authorised to execute the said power of attorney and do all such acts, things and deeds to give effect to the resolution.”"
+  },
+  {
+   "bbox": [
+    71.28,
+    233.76,
+    187.2,
+    248.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Certified True Copy"
+  },
+  {
+   "bbox": [
+    70.8,
+    247.44,
+    213.12,
+    263.76
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    70.8,
+    303.6,
+    155.76,
+    318.24
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Pankaj Tewari"
+  },
+  {
+   "bbox": [
+    70.8,
+    318.24,
+    188.16,
+    333.12
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Company Secretary"
+  },
+  {
+   "bbox": [
+    237.36,
+    243.84,
+    325.68,
+    328.08
+   ],
+   "id": "p008",
+   "label": "seal",
+   "order": 8,
+   "text": "Bharti Airtel Limited\nNew Delhi"
+  },
+  {
+   "bbox": [
+    247.68,
+    769.44,
+    329.04,
+    781.44
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    242.64,
+    13.2,
+    328.08,
+    48.72
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "bhartí"
+  },
+  {
+   "bbox": [
+    95.52,
+    265.2,
+    208.56,
+    301.92
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    256.56,
+    781.68,
+    320.4,
+    791.76
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "(a Bharti Enterprise)"
+  },
+  {
+   "bbox": [
+    116.4,
+    787.44,
+    468.0,
+    820.08
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "(a Bharti Enterprise)\nRegd. & Corporate Office: Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj, Phase II, New Delhi - 110 070\nT.: +91-11-4666 6100, F.: +91-11-4166 6137, Email id: compliance.officer@bharti.in, www.airtel.com\nCIN: L74899DL1995PLC070609"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3506,
+  "sha256": "73b288c8bb5978993d51af9d923946c24ad1cd05aac51faddcbcb1d0e9e453d8",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    242.64,
+    13.2,
+    328.08,
+    48.72
+   ],
+   "label": "header",
+   "score": 0.744
+  },
+  {
+   "bbox": [
+    71.52,
+    78.48,
+    507.36,
+    131.76
+   ],
+   "label": "text",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    71.04,
+    144.96,
+    506.64,
+    172.8
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    70.32,
+    182.88,
+    506.64,
+    223.92
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    71.28,
+    233.76,
+    187.2,
+    248.88
+   ],
+   "label": "text",
+   "score": 0.679
+  },
+  {
+   "bbox": [
+    70.8,
+    247.44,
+    213.12,
+    263.76
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    95.52,
+    265.2,
+    208.56,
+    301.92
+   ],
+   "label": "image",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    70.8,
+    303.6,
+    155.76,
+    318.24
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    70.8,
+    318.24,
+    188.16,
+    333.12
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    237.36,
+    243.84,
+    325.68,
+    328.08
+   ],
+   "label": "seal",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    247.68,
+    769.44,
+    329.04,
+    781.44
+   ],
+   "label": "text",
+   "score": 0.683
+  },
+  {
+   "bbox": [
+    256.56,
+    781.68,
+    320.4,
+    791.76
+   ],
+   "label": "footer",
+   "score": 0.689
+  },
+  {
+   "bbox": [
+    116.16,
+    790.32,
+    468.48,
+    801.6
+   ],
+   "label": "footer",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    116.4,
+    787.44,
+    468.0,
+    820.08
+   ],
+   "label": "footer",
+   "score": 0.654
+  },
+  {
+   "bbox": [
+    135.84,
+    801.36,
+    450.72,
+    811.92
+   ],
+   "label": "footer",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    240.72,
+    810.48,
+    345.12,
+    821.04
+   ],
+   "label": "footer",
+   "score": 0.627
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 3,
+ "page_id": "c5fbca510b61714a-p0003",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "CERTIFIED TRUE COPY OF THE RESOLUTION PASSED BY THE BOARD OF DIRECTORS OF BHARTI AIRTEL LIMITED IN THEIR MEETING HELD ON FRIDAY, FEBRUARY 01, 2013 AT ASHOKA, AIRTEL CENTRE, B WING - 6TH FLOOR, PLOT NO. 16, UDYOG VIHAR PHASE IV, GURGAON, HARYANA, INDIA.\n\"Resolved that the draft power of attorney to Gopal Vittal, Joint Managing Director, as placed before the Board, be and is hereby approved.\nResolved further that Rajan Bharti Mittal, Director and Mukesh Bhavnani, Group General Counsel & Company Secretary, be and are hereby jointly authorised to execute the said power of attorney and do all such acts, things and deeds to give effect to the resolution.”\nCertified True Copy\nFor Bharti Airtel Limited\nPankaj Tewari\nCompany Secretary\nBharti Airtel Limited\nNew Delhi\nBharti Airtel Limited\nbhartí\n\n(a Bharti Enterprise)\n(a Bharti Enterprise)\nRegd. & Corporate Office: Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj, Phase II, New Delhi - 110 070\nT.: +91-11-4666 6100, F.: +91-11-4166 6137, Email id: compliance.officer@bharti.in, www.airtel.com\nCIN: L74899DL1995PLC070609"
+}

@@ -1,0 +1,1718 @@
+{
+ "answer_key": "65e3aed2d5aade57c7153e17a8ee7e849c558d9272f51f4883fc972cc7fee08e",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    43.19,
+    24.0,
+    556.85,
+    44.15
+   ],
+   "id": "p001",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSES: DIPAK KUMAR DEKA A.Y. 2025-2026 PAN: AGFPD5109G Code: DIPAKDE"
+  },
+  {
+   "bbox": [
+    36.23,
+    45.59,
+    591.16,
+    769.29
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "24 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 49900 | 49900 | 194(b)\n25 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 950 | 950 | 194(a)\n26 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 11000 | 11000 | 194(b)\n27 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 60900 | 60900 | 194(b)\n28 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1270 | 1270 | 194(a)\n29 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 4655 | 4655 | 194C\n30 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 2000 | 2000 | 194(a)\n31 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 593 | 693 | 194(a)\n32 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1847 | 1847 | 194(a)\n33 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1767 | 1767 | 194C\n34 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1925 | 1925 | 194C\n35 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 60900 | 60900 | 194(b)\n36 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 3200 | 3200 | 194(a)\n37 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 577 | 577 | 194(a)\n38 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3129 | 3129 | 194C\n39 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1610 | 1610 | 194C\n40 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17295 | 17295 | 194C\n41 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 29079 | 29079 | 194C\n42 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3256 | 3256 | 194C\n43 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7800 | 7800 | 194C\n44 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1616 | 1616 | 194C\n45 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 5951 | 5951 | 194C\n46 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3157 | 3157 | 194C\n47 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 16113 | 16113 | 194C\n48 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2370 | 2370 | 194C\n49 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3115 | 3115 | 194C\n50 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 15292 | 15292 | 194C\n51 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1613 | 1613 | 194C\n52 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3530 | 3530 | 194C\n53 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 14975 | 14976 | 194C\n54 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1605 | 1605 | 194C\n55 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7781 | 7781 | 194C\n56 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2965 | 2965 | 194C\n57 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1658 | 1658 | 194C\n58 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 18581 | 18581 | 194C\n59 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6926 | 6926 | 194C\n60 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3049 | 3049 | 194C\n61 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1464 | 1464 | 194C\n62 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 33955 | 33955 | 194C\n63 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6770 | 6770 | 194C\n64 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2951 | 2951 | 194C\n65 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1898 | 1898 | 194C\n66 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1505 | 1505 | 194C\n67 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 732 | 732 | 194C\n68 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3289 | 3289 | 194C\n69 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7559 | 7559 | 194C\n70 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2973 | 2973 | 194C\n71 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6690 | 6690 | 194C\n72 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2025 | 2025 | 194C\n73 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3131 | 3131 | 194C"
+  },
+  {
+   "bbox": [
+    539.82,
+    775.53,
+    577.25,
+    787.53
+   ],
+   "id": "p003",
+   "label": "number",
+   "order": null,
+   "text": "Page 5"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "2d8c01cce0df63d1786a4282811047f39dae0cada12adc61af7b5e3e0ba7696d",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    43.19,
+    24.0,
+    556.85,
+    44.15
+   ],
+   "label": "header",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    36.23,
+    45.59,
+    591.16,
+    769.29
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    539.82,
+    775.53,
+    577.25,
+    787.53
+   ],
+   "label": "number",
+   "score": 0.943
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 77,
+ "page_id": "85999b0380b67fee-p0077",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    36.23,
+    45.59,
+    591.16,
+    769.29
+   ],
+   "block": "p002",
+   "html": "<table><tr><td>24</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>49900</td><td>49900</td><td>194(b)</td></tr><tr><td>25</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>950</td><td>950</td><td>194(a)</td></tr><tr><td>26</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>11000</td><td>11000</td><td>194(b)</td></tr><tr><td>27</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>60900</td><td>60900</td><td>194(b)</td></tr><tr><td>28</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>1270</td><td>1270</td><td>194(a)</td></tr><tr><td>29</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>4655</td><td>4655</td><td>194C</td></tr><tr><td>30</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>2000</td><td>2000</td><td>194(a)</td></tr><tr><td>31</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>593</td><td>693</td><td>194(a)</td></tr><tr><td>32</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>1847</td><td>1847</td><td>194(a)</td></tr><tr><td>33</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>1767</td><td>1767</td><td>194C</td></tr><tr><td>34</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>1925</td><td>1925</td><td>194C</td></tr><tr><td>35</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>60900</td><td>60900</td><td>194(b)</td></tr><tr><td>36</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>3200</td><td>3200</td><td>194(a)</td></tr><tr><td>37</td><td>FABTECH PROJECTS AND ENGINEERS LIMITED</td><td>PNEF00839G</td><td>577</td><td>577</td><td>194(a)</td></tr><tr><td>38</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3129</td><td>3129</td><td>194C</td></tr><tr><td>39</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1610</td><td>1610</td><td>194C</td></tr><tr><td>40</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>17295</td><td>17295</td><td>194C</td></tr><tr><td>41</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>29079</td><td>29079</td><td>194C</td></tr><tr><td>42</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3256</td><td>3256</td><td>194C</td></tr><tr><td>43</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>7800</td><td>7800</td><td>194C</td></tr><tr><td>44</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1616</td><td>1616</td><td>194C</td></tr><tr><td>45</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>5951</td><td>5951</td><td>194C</td></tr><tr><td>46</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3157</td><td>3157</td><td>194C</td></tr><tr><td>47</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>16113</td><td>16113</td><td>194C</td></tr><tr><td>48</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2370</td><td>2370</td><td>194C</td></tr><tr><td>49</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3115</td><td>3115</td><td>194C</td></tr><tr><td>50</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>15292</td><td>15292</td><td>194C</td></tr><tr><td>51</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1613</td><td>1613</td><td>194C</td></tr><tr><td>52</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3530</td><td>3530</td><td>194C</td></tr><tr><td>53</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>14975</td><td>14976</td><td>194C</td></tr><tr><td>54</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1605</td><td>1605</td><td>194C</td></tr><tr><td>55</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>7781</td><td>7781</td><td>194C</td></tr><tr><td>56</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2965</td><td>2965</td><td>194C</td></tr><tr><td>57</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1658</td><td>1658</td><td>194C</td></tr><tr><td>58</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>18581</td><td>18581</td><td>194C</td></tr><tr><td>59</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>6926</td><td>6926</td><td>194C</td></tr><tr><td>60</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3049</td><td>3049</td><td>194C</td></tr><tr><td>61</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1464</td><td>1464</td><td>194C</td></tr><tr><td>62</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>33955</td><td>33955</td><td>194C</td></tr><tr><td>63</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>6770</td><td>6770</td><td>194C</td></tr><tr><td>64</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2951</td><td>2951</td><td>194C</td></tr><tr><td>65</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1898</td><td>1898</td><td>194C</td></tr><tr><td>66</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1505</td><td>1505</td><td>194C</td></tr><tr><td>67</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>732</td><td>732</td><td>194C</td></tr><tr><td>68</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3289</td><td>3289</td><td>194C</td></tr><tr><td>69</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>7559</td><td>7559</td><td>194C</td></tr><tr><td>70</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2973</td><td>2973</td><td>194C</td></tr><tr><td>71</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>6690</td><td>6690</td><td>194C</td></tr><tr><td>72</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2025</td><td>2025</td><td>194C</td></tr><tr><td>73</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3131</td><td>3131</td><td>194C</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(b)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "950"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "950"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(a)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(b)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(b)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1270"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1270"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(a)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4655"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4655"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(a)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "593"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "693"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(a)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1847"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1847"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(a)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1767"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1767"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1925"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1925"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(b)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3200"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3200"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(a)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FABTECH PROJECTS AND ENGINEERS LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNEF00839G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "577"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "577"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194(a)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3129"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3129"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1610"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1610"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17295"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17295"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29079"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29079"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3256"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3256"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7800"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7800"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1616"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1616"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5951"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5951"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3157"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3157"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16113"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16113"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2370"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2370"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3115"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3115"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15292"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15292"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1613"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1613"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3530"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3530"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "53"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14975"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14976"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1605"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1605"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "55"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7781"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7781"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "56"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2965"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2965"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18581"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18581"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "59"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6926"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6926"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3049"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3049"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "61"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1464"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1464"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "62"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33955"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33955"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "63"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6770"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6770"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2951"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2951"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "65"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1898"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1898"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1505"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1505"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "67"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "732"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "732"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3289"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3289"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "69"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7559"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7559"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2973"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2973"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "71"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6690"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6690"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "72"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "73"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3131"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3131"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "NAME OF ASSES: DIPAK KUMAR DEKA A.Y. 2025-2026 PAN: AGFPD5109G Code: DIPAKDE\n24 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 49900 | 49900 | 194(b)\n25 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 950 | 950 | 194(a)\n26 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 11000 | 11000 | 194(b)\n27 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 60900 | 60900 | 194(b)\n28 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1270 | 1270 | 194(a)\n29 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 4655 | 4655 | 194C\n30 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 2000 | 2000 | 194(a)\n31 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 593 | 693 | 194(a)\n32 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1847 | 1847 | 194(a)\n33 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1767 | 1767 | 194C\n34 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 1925 | 1925 | 194C\n35 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 60900 | 60900 | 194(b)\n36 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 3200 | 3200 | 194(a)\n37 | FABTECH PROJECTS AND ENGINEERS LIMITED | PNEF00839G | 577 | 577 | 194(a)\n38 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3129 | 3129 | 194C\n39 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1610 | 1610 | 194C\n40 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17295 | 17295 | 194C\n41 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 29079 | 29079 | 194C\n42 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3256 | 3256 | 194C\n43 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7800 | 7800 | 194C\n44 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1616 | 1616 | 194C\n45 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 5951 | 5951 | 194C\n46 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3157 | 3157 | 194C\n47 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 16113 | 16113 | 194C\n48 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2370 | 2370 | 194C\n49 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3115 | 3115 | 194C\n50 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 15292 | 15292 | 194C\n51 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1613 | 1613 | 194C\n52 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3530 | 3530 | 194C\n53 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 14975 | 14976 | 194C\n54 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1605 | 1605 | 194C\n55 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7781 | 7781 | 194C\n56 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2965 | 2965 | 194C\n57 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1658 | 1658 | 194C\n58 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 18581 | 18581 | 194C\n59 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6926 | 6926 | 194C\n60 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3049 | 3049 | 194C\n61 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1464 | 1464 | 194C\n62 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 33955 | 33955 | 194C\n63 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6770 | 6770 | 194C\n64 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2951 | 2951 | 194C\n65 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1898 | 1898 | 194C\n66 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1505 | 1505 | 194C\n67 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 732 | 732 | 194C\n68 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3289 | 3289 | 194C\n69 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7559 | 7559 | 194C\n70 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2973 | 2973 | 194C\n71 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6690 | 6690 | 194C\n72 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2025 | 2025 | 194C\n73 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3131 | 3131 | 194C\nPage 5"
+}

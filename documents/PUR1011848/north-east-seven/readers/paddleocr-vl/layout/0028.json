@@ -1,0 +1,421 @@
+{
+ "answer_key": "e7261d4b8e79841170f32e4506b9a6298ed73b6d37d8d8f5fbb72bbb1ca1f215",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    1051.0,
+    199.0,
+    2486.0,
+    422.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    48.0,
+    434.0,
+    2243.0,
+    543.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "SCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2013"
+  },
+  {
+   "bbox": [
+    43.0,
+    563.0,
+    866.0,
+    642.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "SCHEDULE \"2\" : FIXED ASSETS"
+  },
+  {
+   "bbox": [
+    1519.0,
+    1715.0,
+    2199.0,
+    2278.0
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "★PWAR&ASSOCIATES\nChartered\nAccountants\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    27.0,
+    687.0,
+    3479.0,
+    1636.0
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Rate of Depreciation | WDV as on 31.03.2012 | ADDITION | Total | Depreciation | WDV as on 31.03.2013\nBefore 30.09.2012 | After 01.10.2012\nGrinding Machine | 15% | 145,551.00 | - | - | 145,551.00 | 21,833.00 | 123,718.00\nTools & equipments | 15% | 181,672.00 | - | - | 181,672.00 | 27,251.00 | 154,421.00\nWelding Machine | 15% | 298,064.00 | - | - | 298,064.00 | 44,710.00 | 253,354.00\nBolero Camper | 15% | - | - | 578,942.00 | 578,942.00 | 43,421.00 | 535,521.00\nTOTAL |  | 625,287.00 | - | 578,942.00 | 1,204,229.00 | 137,215.00 | 1,067,014.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (3509 x 2480)",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "b1a8dd3cc1bddf41e52cbf6cad08e8a1cb8e98ee9d0ccb2e7f7f6177d0cf4431",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    1051.0,
+    199.0,
+    2486.0,
+    422.0
+   ],
+   "label": "doc_title",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    48.0,
+    434.0,
+    2243.0,
+    543.0
+   ],
+   "label": "text",
+   "score": 0.852
+  },
+  {
+   "bbox": [
+    43.0,
+    563.0,
+    866.0,
+    642.0
+   ],
+   "label": "text",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    27.0,
+    687.0,
+    3479.0,
+    1636.0
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    1519.0,
+    1715.0,
+    2199.0,
+    2278.0
+   ],
+   "label": "seal",
+   "score": 0.94
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 28,
+ "page_id": "0c73f69a697c5f2a-p0028",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    27.0,
+    687.0,
+    3479.0,
+    1636.0
+   ],
+   "block": "p005",
+   "html": "<table><tr><td rowspan=\"2\">Particulars</td><td rowspan=\"2\">Rate of Depreciation</td><td rowspan=\"2\">WDV as on 31.03.2012</td><td colspan=\"2\">ADDITION</td><td rowspan=\"2\">Total</td><td rowspan=\"2\">Depreciation</td><td rowspan=\"2\">WDV as on 31.03.2013</td></tr><tr><td>Before 30.09.2012</td><td>After 01.10.2012</td></tr><tr><td>Grinding Machine</td><td>15%</td><td>145,551.00</td><td>-</td><td>-</td><td>145,551.00</td><td>21,833.00</td><td>123,718.00</td></tr><tr><td>Tools &amp; equipments</td><td>15%</td><td>181,672.00</td><td>-</td><td>-</td><td>181,672.00</td><td>27,251.00</td><td>154,421.00</td></tr><tr><td>Welding Machine</td><td>15%</td><td>298,064.00</td><td>-</td><td>-</td><td>298,064.00</td><td>44,710.00</td><td>253,354.00</td></tr><tr><td>Bolero Camper</td><td>15%</td><td>-</td><td>-</td><td>578,942.00</td><td>578,942.00</td><td>43,421.00</td><td>535,521.00</td></tr><tr><td>TOTAL</td><td></td><td>625,287.00</td><td>-</td><td>578,942.00</td><td>1,204,229.00</td><td>137,215.00</td><td>1,067,014.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Rate of Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "WDV as on 31.03.2012"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "ADDITION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "WDV as on 31.03.2013"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Before 30.09.2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "After 01.10.2012"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Grinding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "145,551.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "145,551.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,833.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "123,718.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tools & equipments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "181,672.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "181,672.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27,251.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "154,421.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Welding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "298,064.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "298,064.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44,710.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "253,354.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bolero Camper"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "578,942.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "578,942.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,421.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "535,521.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "625,287.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "578,942.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,204,229.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "137,215.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,067,014.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nSCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2013\nSCHEDULE \"2\" : FIXED ASSETS\n★PWAR&ASSOCIATES\nChartered\nAccountants\nGOLAGHAT\nParticulars | Rate of Depreciation | WDV as on 31.03.2012 | ADDITION | Total | Depreciation | WDV as on 31.03.2013\nBefore 30.09.2012 | After 01.10.2012\nGrinding Machine | 15% | 145,551.00 | - | - | 145,551.00 | 21,833.00 | 123,718.00\nTools & equipments | 15% | 181,672.00 | - | - | 181,672.00 | 27,251.00 | 154,421.00\nWelding Machine | 15% | 298,064.00 | - | - | 298,064.00 | 44,710.00 | 253,354.00\nBolero Camper | 15% | - | - | 578,942.00 | 578,942.00 | 43,421.00 | 535,521.00\nTOTAL |  | 625,287.00 | - | 578,942.00 | 1,204,229.00 | 137,215.00 | 1,067,014.00"
+}

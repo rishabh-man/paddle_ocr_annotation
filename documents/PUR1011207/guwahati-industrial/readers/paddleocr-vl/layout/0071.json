@@ -1,0 +1,598 @@
+{
+ "answer_key": "1eb7a565678d7d360acd344a7c32ed5f65ea8ea8ec7d423ca3369e119a6fa025",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    251.52,
+    89.28,
+    459.12,
+    130.8
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S GUWAHATI INDUSTRIAL ART\nPROP.- SURAJIT MAHANTA , G N B ROAD\nSILPUKHURI, GUWAHATI-781001 (ASSAM)"
+  },
+  {
+   "bbox": [
+    208.08,
+    139.92,
+    366.96,
+    154.56
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "COMPUTATION OF TOTAL INCOME"
+  },
+  {
+   "bbox": [
+    402.72,
+    461.04,
+    530.4,
+    523.44
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    527.04,
+    17.52,
+    565.44,
+    73.44
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    76.8,
+    89.76,
+    185.04,
+    128.88
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Status : Individual\nPAN :- AIGPM1020J\nA/Y :- 2024-25"
+  },
+  {
+   "bbox": [
+    75.36,
+    163.2,
+    469.2,
+    340.32
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "INCOME FROM BUSINESS OR PROFESSION\nGross T/O from business | 7052180/- | \nNet profit |  | 675148.00\nINCOME FROM OTHER SOURCES\nFD Interest |  | 15280.00\nCommission |  | 0.00\nSB Interest |  | 8850.00\n |  | 699278.00\nLess: Deduction U/s 80C & 80 TTA\nLIP | 0.00 | \nSB Interest | 0.00 | \n |  | 0.00\n |  | 699278.00\n | or say | 699280.00"
+  },
+  {
+   "bbox": [
+    234.0,
+    364.32,
+    341.76,
+    378.72
+   ],
+   "id": "p007",
+   "label": "figure_title",
+   "order": null,
+   "text": "COUPON OF TAX"
+  },
+  {
+   "bbox": [
+    116.64,
+    384.0,
+    348.0,
+    427.2
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Tax on above | 19964.00\nLess:- Rebate U/S 87A | 19964.00\n | 0.00"
+  },
+  {
+   "bbox": [
+    447.84,
+    434.16,
+    519.36,
+    470.16
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    475.44,
+    709.44,
+    520.8,
+    744.0
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": " $  \\frac{1}{2}  $"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3470,
+  "sha256": "c96628754b2567039a0cfd3c5773090831e198e6c2e6c072b03a5bd97c12d8d0",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    527.04,
+    17.52,
+    565.44,
+    73.44
+   ],
+   "label": "header_image",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    76.8,
+    89.76,
+    185.04,
+    128.88
+   ],
+   "label": "header",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    251.52,
+    89.28,
+    459.12,
+    130.8
+   ],
+   "label": "doc_title",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    208.08,
+    139.92,
+    366.96,
+    154.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    75.36,
+    162.72,
+    464.4,
+    202.56
+   ],
+   "label": "table",
+   "score": 0.659
+  },
+  {
+   "bbox": [
+    74.64,
+    207.36,
+    468.0,
+    269.76
+   ],
+   "label": "table",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    75.36,
+    163.2,
+    469.2,
+    340.32
+   ],
+   "label": "table",
+   "score": 0.535
+  },
+  {
+   "bbox": [
+    75.6,
+    267.6,
+    466.56,
+    314.4
+   ],
+   "label": "table",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    75.84,
+    267.6,
+    467.04,
+    350.64
+   ],
+   "label": "table",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    354.24,
+    306.24,
+    467.28,
+    346.08
+   ],
+   "label": "table",
+   "score": 0.469
+  },
+  {
+   "bbox": [
+    234.0,
+    364.32,
+    341.76,
+    378.72
+   ],
+   "label": "figure_title",
+   "score": 0.626
+  },
+  {
+   "bbox": [
+    116.64,
+    384.0,
+    348.0,
+    427.2
+   ],
+   "label": "table",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    447.84,
+    434.16,
+    519.36,
+    470.16
+   ],
+   "label": "image",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    402.48,
+    460.32,
+    528.0,
+    486.0
+   ],
+   "label": "text",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    402.72,
+    461.04,
+    530.4,
+    523.44
+   ],
+   "label": "text",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    418.32,
+    497.52,
+    521.28,
+    522.0
+   ],
+   "label": "text",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    475.44,
+    709.44,
+    520.8,
+    744.0
+   ],
+   "label": "footer",
+   "score": 0.389
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 71,
+ "page_id": "54a05e0e1699993a-p0071",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    75.36,
+    163.2,
+    469.2,
+    340.32
+   ],
+   "block": "p006",
+   "html": "<table><tr><td colspan=\"3\">INCOME FROM BUSINESS OR PROFESSION</td></tr><tr><td>Gross T/O from business</td><td>7052180/-</td><td></td></tr><tr><td>Net profit</td><td></td><td>675148.00</td></tr><tr><td colspan=\"3\">INCOME FROM OTHER SOURCES</td></tr><tr><td>FD Interest</td><td></td><td>15280.00</td></tr><tr><td>Commission</td><td></td><td>0.00</td></tr><tr><td>SB Interest</td><td></td><td>8850.00</td></tr><tr><td></td><td></td><td>699278.00</td></tr><tr><td colspan=\"3\">Less: Deduction U/s 80C &amp; 80 TTA</td></tr><tr><td>LIP</td><td>0.00</td><td></td></tr><tr><td>SB Interest</td><td>0.00</td><td></td></tr><tr><td></td><td></td><td>0.00</td></tr><tr><td></td><td></td><td>699278.00</td></tr><tr><td></td><td>or say</td><td>699280.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "INCOME FROM BUSINESS OR PROFESSION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross T/O from business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7052180/-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "675148.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "INCOME FROM OTHER SOURCES"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FD Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15280.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Commission"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SB Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8850.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "699278.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Less: Deduction U/s 80C & 80 TTA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LIP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SB Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "699278.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "or say"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "699280.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    116.64,
+    384.0,
+    348.0,
+    427.2
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>Tax on above</td><td>19964.00</td></tr><tr><td>Less:- Rebate U/S 87A</td><td>19964.00</td></tr><tr><td></td><td>0.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax on above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19964.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less:- Rebate U/S 87A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19964.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "M/S GUWAHATI INDUSTRIAL ART\nPROP.- SURAJIT MAHANTA , G N B ROAD\nSILPUKHURI, GUWAHATI-781001 (ASSAM)\nCOMPUTATION OF TOTAL INCOME\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nStatus : Individual\nPAN :- AIGPM1020J\nA/Y :- 2024-25\nINCOME FROM BUSINESS OR PROFESSION\nGross T/O from business | 7052180/- | \nNet profit |  | 675148.00\nINCOME FROM OTHER SOURCES\nFD Interest |  | 15280.00\nCommission |  | 0.00\nSB Interest |  | 8850.00\n |  | 699278.00\nLess: Deduction U/s 80C & 80 TTA\nLIP | 0.00 | \nSB Interest | 0.00 | \n |  | 0.00\n |  | 699278.00\n | or say | 699280.00\nCOUPON OF TAX\nTax on above | 19964.00\nLess:- Rebate U/S 87A | 19964.00\n | 0.00\n\n $  \\frac{1}{2}  $"
+}

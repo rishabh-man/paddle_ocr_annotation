@@ -1,0 +1,205 @@
+{
+ "answer_key": "167ee36f9c7fbf5fad50973620f20131fed3d31513929b28d8955db1cea64902",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    75.6,
+    82.31,
+    233.04,
+    95.75
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    411.84,
+    718.46,
+    488.4,
+    784.21
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "KOKATA INNERY MART* MODEE"
+  },
+  {
+   "bbox": [
+    507.6,
+    43.43,
+    549.12,
+    85.19
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    78.24,
+    102.95,
+    557.28,
+    750.13
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    367.92,
+    773.65,
+    565.92,
+    787.57
+   ],
+   "id": "p005",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    35.52,
+    805.57,
+    74.16,
+    817.56
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    441.12,
+    810.84,
+    581.76,
+    823.32
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 11 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "44636092f2451607ceacbd9250acc650512e338348621fd040b768f0b062f60f",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    507.6,
+    43.43,
+    549.12,
+    85.19
+   ],
+   "label": "header_image",
+   "score": 0.827
+  },
+  {
+   "bbox": [
+    75.6,
+    82.31,
+    233.04,
+    95.75
+   ],
+   "label": "paragraph_title",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    78.24,
+    102.95,
+    557.28,
+    750.13
+   ],
+   "label": "table",
+   "score": 0.997
+  },
+  {
+   "bbox": [
+    411.84,
+    718.46,
+    488.4,
+    784.21
+   ],
+   "label": "seal",
+   "score": 0.776
+  },
+  {
+   "bbox": [
+    367.92,
+    773.65,
+    565.92,
+    787.57
+   ],
+   "label": "vision_footnote",
+   "score": 0.595
+  },
+  {
+   "bbox": [
+    35.52,
+    805.57,
+    74.16,
+    817.56
+   ],
+   "label": "footer",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    441.12,
+    810.84,
+    581.76,
+    823.32
+   ],
+   "label": "footer",
+   "score": 0.953
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 30,
+ "page_id": "7605d34cd44d7082-p0030",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    78.24,
+    102.95,
+    557.28,
+    750.13
+   ],
+   "block": "p004",
+   "html": "Bid Rejection Criteria (BRC)\n\nNotwithstanding the above, deviation to the following clauses of Tender Document (and subsequent corrigendum/addendum, if any) shall lead to summarily rejection of Bid:\n\n• Firm Price (Wherever applicable)\n\n• Earnest Money Deposit (Bid Security) / Bid Security Declaration / Proof of Exemption (As applicable)\n\n• Specifications & Scope of Work\n\n• Schedule of Rates / Price Schedule / Price Basis\n\n• Duration/Period of Contract / Completion schedule/Delivery Period\n\n• Payment Term\n\n• Period of Validity of Bid\n\n• Price Reduction Schedule / Liquidated Damages\n\n• Contract Performance Security (Wherever applicable)\n\n• Warranty / Guarantee / Defect Liability Clauses and Security Deposit, if applicable (Wherever applicable)\n\n• Clause on Settlement of Disputes – Arbitration / Mediation / Jurisdiction of Court (Unless agreed by NRL at the tendering stage itself)\n\n• Force Majeure & Applicable Laws\n\n• Integrity Pact, if Applicable\n\n• Any other condition(s) specifically mentioned in the Tender Document elsewhere, that non-compliance of the clause will lead to rejection of Bid.\n\nNoted & confirmed\n\n14\n\nZero Deviation Tender:\n\nThis enquiry has been issued as “zero deviation bidding” basis. Prospective Bidders must submit their offer complete in all respect and must contain confirmations/compliance to all techno-commercial points without any deviation. However, any techno-commercial clarification may be sought before submission of the bid.\n\n15\n\nRight to Reject any or all Bids\n\nNRL reserves the unfettered right to reject any or all offers without assigning any reasons thereof.\n\nNoted & confirmed\n\n16\n\nHoliday Listing Policy\n\nAll bidders are requested to refer to the revised Holiday Listing Policy of NRL made effective from 26.05.2025, available in NRL Website www.nrl.co.in > Tenders > Download Manuals > Holiday Listing Policy (w.e.f. 26.05.2025). It may be noted that NRL’s policy for holiday listing/banning/debarring of contractors/suppliers, as prevailing on the date of issue of the show-cause notice, shall be applicable. For updated holiday listing policy, the NRL website www.nrl.co.in shall be referred.\n\n17\n\nPersonal Protective Equipment Guidelines\n\nContractors / suppliers and their concerned persons / workmen engaged for execution of works / services / deliveries / installation / commissioning / testing or any other activity in various operational and non-operational work areas must adhere to the “Personal Protective Equipment (PPE) Policy and Guidelines of NRL”.\n\nThe Personal Protective Equipment (PPE) Policy and Guidelines of NRL is available in NRL Website www.nrl.co.in > Tenders > Download Manuals > Personal Protective Equipment (PPE) Policy and Guidelines of NRL (Rev-01; 08-10-2024).\n\n18\n\nBid Security Declaration (for all bidders):\n\nBidders must submit a Bid Security Declaration as per format enclosed as Annexure-14.1 on Bidder’s Letterhead in lieu of Earnest Money Deposit (EMD). This declaration must be submitted by all bidders IRRESPECTIVE OF ELIGIBILITY for any exemption from EMD that may be applicable (as per stated policy).\n\n19\n\nNoted & confirmed\n\n20\n\nNRL Cloud Based Material Gate Pass System for Suppliers / Vendors / Prospective Bidders",
+   "rows": []
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "NRL Tender Ref. No: PUR1011604\nKOKATA INNERY MART* MODEE\n\n\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nTender: PUR1011604 Page 11 of 76"
+}

@@ -1,0 +1,279 @@
+{
+ "answer_key": "2459e843600f15c053442ffee3a3816ec5ebb1f9dff5703e3e6743299ca7fdcb",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    417.6,
+    730.7,
+    494.64,
+    806.05
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "MART* MODERN MACHINE FY 1\nKOI KA\nX"
+  },
+  {
+   "bbox": [
+    495.6,
+    42.23,
+    537.6,
+    83.99
+   ],
+   "id": "p002",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    64.32,
+    81.11,
+    222.24,
+    93.83
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    67.92,
+    101.03,
+    546.24,
+    744.37
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": " | However, to avail the benefit, following additional documents (whichever is/are applicable) are to be submitted along with unpriced offers. (Refer Checklist for applicability of following document)a) Form 2A - Not Applicableb) Form 2AA - Not Applicablec) Form 2B - Not Applicabled) Form 2C - Not Applicable | \n12 | Policy for providing preference to domestically manufactured iron & steel products in Government Procurement – Revised May 2025: Not ApplicablePlease refer the above policy and further amendments time to time as published on website of Ministry of Steel for providing preference to Domestically Manufactured Iron & Steel Products in Government procurement. The policy and its amendments from time to time can also be accessed from the link given below and same is also given with tender annexures:https://steel.gov.in/policy-providing-preference-domesticallyDomestic manufacturers of products under Appendix-A (of the policy) shall self-certify the local content as per Form-1 placed in the policy, at the time of bidding.In case Bidder's Quoted Price (Item wise basis) is more than INR 5 lakhs, Bidder should comply with the Domestically Manufactured Iron & Steel Policy (DMI&SP) for the Iron & Steel products involved in execution of the contract. Bidder shall submit affidavit of such Iron & Steel products as per the Format enclosed as Form-1 (Refer Annexure 5.1, 5.2, 5.3).If Bidder's Quoted Price (Item wise basis) is lower than the threshold value of INR 5 Lakhs, Bidder shall submit a \"Declaration of Non-Applicability of DMISP Policy\" as per Annexure 5.4. In case, at any stage before or after award, if Price of any of the quoted item is found more than INR 5 Lakhs, it shall be construed as the false/wrong declaration and Penal action shall be initiated against the Bidder as per provision of Bidding Document. If such a supplier/ agency happens to be the lowest bidder during price evaluation, the next lowest bidder shall be considered as L1.For the purpose of this Policy, the threshold value INR 5 lakhs shall be considered on Item wise basis excluding GST & freight. In all cases where evaluation is on bottom line basis for each individual group, threshold value shall be considered on the basis of individual item of the respective group.Bidders who are selling agents / authorized distributors / authorized dealers/authorized supply houses of the domestic manufacturers of iron & steel products, covered by Appendix-A, are eligible to bid with self-certification on behalf of the domestic manufacturers under the policy, subject to the bidder furnishing an authorisation certificate issued by the domestic manufacturer at the time of delivery.If a bidder does not submit above affidavit or undertaking as per format, the offer of bidder shall be rejected.With reference to the above, Bidder is requested to submit \"Affidavit of Self Certification\" as per \"Form-1\" along with the techno-commercial bid (Format is appended with this Bid Document). Bids shall be liable for rejection in case of non-Submission of this Affidavit. | Noted & confirmed\n13 | Self-declaration for not being under liquidation, court receivership or similar proceedingsI/We herewith declare that we are not under liquidation, court receivership or similar proceedings. | Noted & confirmed"
+  },
+  {
+   "bbox": [
+    355.44,
+    771.97,
+    553.68,
+    785.17
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    23.28,
+    803.89,
+    62.16,
+    815.64
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    327.12,
+    808.2,
+    332.16,
+    813.72
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "x"
+  },
+  {
+   "bbox": [
+    428.4,
+    809.4,
+    569.04,
+    821.88
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 10 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "6acfec1ddf944162c5a1232262e47b8908865e219139f1399c4efc1ce12ba28c",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    64.32,
+    81.11,
+    222.24,
+    93.83
+   ],
+   "label": "header",
+   "score": 0.697
+  },
+  {
+   "bbox": [
+    495.6,
+    42.23,
+    537.6,
+    83.99
+   ],
+   "label": "header_image",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    67.92,
+    101.03,
+    546.24,
+    744.37
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    417.6,
+    730.7,
+    494.64,
+    806.05
+   ],
+   "label": "seal",
+   "score": 0.807
+  },
+  {
+   "bbox": [
+    355.44,
+    771.97,
+    553.68,
+    785.17
+   ],
+   "label": "footer",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    23.28,
+    803.89,
+    62.16,
+    815.64
+   ],
+   "label": "footer",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    327.12,
+    808.2,
+    332.16,
+    813.72
+   ],
+   "label": "number",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    428.4,
+    809.4,
+    569.04,
+    821.88
+   ],
+   "label": "footer",
+   "score": 0.962
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 29,
+ "page_id": "7605d34cd44d7082-p0029",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    67.92,
+    101.03,
+    546.24,
+    744.37
+   ],
+   "block": "p004",
+   "html": "<table><tr><td></td><td>However, to avail the benefit, following additional documents (whichever is/are applicable) are to be submitted along with unpriced offers. (Refer Checklist for applicability of following document)a) Form 2A - Not Applicableb) Form 2AA - Not Applicablec) Form 2B - Not Applicabled) Form 2C - Not Applicable</td><td></td></tr><tr><td>12</td><td>Policy for providing preference to domestically manufactured iron &amp; steel products in Government Procurement – Revised May 2025: Not ApplicablePlease refer the above policy and further amendments time to time as published on website of Ministry of Steel for providing preference to Domestically Manufactured Iron &amp; Steel Products in Government procurement. The policy and its amendments from time to time can also be accessed from the link given below and same is also given with tender annexures:https://steel.gov.in/policy-providing-preference-domesticallyDomestic manufacturers of products under Appendix-A (of the policy) shall self-certify the local content as per Form-1 placed in the policy, at the time of bidding.In case Bidder&#x27;s Quoted Price (Item wise basis) is more than INR 5 lakhs, Bidder should comply with the Domestically Manufactured Iron &amp; Steel Policy (DMI&amp;SP) for the Iron &amp; Steel products involved in execution of the contract. Bidder shall submit affidavit of such Iron &amp; Steel products as per the Format enclosed as Form-1 (Refer Annexure 5.1, 5.2, 5.3).If Bidder&#x27;s Quoted Price (Item wise basis) is lower than the threshold value of INR 5 Lakhs, Bidder shall submit a &quot;Declaration of Non-Applicability of DMISP Policy&quot; as per Annexure 5.4. In case, at any stage before or after award, if Price of any of the quoted item is found more than INR 5 Lakhs, it shall be construed as the false/wrong declaration and Penal action shall be initiated against the Bidder as per provision of Bidding Document. If such a supplier/ agency happens to be the lowest bidder during price evaluation, the next lowest bidder shall be considered as L1.For the purpose of this Policy, the threshold value INR 5 lakhs shall be considered on Item wise basis excluding GST &amp; freight. In all cases where evaluation is on bottom line basis for each individual group, threshold value shall be considered on the basis of individual item of the respective group.Bidders who are selling agents / authorized distributors / authorized dealers/authorized supply houses of the domestic manufacturers of iron &amp; steel products, covered by Appendix-A, are eligible to bid with self-certification on behalf of the domestic manufacturers under the policy, subject to the bidder furnishing an authorisation certificate issued by the domestic manufacturer at the time of delivery.If a bidder does not submit above affidavit or undertaking as per format, the offer of bidder shall be rejected.With reference to the above, Bidder is requested to submit &quot;Affidavit of Self Certification&quot; as per &quot;Form-1&quot; along with the techno-commercial bid (Format is appended with this Bid Document). Bids shall be liable for rejection in case of non-Submission of this Affidavit.</td><td>Noted &amp; confirmed</td></tr><tr><td>13</td><td>Self-declaration for not being under liquidation, court receivership or similar proceedingsI/We herewith declare that we are not under liquidation, court receivership or similar proceedings.</td><td>Noted &amp; confirmed</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "However, to avail the benefit, following additional documents (whichever is/are applicable) are to be submitted along with unpriced offers. (Refer Checklist for applicability of following document)a) Form 2A - Not Applicableb) Form 2AA - Not Applicablec) Form 2B - Not Applicabled) Form 2C - Not Applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Policy for providing preference to domestically manufactured iron & steel products in Government Procurement – Revised May 2025: Not ApplicablePlease refer the above policy and further amendments time to time as published on website of Ministry of Steel for providing preference to Domestically Manufactured Iron & Steel Products in Government procurement. The policy and its amendments from time to time can also be accessed from the link given below and same is also given with tender annexures:https://steel.gov.in/policy-providing-preference-domesticallyDomestic manufacturers of products under Appendix-A (of the policy) shall self-certify the local content as per Form-1 placed in the policy, at the time of bidding.In case Bidder's Quoted Price (Item wise basis) is more than INR 5 lakhs, Bidder should comply with the Domestically Manufactured Iron & Steel Policy (DMI&SP) for the Iron & Steel products involved in execution of the contract. Bidder shall submit affidavit of such Iron & Steel products as per the Format enclosed as Form-1 (Refer Annexure 5.1, 5.2, 5.3).If Bidder's Quoted Price (Item wise basis) is lower than the threshold value of INR 5 Lakhs, Bidder shall submit a \"Declaration of Non-Applicability of DMISP Policy\" as per Annexure 5.4. In case, at any stage before or after award, if Price of any of the quoted item is found more than INR 5 Lakhs, it shall be construed as the false/wrong declaration and Penal action shall be initiated against the Bidder as per provision of Bidding Document. If such a supplier/ agency happens to be the lowest bidder during price evaluation, the next lowest bidder shall be considered as L1.For the purpose of this Policy, the threshold value INR 5 lakhs shall be considered on Item wise basis excluding GST & freight. In all cases where evaluation is on bottom line basis for each individual group, threshold value shall be considered on the basis of individual item of the respective group.Bidders who are selling agents / authorized distributors / authorized dealers/authorized supply houses of the domestic manufacturers of iron & steel products, covered by Appendix-A, are eligible to bid with self-certification on behalf of the domestic manufacturers under the policy, subject to the bidder furnishing an authorisation certificate issued by the domestic manufacturer at the time of delivery.If a bidder does not submit above affidavit or undertaking as per format, the offer of bidder shall be rejected.With reference to the above, Bidder is requested to submit \"Affidavit of Self Certification\" as per \"Form-1\" along with the techno-commercial bid (Format is appended with this Bid Document). Bids shall be liable for rejection in case of non-Submission of this Affidavit."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Self-declaration for not being under liquidation, court receivership or similar proceedingsI/We herewith declare that we are not under liquidation, court receivership or similar proceedings."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "MART* MODERN MACHINE FY 1\nKOI KA\nX\n\nNRL Tender Ref. No: PUR1011604\n | However, to avail the benefit, following additional documents (whichever is/are applicable) are to be submitted along with unpriced offers. (Refer Checklist for applicability of following document)a) Form 2A - Not Applicableb) Form 2AA - Not Applicablec) Form 2B - Not Applicabled) Form 2C - Not Applicable | \n12 | Policy for providing preference to domestically manufactured iron & steel products in Government Procurement – Revised May 2025: Not ApplicablePlease refer the above policy and further amendments time to time as published on website of Ministry of Steel for providing preference to Domestically Manufactured Iron & Steel Products in Government procurement. The policy and its amendments from time to time can also be accessed from the link given below and same is also given with tender annexures:https://steel.gov.in/policy-providing-preference-domesticallyDomestic manufacturers of products under Appendix-A (of the policy) shall self-certify the local content as per Form-1 placed in the policy, at the time of bidding.In case Bidder's Quoted Price (Item wise basis) is more than INR 5 lakhs, Bidder should comply with the Domestically Manufactured Iron & Steel Policy (DMI&SP) for the Iron & Steel products involved in execution of the contract. Bidder shall submit affidavit of such Iron & Steel products as per the Format enclosed as Form-1 (Refer Annexure 5.1, 5.2, 5.3).If Bidder's Quoted Price (Item wise basis) is lower than the threshold value of INR 5 Lakhs, Bidder shall submit a \"Declaration of Non-Applicability of DMISP Policy\" as per Annexure 5.4. In case, at any stage before or after award, if Price of any of the quoted item is found more than INR 5 Lakhs, it shall be construed as the false/wrong declaration and Penal action shall be initiated against the Bidder as per provision of Bidding Document. If such a supplier/ agency happens to be the lowest bidder during price evaluation, the next lowest bidder shall be considered as L1.For the purpose of this Policy, the threshold value INR 5 lakhs shall be considered on Item wise basis excluding GST & freight. In all cases where evaluation is on bottom line basis for each individual group, threshold value shall be considered on the basis of individual item of the respective group.Bidders who are selling agents / authorized distributors / authorized dealers/authorized supply houses of the domestic manufacturers of iron & steel products, covered by Appendix-A, are eligible to bid with self-certification on behalf of the domestic manufacturers under the policy, subject to the bidder furnishing an authorisation certificate issued by the domestic manufacturer at the time of delivery.If a bidder does not submit above affidavit or undertaking as per format, the offer of bidder shall be rejected.With reference to the above, Bidder is requested to submit \"Affidavit of Self Certification\" as per \"Form-1\" along with the techno-commercial bid (Format is appended with this Bid Document). Bids shall be liable for rejection in case of non-Submission of this Affidavit. | Noted & confirmed\n13 | Self-declaration for not being under liquidation, court receivership or similar proceedingsI/We herewith declare that we are not under liquidation, court receivership or similar proceedings. | Noted & confirmed\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nx\nTender: PUR1011604 Page 10 of 76"
+}

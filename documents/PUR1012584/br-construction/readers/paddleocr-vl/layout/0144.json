@@ -1,0 +1,635 @@
+{
+ "answer_key": "51f353991f77764802be347fae1246d706e4e4ff1f6700695c38bb5440c83912",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    55.9,
+    88.54,
+    244.96,
+    140.61
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Range : Bokakhat\nDivision : Jorhat\nCommissionerate : Dibrugarh\nPAN : AAACN6984B"
+  },
+  {
+   "bbox": [
+    41.99,
+    155.49,
+    83.49,
+    170.37
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "GSTN"
+  },
+  {
+   "bbox": [
+    66.22,
+    181.65,
+    242.32,
+    206.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Assam : 18AAACN6984B1ZD\nWest B.: 19AAACN6984B1ZB"
+  },
+  {
+   "bbox": [
+    38.39,
+    231.56,
+    84.21,
+    244.03
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "300030"
+  },
+  {
+   "bbox": [
+    37.43,
+    238.99,
+    191.7,
+    316.74
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "300030\nB. R. Construction\nHospital Road\nBokakhat\n785612 Dist.-Golaghat\nTel: 268208 (O)269302\nFax: 03776-269302"
+  },
+  {
+   "bbox": [
+    341.17,
+    84.7,
+    440.73,
+    99.58
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "Value contract"
+  },
+  {
+   "bbox": [
+    340.93,
+    113.02,
+    478.4,
+    148.05
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "4600008210-MON/01.05.2021\nContact person :"
+  },
+  {
+   "bbox": [
+    340.93,
+    159.81,
+    470.0,
+    197.24
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "E-MAIL ID :\nmonalisha.dutta@nrl.co.in\nDelivery Date :"
+  },
+  {
+   "bbox": [
+    338.05,
+    224.84,
+    545.82,
+    283.87
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Price Basis : FH Free House\nPayment Terms : P015 100% Against\nCertified Invoice by E-I-C\nValid from : 01.05.2021\nValid to : 30.04.2024"
+  },
+  {
+   "bbox": [
+    481.04,
+    406.96,
+    562.37,
+    420.4
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Currency: INR"
+  },
+  {
+   "bbox": [
+    40.07,
+    434.32,
+    124.28,
+    446.56
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Dear Sir / Madam,"
+  },
+  {
+   "bbox": [
+    39.83,
+    458.07,
+    542.94,
+    494.79
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "With reference to your quotation dated and subsequent correspondences / discussions had with you till date against our enquiry / tender No. dated, we are pleased to issue this work order as per terms and conditions given below:"
+  },
+  {
+   "bbox": [
+    41.51,
+    505.34,
+    149.71,
+    518.3
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "1. CONTRACT VALUE:"
+  },
+  {
+   "bbox": [
+    39.59,
+    530.06,
+    543.42,
+    567.49
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "The estimated contract value of this order is as shown in the schedule of rates below. The actual contract value will be subject to variations depending upon the actual quantities of work executed measured jointly and accepted for payment at site."
+  },
+  {
+   "bbox": [
+    40.31,
+    577.57,
+    169.14,
+    590.53
+   ],
+   "id": "p015",
+   "label": "paragraph_title",
+   "order": 15,
+   "text": "2. ENGINEER-IN-CHARGE:"
+  },
+  {
+   "bbox": [
+    39.83,
+    601.81,
+    543.42,
+    638.76
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "You are requested to contact  $ \\underline{dulal} $  $ \\underline{das} $, NRL who will be the Engineer-in-Charge for further instruction and execution of the work including submission of bills. Period of this contract is noted in subsequent sheets forming part of this contract document."
+  },
+  {
+   "bbox": [
+    40.79,
+    649.32,
+    154.27,
+    662.03
+   ],
+   "id": "p017",
+   "label": "paragraph_title",
+   "order": 17,
+   "text": "3. SECURITY DEPOSIT:"
+  },
+  {
+   "bbox": [
+    39.83,
+    673.55,
+    542.94,
+    699.71
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "There is a requirement of submission of Security Deposit as per Clause No.10.0 and 25.0 of General Conditions of Contract (GCC). You are requested to submit 2.5% of contract value as initial security deposit within ten days"
+  },
+  {
+   "bbox": [
+    166.02,
+    5.52,
+    441.45,
+    63.35
+   ],
+   "id": "p019",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH REFINERY LIMITED\n(A GOVERNMENT OF INDIA ENTERPRISE)\nNRL COMPLEX, NUMALIGARH,\nDist : GOLAGHAT, ASSAM 785699\nTel.: 03776-265413 Fax : 03776-265514"
+  },
+  {
+   "bbox": [
+    40.79,
+    11.76,
+    142.75,
+    61.67
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    494.95,
+    14.4,
+    554.69,
+    68.15
+   ],
+   "id": "p021",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    59.5,
+    340.98,
+    527.1,
+    367.61
+   ],
+   "id": "p022",
+   "label": "figure_title",
+   "order": null,
+   "text": "Job Name: AMC of Assistance in manpower in electrical substations of Refinery & NRMT (PUR-ELECMN-1001140)."
+  },
+  {
+   "bbox": [
+    31.91,
+    760.42,
+    561.65,
+    812.49
+   ],
+   "id": "p023",
+   "label": "footer",
+   "order": null,
+   "text": "Registered Office: Numaligarh Refinery Ltd,122A,G.S.Road,Christianbasti, Guwahati-781005\nPhone-0361-2203140,Fax : 0361-2203146\nWebsite: www.nrl.co.in; Corporate Identification Number :\nU11202AS1993GOI003893"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "b4068b1acb8c5d2e82d1f26c236b154f4289742f6f213d4f57301fc1298790bc",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    40.79,
+    12.96,
+    71.5,
+    60.23
+   ],
+   "label": "header_image",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    40.79,
+    11.76,
+    142.75,
+    61.67
+   ],
+   "label": "header_image",
+   "score": 0.621
+  },
+  {
+   "bbox": [
+    203.21,
+    2.4,
+    403.06,
+    13.44
+   ],
+   "label": "header",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    166.02,
+    5.52,
+    441.45,
+    63.35
+   ],
+   "label": "header",
+   "score": 0.793
+  },
+  {
+   "bbox": [
+    494.95,
+    14.4,
+    554.69,
+    68.15
+   ],
+   "label": "image",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    55.9,
+    88.54,
+    244.96,
+    140.61
+   ],
+   "label": "text",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    41.99,
+    155.49,
+    83.49,
+    170.37
+   ],
+   "label": "paragraph_title",
+   "score": 0.791
+  },
+  {
+   "bbox": [
+    66.22,
+    181.65,
+    242.32,
+    206.84
+   ],
+   "label": "text",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    38.39,
+    231.56,
+    84.21,
+    244.03
+   ],
+   "label": "paragraph_title",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    37.43,
+    238.99,
+    191.7,
+    316.74
+   ],
+   "label": "text",
+   "score": 0.733
+  },
+  {
+   "bbox": [
+    341.17,
+    84.7,
+    440.73,
+    99.58
+   ],
+   "label": "paragraph_title",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    340.93,
+    113.02,
+    478.4,
+    148.05
+   ],
+   "label": "text",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    340.93,
+    159.81,
+    470.0,
+    197.24
+   ],
+   "label": "text",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    337.81,
+    223.64,
+    474.56,
+    235.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    338.05,
+    224.84,
+    545.82,
+    283.87
+   ],
+   "label": "text",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    338.53,
+    258.67,
+    460.89,
+    270.91
+   ],
+   "label": "text",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    338.53,
+    271.87,
+    461.84,
+    283.39
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    59.5,
+    340.98,
+    527.1,
+    367.61
+   ],
+   "label": "figure_title",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    481.04,
+    406.96,
+    562.37,
+    420.4
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    40.07,
+    434.32,
+    124.28,
+    446.56
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    39.83,
+    458.07,
+    542.94,
+    494.79
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    41.51,
+    505.34,
+    149.71,
+    518.3
+   ],
+   "label": "paragraph_title",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    39.59,
+    530.06,
+    543.42,
+    567.49
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    40.31,
+    577.57,
+    169.14,
+    590.53
+   ],
+   "label": "paragraph_title",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    39.83,
+    601.81,
+    543.42,
+    638.76
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    40.79,
+    649.32,
+    154.27,
+    662.03
+   ],
+   "label": "paragraph_title",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    39.83,
+    673.55,
+    542.94,
+    699.71
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    33.35,
+    762.1,
+    558.77,
+    775.29
+   ],
+   "label": "text",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    31.91,
+    760.42,
+    561.65,
+    812.49
+   ],
+   "label": "footer",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    83.01,
+    784.17,
+    493.99,
+    810.81
+   ],
+   "label": "footer",
+   "score": 0.394
+  },
+  {
+   "bbox": [
+    220.25,
+    797.85,
+    373.55,
+    809.85
+   ],
+   "label": "footer",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    503.11,
+    788.01,
+    509.35,
+    796.89
+   ],
+   "label": "number",
+   "score": 0.383
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 144,
+ "page_id": "8da967d430e3c03d-p0144",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "Range : Bokakhat\nDivision : Jorhat\nCommissionerate : Dibrugarh\nPAN : AAACN6984B\nGSTN\nAssam : 18AAACN6984B1ZD\nWest B.: 19AAACN6984B1ZB\n300030\n300030\nB. R. Construction\nHospital Road\nBokakhat\n785612 Dist.-Golaghat\nTel: 268208 (O)269302\nFax: 03776-269302\nValue contract\n4600008210-MON/01.05.2021\nContact person :\nE-MAIL ID :\nmonalisha.dutta@nrl.co.in\nDelivery Date :\nPrice Basis : FH Free House\nPayment Terms : P015 100% Against\nCertified Invoice by E-I-C\nValid from : 01.05.2021\nValid to : 30.04.2024\nCurrency: INR\nDear Sir / Madam,\nWith reference to your quotation dated and subsequent correspondences / discussions had with you till date against our enquiry / tender No. dated, we are pleased to issue this work order as per terms and conditions given below:\n1. CONTRACT VALUE:\nThe estimated contract value of this order is as shown in the schedule of rates below. The actual contract value will be subject to variations depending upon the actual quantities of work executed measured jointly and accepted for payment at site.\n2. ENGINEER-IN-CHARGE:\nYou are requested to contact  $ \\underline{dulal} $  $ \\underline{das} $, NRL who will be the Engineer-in-Charge for further instruction and execution of the work including submission of bills. Period of this contract is noted in subsequent sheets forming part of this contract document.\n3. SECURITY DEPOSIT:\nThere is a requirement of submission of Security Deposit as per Clause No.10.0 and 25.0 of General Conditions of Contract (GCC). You are requested to submit 2.5% of contract value as initial security deposit within ten days\nNUMALIGARH REFINERY LIMITED\n(A GOVERNMENT OF INDIA ENTERPRISE)\nNRL COMPLEX, NUMALIGARH,\nDist : GOLAGHAT, ASSAM 785699\nTel.: 03776-265413 Fax : 03776-265514\n\n\nJob Name: AMC of Assistance in manpower in electrical substations of Refinery & NRMT (PUR-ELECMN-1001140).\nRegistered Office: Numaligarh Refinery Ltd,122A,G.S.Road,Christianbasti, Guwahati-781005\nPhone-0361-2203140,Fax : 0361-2203146\nWebsite: www.nrl.co.in; Corporate Identification Number :\nU11202AS1993GOI003893"
+}

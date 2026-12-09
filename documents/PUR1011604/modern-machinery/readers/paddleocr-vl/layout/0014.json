@@ -1,0 +1,1105 @@
+{
+ "answer_key": "f732d785759fb11882ce7c603facc3b8571b0fdf5e593d14b36b53681f114306",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    242.08,
+    39.11,
+    313.33,
+    52.55
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "अनुबंध | Contract"
+  },
+  {
+   "bbox": [
+    40.79,
+    99.1,
+    210.65,
+    109.9
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "अनुसूची नाम|Schedule Name:Schedule 1,Schedule 2"
+  },
+  {
+   "bbox": [
+    335.89,
+    59.03,
+    508.87,
+    70.07
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "अनुबंध क्रमांक | Contract No: GEMC-511687775189304"
+  },
+  {
+   "bbox": [
+    336.13,
+    72.71,
+    474.8,
+    83.02
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "अनुबंध तिथि|Generated Date : 19-Jun-2024"
+  },
+  {
+   "bbox": [
+    335.89,
+    85.42,
+    541.02,
+    96.7
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "बोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2024/B/4923682"
+  },
+  {
+   "bbox": [
+    45.82,
+    119.02,
+    168.18,
+    129.82
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "संगठन विवरण | Organisation Details"
+  },
+  {
+   "bbox": [
+    306.86,
+    118.54,
+    405.22,
+    129.58
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "खरीदार विवरण | Buyer Details"
+  },
+  {
+   "bbox": [
+    45.34,
+    202.04,
+    206.57,
+    214.04
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "वित्तीय स्वीकृति विवरण | Financial Approval Detail"
+  },
+  {
+   "bbox": [
+    306.86,
+    201.8,
+    474.08,
+    214.52
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "भुगतान प्राधिकरण विवरण | Paying Authority Details"
+  },
+  {
+   "bbox": [
+    45.34,
+    319.62,
+    140.59,
+    330.9
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "विक्रेता विवरण | Seller Details"
+  },
+  {
+   "bbox": [
+    45.58,
+    494.31,
+    147.55,
+    506.54
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "उत्पाद विवरण | Product Details"
+  },
+  {
+   "bbox": [
+    39.83,
+    56.15,
+    111.56,
+    89.02
+   ],
+   "id": "p012",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    116.36,
+    58.55,
+    186.42,
+    90.7
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    305.9,
+    130.54,
+    505.27,
+    189.56
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "पद| Designation : | Vikalp Dhiman\nसंपर्क नंबर|Contact No. : | -\nईमेल आईडी|Email ID : | buyer2.iocl.assam@gembuyer.in\nजीएसटीआईएन|GSTIN : | -\nपता|Address : | Mathura Refinery Indian Oil Corporation,MATHURA, UTTAR PRADESH-281005, India"
+  },
+  {
+   "bbox": [
+    45.1,
+    131.5,
+    276.63,
+    182.13
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "प्ररूप | Type : | Central PSU\nमंत्रालय | Ministry : | Ministry of Petroleum and Natural Gas\nविभाग | Department : | INDIAN OIL CORPORATION LIMITED\nसंगठन का नाम | Organisation Name : | INDIAN OIL Corporation Limited\nकार्यालय क्षेत्र | Office Zone: | IOCL Mathura Refinery"
+  },
+  {
+   "bbox": [
+    305.9,
+    214.04,
+    499.51,
+    292.98
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Role: | PAO\nभुगतान का तरीका| | Offline\nPayment Mode: | \nपद| Designation : | Paying authority 2\nईमेल आईडी|Email ID : | pao3.iocl.up@gembuyer.in\nजीएसटीआईएन|GSTIN : | 09AAACI1681G1ZN\nपता|Address: | Mathura Refinery Indian Oil Corporation,Mathura, UTTAR PRADESH-281005, India"
+  },
+  {
+   "bbox": [
+    45.34,
+    215.24,
+    270.15,
+    268.51
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "आईएफडी सहमति|IFD Concurrence : | No\nप्रशासनिक अनुमोदन का पदनाम| | SMTM\nDesignation of Administrative Approval: | \nवित्तीय अनुमोदन का पदनाम| | FM\nDesignation of Financial Approval : | "
+  },
+  {
+   "bbox": [
+    45.1,
+    332.34,
+    330.13,
+    439.84
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "जेम विक्रेता आईडी| GeM Seller ID : | 417E180000630968\nकंपनी का नाम| Company Name : | MODERN MACHINERY MART\nसंपर्क नंबर| Contact No. : | 09831713982\nईमेल आईडी| Email ID : | mm_mart@rediffmail.com\nपता| Address : | 18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -\nएमएसएमई सत्यापित| MSME verified : | Yes\nएमएसएमई पंजीकरण संख्या| MSME Registration number : | UDYAM-WB-10-0007504\nएमएसई सामाजिक श्रेणी| MSE Social Category : | General\nएमएसई लिंग श्रेणी| MSE Gender : | Male\nजीएसटीआईएन| GSTIN: | 19AAEFM9702F1Z8 (B) , (R) , (M)"
+  },
+  {
+   "bbox": [
+    43.67,
+    446.32,
+    533.1,
+    501.74
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "*जिसके नाम के पक्ष में GST/TAX इनवॉइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee\nवितरण निर्देश | Delivery Instructions : NA"
+  },
+  {
+   "bbox": [
+    40.31,
+    507.98,
+    553.97,
+    786.81
+   ],
+   "id": "p020",
+   "label": "table",
+   "order": null,
+   "text": "# | आइटम विवरण|Item Description | आइटम विवरण|Ordered Quantity | इकाई| Unit | इकाई मूल्य(INR)| Unit Price(INR) | कर विभाजन(INR)| Tax Bifurcation(INR) | मूल्य(INR में सभी शुल्क और कर सहित)| Price(Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHमॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487 | 400 | pieces | 422 | NA | 168,800\n2 | उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTH(Q3)मॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487 | 250 | pieces | 684 | NA | 171,000\nकुल ऑर्डर मूल्य | Total Order Value (in INR) | 339,800"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "651abb28d3fcb4a61fd0cb7422fd5736828396200c4c3b72bbe615dda616a437",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    242.08,
+    39.11,
+    313.33,
+    52.55
+   ],
+   "label": "doc_title",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    39.83,
+    56.15,
+    111.56,
+    89.02
+   ],
+   "label": "header_image",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    116.36,
+    58.55,
+    186.42,
+    90.7
+   ],
+   "label": "image",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    40.79,
+    99.1,
+    210.65,
+    109.9
+   ],
+   "label": "text",
+   "score": 0.571
+  },
+  {
+   "bbox": [
+    335.89,
+    59.03,
+    508.87,
+    70.07
+   ],
+   "label": "text",
+   "score": 0.908
+  },
+  {
+   "bbox": [
+    336.13,
+    72.71,
+    474.8,
+    83.02
+   ],
+   "label": "text",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    335.89,
+    85.42,
+    541.02,
+    96.7
+   ],
+   "label": "text",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    45.82,
+    119.02,
+    168.18,
+    129.82
+   ],
+   "label": "paragraph_title",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    45.1,
+    131.5,
+    276.63,
+    182.13
+   ],
+   "label": "table",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    306.86,
+    118.54,
+    405.22,
+    129.58
+   ],
+   "label": "paragraph_title",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    305.9,
+    130.54,
+    505.27,
+    189.56
+   ],
+   "label": "table",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    45.34,
+    202.04,
+    206.57,
+    214.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    45.34,
+    215.24,
+    270.15,
+    268.51
+   ],
+   "label": "table",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    242.8,
+    216.2,
+    271.59,
+    261.55
+   ],
+   "label": "text",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    306.86,
+    201.8,
+    474.08,
+    214.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    305.9,
+    214.04,
+    499.51,
+    292.98
+   ],
+   "label": "table",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    45.34,
+    319.62,
+    140.59,
+    330.9
+   ],
+   "label": "paragraph_title",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    45.1,
+    332.34,
+    330.13,
+    439.84
+   ],
+   "label": "table",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    45.34,
+    445.12,
+    488.72,
+    460.47
+   ],
+   "label": "paragraph_title",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    43.67,
+    446.32,
+    533.1,
+    501.74
+   ],
+   "label": "table",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    45.58,
+    494.31,
+    147.55,
+    506.54
+   ],
+   "label": "paragraph_title",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    40.31,
+    507.98,
+    553.97,
+    786.81
+   ],
+   "label": "table",
+   "score": 0.954
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 14,
+ "page_id": "7605d34cd44d7082-p0014",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    305.9,
+    130.54,
+    505.27,
+    189.56
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>पद| Designation :</td><td>Vikalp Dhiman</td></tr><tr><td>संपर्क नंबर|Contact No. :</td><td>-</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>buyer2.iocl.assam@gembuyer.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>-</td></tr><tr><td>पता|Address :</td><td>Mathura Refinery Indian Oil Corporation,MATHURA, UTTAR PRADESH-281005, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद| Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vikalp Dhiman"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर|Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "buyer2.iocl.assam@gembuyer.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mathura Refinery Indian Oil Corporation,MATHURA, UTTAR PRADESH-281005, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.1,
+    131.5,
+    276.63,
+    182.13
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>प्ररूप | Type :</td><td>Central PSU</td></tr><tr><td>मंत्रालय | Ministry :</td><td>Ministry of Petroleum and Natural Gas</td></tr><tr><td>विभाग | Department :</td><td>INDIAN OIL CORPORATION LIMITED</td></tr><tr><td>संगठन का नाम | Organisation Name :</td><td>INDIAN OIL Corporation Limited</td></tr><tr><td>कार्यालय क्षेत्र | Office Zone:</td><td>IOCL Mathura Refinery</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "प्ररूप | Type :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Central PSU"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मंत्रालय | Ministry :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ministry of Petroleum and Natural Gas"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विभाग | Department :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INDIAN OIL CORPORATION LIMITED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संगठन का नाम | Organisation Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INDIAN OIL Corporation Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कार्यालय क्षेत्र | Office Zone:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IOCL Mathura Refinery"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    305.9,
+    214.04,
+    499.51,
+    292.98
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Role:</td><td>PAO</td></tr><tr><td>भुगतान का तरीका|</td><td>Offline</td></tr><tr><td>Payment Mode:</td><td></td></tr><tr><td>पद| Designation :</td><td>Paying authority 2</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>pao3.iocl.up@gembuyer.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>09AAACI1681G1ZN</td></tr><tr><td>पता|Address:</td><td>Mathura Refinery Indian Oil Corporation,Mathura, UTTAR PRADESH-281005, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Role:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "भुगतान का तरीका|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Offline"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment Mode:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद| Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Paying authority 2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pao3.iocl.up@gembuyer.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09AAACI1681G1ZN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mathura Refinery Indian Oil Corporation,Mathura, UTTAR PRADESH-281005, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.34,
+    215.24,
+    270.15,
+    268.51
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>आईएफडी सहमति|IFD Concurrence :</td><td>No</td></tr><tr><td>प्रशासनिक अनुमोदन का पदनाम|</td><td>SMTM</td></tr><tr><td>Designation of Administrative Approval:</td><td></td></tr><tr><td>वित्तीय अनुमोदन का पदनाम|</td><td>FM</td></tr><tr><td>Designation of Financial Approval :</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आईएफडी सहमति|IFD Concurrence :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "प्रशासनिक अनुमोदन का पदनाम|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SMTM"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation of Administrative Approval:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वित्तीय अनुमोदन का पदनाम|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FM"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation of Financial Approval :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.1,
+    332.34,
+    330.13,
+    439.84
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>जेम विक्रेता आईडी| GeM Seller ID :</td><td>417E180000630968</td></tr><tr><td>कंपनी का नाम| Company Name :</td><td>MODERN MACHINERY MART</td></tr><tr><td>संपर्क नंबर| Contact No. :</td><td>09831713982</td></tr><tr><td>ईमेल आईडी| Email ID :</td><td>mm_mart@rediffmail.com</td></tr><tr><td>पता| Address :</td><td>18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -</td></tr><tr><td>एमएसएमई सत्यापित| MSME verified :</td><td>Yes</td></tr><tr><td>एमएसएमई पंजीकरण संख्या| MSME Registration number :</td><td>UDYAM-WB-10-0007504</td></tr><tr><td>एमएसई सामाजिक श्रेणी| MSE Social Category :</td><td>General</td></tr><tr><td>एमएसई लिंग श्रेणी| MSE Gender :</td><td>Male</td></tr><tr><td>जीएसटीआईएन| GSTIN:</td><td>19AAEFM9702F1Z8 (B) , (R) , (M)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जेम विक्रेता आईडी| GeM Seller ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "417E180000630968"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कंपनी का नाम| Company Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर| Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09831713982"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी| Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "mm_mart@rediffmail.com"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता| Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसएमई सत्यापित| MSME verified :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसएमई पंजीकरण संख्या| MSME Registration number :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM-WB-10-0007504"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई सामाजिक श्रेणी| MSE Social Category :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "General"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई लिंग श्रेणी| MSE Gender :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन| GSTIN:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19AAEFM9702F1Z8 (B) , (R) , (M)"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    43.67,
+    446.32,
+    533.1,
+    501.74
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>*जिसके नाम के पक्ष में GST/TAX इनवॉइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee</td></tr><tr><td>वितरण निर्देश | Delivery Instructions : NA</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "*जिसके नाम के पक्ष में GST/TAX इनवॉइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वितरण निर्देश | Delivery Instructions : NA"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    40.31,
+    507.98,
+    553.97,
+    786.81
+   ],
+   "block": "p020",
+   "html": "<table><tr><td>#</td><td>आइटम विवरण|Item Description</td><td>आइटम विवरण|Ordered Quantity</td><td>इकाई| Unit</td><td>इकाई मूल्य(INR)| Unit Price(INR)</td><td>कर विभाजन(INR)| Tax Bifurcation(INR)</td><td>मूल्य(INR में सभी शुल्क और कर सहित)| Price(Inclusive of all Duties and Taxes in INR)</td></tr><tr><td>1</td><td>उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name &amp; Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHमॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487</td><td>400</td><td>pieces</td><td>422</td><td>NA</td><td>168,800</td></tr><tr><td>2</td><td>उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name &amp; Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTH(Q3)मॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487</td><td>250</td><td>pieces</td><td>684</td><td>NA</td><td>171,000</td></tr><tr><td colspan=\"6\">कुल ऑर्डर मूल्य | Total Order Value (in INR)</td><td>339,800</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "#"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण|Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण|Ordered Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई| Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई मूल्य(INR)| Unit Price(INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कर विभाजन(INR)| Tax Bifurcation(INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्य(INR में सभी शुल्क और कर सहित)| Price(Inclusive of all Duties and Taxes in INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHमॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "422"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "168,800"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTH(Q3)मॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "684"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "171,000"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "कुल ऑर्डर मूल्य | Total Order Value (in INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "339,800"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "अनुबंध | Contract\nअनुसूची नाम|Schedule Name:Schedule 1,Schedule 2\nअनुबंध क्रमांक | Contract No: GEMC-511687775189304\nअनुबंध तिथि|Generated Date : 19-Jun-2024\nबोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2024/B/4923682\nसंगठन विवरण | Organisation Details\nखरीदार विवरण | Buyer Details\nवित्तीय स्वीकृति विवरण | Financial Approval Detail\nभुगतान प्राधिकरण विवरण | Paying Authority Details\nविक्रेता विवरण | Seller Details\nउत्पाद विवरण | Product Details\n\n\nपद| Designation : | Vikalp Dhiman\nसंपर्क नंबर|Contact No. : | -\nईमेल आईडी|Email ID : | buyer2.iocl.assam@gembuyer.in\nजीएसटीआईएन|GSTIN : | -\nपता|Address : | Mathura Refinery Indian Oil Corporation,MATHURA, UTTAR PRADESH-281005, India\nप्ररूप | Type : | Central PSU\nमंत्रालय | Ministry : | Ministry of Petroleum and Natural Gas\nविभाग | Department : | INDIAN OIL CORPORATION LIMITED\nसंगठन का नाम | Organisation Name : | INDIAN OIL Corporation Limited\nकार्यालय क्षेत्र | Office Zone: | IOCL Mathura Refinery\nRole: | PAO\nभुगतान का तरीका| | Offline\nPayment Mode: | \nपद| Designation : | Paying authority 2\nईमेल आईडी|Email ID : | pao3.iocl.up@gembuyer.in\nजीएसटीआईएन|GSTIN : | 09AAACI1681G1ZN\nपता|Address: | Mathura Refinery Indian Oil Corporation,Mathura, UTTAR PRADESH-281005, India\nआईएफडी सहमति|IFD Concurrence : | No\nप्रशासनिक अनुमोदन का पदनाम| | SMTM\nDesignation of Administrative Approval: | \nवित्तीय अनुमोदन का पदनाम| | FM\nDesignation of Financial Approval : | \nजेम विक्रेता आईडी| GeM Seller ID : | 417E180000630968\nकंपनी का नाम| Company Name : | MODERN MACHINERY MART\nसंपर्क नंबर| Contact No. : | 09831713982\nईमेल आईडी| Email ID : | mm_mart@rediffmail.com\nपता| Address : | 18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -\nएमएसएमई सत्यापित| MSME verified : | Yes\nएमएसएमई पंजीकरण संख्या| MSME Registration number : | UDYAM-WB-10-0007504\nएमएसई सामाजिक श्रेणी| MSE Social Category : | General\nएमएसई लिंग श्रेणी| MSE Gender : | Male\nजीएसटीआईएन| GSTIN: | 19AAEFM9702F1Z8 (B) , (R) , (M)\n*जिसके नाम के पक्ष में GST/TAX इनवॉइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee\nवितरण निर्देश | Delivery Instructions : NA\n# | आइटम विवरण|Item Description | आइटम विवरण|Ordered Quantity | इकाई| Unit | इकाई मूल्य(INR)| Unit Price(INR) | कर विभाजन(INR)| Tax Bifurcation(INR) | मूल्य(INR में सभी शुल्क और कर सहित)| Price(Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHमॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487 | 400 | pieces | 422 | NA | 168,800\n2 | उत्पाद का नाम | Product Name : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTHब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : Registered Brandकैटलॉग की स्थिति|Catalogue Status: Catalogue not verified by OEMकैसे बेचा जा रहा है|Selling As : Reseller not verified by OEMश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : MILD STEEL VALVE KEY S TYPE 25 MM DIA 500MM LENGTH(Q3)मॉडल|Model: MILD STEELएचएसएन कोड|HSN Code: 8487 | 250 | pieces | 684 | NA | 171,000\nकुल ऑर्डर मूल्य | Total Order Value (in INR) | 339,800"
+}

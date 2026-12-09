@@ -1,0 +1,489 @@
+{
+ "answer_key": "78344b46f3da4b556fb668cfeefe7d6b583b3b2e53d7e325ecc3d5280441a022",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    150.91,
+    69.12,
+    440.97,
+    149.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "File No. 10-26/2005-BS-I\nGovernment of India\nMinistry of Communication & IT\nDepartment of Telecommunications\nSanchar Bhawan, 20 Ashok Road, New Delhi - 110 001."
+  },
+  {
+   "bbox": [
+    426.34,
+    170.88,
+    518.95,
+    187.2
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Dated: 03.03.06"
+  },
+  {
+   "bbox": [
+    69.58,
+    192.24,
+    243.52,
+    249.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "M/s Bharti Infotel Limited\nQutab Ambience (at Qutab Minar)\nH-5/12, Mehrauli Road,\nNew Delhi - 110 030."
+  },
+  {
+   "bbox": [
+    144.67,
+    260.88,
+    445.53,
+    281.76
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "(Attn. Sh. Narender Gupta, Group Chief-Regulatory Affairs)"
+  },
+  {
+   "bbox": [
+    107.48,
+    287.28,
+    516.31,
+    320.64
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Subject : Amaigamation of Bharti Infotel Limited and Bharti Cellular Limited with Bharti Tele-Ventures Limited."
+  },
+  {
+   "bbox": [
+    68.86,
+    333.12,
+    518.71,
+    403.68
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "With reference to your letter dated 13.10.2005 and in pursuance of the order of Hon'ble\nHigh court of Delhi dated 21.05.05, the undersigned has been directed to convey the\napproval of the competent authority for taking the amalgamation of Bharti Infotel Limited\nand Bharti Cellular Limited with Bharti Tele-Ventures Limited on record for the following\nlicences :"
+  },
+  {
+   "bbox": [
+    88.29,
+    414.72,
+    307.58,
+    430.32
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "1. National Long Distance Service Licence"
+  },
+  {
+   "bbox": [
+    88.53,
+    429.6,
+    327.01,
+    443.76
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "2. International Long Distance Service Licence"
+  },
+  {
+   "bbox": [
+    86.85,
+    442.32,
+    517.51,
+    471.36
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "3. Unified Access Service Licence for West Bengal, Bihar, J&K, Orissa and UP(E) Service Areas.\nThe conditions of the above Licence agreements, pursuant to the above said amalgamation and consequent change of name as Bharti Tele-Ventures Limited, shall remain unchanged."
+  },
+  {
+   "bbox": [
+    69.34,
+    481.92,
+    516.31,
+    525.6
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": ""
+  },
+  {
+   "bbox": [
+    404.26,
+    552.24,
+    515.59,
+    581.76
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "(M. S. Shamsi)\nSection Officer (BS-I)"
+  },
+  {
+   "bbox": [
+    69.58,
+    575.52,
+    123.56,
+    592.08
+   ],
+   "id": "p012",
+   "label": "paragraph_title",
+   "order": 12,
+   "text": "Copy To:"
+  },
+  {
+   "bbox": [
+    88.05,
+    602.64,
+    141.55,
+    617.76
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "1. TRAI"
+  },
+  {
+   "bbox": [
+    88.05,
+    618.0,
+    232.24,
+    632.64
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "2. Wireless Advisor (DOT)"
+  },
+  {
+   "bbox": [
+    87.57,
+    630.96,
+    177.78,
+    644.88
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "3. Sr. DDG(LF)"
+  },
+  {
+   "bbox": [
+    87.09,
+    644.64,
+    184.5,
+    658.08
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "4. Sr. DDG(TEC)"
+  },
+  {
+   "bbox": [
+    87.33,
+    657.36,
+    169.14,
+    671.28
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "5. DDG(VAS)"
+  },
+  {
+   "bbox": [
+    87.33,
+    671.04,
+    179.46,
+    684.96
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "6. BSNLMTNL"
+  },
+  {
+   "bbox": [
+    444.33,
+    516.48,
+    512.71,
+    552.24
+   ],
+   "id": "p019",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    246.16,
+    725.52,
+    315.01,
+    775.68
+   ],
+   "id": "p020",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3550,
+  "sha256": "8d2a56a0a6a5f0a6e1024417c9ff7c4e15fcab5fdb52b80ef241cfbdb930700b",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    150.91,
+    69.12,
+    440.97,
+    149.04
+   ],
+   "label": "text",
+   "score": 0.677
+  },
+  {
+   "bbox": [
+    150.67,
+    126.72,
+    440.49,
+    146.64
+   ],
+   "label": "text",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    426.34,
+    170.88,
+    518.95,
+    187.2
+   ],
+   "label": "text",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    69.58,
+    192.24,
+    243.52,
+    249.84
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    144.67,
+    260.88,
+    445.53,
+    281.76
+   ],
+   "label": "text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    107.48,
+    287.28,
+    516.31,
+    320.64
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    68.86,
+    333.12,
+    518.71,
+    403.68
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    88.29,
+    414.72,
+    307.58,
+    430.32
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    88.53,
+    429.6,
+    327.01,
+    443.76
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    86.85,
+    442.32,
+    517.51,
+    471.36
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    69.34,
+    481.92,
+    516.31,
+    525.6
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    444.33,
+    516.48,
+    512.71,
+    552.24
+   ],
+   "label": "image",
+   "score": 0.864
+  },
+  {
+   "bbox": [
+    404.26,
+    552.24,
+    515.59,
+    581.76
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    69.58,
+    575.52,
+    123.56,
+    592.08
+   ],
+   "label": "paragraph_title",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    88.05,
+    602.64,
+    141.55,
+    617.76
+   ],
+   "label": "text",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    88.05,
+    618.0,
+    232.24,
+    632.64
+   ],
+   "label": "text",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    87.57,
+    630.96,
+    177.78,
+    644.88
+   ],
+   "label": "text",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    87.09,
+    644.64,
+    184.5,
+    658.08
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    87.33,
+    657.36,
+    169.14,
+    671.28
+   ],
+   "label": "text",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    87.33,
+    671.04,
+    179.46,
+    684.96
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    246.16,
+    725.52,
+    315.01,
+    775.68
+   ],
+   "label": "image",
+   "score": 0.744
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 220,
+ "page_id": "c5fbca510b61714a-p0220",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "File No. 10-26/2005-BS-I\nGovernment of India\nMinistry of Communication & IT\nDepartment of Telecommunications\nSanchar Bhawan, 20 Ashok Road, New Delhi - 110 001.\nDated: 03.03.06\nM/s Bharti Infotel Limited\nQutab Ambience (at Qutab Minar)\nH-5/12, Mehrauli Road,\nNew Delhi - 110 030.\n(Attn. Sh. Narender Gupta, Group Chief-Regulatory Affairs)\nSubject : Amaigamation of Bharti Infotel Limited and Bharti Cellular Limited with Bharti Tele-Ventures Limited.\nWith reference to your letter dated 13.10.2005 and in pursuance of the order of Hon'ble\nHigh court of Delhi dated 21.05.05, the undersigned has been directed to convey the\napproval of the competent authority for taking the amalgamation of Bharti Infotel Limited\nand Bharti Cellular Limited with Bharti Tele-Ventures Limited on record for the following\nlicences :\n1. National Long Distance Service Licence\n2. International Long Distance Service Licence\n3. Unified Access Service Licence for West Bengal, Bihar, J&K, Orissa and UP(E) Service Areas.\nThe conditions of the above Licence agreements, pursuant to the above said amalgamation and consequent change of name as Bharti Tele-Ventures Limited, shall remain unchanged.\n\n(M. S. Shamsi)\nSection Officer (BS-I)\nCopy To:\n1. TRAI\n2. Wireless Advisor (DOT)\n3. Sr. DDG(LF)\n4. Sr. DDG(TEC)\n5. DDG(VAS)\n6. BSNLMTNL\n\n"
+}

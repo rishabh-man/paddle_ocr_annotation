@@ -1,0 +1,1110 @@
+{
+ "answer_key": "81692170ad6675e44df80c1b678ca2e2fa94542971fb61b38abda3caa8f66e67",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    1212.0,
+    262.0,
+    2349.0,
+    458.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    1406.0,
+    473.0,
+    2144.0,
+    540.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "BALANCE SHEET AS ON 31-03-2013"
+  },
+  {
+   "bbox": [
+    201.0,
+    1924.0,
+    533.0,
+    1986.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Place : Golaghat"
+  },
+  {
+   "bbox": [
+    199.0,
+    1981.0,
+    572.0,
+    2044.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Dated : 27.11.2013"
+  },
+  {
+   "bbox": [
+    1862.0,
+    1962.0,
+    2350.0,
+    2428.0
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "PVAR ASSOCIATES\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    2506.0,
+    1980.0,
+    3257.0,
+    2055.0
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "AS per Trial Balance produced before us."
+  },
+  {
+   "bbox": [
+    2614.0,
+    2066.0,
+    3279.0,
+    2258.0
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "For P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd.No.: 005223C"
+  },
+  {
+   "bbox": [
+    2801.0,
+    2248.0,
+    3112.0,
+    2349.0
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Oltani"
+  },
+  {
+   "bbox": [
+    2784.0,
+    2349.0,
+    3244.0,
+    2467.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "O.P.Prithani(Partner)\nM.No.94610"
+  },
+  {
+   "bbox": [
+    257.0,
+    7.0,
+    980.0,
+    170.0
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & A s s o c i a t e s\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    2734.0,
+    90.0,
+    3314.0,
+    231.0
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "G. F. Road, Bengenakhowa Golaghat : Assam"
+  },
+  {
+   "bbox": [
+    207.0,
+    495.0,
+    3296.0,
+    1884.0
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "LIABILITIES | SC | AMOUNT (Rs.) | ASSETS | SC | AMOUNT (Rs.)\nPARTNER'S CAPITAL A/C | 1 |  |  | FIXED ASSETS | 2 |  | 1,067,014.00\nBinod Baruah |  | 503,092.02 |  |  |  |  | \nNaitik Borgohain |  | 503,092.02 |  | LOANS & ADVANCES |  |  | \nNandeswar bora |  | 503,092.02 | 1,509,276.06 | Security Deposits |  |  | \n |  |  |  | IT Refundable (AY 2012-2013) |  | 28,093.00 | \nSECURED LOAN |  |  |  | TDS (AY 2013-2014) |  | 136,055.00 | \nBolero Camper Laon |  |  | 389,797.50 | EMD & SD |  | 425,650.00 | 589,798.00\nCURRENT LIABILITIES & PROVISION |  |  |  |  |  |  | \nCreditors for Service |  |  |  |  |  |  | \nAccounting Charges Payble |  |  | 12,000.00 |  |  |  | \nProvisions |  |  |  | CURRENT ASSETS |  |  | \n |  |  |  | Cash & Bank Balances |  |  | \nIncome Tax payble |  |  | 32,111.00 | Axis Bank, Golaghat |  | 74,192.31 | \n |  |  |  | SBI, NRC |  | 64,159.00 | \n |  |  |  | Cash in Hand |  | 148,021.25 | 286,372.56\nTOTAL : |  |  | 1,943,184.56 | TOTAL : |  |  | 1,943,184.56"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (3509 x 2480)",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "483ef92734b0432d10b7c9f05384b281481ba525b58a89ad447b8fc2249e1383",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    271.0,
+    7.0,
+    974.0,
+    106.0
+   ],
+   "label": "header",
+   "score": 0.755
+  },
+  {
+   "bbox": [
+    257.0,
+    7.0,
+    980.0,
+    170.0
+   ],
+   "label": "header",
+   "score": 0.632
+  },
+  {
+   "bbox": [
+    257.0,
+    91.0,
+    746.0,
+    161.0
+   ],
+   "label": "header",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    2735.0,
+    90.0,
+    3313.0,
+    163.0
+   ],
+   "label": "header",
+   "score": 0.619
+  },
+  {
+   "bbox": [
+    2734.0,
+    90.0,
+    3314.0,
+    231.0
+   ],
+   "label": "header",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    2917.0,
+    163.0,
+    3307.0,
+    230.0
+   ],
+   "label": "header",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    1212.0,
+    262.0,
+    2349.0,
+    458.0
+   ],
+   "label": "doc_title",
+   "score": 0.598
+  },
+  {
+   "bbox": [
+    1406.0,
+    473.0,
+    2144.0,
+    540.0
+   ],
+   "label": "text",
+   "score": 0.583
+  },
+  {
+   "bbox": [
+    207.0,
+    495.0,
+    3296.0,
+    1884.0
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    201.0,
+    1924.0,
+    533.0,
+    1986.0
+   ],
+   "label": "text",
+   "score": 0.818
+  },
+  {
+   "bbox": [
+    199.0,
+    1981.0,
+    572.0,
+    2044.0
+   ],
+   "label": "text",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    1862.0,
+    1962.0,
+    2350.0,
+    2428.0
+   ],
+   "label": "seal",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    2506.0,
+    1980.0,
+    3257.0,
+    2055.0
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    2619.0,
+    2069.0,
+    3270.0,
+    2142.0
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    2753.0,
+    2134.0,
+    3269.0,
+    2197.0
+   ],
+   "label": "text",
+   "score": 0.599
+  },
+  {
+   "bbox": [
+    2614.0,
+    2066.0,
+    3279.0,
+    2258.0
+   ],
+   "label": "text",
+   "score": 0.493
+  },
+  {
+   "bbox": [
+    2708.0,
+    2185.0,
+    3266.0,
+    2255.0
+   ],
+   "label": "text",
+   "score": 0.778
+  },
+  {
+   "bbox": [
+    2801.0,
+    2248.0,
+    3112.0,
+    2349.0
+   ],
+   "label": "text",
+   "score": 0.652
+  },
+  {
+   "bbox": [
+    2787.0,
+    2353.0,
+    3241.0,
+    2415.0
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    2784.0,
+    2349.0,
+    3244.0,
+    2467.0
+   ],
+   "label": "text",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    2954.0,
+    2412.0,
+    3238.0,
+    2469.0
+   ],
+   "label": "text",
+   "score": 0.428
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 26,
+ "page_id": "0c73f69a697c5f2a-p0026",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    207.0,
+    495.0,
+    3296.0,
+    1884.0
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>LIABILITIES</td><td>SC</td><td colspan=\"2\">AMOUNT (Rs.)</td><td>ASSETS</td><td>SC</td><td colspan=\"2\">AMOUNT (Rs.)</td></tr><tr><td>PARTNER&#x27;S CAPITAL A/C</td><td>1</td><td></td><td></td><td>FIXED ASSETS</td><td>2</td><td></td><td>1,067,014.00</td></tr><tr><td>Binod Baruah</td><td></td><td>503,092.02</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Naitik Borgohain</td><td></td><td>503,092.02</td><td></td><td>LOANS &amp; ADVANCES</td><td></td><td></td><td></td></tr><tr><td>Nandeswar bora</td><td></td><td>503,092.02</td><td>1,509,276.06</td><td>Security Deposits</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>IT Refundable (AY 2012-2013)</td><td></td><td>28,093.00</td><td></td></tr><tr><td>SECURED LOAN</td><td></td><td></td><td></td><td>TDS (AY 2013-2014)</td><td></td><td>136,055.00</td><td></td></tr><tr><td>Bolero Camper Laon</td><td></td><td></td><td>389,797.50</td><td>EMD &amp; SD</td><td></td><td>425,650.00</td><td>589,798.00</td></tr><tr><td>CURRENT LIABILITIES &amp; PROVISION</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Creditors for Service</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Accounting Charges Payble</td><td></td><td></td><td>12,000.00</td><td></td><td></td><td></td><td></td></tr><tr><td>Provisions</td><td></td><td></td><td></td><td>CURRENT ASSETS</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>Cash &amp; Bank Balances</td><td></td><td></td><td></td></tr><tr><td>Income Tax payble</td><td></td><td></td><td>32,111.00</td><td>Axis Bank, Golaghat</td><td></td><td>74,192.31</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>SBI, NRC</td><td></td><td>64,159.00</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>Cash in Hand</td><td></td><td>148,021.25</td><td>286,372.56</td></tr><tr><td>TOTAL :</td><td></td><td></td><td>1,943,184.56</td><td>TOTAL :</td><td></td><td></td><td>1,943,184.56</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LIABILITIES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SC"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "AMOUNT (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SC"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "AMOUNT (Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTNER'S CAPITAL A/C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIXED ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,067,014.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Baruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "503,092.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "503,092.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LOANS & ADVANCES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nandeswar bora"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "503,092.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,509,276.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Security Deposits"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IT Refundable (AY 2012-2013)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28,093.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SECURED LOAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS (AY 2013-2014)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "136,055.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bolero Camper Laon"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "389,797.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMD & SD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "425,650.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "589,798.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CURRENT LIABILITIES & PROVISION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Creditors for Service"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Accounting Charges Payble"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CURRENT ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash & Bank Balances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income Tax payble"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32,111.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Axis Bank, Golaghat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "74,192.31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBI, NRC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,159.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash in Hand"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "148,021.25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "286,372.56"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,943,184.56"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,943,184.56"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nBALANCE SHEET AS ON 31-03-2013\nPlace : Golaghat\nDated : 27.11.2013\nPVAR ASSOCIATES\nGOLAGHAT\nAS per Trial Balance produced before us.\nFor P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd.No.: 005223C\nOltani\nO.P.Prithani(Partner)\nM.No.94610\nP V A R & A s s o c i a t e s\nChartered Accountants\nG. F. Road, Bengenakhowa Golaghat : Assam\nLIABILITIES | SC | AMOUNT (Rs.) | ASSETS | SC | AMOUNT (Rs.)\nPARTNER'S CAPITAL A/C | 1 |  |  | FIXED ASSETS | 2 |  | 1,067,014.00\nBinod Baruah |  | 503,092.02 |  |  |  |  | \nNaitik Borgohain |  | 503,092.02 |  | LOANS & ADVANCES |  |  | \nNandeswar bora |  | 503,092.02 | 1,509,276.06 | Security Deposits |  |  | \n |  |  |  | IT Refundable (AY 2012-2013) |  | 28,093.00 | \nSECURED LOAN |  |  |  | TDS (AY 2013-2014) |  | 136,055.00 | \nBolero Camper Laon |  |  | 389,797.50 | EMD & SD |  | 425,650.00 | 589,798.00\nCURRENT LIABILITIES & PROVISION |  |  |  |  |  |  | \nCreditors for Service |  |  |  |  |  |  | \nAccounting Charges Payble |  |  | 12,000.00 |  |  |  | \nProvisions |  |  |  | CURRENT ASSETS |  |  | \n |  |  |  | Cash & Bank Balances |  |  | \nIncome Tax payble |  |  | 32,111.00 | Axis Bank, Golaghat |  | 74,192.31 | \n |  |  |  | SBI, NRC |  | 64,159.00 | \n |  |  |  | Cash in Hand |  | 148,021.25 | 286,372.56\nTOTAL : |  |  | 1,943,184.56 | TOTAL : |  |  | 1,943,184.56"
+}

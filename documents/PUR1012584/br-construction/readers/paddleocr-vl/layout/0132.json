@@ -1,0 +1,503 @@
+{
+ "answer_key": "646408190ce661a1096b207ef8851f08aaca7b0b4eb585a4b96a4c37e4bef64b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    374.16,
+    653.28,
+    473.04,
+    705.6
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Gourtev Agotuel\nPARTNER"
+  },
+  {
+   "bbox": [
+    447.84,
+    0.0,
+    505.92,
+    8.88
+   ],
+   "id": "p002",
+   "label": "number",
+   "order": null,
+   "text": "Page 2 of 2"
+  },
+  {
+   "bbox": [
+    10.56,
+    41.04,
+    501.6,
+    238.56
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " | 33 - Repair and installation of machinery and equipment | 3319 - Repair of other equipment |  | \n16 | 41 - Construction of building | 4100 - Construction of buildings | 41001 - Construction of buildings carried out on own-account basis or on a fee or contract basis | Manufacturing\n17 | 42 - Civil Engineering | 4210 - Construction roads and railways | 42101 - Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, tunnels and subways | Manufacturing\n18 | 43 - Specialized construction activities | 4321 - Electrical installation | 43211 - Installation of electrical wiring and fittings | Manufacturing\n19 | 43 - Specialized construction activities | 4321 - Electrical installation | 43212 - Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes | Manufacturing\n20 | 43 - Specialized construction activities | 4321 - Electrical installation | 43213 - Installation of street lighting and electrical signals | Manufacturing\n21 | 43 - Specialized construction activities | 4321 - Electrical installation | 43214 - Installation of fire alarm system and burger alarm system | Manufacturing\n22 | 43 - Specialized construction activities | 4322 - Plumbing, hand and air-conditioning installation | 43223 - Other plumbing, hand and air-conditioning activities, e.g. | Manufacturing\n23 | 49 - Land transport and transport via pipelines | 4922 - Other passenger land transport | 49223 - Rental of private cars with driver | Services\n24 | 66 - Real estate activities | 6620 - Real estate activities on a fee or contract basis | 66200 - Real estate activities on a fee or contract basis | Services\n25 | 78 - Employment activities | 7820 - Temporary employment agency activities | 78202 - Temporary employment agency activities | Services\nAcknowledgement | Date of Filing | 10/06/2018 | Date of Printing 20/10/2020"
+  },
+  {
+   "bbox": [
+    10.8,
+    242.16,
+    223.92,
+    258.0
+   ],
+   "id": "p004",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Disclaimer: This is computer generated statement, no signature required. Printed from udyogandhar.gov.in"
+  },
+  {
+   "bbox": [
+    444.96,
+    738.24,
+    506.16,
+    748.8
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "20-10-2020"
+  },
+  {
+   "bbox": [
+    1.68,
+    738.72,
+    355.68,
+    750.0
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "https://udyamregistration.gov.in/UA/PrintAssistAcknowledgment.aspx"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "b0483979fd68b57ae0201c6039826f53ede0991302a96d1cbefce6984c0ebc0f",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    447.84,
+    0.0,
+    505.92,
+    8.88
+   ],
+   "label": "number",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    10.56,
+    41.04,
+    501.6,
+    238.56
+   ],
+   "label": "table",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    10.8,
+    242.16,
+    223.92,
+    258.0
+   ],
+   "label": "vision_footnote",
+   "score": 0.525
+  },
+  {
+   "bbox": [
+    374.16,
+    653.28,
+    473.04,
+    705.6
+   ],
+   "label": "text",
+   "score": 0.46
+  },
+  {
+   "bbox": [
+    1.68,
+    738.72,
+    355.68,
+    750.0
+   ],
+   "label": "footer",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    444.96,
+    738.24,
+    506.16,
+    748.8
+   ],
+   "label": "footer",
+   "score": 0.907
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 132,
+ "page_id": "8da967d430e3c03d-p0132",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    10.56,
+    41.04,
+    501.6,
+    238.56
+   ],
+   "block": "p003",
+   "html": "<table><tr><td></td><td>33 - Repair and installation of machinery and equipment</td><td>3319 - Repair of other equipment</td><td></td><td></td></tr><tr><td>16</td><td>41 - Construction of building</td><td>4100 - Construction of buildings</td><td>41001 - Construction of buildings carried out on own-account basis or on a fee or contract basis</td><td>Manufacturing</td></tr><tr><td>17</td><td>42 - Civil Engineering</td><td>4210 - Construction roads and railways</td><td>42101 - Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, tunnels and subways</td><td>Manufacturing</td></tr><tr><td>18</td><td>43 - Specialized construction activities</td><td>4321 - Electrical installation</td><td>43211 - Installation of electrical wiring and fittings</td><td>Manufacturing</td></tr><tr><td>19</td><td>43 - Specialized construction activities</td><td>4321 - Electrical installation</td><td>43212 - Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes</td><td>Manufacturing</td></tr><tr><td>20</td><td>43 - Specialized construction activities</td><td>4321 - Electrical installation</td><td>43213 - Installation of street lighting and electrical signals</td><td>Manufacturing</td></tr><tr><td>21</td><td>43 - Specialized construction activities</td><td>4321 - Electrical installation</td><td>43214 - Installation of fire alarm system and burger alarm system</td><td>Manufacturing</td></tr><tr><td>22</td><td>43 - Specialized construction activities</td><td>4322 - Plumbing, hand and air-conditioning installation</td><td>43223 - Other plumbing, hand and air-conditioning activities, e.g.</td><td>Manufacturing</td></tr><tr><td>23</td><td>49 - Land transport and transport via pipelines</td><td>4922 - Other passenger land transport</td><td>49223 - Rental of private cars with driver</td><td>Services</td></tr><tr><td>24</td><td>66 - Real estate activities</td><td>6620 - Real estate activities on a fee or contract basis</td><td>66200 - Real estate activities on a fee or contract basis</td><td>Services</td></tr><tr><td>25</td><td>78 - Employment activities</td><td>7820 - Temporary employment agency activities</td><td>78202 - Temporary employment agency activities</td><td>Services</td></tr><tr><td colspan=\"2\">Acknowledgement</td><td>Date of Filing</td><td>10/06/2018</td><td>Date of Printing 20/10/2020</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33 - Repair and installation of machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3319 - Repair of other equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41 - Construction of building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4100 - Construction of buildings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41001 - Construction of buildings carried out on own-account basis or on a fee or contract basis"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42 - Civil Engineering"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4210 - Construction roads and railways"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42101 - Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, tunnels and subways"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43 - Specialized construction activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4321 - Electrical installation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43211 - Installation of electrical wiring and fittings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43 - Specialized construction activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4321 - Electrical installation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43212 - Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43 - Specialized construction activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4321 - Electrical installation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43213 - Installation of street lighting and electrical signals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43 - Specialized construction activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4321 - Electrical installation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43214 - Installation of fire alarm system and burger alarm system"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43 - Specialized construction activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4322 - Plumbing, hand and air-conditioning installation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43223 - Other plumbing, hand and air-conditioning activities, e.g."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49 - Land transport and transport via pipelines"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4922 - Other passenger land transport"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49223 - Rental of private cars with driver"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Services"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66 - Real estate activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6620 - Real estate activities on a fee or contract basis"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66200 - Real estate activities on a fee or contract basis"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Services"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78 - Employment activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7820 - Temporary employment agency activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78202 - Temporary employment agency activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Services"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Acknowledgement"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Filing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10/06/2018"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Printing 20/10/2020"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Gourtev Agotuel\nPARTNER\nPage 2 of 2\n | 33 - Repair and installation of machinery and equipment | 3319 - Repair of other equipment |  | \n16 | 41 - Construction of building | 4100 - Construction of buildings | 41001 - Construction of buildings carried out on own-account basis or on a fee or contract basis | Manufacturing\n17 | 42 - Civil Engineering | 4210 - Construction roads and railways | 42101 - Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, tunnels and subways | Manufacturing\n18 | 43 - Specialized construction activities | 4321 - Electrical installation | 43211 - Installation of electrical wiring and fittings | Manufacturing\n19 | 43 - Specialized construction activities | 4321 - Electrical installation | 43212 - Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes | Manufacturing\n20 | 43 - Specialized construction activities | 4321 - Electrical installation | 43213 - Installation of street lighting and electrical signals | Manufacturing\n21 | 43 - Specialized construction activities | 4321 - Electrical installation | 43214 - Installation of fire alarm system and burger alarm system | Manufacturing\n22 | 43 - Specialized construction activities | 4322 - Plumbing, hand and air-conditioning installation | 43223 - Other plumbing, hand and air-conditioning activities, e.g. | Manufacturing\n23 | 49 - Land transport and transport via pipelines | 4922 - Other passenger land transport | 49223 - Rental of private cars with driver | Services\n24 | 66 - Real estate activities | 6620 - Real estate activities on a fee or contract basis | 66200 - Real estate activities on a fee or contract basis | Services\n25 | 78 - Employment activities | 7820 - Temporary employment agency activities | 78202 - Temporary employment agency activities | Services\nAcknowledgement | Date of Filing | 10/06/2018 | Date of Printing 20/10/2020\nDisclaimer: This is computer generated statement, no signature required. Printed from udyogandhar.gov.in\n20-10-2020\nhttps://udyamregistration.gov.in/UA/PrintAssistAcknowledgment.aspx"
+}

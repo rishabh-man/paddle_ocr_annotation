@@ -1,0 +1,507 @@
+{
+ "answer_key": "cac5d12f82f683bc29e7cbeb2a6d76d04d431bdd703da294f492b233094da70e",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    71.98,
+    186.92,
+    194.57,
+    246.43
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Bharti Airtel Limited\n6th Floor, Mindspace,\nInterface 7, Malad(W)\nMumbai-400064"
+  },
+  {
+   "bbox": [
+    179.22,
+    250.03,
+    386.75,
+    270.67
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "ITAM PO NO.00017379"
+  },
+  {
+   "bbox": [
+    472.16,
+    246.91,
+    531.66,
+    259.87
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "25.08.2016"
+  },
+  {
+   "bbox": [
+    204.17,
+    281.47,
+    398.51,
+    296.58
+   ],
+   "id": "p004",
+   "label": "doc_title",
+   "order": 4,
+   "text": "Kind Attention: Shri AnkitSofet"
+  },
+  {
+   "bbox": [
+    72.22,
+    303.54,
+    119.48,
+    317.46
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Dear Sir,"
+  },
+  {
+   "bbox": [
+    71.02,
+    339.54,
+    530.7,
+    368.81
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "Purchase Order: Procurement of Internet Leased Links at Data Centres"
+  },
+  {
+   "bbox": [
+    70.78,
+    379.85,
+    530.94,
+    426.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "We refer to Ref: SBI/GITC/IT-NW&MS/2016-17/266 Dated: 27.06.2016, Amendment thereto vide Corrigendum No.-1 & 2 and the online reverse auction conducted on 05.08.2016."
+  },
+  {
+   "bbox": [
+    70.78,
+    442.48,
+    531.42,
+    484.71
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "2. In this connection we are pleased to place our purchase order for the commissioning of wired circuits with dual last mile at the Data Centres as per the broad terms and conditions detailed below:"
+  },
+  {
+   "bbox": [
+    488.72,
+    760.9,
+    579.17,
+    827.6
+   ],
+   "id": "p009",
+   "label": "seal",
+   "order": 9,
+   "text": "STATE BANK\n(IT-NETWOR"
+  },
+  {
+   "bbox": [
+    257.43,
+    30.95,
+    533.34,
+    56.15
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "सुचना प्रौद्योगिकी - नेटवर्किसे आदि संप्रेषण, कॉर्पोरेट केंद्र, वैश्विक सूचना प्रौ. केंद्र तक मजला, ए विंग, सेक्टर-11, सी.बी.डी. बेलापूर, नवी मुंबई -400 614."
+  },
+  {
+   "bbox": [
+    49.66,
+    41.99,
+    222.65,
+    106.54
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    258.39,
+    61.67,
+    535.98,
+    90.7
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "सुचना प्रौद्योगिकी - नेटवर्किंग एवं संचार, कारपोरेट केन्द्र, वैश्विक सूचना प्रौ. केंद्र भूतल, ए खंड, सेक्टर-11, सी.बी.डी. बेलापुर, नवी मुंबई -400 614."
+  },
+  {
+   "bbox": [
+    258.39,
+    95.02,
+    569.81,
+    120.46
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "Information Technology - Networking & Communication, Corporate Centre,\nGlobal IT Centre, Gr. Floor, 'A' Wing, Sector - 11, C.B.D. Belapur, Navi Mumbai - 400 614"
+  },
+  {
+   "bbox": [
+    117.32,
+    126.7,
+    493.27,
+    140.13
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "Tel : 00 91 22 27566061 / 62  | Fax : 00 91 22 27566063  | I. P.Code : 100854 / 100859"
+  },
+  {
+   "bbox": [
+    66.22,
+    497.43,
+    538.14,
+    768.33
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "Sl No. | Item | Terms & Conditions\n1 | Locations details, Type of Interface, bandwidth and Rate of circuits | As per Annexure I\n2 | Validity of the Contract (Fox's Years) | The contract will be valid for 5 years from the date of link commissioning.\n3 | Total PO value | Rs.11,76,40,000/- (Rupees Eleven Crore Seventy Six Lakhs and Forty Thousand only)\n4 | Type of last mile | Circuits should be in ring architecture with different exchanges/POPs connected to take care of last mile failure. Else, dual last mile from different paths from different SP should be provisioned at both ends. 2nd last mile from other SP is to be provided when the Mux installed in the DCs is not in ring architecture through different exchanges. However, in either case, Bharti"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c2a388edfa6828e0fd431330362cb3cc38918450623c889b48cab87faf5cc18c",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    48.22,
+    50.87,
+    83.49,
+    94.78
+   ],
+   "label": "header_image",
+   "score": 0.627
+  },
+  {
+   "bbox": [
+    49.66,
+    41.99,
+    222.65,
+    106.54
+   ],
+   "label": "header_image",
+   "score": 0.662
+  },
+  {
+   "bbox": [
+    87.33,
+    42.23,
+    222.65,
+    106.78
+   ],
+   "label": "header",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    257.43,
+    30.95,
+    533.34,
+    56.15
+   ],
+   "label": "header",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    258.39,
+    61.67,
+    535.98,
+    90.7
+   ],
+   "label": "header",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    258.39,
+    95.02,
+    569.81,
+    120.46
+   ],
+   "label": "header",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    116.84,
+    127.18,
+    243.76,
+    139.89
+   ],
+   "label": "header",
+   "score": 0.42
+  },
+  {
+   "bbox": [
+    117.32,
+    126.7,
+    493.27,
+    140.13
+   ],
+   "label": "header",
+   "score": 0.831
+  },
+  {
+   "bbox": [
+    71.98,
+    186.92,
+    194.57,
+    246.43
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    179.22,
+    250.03,
+    386.75,
+    270.67
+   ],
+   "label": "text",
+   "score": 0.724
+  },
+  {
+   "bbox": [
+    472.16,
+    246.91,
+    531.66,
+    259.87
+   ],
+   "label": "text",
+   "score": 0.678
+  },
+  {
+   "bbox": [
+    204.17,
+    281.47,
+    398.51,
+    296.58
+   ],
+   "label": "doc_title",
+   "score": 0.701
+  },
+  {
+   "bbox": [
+    72.22,
+    303.54,
+    119.48,
+    317.46
+   ],
+   "label": "text",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    71.02,
+    339.54,
+    530.7,
+    368.81
+   ],
+   "label": "paragraph_title",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    70.78,
+    379.85,
+    530.94,
+    426.16
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    70.78,
+    442.48,
+    531.42,
+    484.71
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    66.22,
+    497.43,
+    538.14,
+    768.33
+   ],
+   "label": "table",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    108.2,
+    596.05,
+    210.41,
+    612.36
+   ],
+   "label": "inline_formula",
+   "score": 0.432
+  },
+  {
+   "bbox": [
+    488.72,
+    760.9,
+    579.17,
+    827.6
+   ],
+   "label": "seal",
+   "score": 0.933
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 42,
+ "page_id": "c5fbca510b61714a-p0042",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    66.22,
+    497.43,
+    538.14,
+    768.33
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>Sl No.</td><td>Item</td><td>Terms &amp; Conditions</td></tr><tr><td>1</td><td>Locations details, Type of Interface, bandwidth and Rate of circuits</td><td>As per Annexure I</td></tr><tr><td>2</td><td>Validity of the Contract (Fox&#x27;s Years)</td><td>The contract will be valid for 5 years from the date of link commissioning.</td></tr><tr><td>3</td><td>Total PO value</td><td>Rs.11,76,40,000/- (Rupees Eleven Crore Seventy Six Lakhs and Forty Thousand only)</td></tr><tr><td>4</td><td>Type of last mile</td><td>Circuits should be in ring architecture with different exchanges/POPs connected to take care of last mile failure. Else, dual last mile from different paths from different SP should be provisioned at both ends. 2nd last mile from other SP is to be provided when the Mux installed in the DCs is not in ring architecture through different exchanges. However, in either case, Bharti</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Terms & Conditions"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locations details, Type of Interface, bandwidth and Rate of circuits"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per Annexure I"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Validity of the Contract (Fox's Years)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The contract will be valid for 5 years from the date of link commissioning."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total PO value"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.11,76,40,000/- (Rupees Eleven Crore Seventy Six Lakhs and Forty Thousand only)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of last mile"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Circuits should be in ring architecture with different exchanges/POPs connected to take care of last mile failure. Else, dual last mile from different paths from different SP should be provisioned at both ends. 2nd last mile from other SP is to be provided when the Mux installed in the DCs is not in ring architecture through different exchanges. However, in either case, Bharti"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Bharti Airtel Limited\n6th Floor, Mindspace,\nInterface 7, Malad(W)\nMumbai-400064\nITAM PO NO.00017379\n25.08.2016\nKind Attention: Shri AnkitSofet\nDear Sir,\nPurchase Order: Procurement of Internet Leased Links at Data Centres\nWe refer to Ref: SBI/GITC/IT-NW&MS/2016-17/266 Dated: 27.06.2016, Amendment thereto vide Corrigendum No.-1 & 2 and the online reverse auction conducted on 05.08.2016.\n2. In this connection we are pleased to place our purchase order for the commissioning of wired circuits with dual last mile at the Data Centres as per the broad terms and conditions detailed below:\nSTATE BANK\n(IT-NETWOR\nसुचना प्रौद्योगिकी - नेटवर्किसे आदि संप्रेषण, कॉर्पोरेट केंद्र, वैश्विक सूचना प्रौ. केंद्र तक मजला, ए विंग, सेक्टर-11, सी.बी.डी. बेलापूर, नवी मुंबई -400 614.\n\nसुचना प्रौद्योगिकी - नेटवर्किंग एवं संचार, कारपोरेट केन्द्र, वैश्विक सूचना प्रौ. केंद्र भूतल, ए खंड, सेक्टर-11, सी.बी.डी. बेलापुर, नवी मुंबई -400 614.\nInformation Technology - Networking & Communication, Corporate Centre,\nGlobal IT Centre, Gr. Floor, 'A' Wing, Sector - 11, C.B.D. Belapur, Navi Mumbai - 400 614\nTel : 00 91 22 27566061 / 62  | Fax : 00 91 22 27566063  | I. P.Code : 100854 / 100859\nSl No. | Item | Terms & Conditions\n1 | Locations details, Type of Interface, bandwidth and Rate of circuits | As per Annexure I\n2 | Validity of the Contract (Fox's Years) | The contract will be valid for 5 years from the date of link commissioning.\n3 | Total PO value | Rs.11,76,40,000/- (Rupees Eleven Crore Seventy Six Lakhs and Forty Thousand only)\n4 | Type of last mile | Circuits should be in ring architecture with different exchanges/POPs connected to take care of last mile failure. Else, dual last mile from different paths from different SP should be provisioned at both ends. 2nd last mile from other SP is to be provided when the Mux installed in the DCs is not in ring architecture through different exchanges. However, in either case, Bharti"
+}

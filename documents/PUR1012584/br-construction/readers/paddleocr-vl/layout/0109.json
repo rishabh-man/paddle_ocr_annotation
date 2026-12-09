@@ -1,0 +1,900 @@
+{
+ "answer_key": "c52888c38e69b96efaa63f20bd2dd0c105305eaee6b0f4f27301ef9d4cc75db0",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    164.16,
+    125.04,
+    383.76,
+    137.04
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "CERTIFICATE FROM CHARTERED ACCOUNTANT"
+  },
+  {
+   "bbox": [
+    77.04,
+    138.0,
+    458.64,
+    159.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "We have verified the Audited Financial Statements and other relevant records of M/s B R CONSTRUCTION (PAN: AALFB4612N) and certify the following:"
+  },
+  {
+   "bbox": [
+    76.8,
+    169.44,
+    274.8,
+    180.48
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "A. AUDITED ANNUAL TURNOVER* OF LAST 3 YEARS:"
+  },
+  {
+   "bbox": [
+    78.24,
+    280.08,
+    313.44,
+    289.44
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "B. NETWORTH* AS PER LAST AUDITED FINANCIAL STATEMENT:"
+  },
+  {
+   "bbox": [
+    80.16,
+    328.08,
+    340.32,
+    337.68
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "C. WORKING CAPITAL* AS PER LAST AUDITED FINANCIAL STATEMENT:"
+  },
+  {
+   "bbox": [
+    77.52,
+    416.88,
+    99.84,
+    425.04
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Note:"
+  },
+  {
+   "bbox": [
+    76.32,
+    425.76,
+    462.48,
+    458.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "1.0 It is further certified that the above-mentioned applicable figures are matching with the returns Filed with Registrar of Companies (ROC) [ Applicable only in case of Indian Companies]: N.A.\n2.0 We confirm that the above figures are after referring instructions at page 2 of 2 of F-10."
+  },
+  {
+   "bbox": [
+    223.92,
+    470.64,
+    291.84,
+    533.76
+   ],
+   "id": "p008",
+   "label": "seal",
+   "order": 8,
+   "text": "For Akhil Agarwal and Associates\nJorhat\n(FRN-329255E)\nAccountants"
+  },
+  {
+   "bbox": [
+    300.0,
+    474.72,
+    436.08,
+    491.28
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "For Akhil Agarwal and Associates\nChartered Accountants (FRN: 329255E)"
+  },
+  {
+   "bbox": [
+    315.36,
+    488.16,
+    421.2,
+    527.04
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "CA Akhil Agarwal, FCA\nProprietor (Mem. No.: 538404)"
+  },
+  {
+   "bbox": [
+    320.16,
+    504.96,
+    418.08,
+    514.08
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "CA Akhī Agārwal, FCA"
+  },
+  {
+   "bbox": [
+    338.16,
+    491.28,
+    375.12,
+    509.04
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Ganmaef"
+  },
+  {
+   "bbox": [
+    310.56,
+    513.84,
+    419.76,
+    522.48
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Proprietor Mem. No.: 538404"
+  },
+  {
+   "bbox": [
+    76.08,
+    522.48,
+    264.96,
+    533.28
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Name of Audit Firm: Akhil Agarwal & Associates"
+  },
+  {
+   "bbox": [
+    76.8,
+    534.96,
+    166.08,
+    544.56
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Chartered Accountant"
+  },
+  {
+   "bbox": [
+    76.56,
+    546.0,
+    146.4,
+    556.08
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Date: 09.09.2024"
+  },
+  {
+   "bbox": [
+    76.56,
+    557.04,
+    191.76,
+    568.08
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "UDIN: 24538404BKEFYE9650"
+  },
+  {
+   "bbox": [
+    306.72,
+    534.96,
+    402.96,
+    544.8
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Name: CA Akhil Agarwal"
+  },
+  {
+   "bbox": [
+    306.96,
+    546.96,
+    400.08,
+    556.8
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "Designation: Proprietor"
+  },
+  {
+   "bbox": [
+    306.72,
+    558.48,
+    405.84,
+    568.56
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "Membership No: 538404"
+  },
+  {
+   "bbox": [
+    273.6,
+    665.04,
+    378.24,
+    704.16
+   ],
+   "id": "p021",
+   "label": "seal",
+   "order": 21,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    253.68,
+    57.36,
+    309.12,
+    97.2
+   ],
+   "id": "p022",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    333.12,
+    57.6,
+    478.8,
+    90.24
+   ],
+   "id": "p023",
+   "label": "header",
+   "order": null,
+   "text": "1ST FLOOR, ANSARI PLAZA, BABU PATTY, JORHAT, ASSAM, 785001\nPh. 9706710975\ne-mail: caakhilagarwal@hotmail.com"
+  },
+  {
+   "bbox": [
+    68.4,
+    58.08,
+    248.4,
+    89.28
+   ],
+   "id": "p024",
+   "label": "header",
+   "order": null,
+   "text": "AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    102.0,
+    190.08,
+    458.16,
+    280.32
+   ],
+   "id": "p025",
+   "label": "table",
+   "order": null,
+   "text": "Year | Amount (INR)\nYear 1: F.Y. 2020-21 | 3,68,84,558.73\nYear 2: F.Y. 2021-22 | 3,77,65,184.59\nYear 3: F.Y. 2022-23 | 8,46,59,075.00\nTotal (A) | 15,93,08,818.32\nAverage Annual Financial Turnover During the last three financial years (A/3) | 5,31,02,939.44"
+  },
+  {
+   "bbox": [
+    99.36,
+    288.96,
+    459.84,
+    326.64
+   ],
+   "id": "p026",
+   "label": "table",
+   "order": null,
+   "text": "Description | Year 2022-23\n | Amount (INR)\n1. Net Worth | 1,30,22,273.00"
+  },
+  {
+   "bbox": [
+    96.96,
+    337.2,
+    458.4,
+    405.84
+   ],
+   "id": "p027",
+   "label": "table",
+   "order": null,
+   "text": "Description | Year 2022-23\n | Amount (INR)\n1. Current Assets | 5,54,09,329.00\n2. Current Liabilities | 4,19,27,241.00\n3. Working Capital (Current Assets-Current liabilities) | 1,34,82,088.00"
+  },
+  {
+   "bbox": [
+    93.12,
+    654.0,
+    185.52,
+    693.6
+   ],
+   "id": "p028",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "4329964ed02a32d7d2093fc8f6ef067bcee0755c3db4f44076f9440fe667a36b",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    68.4,
+    58.08,
+    248.4,
+    89.28
+   ],
+   "label": "header",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    253.68,
+    57.36,
+    309.12,
+    97.2
+   ],
+   "label": "header_image",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    332.88,
+    57.84,
+    477.84,
+    67.44
+   ],
+   "label": "header",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    333.12,
+    57.6,
+    478.8,
+    90.24
+   ],
+   "label": "header",
+   "score": 0.834
+  },
+  {
+   "bbox": [
+    358.56,
+    83.76,
+    478.8,
+    92.64
+   ],
+   "label": "header",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    164.16,
+    125.04,
+    383.76,
+    137.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    77.04,
+    138.0,
+    458.64,
+    159.84
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    76.8,
+    169.44,
+    274.8,
+    180.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    102.0,
+    190.08,
+    458.16,
+    280.32
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    78.24,
+    280.08,
+    313.44,
+    289.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    99.36,
+    288.96,
+    459.84,
+    326.64
+   ],
+   "label": "table",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    80.16,
+    328.08,
+    340.32,
+    337.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    96.96,
+    337.2,
+    458.4,
+    405.84
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    77.52,
+    416.88,
+    99.84,
+    425.04
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    76.32,
+    425.76,
+    462.48,
+    458.16
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    76.08,
+    447.12,
+    412.08,
+    458.4
+   ],
+   "label": "text",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    223.92,
+    470.64,
+    291.84,
+    533.76
+   ],
+   "label": "seal",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    300.0,
+    474.72,
+    436.08,
+    491.28
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    315.36,
+    488.16,
+    421.2,
+    527.04
+   ],
+   "label": "seal",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    320.16,
+    504.96,
+    418.08,
+    514.08
+   ],
+   "label": "text",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    338.16,
+    491.28,
+    375.12,
+    509.04
+   ],
+   "label": "text",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    310.56,
+    513.84,
+    419.76,
+    522.48
+   ],
+   "label": "text",
+   "score": 0.812
+  },
+  {
+   "bbox": [
+    76.08,
+    522.48,
+    264.96,
+    533.28
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    76.8,
+    534.96,
+    166.08,
+    544.56
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    76.56,
+    546.0,
+    146.4,
+    556.08
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    76.56,
+    557.04,
+    191.76,
+    568.08
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    306.72,
+    534.96,
+    402.96,
+    544.8
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    306.96,
+    546.96,
+    400.08,
+    556.8
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    306.72,
+    558.48,
+    405.84,
+    568.56
+   ],
+   "label": "text",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    96.24,
+    655.92,
+    169.92,
+    670.08
+   ],
+   "label": "footer",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    93.12,
+    654.0,
+    185.52,
+    693.6
+   ],
+   "label": "footer_image",
+   "score": 0.373
+  },
+  {
+   "bbox": [
+    273.6,
+    665.04,
+    378.24,
+    704.16
+   ],
+   "label": "seal",
+   "score": 0.455
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 109,
+ "page_id": "8da967d430e3c03d-p0109",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    102.0,
+    190.08,
+    458.16,
+    280.32
+   ],
+   "block": "p025",
+   "html": "<table><tr><td>Year</td><td>Amount (INR)</td></tr><tr><td>Year 1: F.Y. 2020-21</td><td>3,68,84,558.73</td></tr><tr><td>Year 2: F.Y. 2021-22</td><td>3,77,65,184.59</td></tr><tr><td>Year 3: F.Y. 2022-23</td><td>8,46,59,075.00</td></tr><tr><td>Total (A)</td><td>15,93,08,818.32</td></tr><tr><td>Average Annual Financial Turnover During the last three financial years (A/3)</td><td>5,31,02,939.44</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 1: F.Y. 2020-21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,68,84,558.73"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 2: F.Y. 2021-22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,77,65,184.59"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 3: F.Y. 2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,46,59,075.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (A)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,93,08,818.32"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Average Annual Financial Turnover During the last three financial years (A/3)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,31,02,939.44"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    99.36,
+    288.96,
+    459.84,
+    326.64
+   ],
+   "block": "p026",
+   "html": "<table><tr><td>Description</td><td>Year 2022-23</td></tr><tr><td></td><td>Amount (INR)</td></tr><tr><td>1. Net Worth</td><td>1,30,22,273.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 2022-23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. Net Worth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,30,22,273.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    96.96,
+    337.2,
+    458.4,
+    405.84
+   ],
+   "block": "p027",
+   "html": "<table><tr><td>Description</td><td>Year 2022-23</td></tr><tr><td></td><td>Amount (INR)</td></tr><tr><td>1. Current Assets</td><td>5,54,09,329.00</td></tr><tr><td>2. Current Liabilities</td><td>4,19,27,241.00</td></tr><tr><td>3. Working Capital (Current Assets-Current liabilities)</td><td>1,34,82,088.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year 2022-23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. Current Assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,54,09,329.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2. Current Liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,19,27,241.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3. Working Capital (Current Assets-Current liabilities)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,34,82,088.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "CERTIFICATE FROM CHARTERED ACCOUNTANT\nWe have verified the Audited Financial Statements and other relevant records of M/s B R CONSTRUCTION (PAN: AALFB4612N) and certify the following:\nA. AUDITED ANNUAL TURNOVER* OF LAST 3 YEARS:\nB. NETWORTH* AS PER LAST AUDITED FINANCIAL STATEMENT:\nC. WORKING CAPITAL* AS PER LAST AUDITED FINANCIAL STATEMENT:\nNote:\n1.0 It is further certified that the above-mentioned applicable figures are matching with the returns Filed with Registrar of Companies (ROC) [ Applicable only in case of Indian Companies]: N.A.\n2.0 We confirm that the above figures are after referring instructions at page 2 of 2 of F-10.\nFor Akhil Agarwal and Associates\nJorhat\n(FRN-329255E)\nAccountants\nFor Akhil Agarwal and Associates\nChartered Accountants (FRN: 329255E)\nCA Akhil Agarwal, FCA\nProprietor (Mem. No.: 538404)\nCA Akhī Agārwal, FCA\nGanmaef\nProprietor Mem. No.: 538404\nName of Audit Firm: Akhil Agarwal & Associates\nChartered Accountant\nDate: 09.09.2024\nUDIN: 24538404BKEFYE9650\nName: CA Akhil Agarwal\nDesignation: Proprietor\nMembership No: 538404\nPARTNER\n\n1ST FLOOR, ANSARI PLAZA, BABU PATTY, JORHAT, ASSAM, 785001\nPh. 9706710975\ne-mail: caakhilagarwal@hotmail.com\nAKHIL AGARWAL AND ASSOCIATES\nChartered Accountants\nYear | Amount (INR)\nYear 1: F.Y. 2020-21 | 3,68,84,558.73\nYear 2: F.Y. 2021-22 | 3,77,65,184.59\nYear 3: F.Y. 2022-23 | 8,46,59,075.00\nTotal (A) | 15,93,08,818.32\nAverage Annual Financial Turnover During the last three financial years (A/3) | 5,31,02,939.44\nDescription | Year 2022-23\n | Amount (INR)\n1. Net Worth | 1,30,22,273.00\nDescription | Year 2022-23\n | Amount (INR)\n1. Current Assets | 5,54,09,329.00\n2. Current Liabilities | 4,19,27,241.00\n3. Working Capital (Current Assets-Current liabilities) | 1,34,82,088.00\n"
+}

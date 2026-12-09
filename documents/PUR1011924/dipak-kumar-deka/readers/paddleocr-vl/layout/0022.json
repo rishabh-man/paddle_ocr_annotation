@@ -1,0 +1,152 @@
+{
+ "answer_key": "f0dc92a7489e62f26756aa7bd13cb5bfaf42a9e8af43e685d109019543dcedab",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    149.23,
+    707.15,
+    245.44,
+    755.62
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Ding"
+  },
+  {
+   "bbox": [
+    373.79,
+    707.15,
+    453.45,
+    782.49
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "HAYANK SOMANZCO\nB\n(ASCI)\nO.CCOUNTANT"
+  },
+  {
+   "bbox": [
+    64.06,
+    21.6,
+    563.33,
+    707.87
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "30 | Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque [Section 69D]"
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "Scarned with CamScarner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "a4d92be2c8965e09638be283506ff7a40727effb3b1fc5fd04d26797441b7fd1",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    64.06,
+    21.6,
+    563.33,
+    707.87
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    149.23,
+    707.15,
+    245.44,
+    755.62
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    373.79,
+    707.15,
+    453.45,
+    782.49
+   ],
+   "label": "seal",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.962
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 22,
+ "page_id": "85999b0380b67fee-p0022",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    64.06,
+    21.6,
+    563.33,
+    707.87
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>30</td><td colspan=\"3\">Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque [Section 69D]</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque [Section 69D]"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Ding\nHAYANK SOMANZCO\nB\n(ASCI)\nO.CCOUNTANT\n30 | Details of any amount borrowed on hundi or any amount due thereon (including interest on the amount borrowed) repaid, otherwise than through an account payee cheque [Section 69D]\nScarned with CamScarner"
+}

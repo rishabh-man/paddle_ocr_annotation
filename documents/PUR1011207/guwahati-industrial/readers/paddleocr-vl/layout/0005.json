@@ -1,0 +1,536 @@
+{
+ "answer_key": "a7ce50f7d17b4b339de5e5f36edee064294f2fd60b645a90076cfa2ce310bbdb",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    198.96,
+    100.3,
+    375.12,
+    114.7
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Checklist For Submission Of Bids"
+  },
+  {
+   "bbox": [
+    74.16,
+    136.05,
+    496.32,
+    161.25
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Following documents should be submitted with bids. Bidders are requested to fill this checklist and also to ensure that the applicable details/ documents as mentioned below have been furnished."
+  },
+  {
+   "bbox": [
+    74.4,
+    170.12,
+    352.56,
+    183.56
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Please tick (√) the box for the documents to be enclosed with the bid."
+  },
+  {
+   "bbox": [
+    78.72,
+    654.34,
+    247.68,
+    667.3
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "SURAJIT MAHANTA,PROPREITOR"
+  },
+  {
+   "bbox": [
+    79.2,
+    676.89,
+    250.32,
+    690.33
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    78.48,
+    703.53,
+    155.04,
+    716.97
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Name of Bidder"
+  },
+  {
+   "bbox": [
+    330.0,
+    648.58,
+    458.16,
+    698.25
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    323.28,
+    698.49,
+    450.24,
+    747.2
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "(Signature of the authorized signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    521.52,
+    21.36,
+    558.0,
+    63.11
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    412.32,
+    79.66,
+    499.92,
+    95.5
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 1.1"
+  },
+  {
+   "bbox": [
+    79.44,
+    191.96,
+    568.56,
+    587.63
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid. | ✓\n2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable. | ✓\n3. Full set of the tender document with every page duly filled, sealed & signed. | ✓\n4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC. | ✓\n5. Copy of Audited Trading and profit & loss accounts or certificate from CA as proof of turnover to meet the PQC. | ✓\n6. Other certificates/license/proof as stipulated in the PQC requirements (if any) | ✓\n7. Copy of VALID GST Registration Certificate / Number | ✓\n8. Copy of PAN Card | ✓\n9. Copy of PF Registration Certificate | NA\n10. Copy of ESI Registration Certificate | NA\n11. Category of MSE registration (UDYAM registration certificate to be submitted) – if applicable | ✓\n12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any) | ✓\n13. Following documents in your letterhead duly signed sealed by authorized signatory: - a) Compliance to Tender (Annexure 11), b) GST Indemnity Bond cum Undertaking (Annexure 10) c) Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) d) Declaration of non-applicability of DMISP Policy (Annexure 5.2) | ✓\n14. Integrity Pact Document duly signed & sealed (if applicable) | NA"
+  },
+  {
+   "bbox": [
+    73.44,
+    597.23,
+    468.48,
+    635.14
+   ],
+   "id": "p012",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Bidder should list the exclusion, if any, along with the reasons thereof. NRL may treat a bid as incomplete if it is not accompanied by above documents and reject such bid without providing any opportunity to the bidder to submit shortfall documents."
+  },
+  {
+   "bbox": [
+    372.24,
+    622.43,
+    453.84,
+    653.62
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3482,
+  "sha256": "39c8741f015ddbd412bff515e152c6644d4158d6a6d28def2126d0783647bfcf",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    521.52,
+    21.36,
+    558.0,
+    63.11
+   ],
+   "label": "header_image",
+   "score": 0.703
+  },
+  {
+   "bbox": [
+    531.36,
+    38.63,
+    544.8,
+    52.31
+   ],
+   "label": "number",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    412.32,
+    79.66,
+    499.92,
+    95.5
+   ],
+   "label": "header",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    198.96,
+    100.3,
+    375.12,
+    114.7
+   ],
+   "label": "paragraph_title",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    74.16,
+    136.05,
+    496.32,
+    161.25
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    74.4,
+    170.12,
+    352.56,
+    183.56
+   ],
+   "label": "text",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    79.44,
+    191.96,
+    568.56,
+    587.63
+   ],
+   "label": "table",
+   "score": 0.997
+  },
+  {
+   "bbox": [
+    187.44,
+    195.08,
+    208.32,
+    206.36
+   ],
+   "label": "inline_formula",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    73.44,
+    597.23,
+    468.48,
+    635.14
+   ],
+   "label": "vision_footnote",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    78.72,
+    654.34,
+    247.68,
+    667.3
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    79.2,
+    676.89,
+    250.32,
+    690.33
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    78.48,
+    703.53,
+    155.04,
+    716.97
+   ],
+   "label": "text",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    372.24,
+    622.43,
+    453.84,
+    653.62
+   ],
+   "label": "image",
+   "score": 0.567
+  },
+  {
+   "bbox": [
+    330.0,
+    648.58,
+    458.16,
+    698.25
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    323.28,
+    698.49,
+    450.24,
+    747.2
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    384.0,
+    704.97,
+    450.48,
+    746.48
+   ],
+   "label": "text",
+   "score": 0.367
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 5,
+ "page_id": "54a05e0e1699993a-p0005",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    79.44,
+    191.96,
+    568.56,
+    587.63
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid.</td><td>✓</td></tr><tr><td>2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable.</td><td>✓</td></tr><tr><td>3. Full set of the tender document with every page duly filled, sealed &amp; signed.</td><td>✓</td></tr><tr><td>4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC.</td><td>✓</td></tr><tr><td>5. Copy of Audited Trading and profit &amp; loss accounts or certificate from CA as proof of turnover to meet the PQC.</td><td>✓</td></tr><tr><td>6. Other certificates/license/proof as stipulated in the PQC requirements (if any)</td><td>✓</td></tr><tr><td>7. Copy of VALID GST Registration Certificate / Number</td><td>✓</td></tr><tr><td>8. Copy of PAN Card</td><td>✓</td></tr><tr><td>9. Copy of PF Registration Certificate</td><td>NA</td></tr><tr><td>10. Copy of ESI Registration Certificate</td><td>NA</td></tr><tr><td>11. Category of MSE registration (UDYAM registration certificate to be submitted) – if applicable</td><td>✓</td></tr><tr><td>12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any)</td><td>✓</td></tr><tr><td>13. Following documents in your letterhead duly signed sealed by authorized signatory: - a) Compliance to Tender (Annexure 11), b) GST Indemnity Bond cum Undertaking (Annexure 10) c) Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) d) Declaration of non-applicability of DMISP Policy (Annexure 5.2)</td><td>✓</td></tr><tr><td>14. Integrity Pact Document duly signed &amp; sealed (if applicable)</td><td>NA</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3. Full set of the tender document with every page duly filled, sealed & signed."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5. Copy of Audited Trading and profit & loss accounts or certificate from CA as proof of turnover to meet the PQC."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6. Other certificates/license/proof as stipulated in the PQC requirements (if any)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7. Copy of VALID GST Registration Certificate / Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8. Copy of PAN Card"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9. Copy of PF Registration Certificate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10. Copy of ESI Registration Certificate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11. Category of MSE registration (UDYAM registration certificate to be submitted) – if applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13. Following documents in your letterhead duly signed sealed by authorized signatory: - a) Compliance to Tender (Annexure 11), b) GST Indemnity Bond cum Undertaking (Annexure 10) c) Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) d) Declaration of non-applicability of DMISP Policy (Annexure 5.2)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14. Integrity Pact Document duly signed & sealed (if applicable)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Checklist For Submission Of Bids\nFollowing documents should be submitted with bids. Bidders are requested to fill this checklist and also to ensure that the applicable details/ documents as mentioned below have been furnished.\nPlease tick (√) the box for the documents to be enclosed with the bid.\nSURAJIT MAHANTA,PROPREITOR\nM/S- GUWAHATI INDUSTRIAL ART\nName of Bidder\nGuwahati Industrial Art\n(Signature of the authorized signatory of bidder with stamp, date & place)\n\nAnnexure 1.1\n1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid. | ✓\n2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable. | ✓\n3. Full set of the tender document with every page duly filled, sealed & signed. | ✓\n4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC. | ✓\n5. Copy of Audited Trading and profit & loss accounts or certificate from CA as proof of turnover to meet the PQC. | ✓\n6. Other certificates/license/proof as stipulated in the PQC requirements (if any) | ✓\n7. Copy of VALID GST Registration Certificate / Number | ✓\n8. Copy of PAN Card | ✓\n9. Copy of PF Registration Certificate | NA\n10. Copy of ESI Registration Certificate | NA\n11. Category of MSE registration (UDYAM registration certificate to be submitted) – if applicable | ✓\n12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any) | ✓\n13. Following documents in your letterhead duly signed sealed by authorized signatory: - a) Compliance to Tender (Annexure 11), b) GST Indemnity Bond cum Undertaking (Annexure 10) c) Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) d) Declaration of non-applicability of DMISP Policy (Annexure 5.2) | ✓\n14. Integrity Pact Document duly signed & sealed (if applicable) | NA\nBidder should list the exclusion, if any, along with the reasons thereof. NRL may treat a bid as incomplete if it is not accompanied by above documents and reject such bid without providing any opportunity to the bidder to submit shortfall documents.\n"
+}

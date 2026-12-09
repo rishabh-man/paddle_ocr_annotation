@@ -1,0 +1,455 @@
+{
+ "answer_key": "31783a3baa9cffdcd214c6893db690410cbbabf92968f4731913cb3470ccafc0",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    200.0,
+    179.0,
+    2278.0,
+    289.0
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(4) Should one or several provisions of this agreement turn out to be invalid, the remainder of this agreement remains valid. In this case, the parties will strive to come to an agreement to their original intentions."
+  },
+  {
+   "bbox": [
+    237.0,
+    514.0,
+    574.0,
+    565.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "For the Principal"
+  },
+  {
+   "bbox": [
+    1389.0,
+    280.0,
+    1814.0,
+    549.0
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "L"
+  },
+  {
+   "bbox": [
+    1369.0,
+    431.0,
+    1742.0,
+    507.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Wisanchy Koe"
+  },
+  {
+   "bbox": [
+    1265.0,
+    491.0,
+    1756.0,
+    531.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "……"
+  },
+  {
+   "bbox": [
+    1248.0,
+    528.0,
+    2025.0,
+    644.0
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "For the Bidder/Contractor/ Supplier\nFew Chants Ainté limited"
+  },
+  {
+   "bbox": [
+    212.0,
+    682.0,
+    832.0,
+    894.0
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "दिगंस दास / DIGANTA DAS\nमुख्य नव्यक्तिगत / वार्षिक\nChief General Manager (Commercial)\nमुसलमानेर/रिक्त/13/18/ N. maqam Refinery Limited\nगोलाघात, अगस्त-जू-14/18/ / Golagnat, Assam-795699\nPlace"
+  },
+  {
+   "bbox": [
+    209.0,
+    865.0,
+    782.0,
+    929.0
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Place"
+  },
+  {
+   "bbox": [
+    1242.0,
+    774.0,
+    2066.0,
+    986.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Witness 1: 02/10/23 Si x Mile\nGruwahati."
+  },
+  {
+   "bbox": [
+    205.0,
+    1124.0,
+    772.0,
+    1173.0
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Date ...................................."
+  },
+  {
+   "bbox": [
+    1246.0,
+    1082.0,
+    2057.0,
+    1270.0
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Witness 2: Zoo Road,\n(Signature/Name/Address) Ghy"
+  },
+  {
+   "bbox": [
+    329.0,
+    378.0,
+    828.0,
+    554.0
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    1643.0,
+    2631.0,
+    2168.0,
+    3093.0
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (2480 x 3506)",
+ "image": {
+  "dpi": 300,
+  "height_px": 3506,
+  "sha256": "0a44b5e123c89b671034665e5374cba883c7862f133a28a442480108e6bfc297",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    200.0,
+    179.0,
+    2278.0,
+    289.0
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    329.0,
+    378.0,
+    828.0,
+    554.0
+   ],
+   "label": "image",
+   "score": 0.629
+  },
+  {
+   "bbox": [
+    237.0,
+    514.0,
+    574.0,
+    565.0
+   ],
+   "label": "text",
+   "score": 0.715
+  },
+  {
+   "bbox": [
+    1389.0,
+    280.0,
+    1814.0,
+    549.0
+   ],
+   "label": "seal",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    1369.0,
+    431.0,
+    1742.0,
+    507.0
+   ],
+   "label": "text",
+   "score": 0.561
+  },
+  {
+   "bbox": [
+    1265.0,
+    491.0,
+    1756.0,
+    531.0
+   ],
+   "label": "text",
+   "score": 0.426
+  },
+  {
+   "bbox": [
+    1249.0,
+    520.0,
+    1894.0,
+    575.0
+   ],
+   "label": "text",
+   "score": 0.482
+  },
+  {
+   "bbox": [
+    1248.0,
+    528.0,
+    2025.0,
+    644.0
+   ],
+   "label": "text",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    1250.0,
+    571.0,
+    2025.0,
+    642.0
+   ],
+   "label": "text",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    300.0,
+    676.0,
+    743.0,
+    725.0
+   ],
+   "label": "paragraph_title",
+   "score": 0.438
+  },
+  {
+   "bbox": [
+    346.0,
+    719.0,
+    707.0,
+    760.0
+   ],
+   "label": "text",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    280.0,
+    737.0,
+    772.0,
+    791.0
+   ],
+   "label": "text",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    212.0,
+    682.0,
+    832.0,
+    894.0
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    221.0,
+    775.0,
+    834.0,
+    819.0
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    220.0,
+    812.0,
+    833.0,
+    859.0
+   ],
+   "label": "text",
+   "score": 0.481
+  },
+  {
+   "bbox": [
+    209.0,
+    869.0,
+    323.0,
+    915.0
+   ],
+   "label": "text",
+   "score": 0.325
+  },
+  {
+   "bbox": [
+    209.0,
+    865.0,
+    782.0,
+    929.0
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    1246.0,
+    759.0,
+    2066.0,
+    912.0
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    1242.0,
+    774.0,
+    2066.0,
+    986.0
+   ],
+   "label": "text",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    1247.0,
+    896.0,
+    1760.0,
+    984.0
+   ],
+   "label": "text",
+   "score": 0.429
+  },
+  {
+   "bbox": [
+    205.0,
+    1124.0,
+    772.0,
+    1173.0
+   ],
+   "label": "text",
+   "score": 0.671
+  },
+  {
+   "bbox": [
+    1248.0,
+    1101.0,
+    2053.0,
+    1180.0
+   ],
+   "label": "text",
+   "score": 0.447
+  },
+  {
+   "bbox": [
+    1246.0,
+    1082.0,
+    2057.0,
+    1270.0
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    1249.0,
+    1174.0,
+    1734.0,
+    1234.0
+   ],
+   "label": "text",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    1252.0,
+    1169.0,
+    1945.0,
+    1266.0
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    1643.0,
+    2631.0,
+    2168.0,
+    3093.0
+   ],
+   "label": "image",
+   "score": 0.489
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 236,
+ "page_id": "c5fbca510b61714a-p0236",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "(4) Should one or several provisions of this agreement turn out to be invalid, the remainder of this agreement remains valid. In this case, the parties will strive to come to an agreement to their original intentions.\nFor the Principal\nL\nWisanchy Koe\n……\nFor the Bidder/Contractor/ Supplier\nFew Chants Ainté limited\nदिगंस दास / DIGANTA DAS\nमुख्य नव्यक्तिगत / वार्षिक\nChief General Manager (Commercial)\nमुसलमानेर/रिक्त/13/18/ N. maqam Refinery Limited\nगोलाघात, अगस्त-जू-14/18/ / Golagnat, Assam-795699\nPlace\nPlace\nWitness 1: 02/10/23 Si x Mile\nGruwahati.\nDate ....................................\nWitness 2: Zoo Road,\n(Signature/Name/Address) Ghy\n\n"
+}

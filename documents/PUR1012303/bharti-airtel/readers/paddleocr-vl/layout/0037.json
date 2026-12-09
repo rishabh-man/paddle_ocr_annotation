@@ -1,0 +1,642 @@
+{
+ "answer_key": "36dcb7a7ecf579e97bff6449124c6a8105eedebe437930b4242f43958eeaa1c1",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    259.38,
+    167.04,
+    388.71,
+    180.24
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "P.O. No. : PO00007413 / 1\nDate: 07.09.2021"
+  },
+  {
+   "bbox": [
+    416.07,
+    167.28,
+    499.33,
+    180.48
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": ""
+  },
+  {
+   "bbox": [
+    79.18,
+    191.04,
+    168.2,
+    204.23
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Madam / Dear Sir,"
+  },
+  {
+   "bbox": [
+    79.18,
+    222.95,
+    405.03,
+    236.63
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Purchase Order for Internet Leased Lines at DC and DR locations"
+  },
+  {
+   "bbox": [
+    78.46,
+    260.87,
+    496.45,
+    302.15
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "We refer to RFP no. SBI/GITC/NW & Comm/2021/2022/775 dated 26.06.2021, amendment thereto vide Corrigendum No.-1 dated 13.07.2021 and the online reverse auction conducted on 06.08.2021."
+  },
+  {
+   "bbox": [
+    78.22,
+    314.15,
+    494.05,
+    367.91
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "2. We are pleased to place the PO for Internet Leased line at our DC Rabale and DR Gachibowli with bandwidth of 10 Gbps each with dual last mile from different service providers and DDoS scrubbing service as per the new RFP terms and conditions effective from 01.09.2021. The rates discovered through reverse auction are as given below:"
+  },
+  {
+   "bbox": [
+    77.5,
+    479.51,
+    498.13,
+    519.11
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "(7 Seven Cove Sixty-infant Red Camp for 5 Years for 50% loca\n3. Execute SLA with the new terms and conditions mentioned in the RFP as per Bank's SLA\nformat which has been shared in the RFP."
+  },
+  {
+   "bbox": [
+    76.3,
+    531.59,
+    331.37,
+    545.75
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "4. Please acknowledge the receipt this purchase order."
+  },
+  {
+   "bbox": [
+    76.06,
+    566.63,
+    151.41,
+    584.39
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Yours faithfully,"
+  },
+  {
+   "bbox": [
+    75.1,
+    622.78,
+    237.07,
+    658.54
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Asst. General Manager (NW&C)\neu"
+  },
+  {
+   "bbox": [
+    40.07,
+    25.68,
+    164.36,
+    74.64
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    435.26,
+    31.92,
+    537.48,
+    78.96
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "भारतीय स्टेट बैंक\nभारतीय स्टेट बैंक\nSTATE BANK OF INDIA"
+  },
+  {
+   "bbox": [
+    78.46,
+    102.48,
+    197.0,
+    154.56
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Limited,\n6th Floor, Mindspace,\nInterface 7, Malad West, Mumbai - 400064."
+  },
+  {
+   "bbox": [
+    79.66,
+    378.47,
+    497.89,
+    478.55
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "Location | Item description | Bandwidth | Contract period | Rate per annum | Rate for 5 years\nDC Rabale | Internet Leased Line with dual last mile from different service provider with DDoS 1:10 scrubbing services | 10 Gbps | 5 Years |  | \nDR Gachibowli | -DO- | 10 Gbps | 5 Years |  | \nTotal for 5 years at both locations | 7,68,00,000"
+  },
+  {
+   "bbox": [
+    212.35,
+    639.82,
+    237.55,
+    656.38
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    232.27,
+    689.98,
+    310.25,
+    757.42
+   ],
+   "id": "p016",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    284.34,
+    722.62,
+    376.48,
+    779.02
+   ],
+   "id": "p017",
+   "label": "footer",
+   "order": null,
+   "text": "वेधिक सू. प्रौ. केंद्र,\nवेतविकी एवं संचार\nपहिली मंजील, डि खंड,\nसेक्टर-11, सी.बी.डी. बेलापुर,\nनवी मुंबई -400 614."
+  },
+  {
+   "bbox": [
+    158.37,
+    722.86,
+    251.7,
+    779.5
+   ],
+   "id": "p018",
+   "label": "footer",
+   "order": null,
+   "text": "स्टेट बैंक वैश्विक सू. प्रौ.\nनेटवर्किंग आणि संप्रेषण\nपहिला मजला, डि विंग,\nसेक्टर-११, सी.बी.डी. बेलापूर, नवी मुंबई -४०० ६१४."
+  },
+  {
+   "bbox": [
+    410.79,
+    723.82,
+    509.41,
+    778.3
+   ],
+   "id": "p019",
+   "label": "footer",
+   "order": null,
+   "text": "iT.T. Central,\nNetworking & Communication\n1st Floor, \"D\" Wing, Sector - 11,\nC.B.D. Belapur,\nNavi Mumbai - 400 614."
+  },
+  {
+   "bbox": [
+    52.07,
+    724.06,
+    129.81,
+    760.3
+   ],
+   "id": "p020",
+   "label": "footer",
+   "order": null,
+   "text": "bank.sbi\n022 2753 7730\ndgmit.nw@sbi.co.in"
+  },
+  {
+   "bbox": [
+    261.3,
+    757.18,
+    282.18,
+    772.54
+   ],
+   "id": "p021",
+   "label": "number",
+   "order": null,
+   "text": "99"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3301,
+  "sha256": "f070707db1c526d50d4d061f77f473e27e18466c5224f0b104b5f41103b732de",
+  "variant": "original",
+  "width_px": 2271
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    40.07,
+    25.68,
+    164.36,
+    74.64
+   ],
+   "label": "header_image",
+   "score": 0.826
+  },
+  {
+   "bbox": [
+    436.94,
+    32.64,
+    508.21,
+    47.52
+   ],
+   "label": "header",
+   "score": 0.373
+  },
+  {
+   "bbox": [
+    435.26,
+    31.92,
+    537.48,
+    78.96
+   ],
+   "label": "header",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    78.46,
+    102.48,
+    197.0,
+    154.56
+   ],
+   "label": "header",
+   "score": 0.782
+  },
+  {
+   "bbox": [
+    259.38,
+    167.04,
+    388.71,
+    180.24
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    416.07,
+    167.28,
+    499.33,
+    180.48
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    79.18,
+    191.04,
+    168.2,
+    204.23
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    79.18,
+    222.95,
+    405.03,
+    236.63
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    78.46,
+    260.87,
+    496.45,
+    302.15
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    78.22,
+    314.15,
+    494.05,
+    367.91
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    79.66,
+    378.47,
+    497.89,
+    478.55
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    77.5,
+    479.51,
+    498.13,
+    519.11
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    76.3,
+    531.59,
+    331.37,
+    545.75
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    76.06,
+    566.63,
+    151.41,
+    584.39
+   ],
+   "label": "text",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    74.86,
+    623.5,
+    234.43,
+    637.9
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    75.1,
+    622.78,
+    237.07,
+    658.54
+   ],
+   "label": "text",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    212.35,
+    639.82,
+    237.55,
+    656.38
+   ],
+   "label": "image",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    52.07,
+    724.06,
+    129.81,
+    760.3
+   ],
+   "label": "footer",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    158.37,
+    722.86,
+    251.7,
+    779.5
+   ],
+   "label": "footer",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    232.27,
+    689.98,
+    310.25,
+    757.42
+   ],
+   "label": "footer_image",
+   "score": 0.563
+  },
+  {
+   "bbox": [
+    261.3,
+    757.18,
+    282.18,
+    772.54
+   ],
+   "label": "number",
+   "score": 0.449
+  },
+  {
+   "bbox": [
+    284.34,
+    722.62,
+    376.48,
+    779.02
+   ],
+   "label": "footer",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    410.79,
+    723.82,
+    509.41,
+    778.3
+   ],
+   "label": "footer",
+   "score": 0.83
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 37,
+ "page_id": "c5fbca510b61714a-p0037",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    79.66,
+    378.47,
+    497.89,
+    478.55
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>Location</td><td>Item description</td><td>Bandwidth</td><td>Contract period</td><td>Rate per annum</td><td>Rate for 5 years</td></tr><tr><td>DC Rabale</td><td>Internet Leased Line with dual last mile from different service provider with DDoS 1:10 scrubbing services</td><td>10 Gbps</td><td>5 Years</td><td></td><td></td></tr><tr><td>DR Gachibowli</td><td>-DO-</td><td>10 Gbps</td><td>5 Years</td><td></td><td></td></tr><tr><td colspan=\"5\">Total for 5 years at both locations</td><td>7,68,00,000</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate per annum"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate for 5 years"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DC Rabale"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Internet Leased Line with dual last mile from different service provider with DDoS 1:10 scrubbing services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 Gbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 Years"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DR Gachibowli"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-DO-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 Gbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 Years"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Total for 5 years at both locations"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,68,00,000"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "P.O. No. : PO00007413 / 1\nDate: 07.09.2021\n\nMadam / Dear Sir,\nPurchase Order for Internet Leased Lines at DC and DR locations\nWe refer to RFP no. SBI/GITC/NW & Comm/2021/2022/775 dated 26.06.2021, amendment thereto vide Corrigendum No.-1 dated 13.07.2021 and the online reverse auction conducted on 06.08.2021.\n2. We are pleased to place the PO for Internet Leased line at our DC Rabale and DR Gachibowli with bandwidth of 10 Gbps each with dual last mile from different service providers and DDoS scrubbing service as per the new RFP terms and conditions effective from 01.09.2021. The rates discovered through reverse auction are as given below:\n(7 Seven Cove Sixty-infant Red Camp for 5 Years for 50% loca\n3. Execute SLA with the new terms and conditions mentioned in the RFP as per Bank's SLA\nformat which has been shared in the RFP.\n4. Please acknowledge the receipt this purchase order.\nYours faithfully,\nAsst. General Manager (NW&C)\neu\n\nभारतीय स्टेट बैंक\nभारतीय स्टेट बैंक\nSTATE BANK OF INDIA\nBharti Airtel Limited,\n6th Floor, Mindspace,\nInterface 7, Malad West, Mumbai - 400064.\nLocation | Item description | Bandwidth | Contract period | Rate per annum | Rate for 5 years\nDC Rabale | Internet Leased Line with dual last mile from different service provider with DDoS 1:10 scrubbing services | 10 Gbps | 5 Years |  | \nDR Gachibowli | -DO- | 10 Gbps | 5 Years |  | \nTotal for 5 years at both locations | 7,68,00,000\n\n\nवेधिक सू. प्रौ. केंद्र,\nवेतविकी एवं संचार\nपहिली मंजील, डि खंड,\nसेक्टर-11, सी.बी.डी. बेलापुर,\nनवी मुंबई -400 614.\nस्टेट बैंक वैश्विक सू. प्रौ.\nनेटवर्किंग आणि संप्रेषण\nपहिला मजला, डि विंग,\nसेक्टर-११, सी.बी.डी. बेलापूर, नवी मुंबई -४०० ६१४.\niT.T. Central,\nNetworking & Communication\n1st Floor, \"D\" Wing, Sector - 11,\nC.B.D. Belapur,\nNavi Mumbai - 400 614.\nbank.sbi\n022 2753 7730\ndgmit.nw@sbi.co.in\n99"
+}

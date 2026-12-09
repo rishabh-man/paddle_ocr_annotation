@@ -1,0 +1,245 @@
+{
+ "answer_key": "ecd1b2a04238f092f67771dbc83b918b4997f8c6b8a57e98198821ac38b5da3a",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    67.68,
+    723.02,
+    209.04,
+    745.57
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "# Attach copy\n## Attach cancelled cheque copy."
+  },
+  {
+   "bbox": [
+    75.84,
+    44.63,
+    398.64,
+    75.59
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604"
+  },
+  {
+   "bbox": [
+    483.6,
+    74.15,
+    544.32,
+    88.31
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 2"
+  },
+  {
+   "bbox": [
+    267.6,
+    87.59,
+    342.24,
+    102.71
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bidder Details"
+  },
+  {
+   "bbox": [
+    71.28,
+    109.18,
+    565.44,
+    717.98
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    439.2,
+    802.69,
+    581.28,
+    815.16
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 18 of 76"
+  },
+  {
+   "bbox": [
+    33.12,
+    805.09,
+    72.24,
+    817.08
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "51a58037e449374c6fe723605e8183a7f3f9f17581b8aaa90f2c75ac8da87651",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    76.32,
+    46.31,
+    121.92,
+    59.27
+   ],
+   "label": "header",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    75.84,
+    44.63,
+    398.64,
+    75.59
+   ],
+   "label": "header",
+   "score": 0.614
+  },
+  {
+   "bbox": [
+    76.32,
+    60.47,
+    216.72,
+    74.63
+   ],
+   "label": "text",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    483.6,
+    74.15,
+    544.32,
+    88.31
+   ],
+   "label": "header",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    267.6,
+    87.59,
+    342.24,
+    102.71
+   ],
+   "label": "figure_title",
+   "score": 0.78
+  },
+  {
+   "bbox": [
+    71.28,
+    109.18,
+    565.44,
+    717.98
+   ],
+   "label": "table",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    437.76,
+    612.63,
+    521.28,
+    689.66
+   ],
+   "label": "image",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    68.88,
+    719.66,
+    127.44,
+    731.42
+   ],
+   "label": "text",
+   "score": 0.468
+  },
+  {
+   "bbox": [
+    67.68,
+    723.02,
+    209.04,
+    745.57
+   ],
+   "label": "text",
+   "score": 0.529
+  },
+  {
+   "bbox": [
+    33.12,
+    805.09,
+    72.24,
+    817.08
+   ],
+   "label": "footer",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    439.2,
+    802.69,
+    581.28,
+    815.16
+   ],
+   "label": "footer",
+   "score": 0.963
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 35,
+ "page_id": "7605d34cd44d7082-p0035",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    71.28,
+    109.18,
+    565.44,
+    717.98
+   ],
+   "block": "p005",
+   "html": "Name of the Bidder.\nMODERN MACHINERY MART\n18, Netaji Submar Road\nKollcuta\nPIN: 700001\nAddress Place of business\n(Office from where GST\ninvoice will be raised if different from above)\n—SAME —\nPIN:\nContact Person for bid\nName & designation: A.K. Damani — Partner\nS.M. Damani — Partner\nEmail ID: mm_mart@rediffmail.com\nMobile: 9831713982 / 9830145540\nNature of Business\nManufacturing\nConstitution / Legal status\n(Prop. / Co./PSU/Govt etc.)\nPartnership\nNRL Vendor Code\n(if available)\nPAN\n(mandatory #)\nAAEFM9702F\nGSTN\n(if registered #)\n19AAEFM9702F128\nCIN\n(if available #)\nPF regn.\n(if registered #)\nESIC regn.\n(if registered #)\nBANK A/C & IFSC\n(##)\nALREDAY SUBMITTED\nUDYAM (MSME)\nNo. :\nMicro ☐ / Small ☐ / Medium ☐\nService ☐ / Manufacturing ☐ / Trading ☐\n(if available #)\nAuthorised Signatory\nName & designation: A.K. Damani\nDate: 23/05/2026\nPlace: Kolkale\n<img src=\"imgs/img_in_image_box_1824_2553_2172_2874.jpg\" alt=\"Image\"\" />",
+   "rows": []
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "# Attach copy\n## Attach cancelled cheque copy.\nJob Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604\nAnnexure 2\nBidder Details\n\nTender: PUR1011604 Page 18 of 76\nSys. Gen."
+}

@@ -1,0 +1,772 @@
+{
+ "answer_key": "cff3bfb29a8e8604e97b86c54bd410442c8fed16e1018b2b092005bf77ae4797",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    212.64,
+    71.28,
+    344.64,
+    85.44
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Schedule of Rates"
+  },
+  {
+   "bbox": [
+    51.6,
+    95.04,
+    244.8,
+    107.04
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Plant: 9800 ,Bongaigaon Refinery"
+  },
+  {
+   "bbox": [
+    51.12,
+    180.24,
+    458.64,
+    193.2
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "WORK ORDER ITEM 00010 SERVICES FOR DISMANTLING, ERECTION, INST"
+  },
+  {
+   "bbox": [
+    51.6,
+    224.88,
+    83.52,
+    234.72
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "00010"
+  },
+  {
+   "bbox": [
+    51.84,
+    234.96,
+    215.76,
+    258.24
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "SERVICES FOR INSTALLATION & COMMISSIONING OF HT/LT PANELS"
+  },
+  {
+   "bbox": [
+    51.84,
+    267.84,
+    143.52,
+    278.64
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "00020 CEL10001XX"
+  },
+  {
+   "bbox": [
+    50.88,
+    276.96,
+    270.96,
+    356.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "HT CABLE DISCONNECTIONDisconnection of\nHT cables of following sizes at one end\nandreconnecting it at same place or\nanother place after dressingand\ncleaning the terminals all complete\nwith labour and materials asper the\ndirection of the the Engineer-in-Charge."
+  },
+  {
+   "bbox": [
+    51.12,
+    365.52,
+    262.32,
+    389.52
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "00030 CEL1000103    16.000\nOverall diameter >55 MM but upto 75 MM"
+  },
+  {
+   "bbox": [
+    50.88,
+    440.4,
+    262.32,
+    464.16
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "00040 CEL1000104                 4.000\nOverall diameter > 75 MM\nEA             375.70         6,011.20\n    Rs.THREE    Rs.SIX THOUSAND\n    HUNDRED     ELEVEN & PAISE\nSEVENTY-FIVE &        TWENTY ONLY\n    PAISE SEVENTY\n        ONLY"
+  },
+  {
+   "bbox": [
+    283.68,
+    365.76,
+    490.08,
+    431.76
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": ""
+  },
+  {
+   "bbox": [
+    284.16,
+    440.4,
+    491.04,
+    496.08
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "EA 500.93 2,003.72\nRs.FIVE HUNDRED Rs.TWO THOUSAND\n& PAISE THREE & PAISE\nNINETY-THREE SEVENTY-TWO ONLY\nONLY"
+  },
+  {
+   "bbox": [
+    51.6,
+    506.4,
+    142.8,
+    516.72
+   ],
+   "id": "p012",
+   "label": "paragraph_title",
+   "order": 12,
+   "text": "00050 CEL10002XX"
+  },
+  {
+   "bbox": [
+    51.12,
+    516.24,
+    271.68,
+    594.24
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "LT CABLE DISCONNECTIONDisconnection of\nLT cables of following sizes at one end\nandreconnecting it at same place or\nanother place after dressing\nandcleaning the terminals all complete\nwith labour and materials asper the\ndirection of the the Engineer-in-Charge."
+  },
+  {
+   "bbox": [
+    52.08,
+    602.64,
+    262.32,
+    626.64
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "00060 CEL1000201    100.000\n    Overall diameter upto 35 MM"
+  },
+  {
+   "bbox": [
+    61.2,
+    668.64,
+    249.84,
+    707.04
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)"
+  },
+  {
+   "bbox": [
+    79.2,
+    705.36,
+    234.24,
+    714.24
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": ""
+  },
+  {
+   "bbox": [
+    282.48,
+    603.84,
+    296.4,
+    613.44
+   ],
+   "id": "p017",
+   "label": "paragraph_title",
+   "order": 17,
+   "text": "FA"
+  },
+  {
+   "bbox": [
+    287.52,
+    601.44,
+    488.64,
+    647.76
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "LA                91.13        9,113.00\n    Rs.NINETY-ONE &                  Rs.NINE\n        PAISE THIRTEEN         THOUSAND ONE\n            ONLY             HUNDRED"
+  },
+  {
+   "bbox": [
+    323.28,
+    655.68,
+    495.36,
+    701.04
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "MS B.R. CONSTRUCTION\nAgency\nPARTNER\npage 4\nGuarantor"
+  },
+  {
+   "bbox": [
+    51.6,
+    20.88,
+    182.88,
+    41.04
+   ],
+   "id": "p020",
+   "label": "header",
+   "order": null,
+   "text": "Vendor No. 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    345.6,
+    20.88,
+    420.48,
+    41.04
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "0.0, 00... 24976719\nDate:12.01.2017"
+  },
+  {
+   "bbox": [
+    51.36,
+    125.28,
+    486.72,
+    154.56
+   ],
+   "id": "p022",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    115.2,
+    637.2,
+    184.32,
+    663.84
+   ],
+   "id": "p023",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "77cd6111c8add3d934bfa8173fa30c96b6133475c05eb053fed1c66a4f243b16",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    51.84,
+    21.36,
+    126.0,
+    30.0
+   ],
+   "label": "header",
+   "score": 0.565
+  },
+  {
+   "bbox": [
+    51.6,
+    20.88,
+    182.88,
+    41.04
+   ],
+   "label": "header",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    346.56,
+    21.36,
+    418.56,
+    29.76
+   ],
+   "label": "header",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    345.6,
+    20.88,
+    420.48,
+    41.04
+   ],
+   "label": "header",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    346.32,
+    32.64,
+    410.88,
+    40.56
+   ],
+   "label": "header",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    212.64,
+    71.28,
+    344.64,
+    85.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.738
+  },
+  {
+   "bbox": [
+    51.6,
+    95.04,
+    244.8,
+    107.04
+   ],
+   "label": "text",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    51.36,
+    125.28,
+    486.72,
+    154.56
+   ],
+   "label": "table",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    446.16,
+    128.88,
+    483.84,
+    139.44
+   ],
+   "label": "text",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    51.12,
+    180.24,
+    458.64,
+    193.2
+   ],
+   "label": "text",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    51.6,
+    224.88,
+    83.52,
+    234.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    51.84,
+    234.96,
+    215.76,
+    258.24
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    51.84,
+    267.84,
+    143.52,
+    278.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    50.88,
+    276.96,
+    270.96,
+    356.4
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    51.36,
+    366.0,
+    142.8,
+    376.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.386
+  },
+  {
+   "bbox": [
+    224.64,
+    366.24,
+    261.12,
+    376.56
+   ],
+   "label": "text",
+   "score": 0.366
+  },
+  {
+   "bbox": [
+    51.12,
+    365.52,
+    262.32,
+    389.52
+   ],
+   "label": "text",
+   "score": 0.722
+  },
+  {
+   "bbox": [
+    50.88,
+    440.4,
+    262.32,
+    464.16
+   ],
+   "label": "text",
+   "score": 0.546
+  },
+  {
+   "bbox": [
+    282.24,
+    367.2,
+    298.08,
+    376.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    283.68,
+    365.76,
+    490.08,
+    431.76
+   ],
+   "label": "text",
+   "score": 0.631
+  },
+  {
+   "bbox": [
+    390.24,
+    365.28,
+    489.12,
+    411.6
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    282.48,
+    442.08,
+    296.4,
+    452.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    284.16,
+    440.4,
+    491.04,
+    496.08
+   ],
+   "label": "text",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    51.6,
+    506.4,
+    142.8,
+    516.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    51.12,
+    516.24,
+    271.68,
+    594.24
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    52.08,
+    603.12,
+    142.08,
+    614.4
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    220.08,
+    603.36,
+    260.88,
+    614.16
+   ],
+   "label": "text",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    52.08,
+    602.64,
+    262.32,
+    626.64
+   ],
+   "label": "text",
+   "score": 0.871
+  },
+  {
+   "bbox": [
+    56.4,
+    616.08,
+    208.32,
+    626.64
+   ],
+   "label": "text",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    115.2,
+    637.2,
+    184.32,
+    663.84
+   ],
+   "label": "image",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    61.2,
+    668.64,
+    249.84,
+    707.04
+   ],
+   "label": "text",
+   "score": 0.824
+  },
+  {
+   "bbox": [
+    79.2,
+    705.36,
+    234.24,
+    714.24
+   ],
+   "label": "text",
+   "score": 0.51
+  },
+  {
+   "bbox": [
+    282.48,
+    603.84,
+    296.4,
+    613.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    287.52,
+    601.44,
+    488.64,
+    647.76
+   ],
+   "label": "text",
+   "score": 0.71
+  },
+  {
+   "bbox": [
+    326.4,
+    656.64,
+    411.36,
+    668.16
+   ],
+   "label": "text",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    323.52,
+    655.68,
+    414.72,
+    702.0
+   ],
+   "label": "text",
+   "score": 0.54
+  },
+  {
+   "bbox": [
+    323.28,
+    655.68,
+    495.36,
+    701.04
+   ],
+   "label": "text",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    464.88,
+    659.76,
+    494.88,
+    670.08
+   ],
+   "label": "text",
+   "score": 0.468
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 42,
+ "page_id": "8da967d430e3c03d-p0042",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    51.36,
+    125.28,
+    486.72,
+    154.56
+   ],
+   "block": "p022",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Schedule of Rates\nPlant: 9800 ,Bongaigaon Refinery\nWORK ORDER ITEM 00010 SERVICES FOR DISMANTLING, ERECTION, INST\n00010\nSERVICES FOR INSTALLATION & COMMISSIONING OF HT/LT PANELS\n00020 CEL10001XX\nHT CABLE DISCONNECTIONDisconnection of\nHT cables of following sizes at one end\nandreconnecting it at same place or\nanother place after dressingand\ncleaning the terminals all complete\nwith labour and materials asper the\ndirection of the the Engineer-in-Charge.\n00030 CEL1000103    16.000\nOverall diameter >55 MM but upto 75 MM\n00040 CEL1000104                 4.000\nOverall diameter > 75 MM\nEA             375.70         6,011.20\n    Rs.THREE    Rs.SIX THOUSAND\n    HUNDRED     ELEVEN & PAISE\nSEVENTY-FIVE &        TWENTY ONLY\n    PAISE SEVENTY\n        ONLY\n\nEA 500.93 2,003.72\nRs.FIVE HUNDRED Rs.TWO THOUSAND\n& PAISE THREE & PAISE\nNINETY-THREE SEVENTY-TWO ONLY\nONLY\n00050 CEL10002XX\nLT CABLE DISCONNECTIONDisconnection of\nLT cables of following sizes at one end\nandreconnecting it at same place or\nanother place after dressing\nandcleaning the terminals all complete\nwith labour and materials asper the\ndirection of the the Engineer-in-Charge.\n00060 CEL1000201    100.000\n    Overall diameter upto 35 MM\nKISHORE KUMAR DUTTA\nB.E (Civil)\n\nFA\nLA                91.13        9,113.00\n    Rs.NINETY-ONE &                  Rs.NINE\n        PAISE THIRTEEN         THOUSAND ONE\n            ONLY             HUNDRED\nMS B.R. CONSTRUCTION\nAgency\nPARTNER\npage 4\nGuarantor\nVendor No. 11106446\nContractor Name: B.R. CONSTRUCTION\n0.0, 00... 24976719\nDate:12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n"
+}

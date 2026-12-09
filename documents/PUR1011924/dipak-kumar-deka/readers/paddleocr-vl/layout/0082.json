@@ -1,0 +1,297 @@
+{
+ "answer_key": "85a72e657da27dc84bb5898d8c28c8624e6f56f12bd372a64c89a5df4fca12d0",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    361.8,
+    119.5,
+    501.19,
+    153.81
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "For MAYANK SOMANI AND CO\nChartered Accountants\n(Firm Regn No.: 0328645E)"
+  },
+  {
+   "bbox": [
+    307.1,
+    154.05,
+    387.47,
+    233.96
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "MAYANK SOMAN A CO.\nPHROAD\nDERGAON 78514\n(ASSAM)\nCHITERED ACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    396.83,
+    160.29,
+    510.31,
+    215.24
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "23/10/2025"
+  },
+  {
+   "bbox": [
+    52.3,
+    233.24,
+    131.72,
+    244.27
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Place :DERGAON"
+  },
+  {
+   "bbox": [
+    53.02,
+    244.27,
+    129.8,
+    254.35
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Date : 23/10/2025"
+  },
+  {
+   "bbox": [
+    53.26,
+    253.87,
+    183.3,
+    265.87
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "UDIN : 25066959BMJFLL1776"
+  },
+  {
+   "bbox": [
+    382.19,
+    223.64,
+    489.44,
+    256.03
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "(MAYANK SOMANI)\nPROPRIETOR\nMembership No: 066959"
+  },
+  {
+   "bbox": [
+    60.46,
+    14.88,
+    554.69,
+    112.78
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "4 | Others | According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement"
+  },
+  {
+   "bbox": [
+    25.43,
+    279.55,
+    575.33,
+    841.52
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "5712d67287e91c005eb04a3d070e3bd19ddd871b59d2176507276e82d9a6a4f6",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    60.46,
+    14.88,
+    554.69,
+    112.78
+   ],
+   "label": "table",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    361.8,
+    119.5,
+    501.19,
+    153.81
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    307.1,
+    154.05,
+    387.47,
+    233.96
+   ],
+   "label": "seal",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    396.83,
+    160.29,
+    510.31,
+    215.24
+   ],
+   "label": "text",
+   "score": 0.845
+  },
+  {
+   "bbox": [
+    52.3,
+    233.24,
+    131.72,
+    244.27
+   ],
+   "label": "text",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    53.02,
+    244.27,
+    129.8,
+    254.35
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    53.26,
+    253.87,
+    183.3,
+    265.87
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    393.23,
+    223.64,
+    478.88,
+    243.31
+   ],
+   "label": "text",
+   "score": 0.374
+  },
+  {
+   "bbox": [
+    382.19,
+    223.64,
+    489.44,
+    256.03
+   ],
+   "label": "text",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    404.02,
+    236.36,
+    466.88,
+    245.95
+   ],
+   "label": "text",
+   "score": 0.327
+  },
+  {
+   "bbox": [
+    381.47,
+    245.47,
+    489.68,
+    256.75
+   ],
+   "label": "text",
+   "score": 0.449
+  },
+  {
+   "bbox": [
+    25.43,
+    279.55,
+    575.33,
+    841.52
+   ],
+   "label": "image",
+   "score": 0.421
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 82,
+ "page_id": "85999b0380b67fee-p0082",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    60.46,
+    14.88,
+    554.69,
+    112.78
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>4</td><td>Others</td><td>According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Others"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "For MAYANK SOMANI AND CO\nChartered Accountants\n(Firm Regn No.: 0328645E)\nMAYANK SOMAN A CO.\nPHROAD\nDERGAON 78514\n(ASSAM)\nCHITERED ACCOUNTANTS\n23/10/2025\nPlace :DERGAON\nDate : 23/10/2025\nUDIN : 25066959BMJFLL1776\n(MAYANK SOMANI)\nPROPRIETOR\nMembership No: 066959\n4 | Others | According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement\n"
+}

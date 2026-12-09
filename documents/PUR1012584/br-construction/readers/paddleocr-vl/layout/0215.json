@@ -1,0 +1,718 @@
+{
+ "answer_key": "81ee0ea1ae4397dfd69c042796cda5073ee331679af9239dc85c50fa26475555",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    513.36,
+    88.8,
+    584.64,
+    101.28
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure 4.2"
+  },
+  {
+   "bbox": [
+    251.04,
+    100.32,
+    325.2,
+    112.32
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "FORMAT- 2AA"
+  },
+  {
+   "bbox": [
+    120.72,
+    112.56,
+    489.6,
+    126.0
+   ],
+   "id": "p003",
+   "label": "doc_title",
+   "order": 3,
+   "text": "Format for calculation of Local Content in Goods/Services/Works/EPC Contracts:"
+  },
+  {
+   "bbox": [
+    26.88,
+    135.6,
+    540.96,
+    163.2
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "All figures should only be in terms of percentage (%) of total quoted price. Actual prices must not be mentioned here."
+  },
+  {
+   "bbox": [
+    27.12,
+    477.36,
+    455.52,
+    489.36
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Note: This undertaking shall be certified by the authorized signatory of the bidder having the Power of Attorney."
+  },
+  {
+   "bbox": [
+    20.64,
+    498.0,
+    510.0,
+    521.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "# Exchange rate as per RBI reference rate prevailing on the on the date of notice inviting tender (NIT) shall be considered for the calculation of Local Content in INR."
+  },
+  {
+   "bbox": [
+    385.92,
+    521.52,
+    460.8,
+    552.0
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    31.92,
+    568.56,
+    105.84,
+    580.8
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Name of Bidder"
+  },
+  {
+   "bbox": [
+    354.24,
+    562.8,
+    527.28,
+    588.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "(Signature of the authorised signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    32.64,
+    48.72,
+    522.0,
+    76.08
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : AMC for Operation & Maintenance of Electrical System at CISF Complex, Dhansiri Nagar & any other location(s) under T&E Department, NRL."
+  },
+  {
+   "bbox": [
+    32.4,
+    72.24,
+    183.12,
+    84.24
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender No. : PUR1012584"
+  },
+  {
+   "bbox": [
+    28.08,
+    175.2,
+    553.68,
+    467.04
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": " | Domestic | Imported | Total | Local content in %\n | Imported Items (Including all custom duties) | Locally Sourced Imported Items from resellers or distributors (Inclusive of taxes) | License, royalties, technical expertise etc. sourced from outside India |  | \nA | B | B1 | B2 | C = A+B+B1+B2 | D = (A ÷ C) x 100%\nA | Cost component I. Material used / Direct Material cost (in % only) |  |  |  | X |  | \nII. Personnel, consultant, labour cost (in % only) |  |  |  |  |  | \nIII. Other services, production, overhead cost (in % only) |  |  |  |  |  | \nIV. Total cost (I to III) (in % only) |  |  |  |  |  | \nB | Taxes and Duties (in % only) | Excluding net domestic indirect taxes |  |  |  |  | \nC | Total quoted price (in % only) |  |  |  |  | 100% | "
+  },
+  {
+   "bbox": [
+    447.6,
+    770.88,
+    600.72,
+    782.64
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012584 Page 55 of 160"
+  },
+  {
+   "bbox": [
+    10.56,
+    771.12,
+    49.92,
+    782.64
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "cb3d87c108a28b80d1a4e40c9c851e85589027b89f5b04860a6987de3dc00a0c",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    31.92,
+    49.92,
+    75.6,
+    61.68
+   ],
+   "label": "header",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    32.64,
+    48.72,
+    522.0,
+    76.08
+   ],
+   "label": "header",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    32.4,
+    72.24,
+    183.12,
+    84.24
+   ],
+   "label": "header",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    513.36,
+    88.8,
+    584.64,
+    101.28
+   ],
+   "label": "text",
+   "score": 0.799
+  },
+  {
+   "bbox": [
+    251.04,
+    100.32,
+    325.2,
+    112.32
+   ],
+   "label": "doc_title",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    120.72,
+    112.56,
+    489.6,
+    126.0
+   ],
+   "label": "doc_title",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    26.88,
+    135.6,
+    540.96,
+    163.2
+   ],
+   "label": "paragraph_title",
+   "score": 0.615
+  },
+  {
+   "bbox": [
+    28.08,
+    175.2,
+    553.68,
+    467.04
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    27.12,
+    477.36,
+    455.52,
+    489.36
+   ],
+   "label": "text",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    20.64,
+    498.0,
+    510.0,
+    521.52
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    385.92,
+    521.52,
+    460.8,
+    552.0
+   ],
+   "label": "text",
+   "score": 0.735
+  },
+  {
+   "bbox": [
+    31.92,
+    568.56,
+    105.84,
+    580.8
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    354.48,
+    562.56,
+    527.52,
+    574.8
+   ],
+   "label": "text",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    354.24,
+    562.8,
+    527.28,
+    588.0
+   ],
+   "label": "text",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    354.48,
+    576.24,
+    494.4,
+    588.0
+   ],
+   "label": "text",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    10.56,
+    771.12,
+    49.92,
+    782.64
+   ],
+   "label": "footer",
+   "score": 0.686
+  },
+  {
+   "bbox": [
+    447.6,
+    770.88,
+    600.72,
+    782.64
+   ],
+   "label": "footer",
+   "score": 0.919
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 215,
+ "page_id": "8da967d430e3c03d-p0215",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    28.08,
+    175.2,
+    553.68,
+    467.04
+   ],
+   "block": "p012",
+   "html": "<table><tr><td rowspan=\"3\" colspan=\"2\"></td><td>Domestic</td><td colspan=\"3\">Imported</td><td>Total</td><td>Local content in %</td></tr><tr><td></td><td>Imported Items (Including all custom duties)</td><td>Locally Sourced Imported Items from resellers or distributors (Inclusive of taxes)</td><td>License, royalties, technical expertise etc. sourced from outside India</td><td></td><td></td></tr><tr><td>A</td><td>B</td><td>B1</td><td>B2</td><td>C = A+B+B1+B2</td><td>D = (A ÷ C) x 100%</td></tr><tr><td rowspan=\"4\">A</td><td>Cost component I. Material used / Direct Material cost (in % only)</td><td></td><td></td><td></td><td>X</td><td></td><td></td></tr><tr><td>II. Personnel, consultant, labour cost (in % only)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>III. Other services, production, overhead cost (in % only)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>IV. Total cost (I to III) (in % only)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>B</td><td>Taxes and Duties (in % only)</td><td>Excluding net domestic indirect taxes</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>C</td><td>Total quoted price (in % only)</td><td></td><td></td><td></td><td></td><td>100%</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 3,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Domestic"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Imported"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Local content in %"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Imported Items (Including all custom duties)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locally Sourced Imported Items from resellers or distributors (Inclusive of taxes)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "License, royalties, technical expertise etc. sourced from outside India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C = A+B+B1+B2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D = (A ÷ C) x 100%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cost component I. Material used / Direct Material cost (in % only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "X"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "II. Personnel, consultant, labour cost (in % only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "III. Other services, production, overhead cost (in % only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IV. Total cost (I to III) (in % only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Taxes and Duties (in % only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Excluding net domestic indirect taxes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total quoted price (in % only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Annexure 4.2\nFORMAT- 2AA\nFormat for calculation of Local Content in Goods/Services/Works/EPC Contracts:\nAll figures should only be in terms of percentage (%) of total quoted price. Actual prices must not be mentioned here.\nNote: This undertaking shall be certified by the authorized signatory of the bidder having the Power of Attorney.\n# Exchange rate as per RBI reference rate prevailing on the on the date of notice inviting tender (NIT) shall be considered for the calculation of Local Content in INR.\nPARTNER\nName of Bidder\n(Signature of the authorised signatory of bidder with stamp, date & place)\nJob Name : AMC for Operation & Maintenance of Electrical System at CISF Complex, Dhansiri Nagar & any other location(s) under T&E Department, NRL.\nNRL Tender No. : PUR1012584\n | Domestic | Imported | Total | Local content in %\n | Imported Items (Including all custom duties) | Locally Sourced Imported Items from resellers or distributors (Inclusive of taxes) | License, royalties, technical expertise etc. sourced from outside India |  | \nA | B | B1 | B2 | C = A+B+B1+B2 | D = (A ÷ C) x 100%\nA | Cost component I. Material used / Direct Material cost (in % only) |  |  |  | X |  | \nII. Personnel, consultant, labour cost (in % only) |  |  |  |  |  | \nIII. Other services, production, overhead cost (in % only) |  |  |  |  |  | \nIV. Total cost (I to III) (in % only) |  |  |  |  |  | \nB | Taxes and Duties (in % only) | Excluding net domestic indirect taxes |  |  |  |  | \nC | Total quoted price (in % only) |  |  |  |  | 100% | \nTender: PUR1012584 Page 55 of 160\nSys. Gen."
+}

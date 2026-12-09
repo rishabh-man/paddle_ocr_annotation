@@ -1,0 +1,665 @@
+{
+ "answer_key": "490d482f645a16e4844010f56fa9047b8d522cea4312aee54f96065ff36c7e24",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    164.64,
+    139.92,
+    391.44,
+    158.64
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "JOB COMPLETION CERTIFICATE(Provisional)"
+  },
+  {
+   "bbox": [
+    66.72,
+    185.76,
+    411.36,
+    204.48
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Name of the Work : Electrical works at NRL Township (Revamp Phase-1)."
+  },
+  {
+   "bbox": [
+    66.96,
+    210.48,
+    289.44,
+    225.36
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Name of the Contractor : M/s B. R. Construction"
+  },
+  {
+   "bbox": [
+    67.44,
+    232.56,
+    324.72,
+    249.12
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "W O No and Date : 4300056117- dated 06.08.2018"
+  },
+  {
+   "bbox": [
+    67.2,
+    256.56,
+    252.72,
+    271.2
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Original Contract Value : Rs 16504200/-"
+  },
+  {
+   "bbox": [
+    66.72,
+    280.08,
+    208.08,
+    294.24
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Revised Contract Value : NA"
+  },
+  {
+   "bbox": [
+    66.72,
+    303.6,
+    255.84,
+    330.0
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Executed Value : Rs 12666118/-\n(Provisional)"
+  },
+  {
+   "bbox": [
+    64.56,
+    338.88,
+    242.16,
+    353.28
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Contract Commencement : 21/09/2018"
+  },
+  {
+   "bbox": [
+    63.36,
+    361.92,
+    242.88,
+    376.56
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Contractual Completion : 21/02/2019"
+  },
+  {
+   "bbox": [
+    66.0,
+    385.2,
+    212.64,
+    400.8
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Extension if any : NA"
+  },
+  {
+   "bbox": [
+    65.28,
+    408.0,
+    243.12,
+    422.4
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Actual Completion Date : 30/06/2019"
+  },
+  {
+   "bbox": [
+    64.32,
+    455.52,
+    487.44,
+    492.48
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Certified that the work has been completed in all respect as per instruction of Engineer-in-Charge and no departmental material was issued to the contractor. This is a provisional job completion certificate and subject to final reconciliation."
+  },
+  {
+   "bbox": [
+    44.64,
+    511.44,
+    170.64,
+    587.04
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "A - l a\n17 - 06 - 2020\n(K. Saikia)\nDGM (Project)"
+  },
+  {
+   "bbox": [
+    425.52,
+    597.6,
+    523.2,
+    643.44
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "MS B.R. CONSTRUCTION\nPARTNER"
+  },
+  {
+   "bbox": [
+    79.92,
+    648.48,
+    172.32,
+    659.76
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Please reply Refinery Office:"
+  },
+  {
+   "bbox": [
+    84.72,
+    664.8,
+    454.32,
+    685.92
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Phone -03776-265406, 265404 (NRMT) REFINERY OFFICE: Pankaghat, P.O: Numaligarh Refinery Complex, Dist.: Golaghat, Assam, Pin – 785699, Fax. 03776-265414, 265461(NRMT)"
+  },
+  {
+   "bbox": [
+    86.16,
+    699.6,
+    161.04,
+    710.16
+   ],
+   "id": "p017",
+   "label": "paragraph_title",
+   "order": 17,
+   "text": "REGISTERED OFFICE"
+  },
+  {
+   "bbox": [
+    84.0,
+    716.64,
+    183.36,
+    753.36
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "122A, R G Banah Road, Christianbast\nGuwahati - 781005\nPhone (0361)2203140\nTelefax : 0361-2203146\nE-mail: wright@gov.in.vsnl.net.in"
+  },
+  {
+   "bbox": [
+    196.08,
+    698.4,
+    280.8,
+    708.72
+   ],
+   "id": "p019",
+   "label": "paragraph_title",
+   "order": 19,
+   "text": "COORDINATION OFFICE"
+  },
+  {
+   "bbox": [
+    195.36,
+    714.96,
+    310.56,
+    752.16
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "Teletoy House, 6 $ ^{th} $ Floor, 15-17, Tobstoy Marg\nNew Delhi -11001 (India)\nPhone (011) 23739411/23739413\nTelefax : 011-23739412\nE-mail: numgarh@del2.vsnl.net.in"
+  },
+  {
+   "bbox": [
+    338.4,
+    697.68,
+    399.6,
+    708.48
+   ],
+   "id": "p021",
+   "label": "paragraph_title",
+   "order": 21,
+   "text": "KOLKATA OFFICE"
+  },
+  {
+   "bbox": [
+    337.92,
+    714.48,
+    461.52,
+    751.44
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "4th Floor, Bharat Bhavan, Plot No.31, Golf Green\nPrince Gulam Md. Shah Road, Kolkata – 700 095\nPhone (033)24293054/55\nTelefax : 033-24293079\nE-mail: nrl@calbiger.com"
+  },
+  {
+   "bbox": [
+    74.64,
+    43.2,
+    181.44,
+    83.52
+   ],
+   "id": "p023",
+   "label": "header",
+   "order": null,
+   "text": "CERTIFIED UNDER\nISO 9001:2008\nISO 14001:1996\nQISAS 14001:1999"
+  },
+  {
+   "bbox": [
+    418.56,
+    51.84,
+    487.92,
+    120.48
+   ],
+   "id": "p024",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    314.4,
+    52.32,
+    390.0,
+    94.56
+   ],
+   "id": "p025",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED"
+  },
+  {
+   "bbox": [
+    237.36,
+    100.32,
+    389.76,
+    115.92
+   ],
+   "id": "p026",
+   "label": "header",
+   "order": null,
+   "text": "A GOVERNMENT OF INDIA ENTERPRISE"
+  },
+  {
+   "bbox": [
+    278.4,
+    528.24,
+    522.0,
+    645.6
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    192.96,
+    757.92,
+    199.2,
+    762.72
+   ],
+   "id": "p028",
+   "label": "number",
+   "order": null,
+   "text": "ᠪᠠᠢᠭᠠᠯᠢ"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "dfa6db6803f691cd35e0cfac3409d534a16e1dc2e7f317c799406f7a4fab6495",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    75.12,
+    44.64,
+    102.96,
+    76.32
+   ],
+   "label": "header_image",
+   "score": 0.449
+  },
+  {
+   "bbox": [
+    74.64,
+    43.2,
+    181.44,
+    83.52
+   ],
+   "label": "header",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    314.4,
+    52.32,
+    390.0,
+    94.56
+   ],
+   "label": "header",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    418.56,
+    51.84,
+    487.92,
+    120.48
+   ],
+   "label": "header_image",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    237.36,
+    100.32,
+    389.76,
+    115.92
+   ],
+   "label": "header",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    164.64,
+    139.92,
+    391.44,
+    158.64
+   ],
+   "label": "doc_title",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    66.72,
+    185.76,
+    411.36,
+    204.48
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    66.96,
+    210.48,
+    289.44,
+    225.36
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    67.44,
+    232.56,
+    324.72,
+    249.12
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    67.2,
+    256.56,
+    252.72,
+    271.2
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    66.72,
+    280.08,
+    208.08,
+    294.24
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    66.72,
+    303.6,
+    255.84,
+    330.0
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    64.56,
+    338.88,
+    242.16,
+    353.28
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    63.36,
+    361.92,
+    242.88,
+    376.56
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    66.0,
+    385.2,
+    212.64,
+    400.8
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    65.28,
+    408.0,
+    243.12,
+    422.4
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    64.32,
+    455.52,
+    487.44,
+    492.48
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    44.64,
+    511.44,
+    170.64,
+    587.04
+   ],
+   "label": "text",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    278.4,
+    528.24,
+    522.0,
+    645.6
+   ],
+   "label": "image",
+   "score": 0.756
+  },
+  {
+   "bbox": [
+    425.52,
+    597.6,
+    523.2,
+    643.44
+   ],
+   "label": "text",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    79.92,
+    648.48,
+    172.32,
+    659.76
+   ],
+   "label": "text",
+   "score": 0.898
+  },
+  {
+   "bbox": [
+    84.72,
+    664.8,
+    454.32,
+    685.92
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    86.16,
+    699.6,
+    161.04,
+    710.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    84.0,
+    716.64,
+    183.36,
+    753.36
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    196.08,
+    698.4,
+    280.8,
+    708.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    195.36,
+    714.96,
+    310.56,
+    752.16
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    338.4,
+    697.68,
+    399.6,
+    708.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    337.92,
+    714.48,
+    461.52,
+    751.44
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    192.96,
+    757.92,
+    199.2,
+    762.72
+   ],
+   "label": "number",
+   "score": 0.309
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 105,
+ "page_id": "8da967d430e3c03d-p0105",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "JOB COMPLETION CERTIFICATE(Provisional)\nName of the Work : Electrical works at NRL Township (Revamp Phase-1).\nName of the Contractor : M/s B. R. Construction\nW O No and Date : 4300056117- dated 06.08.2018\nOriginal Contract Value : Rs 16504200/-\nRevised Contract Value : NA\nExecuted Value : Rs 12666118/-\n(Provisional)\nContract Commencement : 21/09/2018\nContractual Completion : 21/02/2019\nExtension if any : NA\nActual Completion Date : 30/06/2019\nCertified that the work has been completed in all respect as per instruction of Engineer-in-Charge and no departmental material was issued to the contractor. This is a provisional job completion certificate and subject to final reconciliation.\nA - l a\n17 - 06 - 2020\n(K. Saikia)\nDGM (Project)\nMS B.R. CONSTRUCTION\nPARTNER\nPlease reply Refinery Office:\nPhone -03776-265406, 265404 (NRMT) REFINERY OFFICE: Pankaghat, P.O: Numaligarh Refinery Complex, Dist.: Golaghat, Assam, Pin – 785699, Fax. 03776-265414, 265461(NRMT)\nREGISTERED OFFICE\n122A, R G Banah Road, Christianbast\nGuwahati - 781005\nPhone (0361)2203140\nTelefax : 0361-2203146\nE-mail: wright@gov.in.vsnl.net.in\nCOORDINATION OFFICE\nTeletoy House, 6 $ ^{th} $ Floor, 15-17, Tobstoy Marg\nNew Delhi -11001 (India)\nPhone (011) 23739411/23739413\nTelefax : 011-23739412\nE-mail: numgarh@del2.vsnl.net.in\nKOLKATA OFFICE\n4th Floor, Bharat Bhavan, Plot No.31, Golf Green\nPrince Gulam Md. Shah Road, Kolkata – 700 095\nPhone (033)24293054/55\nTelefax : 033-24293079\nE-mail: nrl@calbiger.com\nCERTIFIED UNDER\nISO 9001:2008\nISO 14001:1996\nQISAS 14001:1999\n\nNUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA ENTERPRISE\n\nᠪᠠᠢᠭᠠᠯᠢ"
+}

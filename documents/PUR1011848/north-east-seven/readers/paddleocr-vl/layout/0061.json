@@ -1,0 +1,681 @@
+{
+ "answer_key": "59acace8f5b286aac25250d6bdf3d48d00c618d5b3a3f031bc32a75c97b4db25",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    164.64,
+    138.96,
+    426.48,
+    175.68
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    84.96,
+    190.08,
+    505.44,
+    200.4
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "PROFIT & LOSS APPROPRIATION ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2025"
+  },
+  {
+   "bbox": [
+    47.76,
+    481.2,
+    120.72,
+    492.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Place : Golaghat"
+  },
+  {
+   "bbox": [
+    48.0,
+    493.68,
+    134.16,
+    504.96
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Dated : 27.10.2025"
+  },
+  {
+   "bbox": [
+    47.52,
+    507.36,
+    190.56,
+    519.12
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "UDIN : 25094610BMJLBJ7395"
+  },
+  {
+   "bbox": [
+    416.88,
+    502.56,
+    504.48,
+    553.68
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Chartered Accountants\nFirm Road No. 005223C\nOberthani\nOP. Prithani (Partner)\nM. No. 94610"
+  },
+  {
+   "bbox": [
+    62.64,
+    674.88,
+    229.68,
+    723.12
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "North East Seven Sisters Const. Co\nAuthorised Signatory\nAuthorised Signatory"
+  },
+  {
+   "bbox": [
+    420.24,
+    578.16,
+    584.88,
+    736.56
+   ],
+   "id": "p008",
+   "label": "seal",
+   "order": 8,
+   "text": "N O T A R Y\nRAJ PRAKASH\nJAISWAL\nM.COM, LLB\nArea Bokakhat\nRegd. No. BKT-01\nGovT. OF ASSAM"
+  },
+  {
+   "bbox": [
+    47.76,
+    73.2,
+    202.32,
+    99.6
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    424.56,
+    76.56,
+    543.6,
+    100.56
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "G. F. Road, Bengenakhowa\nGolaghat : Assam"
+  },
+  {
+   "bbox": [
+    46.32,
+    200.64,
+    545.52,
+    470.64
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS |  | AMOUNT(Rs.)\nTo Provision for Income Tax | 5,96,072.00 | To Net Profit transferred from Profit & Loss A/c | 26,78,464.72\nTo Interest on Partner's Capital A/c |  |  | \nBinod Boruah | 1,44,904.00 |  | \nNaitik Borgohain | 1,43,074.00 |  | \nTo Remuneration to Partners' |  |  | \nBinod Boruah | 2,40,000.00 |  | \nNaitik Borgohain | 2,40,000.00 |  | \nTo Net Profit Transferred to Partner's Capital A/c |  |  | \nBinod Boruah | 6,57,207.36 |  | \nNaitik Borgohain | 6,57,207.36 |  | \nTOTAL : | 26,78,464.72 | TOTAL : | 26,78,464.72"
+  },
+  {
+   "bbox": [
+    330.24,
+    480.96,
+    543.6,
+    492.72
+   ],
+   "id": "p012",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Signed in terms of our Audit Report on even date"
+  },
+  {
+   "bbox": [
+    229.92,
+    501.6,
+    336.0,
+    547.2
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    255.36,
+    577.68,
+    349.2,
+    618.72
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    260.16,
+    653.52,
+    370.08,
+    748.32
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "04b48e124546981d3b31d1f37413b38d2f3aa9dfb7a35442dd496e5127f2a0a9",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    47.76,
+    73.2,
+    202.32,
+    99.6
+   ],
+   "label": "header",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    48.24,
+    90.24,
+    150.96,
+    100.32
+   ],
+   "label": "header",
+   "score": 0.625
+  },
+  {
+   "bbox": [
+    424.56,
+    76.56,
+    543.6,
+    100.56
+   ],
+   "label": "header",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    465.36,
+    90.48,
+    542.4,
+    100.32
+   ],
+   "label": "header",
+   "score": 0.426
+  },
+  {
+   "bbox": [
+    164.64,
+    138.96,
+    426.48,
+    175.68
+   ],
+   "label": "doc_title",
+   "score": 0.693
+  },
+  {
+   "bbox": [
+    84.96,
+    190.08,
+    505.44,
+    200.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.557
+  },
+  {
+   "bbox": [
+    46.32,
+    200.64,
+    545.52,
+    470.64
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    47.76,
+    481.2,
+    120.72,
+    492.72
+   ],
+   "label": "text",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    48.0,
+    493.68,
+    134.16,
+    504.96
+   ],
+   "label": "text",
+   "score": 0.723
+  },
+  {
+   "bbox": [
+    47.52,
+    507.36,
+    190.56,
+    519.12
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    330.24,
+    480.96,
+    543.6,
+    492.72
+   ],
+   "label": "vision_footnote",
+   "score": 0.683
+  },
+  {
+   "bbox": [
+    229.92,
+    501.6,
+    336.0,
+    547.2
+   ],
+   "label": "image",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    416.88,
+    502.56,
+    504.48,
+    553.68
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    440.64,
+    538.56,
+    503.28,
+    553.2
+   ],
+   "label": "text",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    255.36,
+    577.68,
+    349.2,
+    618.72
+   ],
+   "label": "image",
+   "score": 0.757
+  },
+  {
+   "bbox": [
+    62.64,
+    674.88,
+    229.68,
+    723.12
+   ],
+   "label": "text",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    260.16,
+    653.52,
+    370.08,
+    748.32
+   ],
+   "label": "image",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    420.24,
+    578.16,
+    584.88,
+    736.56
+   ],
+   "label": "seal",
+   "score": 0.522
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 61,
+ "page_id": "0c73f69a697c5f2a-p0061",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    46.32,
+    200.64,
+    545.52,
+    470.64
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td></td><td>AMOUNT(Rs.)</td></tr><tr><td>To Provision for Income Tax</td><td>5,96,072.00</td><td colspan=\"2\">To Net Profit transferred from Profit &amp; Loss A/c</td><td>26,78,464.72</td></tr><tr><td>To Interest on Partner&#x27;s Capital A/c</td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td>Binod Boruah</td><td>1,44,904.00</td><td colspan=\"2\"></td><td></td></tr><tr><td>Naitik Borgohain</td><td>1,43,074.00</td><td colspan=\"2\"></td><td></td></tr><tr><td>To Remuneration to Partners&#x27;</td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td>Binod Boruah</td><td>2,40,000.00</td><td colspan=\"2\"></td><td></td></tr><tr><td>Naitik Borgohain</td><td>2,40,000.00</td><td colspan=\"2\"></td><td></td></tr><tr><td>To Net Profit Transferred to Partner&#x27;s Capital A/c</td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td>Binod Boruah</td><td>6,57,207.36</td><td colspan=\"2\"></td><td></td></tr><tr><td>Naitik Borgohain</td><td>6,57,207.36</td><td colspan=\"2\"></td><td></td></tr><tr><td>TOTAL :</td><td>26,78,464.72</td><td colspan=\"2\">TOTAL :</td><td>26,78,464.72</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Provision for Income Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,96,072.00"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "To Net Profit transferred from Profit & Loss A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26,78,464.72"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Interest on Partner's Capital A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Boruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,44,904.00"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,43,074.00"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Remuneration to Partners'"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Boruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,40,000.00"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,40,000.00"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Net Profit Transferred to Partner's Capital A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Boruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,57,207.36"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,57,207.36"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26,78,464.72"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26,78,464.72"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nPROFIT & LOSS APPROPRIATION ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2025\nPlace : Golaghat\nDated : 27.10.2025\nUDIN : 25094610BMJLBJ7395\nChartered Accountants\nFirm Road No. 005223C\nOberthani\nOP. Prithani (Partner)\nM. No. 94610\nNorth East Seven Sisters Const. Co\nAuthorised Signatory\nAuthorised Signatory\nN O T A R Y\nRAJ PRAKASH\nJAISWAL\nM.COM, LLB\nArea Bokakhat\nRegd. No. BKT-01\nGovT. OF ASSAM\nP V A R & Associates\nChartered Accountants\nG. F. Road, Bengenakhowa\nGolaghat : Assam\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS |  | AMOUNT(Rs.)\nTo Provision for Income Tax | 5,96,072.00 | To Net Profit transferred from Profit & Loss A/c | 26,78,464.72\nTo Interest on Partner's Capital A/c |  |  | \nBinod Boruah | 1,44,904.00 |  | \nNaitik Borgohain | 1,43,074.00 |  | \nTo Remuneration to Partners' |  |  | \nBinod Boruah | 2,40,000.00 |  | \nNaitik Borgohain | 2,40,000.00 |  | \nTo Net Profit Transferred to Partner's Capital A/c |  |  | \nBinod Boruah | 6,57,207.36 |  | \nNaitik Borgohain | 6,57,207.36 |  | \nTOTAL : | 26,78,464.72 | TOTAL : | 26,78,464.72\nSigned in terms of our Audit Report on even date\n\n\n"
+}

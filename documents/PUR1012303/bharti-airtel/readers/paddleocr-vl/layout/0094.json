@@ -1,0 +1,105 @@
+{
+ "answer_key": "770ca5512e0cd86ffc83cffcc3bd094680cf53408344552a7e8f6228cd9cd9fd",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    205.92,
+    422.64,
+    408.72,
+    462.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Bharti Airtel Limited\nFinancial Statements March 31, 2025"
+  },
+  {
+   "bbox": [
+    208.32,
+    179.76,
+    358.08,
+    301.2
+   ],
+   "id": "p002",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    257.76,
+    706.8,
+    344.64,
+    773.76
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "a8928d3e6261c34f70b4df07efe4af40455e62e444279f01de2c5c67f3ae5f6f",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    208.32,
+    179.76,
+    358.08,
+    301.2
+   ],
+   "label": "header_image",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    205.92,
+    422.64,
+    408.72,
+    462.0
+   ],
+   "label": "doc_title",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    257.76,
+    706.8,
+    344.64,
+    773.76
+   ],
+   "label": "image",
+   "score": 0.522
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 94,
+ "page_id": "c5fbca510b61714a-p0094",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Bharti Airtel Limited\nFinancial Statements March 31, 2025\n\n"
+}

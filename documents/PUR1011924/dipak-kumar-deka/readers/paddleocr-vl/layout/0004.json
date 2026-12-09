@@ -1,0 +1,739 @@
+{
+ "answer_key": "0c94390db2a6120d0e5314720c9401498e50bb847c8df987961efce350078a77",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    67.42,
+    151.65,
+    166.26,
+    166.53
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Ref. NRL/NG/CVM/"
+  },
+  {
+   "bbox": [
+    372.83,
+    152.85,
+    461.36,
+    166.29
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date: 21.12.2022"
+  },
+  {
+   "bbox": [
+    214.01,
+    188.12,
+    358.68,
+    202.52
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "COMPLETION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    64.54,
+    225.32,
+    488.96,
+    267.31
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "1. Name of Work : Annual Rate Contract for Building Maintenance, Water Supply and other Civil/structural Jobs at NRMT and CCU."
+  },
+  {
+   "bbox": [
+    62.14,
+    278.11,
+    339.49,
+    292.98
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "2. Name of the Contractor : M/s Dipak Deka"
+  },
+  {
+   "bbox": [
+    60.94,
+    303.78,
+    398.03,
+    318.66
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "3. Work Order No. & Date : 4300062459-ABH/05.05.20"
+  },
+  {
+   "bbox": [
+    60.46,
+    328.98,
+    492.55,
+    347.21
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "4.    Contract Value : Rs 2,28,20,032.81 (Including Unforeseen items)"
+  },
+  {
+   "bbox": [
+    60.22,
+    355.37,
+    496.87,
+    372.65
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "5. Contract Value : Rs. 2,18,20,032.81 (Excluding Unforeseen items)"
+  },
+  {
+   "bbox": [
+    58.78,
+    382.01,
+    494.71,
+    399.28
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "6.    Final Executed Value : Rs. 1,03,04,153.27 (Including Unforeseen items)"
+  },
+  {
+   "bbox": [
+    58.54,
+    408.64,
+    487.52,
+    425.44
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "7. Final Executed Value : Rs. 95,35,779.47 (Excluding Unforeseen items)"
+  },
+  {
+   "bbox": [
+    57.34,
+    435.28,
+    318.61,
+    450.87
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "8. Contractual commencement date : 01.07.2020"
+  },
+  {
+   "bbox": [
+    57.1,
+    461.91,
+    324.85,
+    478.23
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "9. Contractual date of completion : 30.06.2022"
+  },
+  {
+   "bbox": [
+    56.38,
+    489.27,
+    318.61,
+    504.86
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "10. Actual completion date : 30.06.2022"
+  },
+  {
+   "bbox": [
+    54.7,
+    516.62,
+    512.95,
+    545.66
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Certified that the work has been completed in all respect as per specification, standard and instruction of Engineer-In- Charge."
+  },
+  {
+   "bbox": [
+    53.74,
+    611.64,
+    166.5,
+    638.04
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "(Aishwarya Bammidi)\nO, (Civil Maint.)"
+  },
+  {
+   "bbox": [
+    41.03,
+    639.24,
+    224.32,
+    700.19
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "एशवर्य वम्मिडि / AISHWARYA BAMMIDI\nअधिकारी (मिसिल अनुग्रहण) / OFFICER (CIVIL MAINTENANCE)\n-सिंघिल अनुग्रहण / CIVIL MAINTENANCE\nबुधलीगड़ रिफाइनसो लिमिटेड / Nymaligarh Refinery Limited\nगोलाघाट,अमम-७८५६९९ / Golaghat,Assam-785699"
+  },
+  {
+   "bbox": [
+    356.76,
+    612.84,
+    513.19,
+    640.44
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "(Champak Das)\nSM, (HOD Civil Maintenance)"
+  },
+  {
+   "bbox": [
+    351.96,
+    642.12,
+    523.26,
+    704.99
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "चम्पक दास / Champak Das\nवरिष्ठ प्रबंधक (सिंचिल रख-रखाव) आई/सी\nSenior Manager (Civil Maintenance) I/C\nर/निर्माता रिकॉर्डरी लिमिटेड / Numalipat / Inary Limited\nलाभाल, असम-924411 / Golaghat Assam-785699"
+  },
+  {
+   "bbox": [
+    390.83,
+    63.59,
+    467.12,
+    98.86
+   ],
+   "id": "p019",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED"
+  },
+  {
+   "bbox": [
+    475.76,
+    69.83,
+    520.15,
+    110.14
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    260.07,
+    105.82,
+    465.92,
+    120.22
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "A GOVERNMENT OF INDIA ENTERPRISE"
+  },
+  {
+   "bbox": [
+    87.57,
+    545.66,
+    179.94,
+    616.2
+   ],
+   "id": "p022",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    404.74,
+    591.49,
+    453.45,
+    616.2
+   ],
+   "id": "p023",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    81.09,
+    733.54,
+    483.68,
+    749.14
+   ],
+   "id": "p024",
+   "label": "footer",
+   "order": null,
+   "text": "Civil Maintenance Department, Numaligarh Refinery Limited, Golaghat - 785699, Assam"
+  },
+  {
+   "bbox": [
+    383.15,
+    819.92,
+    479.6,
+    830.24
+   ],
+   "id": "p025",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "7832c30cf1de43fb89184e5a175c2e3c592d1d48249c57fa4c7938a1af2f710a",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    390.83,
+    63.59,
+    467.12,
+    98.86
+   ],
+   "label": "header",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    475.76,
+    69.83,
+    520.15,
+    110.14
+   ],
+   "label": "header_image",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    260.07,
+    105.82,
+    465.92,
+    120.22
+   ],
+   "label": "header",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    67.42,
+    151.65,
+    166.26,
+    166.53
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    372.83,
+    152.85,
+    461.36,
+    166.29
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    214.01,
+    188.12,
+    358.68,
+    202.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    64.54,
+    226.52,
+    156.43,
+    240.67
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    64.54,
+    225.32,
+    488.96,
+    267.31
+   ],
+   "label": "text",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    248.08,
+    227.0,
+    490.16,
+    266.11
+   ],
+   "label": "text",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    62.14,
+    278.11,
+    198.17,
+    292.5
+   ],
+   "label": "text",
+   "score": 0.584
+  },
+  {
+   "bbox": [
+    62.14,
+    278.11,
+    339.49,
+    292.98
+   ],
+   "label": "text",
+   "score": 0.664
+  },
+  {
+   "bbox": [
+    248.56,
+    278.11,
+    339.49,
+    292.74
+   ],
+   "label": "text",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    61.42,
+    303.78,
+    196.25,
+    318.42
+   ],
+   "label": "text",
+   "score": 0.633
+  },
+  {
+   "bbox": [
+    60.94,
+    303.78,
+    398.03,
+    318.66
+   ],
+   "label": "text",
+   "score": 0.598
+  },
+  {
+   "bbox": [
+    248.08,
+    303.78,
+    398.27,
+    318.42
+   ],
+   "label": "text",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    60.46,
+    329.94,
+    154.99,
+    344.81
+   ],
+   "label": "text",
+   "score": 0.654
+  },
+  {
+   "bbox": [
+    60.46,
+    328.98,
+    492.55,
+    347.21
+   ],
+   "label": "text",
+   "score": 0.715
+  },
+  {
+   "bbox": [
+    248.32,
+    329.7,
+    492.55,
+    346.49
+   ],
+   "label": "text",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    59.74,
+    356.09,
+    154.75,
+    370.97
+   ],
+   "label": "text",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    60.22,
+    355.37,
+    496.87,
+    372.65
+   ],
+   "label": "text",
+   "score": 0.724
+  },
+  {
+   "bbox": [
+    252.64,
+    356.09,
+    497.59,
+    372.41
+   ],
+   "label": "text",
+   "score": 0.508
+  },
+  {
+   "bbox": [
+    59.02,
+    382.25,
+    184.02,
+    397.84
+   ],
+   "label": "text",
+   "score": 0.475
+  },
+  {
+   "bbox": [
+    58.78,
+    382.01,
+    494.71,
+    399.28
+   ],
+   "label": "text",
+   "score": 0.851
+  },
+  {
+   "bbox": [
+    58.54,
+    408.88,
+    183.54,
+    424.24
+   ],
+   "label": "text",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    58.54,
+    408.64,
+    487.52,
+    425.44
+   ],
+   "label": "text",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    57.34,
+    435.28,
+    318.61,
+    450.87
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    57.1,
+    461.91,
+    324.85,
+    478.23
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    56.38,
+    489.27,
+    318.61,
+    504.86
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    54.7,
+    516.62,
+    512.95,
+    545.66
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    87.57,
+    545.66,
+    179.94,
+    616.2
+   ],
+   "label": "image",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    53.74,
+    611.64,
+    166.5,
+    638.04
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    42.47,
+    638.04,
+    223.36,
+    652.92
+   ],
+   "label": "text",
+   "score": 0.407
+  },
+  {
+   "bbox": [
+    42.23,
+    651.72,
+    223.84,
+    663.23
+   ],
+   "label": "text",
+   "score": 0.304
+  },
+  {
+   "bbox": [
+    41.03,
+    639.24,
+    224.32,
+    700.19
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    42.47,
+    683.63,
+    222.65,
+    698.75
+   ],
+   "label": "text",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    404.74,
+    591.49,
+    453.45,
+    616.2
+   ],
+   "label": "image",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    356.76,
+    612.84,
+    513.19,
+    640.44
+   ],
+   "label": "text",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    351.96,
+    642.12,
+    523.26,
+    704.99
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    81.09,
+    733.54,
+    483.68,
+    749.14
+   ],
+   "label": "footer",
+   "score": 0.767
+  },
+  {
+   "bbox": [
+    383.15,
+    819.92,
+    479.6,
+    830.24
+   ],
+   "label": "footer",
+   "score": 0.923
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 4,
+ "page_id": "85999b0380b67fee-p0004",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011924",
+ "text": "Ref. NRL/NG/CVM/\nDate: 21.12.2022\nCOMPLETION CERTIFICATE\n1. Name of Work : Annual Rate Contract for Building Maintenance, Water Supply and other Civil/structural Jobs at NRMT and CCU.\n2. Name of the Contractor : M/s Dipak Deka\n3. Work Order No. & Date : 4300062459-ABH/05.05.20\n4.    Contract Value : Rs 2,28,20,032.81 (Including Unforeseen items)\n5. Contract Value : Rs. 2,18,20,032.81 (Excluding Unforeseen items)\n6.    Final Executed Value : Rs. 1,03,04,153.27 (Including Unforeseen items)\n7. Final Executed Value : Rs. 95,35,779.47 (Excluding Unforeseen items)\n8. Contractual commencement date : 01.07.2020\n9. Contractual date of completion : 30.06.2022\n10. Actual completion date : 30.06.2022\nCertified that the work has been completed in all respect as per specification, standard and instruction of Engineer-In- Charge.\n(Aishwarya Bammidi)\nO, (Civil Maint.)\nएशवर्य वम्मिडि / AISHWARYA BAMMIDI\nअधिकारी (मिसिल अनुग्रहण) / OFFICER (CIVIL MAINTENANCE)\n-सिंघिल अनुग्रहण / CIVIL MAINTENANCE\nबुधलीगड़ रिफाइनसो लिमिटेड / Nymaligarh Refinery Limited\nगोलाघाट,अमम-७८५६९९ / Golaghat,Assam-785699\n(Champak Das)\nSM, (HOD Civil Maintenance)\nचम्पक दास / Champak Das\nवरिष्ठ प्रबंधक (सिंचिल रख-रखाव) आई/सी\nSenior Manager (Civil Maintenance) I/C\nर/निर्माता रिकॉर्डरी लिमिटेड / Numalipat / Inary Limited\nलाभाल, असम-924411 / Golaghat Assam-785699\nNUMALIGARH\nREFINERY\nLIMITED\n\nA GOVERNMENT OF INDIA ENTERPRISE\n\n\nCivil Maintenance Department, Numaligarh Refinery Limited, Golaghat - 785699, Assam\nScanned with CamScanner"
+}

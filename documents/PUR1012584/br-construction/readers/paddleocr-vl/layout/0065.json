@@ -1,0 +1,833 @@
+{
+ "answer_key": "8a4c53d7e2aeb65d12eb4f7bf45c4b41c6949bd87c3a9cee39d04404b8ac0b2b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    62.16,
+    179.76,
+    246.96,
+    356.64
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "01250 5,000.000\nLETTER WRITING FOR ALPHA-NUMERIC\nTAGGING ( WITH SYNTHETIC ENAMEL)\n:Letter writing of different sizes on\nInstrument Panels/misc.Instruments/\nEquipments with synthetic enamel\npaints. suitable for stemp. of 100\ndegree \"Celsius for writing of\nletters, figures etc. Jobincludes\ncleaning of surface on\npanels/instruments/misc.\ninstrumentsetc. All complete \"with\nlabour and materials as per\ndrawings,specifications and \"\ndirections of Engineer-in-Charge.\n(Supply ofpaints is in contractor\nscope).\nWORK ORDER Item 00010 TOTAL VALUE:"
+  },
+  {
+   "bbox": [
+    62.4,
+    364.8,
+    233.04,
+    375.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": ""
+  },
+  {
+   "bbox": [
+    61.44,
+    468.96,
+    408.48,
+    500.64
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "WORK ORDER Item 00010 NET VALUE(Rs.): 7,188,316.37\nRs. SEVENTY-ONE LAC EIGHTY-EIGHT THOUSAND THREE HUNDRED SIXTEEN & POINT\nTHIRTY-SEVEN ONLY"
+  },
+  {
+   "bbox": [
+    143.28,
+    552.48,
+    309.6,
+    615.36
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1"
+  },
+  {
+   "bbox": [
+    199.44,
+    607.92,
+    253.92,
+    620.16
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M-143077-1"
+  },
+  {
+   "bbox": [
+    62.4,
+    66.0,
+    178.08,
+    88.32
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "Von der 1116446\n\nGesamter-Bau-B.B. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    321.12,
+    66.48,
+    386.64,
+    87.12
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "w.o. m..: 24976719\nlms= 12.01.2017"
+  },
+  {
+   "bbox": [
+    61.92,
+    126.48,
+    443.28,
+    155.76
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    267.12,
+    177.12,
+    448.8,
+    232.32
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "2.45 | 12,250.00 | \nRs.TWO & PAISK | Rs.TWELVE | \nFORTY-FIVE ONLY | THOUSAND TWO | \n | HUNDRED FIFTY | \n | ONLY | "
+  },
+  {
+   "bbox": [
+    61.68,
+    372.48,
+    418.8,
+    459.36
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Indian Rupee: | 6,572,775.36\nRs. SIXTY-FIVE LAC SEVENTY-TWO THOUSAND SEVEN HUNDRED SEVENTY-FIVE & PAISE THIRTY-SIX ONLY\nA/P SERVICE TAX | 14.00 %\nA/P SBCass ServicTax | 0.50 %\nA/P KKC Claimable | 0.00 %\nA/P KRC NonClaimable | 0.50 %\nDiscount % on Net = 4.90- %"
+  },
+  {
+   "bbox": [
+    190.08,
+    523.2,
+    250.56,
+    548.88
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    396.24,
+    677.52,
+    476.16,
+    722.88
+   ],
+   "id": "p012",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "cb00f35801517c7ba71ca830a04b6d7e36b7cdc5d87d0021b6916e325048c47b",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    62.88,
+    67.68,
+    128.64,
+    76.56
+   ],
+   "label": "header",
+   "score": 0.459
+  },
+  {
+   "bbox": [
+    62.4,
+    66.0,
+    178.08,
+    88.32
+   ],
+   "label": "header",
+   "score": 0.698
+  },
+  {
+   "bbox": [
+    63.12,
+    78.48,
+    177.84,
+    87.12
+   ],
+   "label": "header",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    322.08,
+    67.92,
+    385.68,
+    76.56
+   ],
+   "label": "header",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    321.12,
+    66.48,
+    386.64,
+    87.12
+   ],
+   "label": "header",
+   "score": 0.836
+  },
+  {
+   "bbox": [
+    194.88,
+    129.12,
+    237.12,
+    138.72
+   ],
+   "label": "text",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    261.36,
+    128.88,
+    285.6,
+    138.0
+   ],
+   "label": "text",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    321.36,
+    128.88,
+    345.12,
+    138.48
+   ],
+   "label": "text",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    409.44,
+    128.88,
+    442.08,
+    137.76
+   ],
+   "label": "text",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    61.92,
+    126.48,
+    443.28,
+    155.76
+   ],
+   "label": "table",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    63.12,
+    179.52,
+    90.48,
+    189.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    62.16,
+    179.76,
+    246.96,
+    356.64
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    266.16,
+    180.24,
+    278.88,
+    189.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.689
+  },
+  {
+   "bbox": [
+    274.32,
+    191.76,
+    352.08,
+    210.48
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    401.52,
+    179.52,
+    448.08,
+    190.32
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    267.12,
+    177.12,
+    448.8,
+    232.32
+   ],
+   "label": "table",
+   "score": 0.366
+  },
+  {
+   "bbox": [
+    369.36,
+    184.08,
+    444.0,
+    231.12
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    62.4,
+    364.8,
+    233.04,
+    375.36
+   ],
+   "label": "text",
+   "score": 0.559
+  },
+  {
+   "bbox": [
+    62.88,
+    375.84,
+    230.16,
+    385.68
+   ],
+   "label": "text",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    167.28,
+    377.28,
+    229.68,
+    386.16
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    61.92,
+    372.24,
+    419.04,
+    406.56
+   ],
+   "label": "text",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    62.16,
+    385.44,
+    419.04,
+    402.48
+   ],
+   "label": "text",
+   "score": 0.446
+  },
+  {
+   "bbox": [
+    61.68,
+    372.48,
+    418.8,
+    459.36
+   ],
+   "label": "table",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    62.16,
+    405.6,
+    325.68,
+    455.28
+   ],
+   "label": "text",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    62.4,
+    448.32,
+    195.6,
+    459.12
+   ],
+   "label": "text",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    286.32,
+    407.28,
+    323.76,
+    417.12
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    288.72,
+    418.32,
+    323.52,
+    427.2
+   ],
+   "label": "text",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    286.32,
+    406.8,
+    325.68,
+    449.28
+   ],
+   "label": "text",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    290.4,
+    428.16,
+    323.76,
+    437.28
+   ],
+   "label": "text",
+   "score": 0.3
+  },
+  {
+   "bbox": [
+    62.4,
+    468.72,
+    305.28,
+    479.04
+   ],
+   "label": "text",
+   "score": 0.503
+  },
+  {
+   "bbox": [
+    61.44,
+    468.96,
+    408.48,
+    500.64
+   ],
+   "label": "text",
+   "score": 0.861
+  },
+  {
+   "bbox": [
+    190.08,
+    523.2,
+    250.56,
+    548.88
+   ],
+   "label": "image",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    143.76,
+    553.44,
+    308.88,
+    570.48
+   ],
+   "label": "text",
+   "score": 0.34
+  },
+  {
+   "bbox": [
+    143.28,
+    552.48,
+    309.6,
+    615.36
+   ],
+   "label": "text",
+   "score": 0.846
+  },
+  {
+   "bbox": [
+    201.6,
+    573.36,
+    251.04,
+    586.32
+   ],
+   "label": "text",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    158.16,
+    588.48,
+    295.44,
+    604.08
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    199.44,
+    607.92,
+    253.92,
+    620.16
+   ],
+   "label": "text",
+   "score": 0.466
+  },
+  {
+   "bbox": [
+    399.12,
+    679.92,
+    473.28,
+    691.68
+   ],
+   "label": "footer",
+   "score": 0.405
+  },
+  {
+   "bbox": [
+    396.24,
+    677.52,
+    476.16,
+    722.88
+   ],
+   "label": "footer_image",
+   "score": 0.647
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 65,
+ "page_id": "8da967d430e3c03d-p0065",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    61.92,
+    126.48,
+    443.28,
+    155.76
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    267.12,
+    177.12,
+    448.8,
+    232.32
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>2.45</td><td>12,250.00</td><td></td></tr><tr><td>Rs.TWO &amp; PAISK</td><td>Rs.TWELVE</td><td></td></tr><tr><td>FORTY-FIVE ONLY</td><td>THOUSAND TWO</td><td></td></tr><tr><td></td><td>HUNDRED FIFTY</td><td></td></tr><tr><td></td><td>ONLY</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.45"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,250.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWO & PAISK"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWELVE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FORTY-FIVE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND TWO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED FIFTY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    61.68,
+    372.48,
+    418.8,
+    459.36
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Indian Rupee:</td><td>6,572,775.36</td></tr><tr><td colspan=\"2\">Rs. SIXTY-FIVE LAC SEVENTY-TWO THOUSAND SEVEN HUNDRED SEVENTY-FIVE &amp; PAISE THIRTY-SIX ONLY</td></tr><tr><td>A/P SERVICE TAX</td><td>14.00 %</td></tr><tr><td>A/P SBCass ServicTax</td><td>0.50 %</td></tr><tr><td>A/P KKC Claimable</td><td>0.00 %</td></tr><tr><td>A/P KRC NonClaimable</td><td>0.50 %</td></tr><tr><td colspan=\"2\">Discount % on Net = 4.90- %</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indian Rupee:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,572,775.36"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Rs. SIXTY-FIVE LAC SEVENTY-TWO THOUSAND SEVEN HUNDRED SEVENTY-FIVE & PAISE THIRTY-SIX ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A/P SERVICE TAX"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14.00 %"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A/P SBCass ServicTax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.50 %"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A/P KKC Claimable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00 %"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A/P KRC NonClaimable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.50 %"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Discount % on Net = 4.90- %"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "01250 5,000.000\nLETTER WRITING FOR ALPHA-NUMERIC\nTAGGING ( WITH SYNTHETIC ENAMEL)\n:Letter writing of different sizes on\nInstrument Panels/misc.Instruments/\nEquipments with synthetic enamel\npaints. suitable for stemp. of 100\ndegree \"Celsius for writing of\nletters, figures etc. Jobincludes\ncleaning of surface on\npanels/instruments/misc.\ninstrumentsetc. All complete \"with\nlabour and materials as per\ndrawings,specifications and \"\ndirections of Engineer-in-Charge.\n(Supply ofpaints is in contractor\nscope).\nWORK ORDER Item 00010 TOTAL VALUE:\n\nWORK ORDER Item 00010 NET VALUE(Rs.): 7,188,316.37\nRs. SEVENTY-ONE LAC EIGHTY-EIGHT THOUSAND THREE HUNDRED SIXTEEN & POINT\nTHIRTY-SEVEN ONLY\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1\nM-143077-1\nVon der 1116446\n\nGesamter-Bau-B.B. CONSTRUCTION\nw.o. m..: 24976719\nlms= 12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n2.45 | 12,250.00 | \nRs.TWO & PAISK | Rs.TWELVE | \nFORTY-FIVE ONLY | THOUSAND TWO | \n | HUNDRED FIFTY | \n | ONLY | \nIndian Rupee: | 6,572,775.36\nRs. SIXTY-FIVE LAC SEVENTY-TWO THOUSAND SEVEN HUNDRED SEVENTY-FIVE & PAISE THIRTY-SIX ONLY\nA/P SERVICE TAX | 14.00 %\nA/P SBCass ServicTax | 0.50 %\nA/P KKC Claimable | 0.00 %\nA/P KRC NonClaimable | 0.50 %\nDiscount % on Net = 4.90- %\n\n"
+}

@@ -1,0 +1,682 @@
+{
+ "answer_key": "c734483665c3b17419e1fa23959c9e4c85a0ed875d287d7e212f18446c29e10e",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    95.25,
+    58.79,
+    402.58,
+    76.07
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT"
+  },
+  {
+   "bbox": [
+    29.99,
+    673.31,
+    114.2,
+    708.59
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "System Generated\nBarcode/QR Code\nAGFPD5109G035436715712909244740368de98bfabfa7ad04b605605da4c9eafcb4"
+  },
+  {
+   "bbox": [
+    169.38,
+    701.63,
+    553.25,
+    714.58
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    24.95,
+    30.71,
+    274.95,
+    47.27
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Acknowledgement Number:543671571290924"
+  },
+  {
+   "bbox": [
+    405.22,
+    35.99,
+    553.01,
+    48.95
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Date of filing : 29-Sep-2024"
+  },
+  {
+   "bbox": [
+    11.76,
+    73.67,
+    562.13,
+    670.19
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "PAN | AGFPDS109G\nName | DIPAK KUMAR DEKA\nAddress | X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA , GOLAGHAT,GOLAGHAT , Assam, INDIA, 785613\nStatus | Individual | Form Number | ITR-3\nFiled u/s | 139(1)- On or Before due date | e-Filing Acknowledgement Number | 543671571290924\nTaxable Income and Tax Details | Current Year business loss, if any | 1 | 0\nTotal Income | 2 | 23,29,580\nBook Profit under MAT, where applicable | 3 | 0\nAdjusted Total Income under AMT, w | 4 | 0\nNet tax payable | 5 | 4,14,829\nInterest and Fee Payable | 6 | 0\nTotal tax, interest and Fee payable | 7 | 4,14,829\nTaxes Paid | 8 | 5,45,298\n(+) Tax Payable /(-) Refundable (7-8) | 9 | (-) 1,30,470\nAccreted Income and Tax Detail | Accreted Income as per section 115T | 10 | 0\nAdditional Tax payable u/s 115TD | 11 | 0\nInterest payable u/s 115TE | 12 | 0\nAdditional Tax and interest payable | 13 | 0\nTax and interest paid | 14 | 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 | (+) 0\nThis return has been digitally signed by ________ DIPAK KUMAR DEKA ________ in the capacity of ________ Self ________ having PAN ________ AGFPDS109G ________ from IP address 103.208.200.171 on ________ 29-Sep-2024 20:54:46 DSC SI.No & Issuer ________ 4327593 & ________ 24182184CN=e-Mudhra Sub CA for Class 3 Individual 2022,0U=Certifying Authority,O=eMudhra Limited,C=IN"
+  },
+  {
+   "bbox": [
+    178.98,
+    664.19,
+    352.92,
+    698.99
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    136.27,
+    723.94,
+    435.93,
+    736.9
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "DO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU"
+  },
+  {
+   "bbox": [
+    466.64,
+    746.26,
+    565.97,
+    828.32
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "d09d4dd8088dbf424ee54265d9e139fa557e8e48b84a37b1116e57ff7f200fd0",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    24.95,
+    30.71,
+    274.95,
+    47.27
+   ],
+   "label": "header",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    405.22,
+    35.99,
+    553.01,
+    48.95
+   ],
+   "label": "header",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    95.25,
+    58.79,
+    402.58,
+    76.07
+   ],
+   "label": "doc_title",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    27.11,
+    71.27,
+    465.68,
+    105.58
+   ],
+   "label": "text",
+   "score": 0.468
+  },
+  {
+   "bbox": [
+    480.32,
+    65.27,
+    545.82,
+    104.14
+   ],
+   "label": "text",
+   "score": 0.532
+  },
+  {
+   "bbox": [
+    11.76,
+    73.67,
+    562.13,
+    670.19
+   ],
+   "label": "table",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    203.45,
+    299.7,
+    378.59,
+    496.71
+   ],
+   "label": "seal",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    6.48,
+    592.45,
+    554.69,
+    656.28
+   ],
+   "label": "text",
+   "score": 0.436
+  },
+  {
+   "bbox": [
+    31.67,
+    672.59,
+    114.44,
+    686.27
+   ],
+   "label": "text",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    29.99,
+    673.31,
+    114.2,
+    708.59
+   ],
+   "label": "text",
+   "score": 0.544
+  },
+  {
+   "bbox": [
+    31.43,
+    693.23,
+    112.04,
+    706.43
+   ],
+   "label": "text",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    178.98,
+    664.19,
+    352.92,
+    698.99
+   ],
+   "label": "image",
+   "score": 0.699
+  },
+  {
+   "bbox": [
+    169.38,
+    701.63,
+    553.25,
+    714.58
+   ],
+   "label": "text",
+   "score": 0.486
+  },
+  {
+   "bbox": [
+    136.27,
+    723.94,
+    435.93,
+    736.9
+   ],
+   "label": "footer",
+   "score": 0.801
+  },
+  {
+   "bbox": [
+    496.39,
+    769.53,
+    563.57,
+    794.01
+   ],
+   "label": "footer_image",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    466.64,
+    746.26,
+    565.97,
+    828.32
+   ],
+   "label": "footer_image",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    467.6,
+    795.93,
+    560.45,
+    827.36
+   ],
+   "label": "footer",
+   "score": 0.909
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 39,
+ "page_id": "85999b0380b67fee-p0039",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    11.76,
+    73.67,
+    562.13,
+    670.19
+   ],
+   "block": "p006",
+   "html": "<table><tr><td colspan=\"2\">PAN</td><td colspan=\"4\">AGFPDS109G</td></tr><tr><td colspan=\"2\">Name</td><td colspan=\"4\">DIPAK KUMAR DEKA</td></tr><tr><td colspan=\"2\">Address</td><td colspan=\"4\">X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA , GOLAGHAT,GOLAGHAT , Assam, INDIA, 785613</td></tr><tr><td colspan=\"2\">Status</td><td>Individual</td><td colspan=\"2\">Form Number</td><td>ITR-3</td></tr><tr><td colspan=\"2\">Filed u/s</td><td>139(1)- On or Before due date</td><td colspan=\"2\">e-Filing Acknowledgement Number</td><td>543671571290924</td></tr><tr><td rowspan=\"9\">Taxable Income and Tax Details</td><td colspan=\"3\">Current Year business loss, if any</td><td>1</td><td>0</td></tr><tr><td colspan=\"3\">Total Income</td><td>2</td><td>23,29,580</td></tr><tr><td colspan=\"3\">Book Profit under MAT, where applicable</td><td>3</td><td>0</td></tr><tr><td colspan=\"3\">Adjusted Total Income under AMT, w</td><td>4</td><td>0</td></tr><tr><td colspan=\"3\">Net tax payable</td><td>5</td><td>4,14,829</td></tr><tr><td colspan=\"3\">Interest and Fee Payable</td><td>6</td><td>0</td></tr><tr><td colspan=\"3\">Total tax, interest and Fee payable</td><td>7</td><td>4,14,829</td></tr><tr><td colspan=\"3\">Taxes Paid</td><td>8</td><td>5,45,298</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (7-8)</td><td>9</td><td>(-) 1,30,470</td></tr><tr><td rowspan=\"6\">Accreted Income and Tax Detail</td><td colspan=\"3\">Accreted Income as per section 115T</td><td>10</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax payable u/s 115TD</td><td>11</td><td>0</td></tr><tr><td colspan=\"3\">Interest payable u/s 115TE</td><td>12</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax and interest payable</td><td>13</td><td>0</td></tr><tr><td colspan=\"3\">Tax and interest paid</td><td>14</td><td>0</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (13-14)</td><td>15</td><td>(+) 0</td></tr><tr><td colspan=\"6\">This return has been digitally signed by ________ DIPAK KUMAR DEKA ________ in the capacity of ________ Self ________ having PAN ________ AGFPDS109G ________ from IP address 103.208.200.171 on ________ 29-Sep-2024 20:54:46 DSC SI.No &amp; Issuer ________ 4327593 &amp; ________ 24182184CN=e-Mudhra Sub CA for Class 3 Individual 2022,0U=Certifying Authority,O=eMudhra Limited,C=IN</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "AGFPDS109G"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "DIPAK KUMAR DEKA"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA , GOLAGHAT,GOLAGHAT , Assam, INDIA, 785613"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Individual"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Form Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR-3"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Filed u/s"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "139(1)- On or Before due date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "e-Filing Acknowledgement Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "543671571290924"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 9,
+      "text": "Taxable Income and Tax Details"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Current Year business loss, if any"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,29,580"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Book Profit under MAT, where applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Adjusted Total Income under AMT, w"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Net tax payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,14,829"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest and Fee Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total tax, interest and Fee payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,14,829"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Taxes Paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,45,298"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (7-8)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(-) 1,30,470"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 6,
+      "text": "Accreted Income and Tax Detail"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Accreted Income as per section 115T"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax payable u/s 115TD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest payable u/s 115TE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax and interest payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Tax and interest paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (13-14)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(+) 0"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "This return has been digitally signed by ________ DIPAK KUMAR DEKA ________ in the capacity of ________ Self ________ having PAN ________ AGFPDS109G ________ from IP address 103.208.200.171 on ________ 29-Sep-2024 20:54:46 DSC SI.No & Issuer ________ 4327593 & ________ 24182184CN=e-Mudhra Sub CA for Class 3 Individual 2022,0U=Certifying Authority,O=eMudhra Limited,C=IN"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT\nSystem Generated\nBarcode/QR Code\nAGFPD5109G035436715712909244740368de98bfabfa7ad04b605605da4c9eafcb4\n\nAcknowledgement Number:543671571290924\nDate of filing : 29-Sep-2024\nPAN | AGFPDS109G\nName | DIPAK KUMAR DEKA\nAddress | X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA , GOLAGHAT,GOLAGHAT , Assam, INDIA, 785613\nStatus | Individual | Form Number | ITR-3\nFiled u/s | 139(1)- On or Before due date | e-Filing Acknowledgement Number | 543671571290924\nTaxable Income and Tax Details | Current Year business loss, if any | 1 | 0\nTotal Income | 2 | 23,29,580\nBook Profit under MAT, where applicable | 3 | 0\nAdjusted Total Income under AMT, w | 4 | 0\nNet tax payable | 5 | 4,14,829\nInterest and Fee Payable | 6 | 0\nTotal tax, interest and Fee payable | 7 | 4,14,829\nTaxes Paid | 8 | 5,45,298\n(+) Tax Payable /(-) Refundable (7-8) | 9 | (-) 1,30,470\nAccreted Income and Tax Detail | Accreted Income as per section 115T | 10 | 0\nAdditional Tax payable u/s 115TD | 11 | 0\nInterest payable u/s 115TE | 12 | 0\nAdditional Tax and interest payable | 13 | 0\nTax and interest paid | 14 | 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 | (+) 0\nThis return has been digitally signed by ________ DIPAK KUMAR DEKA ________ in the capacity of ________ Self ________ having PAN ________ AGFPDS109G ________ from IP address 103.208.200.171 on ________ 29-Sep-2024 20:54:46 DSC SI.No & Issuer ________ 4327593 & ________ 24182184CN=e-Mudhra Sub CA for Class 3 Individual 2022,0U=Certifying Authority,O=eMudhra Limited,C=IN\n\nDO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU\n"
+}

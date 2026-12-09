@@ -1,0 +1,318 @@
+{
+ "answer_key": "9173c559d78a9c5f65ab866a868f752e4cdf79d2c6950220ecd5617b2d5406fd",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    402.96,
+    697.82,
+    479.52,
+    770.53
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "MODERM MACHINERY MART\nKUKAT"
+  },
+  {
+   "bbox": [
+    480.96,
+    28.32,
+    522.0,
+    69.59
+   ],
+   "id": "p002",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    53.28,
+    56.87,
+    74.88,
+    64.55
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": " $ x_{1}=2 $"
+  },
+  {
+   "bbox": [
+    47.52,
+    70.31,
+    205.44,
+    82.55
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    53.28,
+    87.35,
+    533.76,
+    738.85
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": " | cables etc.), price reduction clause shall be applicable on the actual quantity supplied, within the tolerance limit, instead of Purchase Order quantity. Prior approval from NRL to be taken if the party plans to deliver the material in parts / partial shipment basis in case the same is not clearly mentioned as allowable in the Purchase Order. | \n5 | Payment Term Unless otherwise specified in Technical/Buyer Specification, payment term shall be as follows: 100% payment within 30 days from the date of receipt and acceptance of consignment Note: a) Bidders to note that NRL shall release all payments through e-payment mode (RTGS / NEFT) only and not through any other mode. b) An amount equivalent to the extent of eligible Input Tax Credit (ITC) available to NRL on each invoice shall be released only upon reflection of corresponding invoice and Input Tax Credit details in GSTR-2B report relating to NRL in GST portal. In other words, GST component eligible Input Tax Credit, of any invoice shall be withheld till such time same is reflected in GSTR-2B. c) Govt. has reduced the aggregate turnover for applicability of E-invoices from earlier limit Rs.10 crores to Rs.5 crores, which is effective from 1st August'2023. In view above, all concerns are requested to raise only the invoice to NRL with all requisite details like IRN, QR code etc. Non-complied invoices shall not be accepted for further processing. d) For payment administration or issues related to clearance of Tax Invoice contractors/suppliers may send their request / query etc. to the e-mail list livdesk@nrl.co.in. e) Trade Receivables Discounting System (TReDS): Interested bidders are requested to on-board their firm in the TReDS platform and may communicate to NRL in order to avail the facilities that the portal provide. | Noted & confirmed\n6 | Third Party Inspection (TPI): Applicable May refer to Technical Specification/Buyer specification document for the recommended/preferred TPI agency (if any) and for other relevant details. Inspection shall be carried out by a Third Party that is listed in NABCB site. Certificate should mention the material to be of Forged Type. The items shall be dispatched to NRL site only after IRN indicates compliance. The inspection report shall be submitted along with supply. Bidder is to note that entire responsibility and expenditure for arranging the TPI shall be in bidder's scope. Accordingly, bidder's quote should be inclusive of the TPI charges | Noted & confirmed\n7 | Guarantee/ Warranty: Applicable If Applicable, unless otherwise specified in Technical/Buyer Specification, Guarantee/ Warranty shall be as follows: Materials shall be guaranteed against manufacturing defects, materials, workmanship and design for a period of 12 months from the date of commissioning or 18 months from the date of last dispatch whichever is earlier. Warranty for replacement/warranty should be provided free of charges at our premises. The material/accessories should be without prejudice to the certificate of inspection material receipt note issued by us in respect of the materials. All the materials including components and sub-contracted items should be guaranteed by the vendor within the warranty period mentioned above. In the case of any defect in the material, the vendor will replace / repair the material. | Noted & confirmed"
+  },
+  {
+   "bbox": [
+    347.04,
+    760.21,
+    393.84,
+    771.73
+   ],
+   "id": "p006",
+   "label": "number",
+   "order": null,
+   "text": "Signed & S"
+  },
+  {
+   "bbox": [
+    429.12,
+    760.21,
+    544.8,
+    772.45
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "uthorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    13.92,
+    795.01,
+    51.6,
+    806.77
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    428.64,
+    796.21,
+    561.84,
+    807.96
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "ender: PUR1011604 Page 8 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "ae0ad365a9e695d2f32e8bbdd54772d5b176792881055bc07b672672f92a77d4",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    53.28,
+    56.87,
+    74.88,
+    64.55
+   ],
+   "label": "header",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    480.96,
+    28.32,
+    522.0,
+    69.59
+   ],
+   "label": "header_image",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    47.52,
+    70.31,
+    205.44,
+    82.55
+   ],
+   "label": "figure_title",
+   "score": 0.599
+  },
+  {
+   "bbox": [
+    53.28,
+    87.35,
+    533.76,
+    738.85
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    402.96,
+    697.82,
+    479.52,
+    770.53
+   ],
+   "label": "seal",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    347.04,
+    760.21,
+    393.84,
+    771.73
+   ],
+   "label": "number",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    429.12,
+    760.21,
+    544.8,
+    772.45
+   ],
+   "label": "footer",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    13.92,
+    795.01,
+    51.6,
+    806.77
+   ],
+   "label": "footer",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    428.64,
+    796.21,
+    561.84,
+    807.96
+   ],
+   "label": "footer",
+   "score": 0.947
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 27,
+ "page_id": "7605d34cd44d7082-p0027",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    53.28,
+    87.35,
+    533.76,
+    738.85
+   ],
+   "block": "p005",
+   "html": "<table><tr><td></td><td>cables etc.), price reduction clause shall be applicable on the actual quantity supplied, within the tolerance limit, instead of Purchase Order quantity. Prior approval from NRL to be taken if the party plans to deliver the material in parts / partial shipment basis in case the same is not clearly mentioned as allowable in the Purchase Order.</td><td></td></tr><tr><td>5</td><td>Payment Term Unless otherwise specified in Technical/Buyer Specification, payment term shall be as follows: 100% payment within 30 days from the date of receipt and acceptance of consignment Note: a) Bidders to note that NRL shall release all payments through e-payment mode (RTGS / NEFT) only and not through any other mode. b) An amount equivalent to the extent of eligible Input Tax Credit (ITC) available to NRL on each invoice shall be released only upon reflection of corresponding invoice and Input Tax Credit details in GSTR-2B report relating to NRL in GST portal. In other words, GST component eligible Input Tax Credit, of any invoice shall be withheld till such time same is reflected in GSTR-2B. c) Govt. has reduced the aggregate turnover for applicability of E-invoices from earlier limit Rs.10 crores to Rs.5 crores, which is effective from 1st August&#x27;2023. In view above, all concerns are requested to raise only the invoice to NRL with all requisite details like IRN, QR code etc. Non-complied invoices shall not be accepted for further processing. d) For payment administration or issues related to clearance of Tax Invoice contractors/suppliers may send their request / query etc. to the e-mail list livdesk@nrl.co.in. e) Trade Receivables Discounting System (TReDS): Interested bidders are requested to on-board their firm in the TReDS platform and may communicate to NRL in order to avail the facilities that the portal provide.</td><td>Noted &amp; confirmed</td></tr><tr><td>6</td><td>Third Party Inspection (TPI): Applicable May refer to Technical Specification/Buyer specification document for the recommended/preferred TPI agency (if any) and for other relevant details. Inspection shall be carried out by a Third Party that is listed in NABCB site. Certificate should mention the material to be of Forged Type. The items shall be dispatched to NRL site only after IRN indicates compliance. The inspection report shall be submitted along with supply. Bidder is to note that entire responsibility and expenditure for arranging the TPI shall be in bidder&#x27;s scope. Accordingly, bidder&#x27;s quote should be inclusive of the TPI charges</td><td>Noted &amp; confirmed</td></tr><tr><td>7</td><td>Guarantee/ Warranty: Applicable If Applicable, unless otherwise specified in Technical/Buyer Specification, Guarantee/ Warranty shall be as follows: Materials shall be guaranteed against manufacturing defects, materials, workmanship and design for a period of 12 months from the date of commissioning or 18 months from the date of last dispatch whichever is earlier. Warranty for replacement/warranty should be provided free of charges at our premises. The material/accessories should be without prejudice to the certificate of inspection material receipt note issued by us in respect of the materials. All the materials including components and sub-contracted items should be guaranteed by the vendor within the warranty period mentioned above. In the case of any defect in the material, the vendor will replace / repair the material.</td><td>Noted &amp; confirmed</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "cables etc.), price reduction clause shall be applicable on the actual quantity supplied, within the tolerance limit, instead of Purchase Order quantity. Prior approval from NRL to be taken if the party plans to deliver the material in parts / partial shipment basis in case the same is not clearly mentioned as allowable in the Purchase Order."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment Term Unless otherwise specified in Technical/Buyer Specification, payment term shall be as follows: 100% payment within 30 days from the date of receipt and acceptance of consignment Note: a) Bidders to note that NRL shall release all payments through e-payment mode (RTGS / NEFT) only and not through any other mode. b) An amount equivalent to the extent of eligible Input Tax Credit (ITC) available to NRL on each invoice shall be released only upon reflection of corresponding invoice and Input Tax Credit details in GSTR-2B report relating to NRL in GST portal. In other words, GST component eligible Input Tax Credit, of any invoice shall be withheld till such time same is reflected in GSTR-2B. c) Govt. has reduced the aggregate turnover for applicability of E-invoices from earlier limit Rs.10 crores to Rs.5 crores, which is effective from 1st August'2023. In view above, all concerns are requested to raise only the invoice to NRL with all requisite details like IRN, QR code etc. Non-complied invoices shall not be accepted for further processing. d) For payment administration or issues related to clearance of Tax Invoice contractors/suppliers may send their request / query etc. to the e-mail list livdesk@nrl.co.in. e) Trade Receivables Discounting System (TReDS): Interested bidders are requested to on-board their firm in the TReDS platform and may communicate to NRL in order to avail the facilities that the portal provide."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Third Party Inspection (TPI): Applicable May refer to Technical Specification/Buyer specification document for the recommended/preferred TPI agency (if any) and for other relevant details. Inspection shall be carried out by a Third Party that is listed in NABCB site. Certificate should mention the material to be of Forged Type. The items shall be dispatched to NRL site only after IRN indicates compliance. The inspection report shall be submitted along with supply. Bidder is to note that entire responsibility and expenditure for arranging the TPI shall be in bidder's scope. Accordingly, bidder's quote should be inclusive of the TPI charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guarantee/ Warranty: Applicable If Applicable, unless otherwise specified in Technical/Buyer Specification, Guarantee/ Warranty shall be as follows: Materials shall be guaranteed against manufacturing defects, materials, workmanship and design for a period of 12 months from the date of commissioning or 18 months from the date of last dispatch whichever is earlier. Warranty for replacement/warranty should be provided free of charges at our premises. The material/accessories should be without prejudice to the certificate of inspection material receipt note issued by us in respect of the materials. All the materials including components and sub-contracted items should be guaranteed by the vendor within the warranty period mentioned above. In the case of any defect in the material, the vendor will replace / repair the material."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "MODERM MACHINERY MART\nKUKAT\n\n $ x_{1}=2 $\nNRL Tender Ref. No: PUR1011604\n | cables etc.), price reduction clause shall be applicable on the actual quantity supplied, within the tolerance limit, instead of Purchase Order quantity. Prior approval from NRL to be taken if the party plans to deliver the material in parts / partial shipment basis in case the same is not clearly mentioned as allowable in the Purchase Order. | \n5 | Payment Term Unless otherwise specified in Technical/Buyer Specification, payment term shall be as follows: 100% payment within 30 days from the date of receipt and acceptance of consignment Note: a) Bidders to note that NRL shall release all payments through e-payment mode (RTGS / NEFT) only and not through any other mode. b) An amount equivalent to the extent of eligible Input Tax Credit (ITC) available to NRL on each invoice shall be released only upon reflection of corresponding invoice and Input Tax Credit details in GSTR-2B report relating to NRL in GST portal. In other words, GST component eligible Input Tax Credit, of any invoice shall be withheld till such time same is reflected in GSTR-2B. c) Govt. has reduced the aggregate turnover for applicability of E-invoices from earlier limit Rs.10 crores to Rs.5 crores, which is effective from 1st August'2023. In view above, all concerns are requested to raise only the invoice to NRL with all requisite details like IRN, QR code etc. Non-complied invoices shall not be accepted for further processing. d) For payment administration or issues related to clearance of Tax Invoice contractors/suppliers may send their request / query etc. to the e-mail list livdesk@nrl.co.in. e) Trade Receivables Discounting System (TReDS): Interested bidders are requested to on-board their firm in the TReDS platform and may communicate to NRL in order to avail the facilities that the portal provide. | Noted & confirmed\n6 | Third Party Inspection (TPI): Applicable May refer to Technical Specification/Buyer specification document for the recommended/preferred TPI agency (if any) and for other relevant details. Inspection shall be carried out by a Third Party that is listed in NABCB site. Certificate should mention the material to be of Forged Type. The items shall be dispatched to NRL site only after IRN indicates compliance. The inspection report shall be submitted along with supply. Bidder is to note that entire responsibility and expenditure for arranging the TPI shall be in bidder's scope. Accordingly, bidder's quote should be inclusive of the TPI charges | Noted & confirmed\n7 | Guarantee/ Warranty: Applicable If Applicable, unless otherwise specified in Technical/Buyer Specification, Guarantee/ Warranty shall be as follows: Materials shall be guaranteed against manufacturing defects, materials, workmanship and design for a period of 12 months from the date of commissioning or 18 months from the date of last dispatch whichever is earlier. Warranty for replacement/warranty should be provided free of charges at our premises. The material/accessories should be without prejudice to the certificate of inspection material receipt note issued by us in respect of the materials. All the materials including components and sub-contracted items should be guaranteed by the vendor within the warranty period mentioned above. In the case of any defect in the material, the vendor will replace / repair the material. | Noted & confirmed\nSigned & S\nuthorised Signatory of bidder\nSys. Gen.\nender: PUR1011604 Page 8 of 76"
+}

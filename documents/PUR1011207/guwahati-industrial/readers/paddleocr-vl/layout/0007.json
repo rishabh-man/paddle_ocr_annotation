@@ -1,0 +1,648 @@
+{
+ "answer_key": "e33be621260c739baab0b08e19aa93b1b41782e4b0fd2afd76e5370cc0749f48",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    37.44,
+    456.24,
+    203.04,
+    469.92
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "SURAJIT MAHANTA,PROPREITOR"
+  },
+  {
+   "bbox": [
+    37.92,
+    479.28,
+    205.44,
+    492.96
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    24.48,
+    503.04,
+    97.92,
+    515.76
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Name of Bidder"
+  },
+  {
+   "bbox": [
+    456.72,
+    425.52,
+    588.96,
+    470.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    368.88,
+    455.28,
+    678.48,
+    519.36
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 761003\n(Signature of the authorised signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    18.72,
+    43.44,
+    439.68,
+    80.16
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. :PUR1011207"
+  },
+  {
+   "bbox": [
+    684.72,
+    80.88,
+    756.96,
+    94.8
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "Annexure-2.1"
+  },
+  {
+   "bbox": [
+    315.6,
+    102.48,
+    553.92,
+    119.52
+   ],
+   "id": "p008",
+   "label": "figure_title",
+   "order": null,
+   "text": "Past Track Record (PTR)/Experience details"
+  },
+  {
+   "bbox": [
+    21.84,
+    134.88,
+    700.32,
+    383.28
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Details of POs Submitted | Job Completion Certificate\nS.No | PO No. | PO Date | Issuing Organization | Value of contract in INR | % Similarity | Completion Date | Executed Value in INR\n1. | DPS/NZR/R/PO/04/2022 | 28.12.2022 | DELHI PUBLIC SCHOOL, NAZIRA | 1699000.00 |  | 25.02.2023 | 1699000.00\n2. | GEMC-511687771617498 | 06.04.2024 | KENDRIYA VIDALAYA NFR MALIGOAN | 690198.00 |  | 10.05.2024 | 690198.00\n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | "
+  },
+  {
+   "bbox": [
+    19.44,
+    384.0,
+    723.6,
+    409.68
+   ],
+   "id": "p010",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Note: If only a part of an order is meeting the requirement of \"Similar Works\" in \"Past track record\", please mention the respective PO item serial numbers in a separate annexure. If the PO completely matches the similar item description in PTR, keep the space blank or mention 100%."
+  },
+  {
+   "bbox": [
+    768.48,
+    531.36,
+    814.8,
+    567.36
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2485,
+  "sha256": "3a275235211897382584c37fc577383896db81560df6cec7a079814671ab2b82",
+  "variant": "original",
+  "width_px": 3480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    19.92,
+    44.88,
+    68.88,
+    56.88
+   ],
+   "label": "header",
+   "score": 0.513
+  },
+  {
+   "bbox": [
+    18.72,
+    43.44,
+    439.68,
+    80.16
+   ],
+   "label": "header",
+   "score": 0.756
+  },
+  {
+   "bbox": [
+    19.92,
+    67.92,
+    151.2,
+    81.12
+   ],
+   "label": "header",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    684.72,
+    80.88,
+    756.96,
+    94.8
+   ],
+   "label": "header",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    315.6,
+    102.48,
+    553.92,
+    119.52
+   ],
+   "label": "figure_title",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    21.84,
+    134.88,
+    700.32,
+    383.28
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    19.44,
+    384.0,
+    723.6,
+    409.68
+   ],
+   "label": "vision_footnote",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    37.44,
+    456.24,
+    203.04,
+    469.92
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    37.92,
+    479.28,
+    205.44,
+    492.96
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    24.48,
+    503.04,
+    97.92,
+    515.76
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    456.72,
+    425.52,
+    588.96,
+    470.64
+   ],
+   "label": "text",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    457.2,
+    454.56,
+    583.44,
+    470.4
+   ],
+   "label": "text",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    482.64,
+    468.0,
+    559.92,
+    480.72
+   ],
+   "label": "text",
+   "score": 0.462
+  },
+  {
+   "bbox": [
+    368.88,
+    455.28,
+    678.48,
+    519.36
+   ],
+   "label": "text",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    464.88,
+    480.0,
+    576.48,
+    493.2
+   ],
+   "label": "text",
+   "score": 0.504
+  },
+  {
+   "bbox": [
+    470.16,
+    492.72,
+    571.2,
+    504.24
+   ],
+   "label": "text",
+   "score": 0.503
+  },
+  {
+   "bbox": [
+    367.92,
+    490.08,
+    677.28,
+    519.12
+   ],
+   "label": "text",
+   "score": 0.44
+  },
+  {
+   "bbox": [
+    368.4,
+    502.32,
+    676.8,
+    517.44
+   ],
+   "label": "text",
+   "score": 0.573
+  },
+  {
+   "bbox": [
+    768.48,
+    531.36,
+    814.8,
+    567.36
+   ],
+   "label": "footer_image",
+   "score": 0.715
+  },
+  {
+   "bbox": [
+    781.2,
+    544.32,
+    802.32,
+    554.88
+   ],
+   "label": "number",
+   "score": 0.428
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 7,
+ "page_id": "54a05e0e1699993a-p0007",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    21.84,
+    134.88,
+    700.32,
+    383.28
+   ],
+   "block": "p009",
+   "html": "<table><tr><td colspan=\"6\">Details of POs Submitted</td><td colspan=\"2\">Job Completion Certificate</td></tr><tr><td>S.No</td><td>PO No.</td><td>PO Date</td><td>Issuing Organization</td><td>Value of contract in INR</td><td>% Similarity</td><td>Completion Date</td><td>Executed Value in INR</td></tr><tr><td>1.</td><td>DPS/NZR/R/PO/04/2022</td><td>28.12.2022</td><td>DELHI PUBLIC SCHOOL, NAZIRA</td><td>1699000.00</td><td></td><td>25.02.2023</td><td>1699000.00</td></tr><tr><td>2.</td><td>GEMC-511687771617498</td><td>06.04.2024</td><td>KENDRIYA VIDALAYA NFR MALIGOAN</td><td>690198.00</td><td></td><td>10.05.2024</td><td>690198.00</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Details of POs Submitted"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Job Completion Certificate"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PO No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PO Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Issuing Organization"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Value of contract in INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "% Similarity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Completion Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Executed Value in INR"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DPS/NZR/R/PO/04/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.12.2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DELHI PUBLIC SCHOOL, NAZIRA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1699000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25.02.2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1699000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GEMC-511687771617498"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "06.04.2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KENDRIYA VIDALAYA NFR MALIGOAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690198.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.05.2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690198.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "SURAJIT MAHANTA,PROPREITOR\nM/S- GUWAHATI INDUSTRIAL ART\nName of Bidder\nGuwahati Industrial Art\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 761003\n(Signature of the authorised signatory of bidder with stamp, date & place)\nJob Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. :PUR1011207\nAnnexure-2.1\nPast Track Record (PTR)/Experience details\nDetails of POs Submitted | Job Completion Certificate\nS.No | PO No. | PO Date | Issuing Organization | Value of contract in INR | % Similarity | Completion Date | Executed Value in INR\n1. | DPS/NZR/R/PO/04/2022 | 28.12.2022 | DELHI PUBLIC SCHOOL, NAZIRA | 1699000.00 |  | 25.02.2023 | 1699000.00\n2. | GEMC-511687771617498 | 06.04.2024 | KENDRIYA VIDALAYA NFR MALIGOAN | 690198.00 |  | 10.05.2024 | 690198.00\n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \nNote: If only a part of an order is meeting the requirement of \"Similar Works\" in \"Past track record\", please mention the respective PO item serial numbers in a separate annexure. If the PO completely matches the similar item description in PTR, keep the space blank or mention 100%.\n"
+}

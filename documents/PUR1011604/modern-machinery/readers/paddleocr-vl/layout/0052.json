@@ -1,0 +1,137 @@
+{
+ "answer_key": "da91b047537b9c4a6ee89f1ba350845a9786df6b5e65c09acb53a547f6f78b25",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    145.92,
+    96.47,
+    432.48,
+    122.38
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Forged F type: Wheel Key size-8 inch"
+  },
+  {
+   "bbox": [
+    88.56,
+    210.69,
+    168.24,
+    239.97
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "14 mm"
+  },
+  {
+   "bbox": [
+    91.68,
+    107.74,
+    531.6,
+    363.07
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    394.32,
+    370.51,
+    473.28,
+    447.54
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "86b161ba2739528de99ca74a76e6f470b0d6eae429c8b65d75f6f1ab6e117366",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    145.92,
+    96.47,
+    432.48,
+    122.38
+   ],
+   "label": "paragraph_title",
+   "score": 0.449
+  },
+  {
+   "bbox": [
+    91.68,
+    107.74,
+    531.6,
+    363.07
+   ],
+   "label": "image",
+   "score": 0.733
+  },
+  {
+   "bbox": [
+    88.56,
+    210.69,
+    168.24,
+    239.97
+   ],
+   "label": "text",
+   "score": 0.327
+  },
+  {
+   "bbox": [
+    303.84,
+    167.26,
+    530.88,
+    351.07
+   ],
+   "label": "image",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    394.32,
+    370.51,
+    473.28,
+    447.54
+   ],
+   "label": "image",
+   "score": 0.655
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 52,
+ "page_id": "7605d34cd44d7082-p0052",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "Forged F type: Wheel Key size-8 inch\n14 mm\n\n"
+}

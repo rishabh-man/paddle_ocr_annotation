@@ -1,0 +1,673 @@
+{
+ "answer_key": "e20ea76158e37b6bddc2d2190dddb326fd1326e1246426ec2c60f85bf8594712",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    420.34,
+    131.5,
+    497.11,
+    145.89
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Date: 28.06.2022"
+  },
+  {
+   "bbox": [
+    243.52,
+    152.37,
+    412.9,
+    175.17
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "Job Completion Certificate"
+  },
+  {
+   "bbox": [
+    125.48,
+    213.08,
+    493.03,
+    235.88
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Name of the contract: Silt Removal from Silt Trap at RWTP"
+  },
+  {
+   "bbox": [
+    127.16,
+    236.6,
+    466.88,
+    259.63
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "W.O. No & Date: 4300059511 Dated 24.06.2019"
+  },
+  {
+   "bbox": [
+    127.16,
+    261.31,
+    440.49,
+    284.35
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Contractual period: 01.07.2019 to 30.06.2021"
+  },
+  {
+   "bbox": [
+    127.64,
+    285.55,
+    378.35,
+    307.62
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Date of starting of work: 01.07.2019"
+  },
+  {
+   "bbox": [
+    127.88,
+    309.54,
+    377.15,
+    331.86
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Date of Schedule completion of work: 30.06.2021"
+  },
+  {
+   "bbox": [
+    127.4,
+    334.02,
+    375.23,
+    355.61
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Date of actual completion of work: 31.12.2022"
+  },
+  {
+   "bbox": [
+    127.64,
+    357.77,
+    398.51,
+    380.09
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Contract Value (without tax): Rs. 18,90,750.00"
+  },
+  {
+   "bbox": [
+    126.68,
+    381.29,
+    398.99,
+    405.04
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Final executed value (without tax): Rs. 14,54,475.32"
+  },
+  {
+   "bbox": [
+    99.81,
+    473.91,
+    357.48,
+    542.54
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "C. Burmagohain\nSign of Engineer in-charge\nChc (PZU)"
+  },
+  {
+   "bbox": [
+    212.09,
+    704.75,
+    397.07,
+    727.78
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "पी. अ. ए. स. ए. स. ए. ए"
+  },
+  {
+   "bbox": [
+    266.07,
+    730.18,
+    343.08,
+    740.74
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Registered Office:"
+  },
+  {
+   "bbox": [
+    50.38,
+    49.91,
+    164.82,
+    100.3
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "नुमलींगाद विषयदन्ती विभिर्दोह\nनुमलींगाद विषयदंसै विभिर्दोह\nनुमलींगाद विषयदंसै विभिर्दोह"
+  },
+  {
+   "bbox": [
+    383.87,
+    60.71,
+    494.95,
+    118.54
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF HON. 1811-1812\nCIN: U112024513"
+  },
+  {
+   "bbox": [
+    498.07,
+    63.35,
+    540.78,
+    106.3
+   ],
+   "id": "p016",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    430.18,
+    109.42,
+    541.98,
+    121.18
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "CIN: U112024S1993GO1063803"
+  },
+  {
+   "bbox": [
+    54.22,
+    121.18,
+    70.3,
+    132.93
+   ],
+   "id": "p018",
+   "label": "number",
+   "order": null,
+   "text": "Ph"
+  },
+  {
+   "bbox": [
+    135.31,
+    424.48,
+    268.95,
+    491.43
+   ],
+   "id": "p019",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    92.37,
+    738.1,
+    507.91,
+    769.05
+   ],
+   "id": "p020",
+   "label": "footnote",
+   "order": null,
+   "text": "122 ऐ. की इस संख्या प्रश्नकर्त्ता का गुणवत्ता 781 006, मंत्र. 0361-2203140, कंकल 0361-2203140, फैनरॉट, www.nrl.com.nl\n122A, G.S. Road, Christianbasl, Gunshah-781 006, Phone: 0361-2203140, Fax: 0361-2203146, web: www.nrl.com.nl"
+  },
+  {
+   "bbox": [
+    466.4,
+    771.69,
+    537.66,
+    797.13
+   ],
+   "id": "p021",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    382.67,
+    799.05,
+    536.7,
+    830.24
+   ],
+   "id": "p022",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nM/s Dipak Kumar Deka\nPurabangla, Letekujan\nScarned with Cs-Colaglud Assam, 785613"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c8623fb32c656c27dfd51cb2cd0d593fd96c2523af3a422915e2e5f9ae4be934",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    50.38,
+    49.91,
+    164.82,
+    100.3
+   ],
+   "label": "header",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    383.87,
+    60.71,
+    494.95,
+    118.54
+   ],
+   "label": "header",
+   "score": 0.599
+  },
+  {
+   "bbox": [
+    498.07,
+    63.35,
+    540.78,
+    106.3
+   ],
+   "label": "header_image",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    430.18,
+    109.42,
+    541.98,
+    121.18
+   ],
+   "label": "header",
+   "score": 0.415
+  },
+  {
+   "bbox": [
+    54.22,
+    121.18,
+    70.3,
+    132.93
+   ],
+   "label": "number",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    420.34,
+    131.5,
+    497.11,
+    145.89
+   ],
+   "label": "text",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    243.52,
+    152.37,
+    412.9,
+    175.17
+   ],
+   "label": "doc_title",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    126.44,
+    211.64,
+    228.88,
+    230.84
+   ],
+   "label": "text",
+   "score": 0.608
+  },
+  {
+   "bbox": [
+    125.48,
+    213.08,
+    493.03,
+    235.88
+   ],
+   "label": "text",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    323.89,
+    218.6,
+    493.27,
+    235.88
+   ],
+   "label": "text",
+   "score": 0.745
+  },
+  {
+   "bbox": [
+    127.4,
+    236.12,
+    210.89,
+    253.87
+   ],
+   "label": "text",
+   "score": 0.564
+  },
+  {
+   "bbox": [
+    127.88,
+    236.12,
+    280.47,
+    257.23
+   ],
+   "label": "text",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    127.16,
+    236.6,
+    466.88,
+    259.63
+   ],
+   "label": "text",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    324.37,
+    242.59,
+    465.92,
+    258.91
+   ],
+   "label": "text",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    127.4,
+    261.07,
+    219.29,
+    279.07
+   ],
+   "label": "text",
+   "score": 0.576
+  },
+  {
+   "bbox": [
+    127.16,
+    261.31,
+    440.49,
+    284.35
+   ],
+   "label": "text",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    323.65,
+    266.59,
+    439.53,
+    283.63
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    127.88,
+    285.07,
+    241.84,
+    304.26
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    127.64,
+    285.55,
+    378.35,
+    307.62
+   ],
+   "label": "text",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    324.37,
+    290.58,
+    377.63,
+    306.9
+   ],
+   "label": "text",
+   "score": 0.382
+  },
+  {
+   "bbox": [
+    127.88,
+    309.54,
+    377.15,
+    331.86
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    324.85,
+    315.06,
+    377.39,
+    331.14
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    127.4,
+    334.02,
+    375.23,
+    355.61
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    127.64,
+    357.77,
+    398.51,
+    380.09
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    126.68,
+    381.29,
+    398.99,
+    405.04
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    135.31,
+    424.48,
+    268.95,
+    491.43
+   ],
+   "label": "image",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    99.81,
+    504.38,
+    227.2,
+    520.7
+   ],
+   "label": "text",
+   "score": 0.624
+  },
+  {
+   "bbox": [
+    99.81,
+    473.91,
+    357.48,
+    542.54
+   ],
+   "label": "text",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    199.61,
+    473.67,
+    357.96,
+    538.46
+   ],
+   "label": "text",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    278.55,
+    510.86,
+    357.48,
+    537.5
+   ],
+   "label": "text",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    212.09,
+    704.75,
+    397.07,
+    727.78
+   ],
+   "label": "text",
+   "score": 0.654
+  },
+  {
+   "bbox": [
+    266.07,
+    730.18,
+    343.08,
+    740.74
+   ],
+   "label": "text",
+   "score": 0.581
+  },
+  {
+   "bbox": [
+    92.37,
+    738.1,
+    507.91,
+    769.05
+   ],
+   "label": "footnote",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    466.4,
+    771.69,
+    537.66,
+    797.13
+   ],
+   "label": "footer_image",
+   "score": 0.814
+  },
+  {
+   "bbox": [
+    445.29,
+    799.29,
+    535.5,
+    825.44
+   ],
+   "label": "footer",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    382.67,
+    799.05,
+    536.7,
+    830.24
+   ],
+   "label": "footer",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    383.15,
+    820.16,
+    535.74,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.443
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 2,
+ "page_id": "85999b0380b67fee-p0002",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011924",
+ "text": "Date: 28.06.2022\nJob Completion Certificate\nName of the contract: Silt Removal from Silt Trap at RWTP\nW.O. No & Date: 4300059511 Dated 24.06.2019\nContractual period: 01.07.2019 to 30.06.2021\nDate of starting of work: 01.07.2019\nDate of Schedule completion of work: 30.06.2021\nDate of actual completion of work: 31.12.2022\nContract Value (without tax): Rs. 18,90,750.00\nFinal executed value (without tax): Rs. 14,54,475.32\nC. Burmagohain\nSign of Engineer in-charge\nChc (PZU)\nपी. अ. ए. स. ए. स. ए. ए\nRegistered Office:\nनुमलींगाद विषयदन्ती विभिर्दोह\nनुमलींगाद विषयदंसै विभिर्दोह\nनुमलींगाद विषयदंसै विभिर्दोह\nNUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF HON. 1811-1812\nCIN: U112024513\n\nCIN: U112024S1993GO1063803\nPh\n\n122 ऐ. की इस संख्या प्रश्नकर्त्ता का गुणवत्ता 781 006, मंत्र. 0361-2203140, कंकल 0361-2203140, फैनरॉट, www.nrl.com.nl\n122A, G.S. Road, Christianbasl, Gunshah-781 006, Phone: 0361-2203140, Fax: 0361-2203146, web: www.nrl.com.nl\n\nProprietor\nM/s Dipak Kumar Deka\nPurabangla, Letekujan\nScarned with Cs-Colaglud Assam, 785613"
+}

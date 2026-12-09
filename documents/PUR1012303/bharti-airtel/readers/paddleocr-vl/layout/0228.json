@@ -1,0 +1,400 @@
+{
+ "answer_key": "841b724b61dfd77d55ee2f2539e332137cc64eaf19fe2764a15bc2323821766a",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    501.84,
+    85.44,
+    573.6,
+    98.88
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure 2.4"
+  },
+  {
+   "bbox": [
+    193.2,
+    110.88,
+    418.56,
+    125.04
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "**Declaration of Equipment’s Tools & Tackles**"
+  },
+  {
+   "bbox": [
+    37.44,
+    136.08,
+    523.68,
+    203.52
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "The bidder shall submit herein details of equipment’s, tools, tackles proposed to be deployed for this work and shall indicate in each case whether the same is (a) already owned by bidder and available for use on this Contract.(b) anticipated to be hired by Contractor or (c) anticipated to be purchased by Contractor. In case of (a) present location shall be stated. In case of (b) and (c) location of hirer or supplier shall be stated."
+  },
+  {
+   "bbox": [
+    37.68,
+    396.48,
+    499.2,
+    438.48
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Contractor agrees to augment the above chart with additional number/categories of equipment if required to complete the work within the agreed time schedule of completion, as directed by the Engineer-in-Charge."
+  },
+  {
+   "bbox": [
+    42.0,
+    473.76,
+    162.96,
+    502.08
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    42.24,
+    528.96,
+    271.68,
+    591.36
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    493.92,
+    3.6,
+    578.88,
+    69.84
+   ],
+   "id": "p007",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.0,
+    25.92,
+    130.56,
+    78.24
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.28,
+    52.8,
+    242.4,
+    78.96
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    68.64,
+    211.2,
+    604.08,
+    384.48
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "SN | Item proposed to be deployed | Description, make, model & capacity | Numbers | Category (a) or (b) or (c) above | Location | Remarks\n1 | Router | Fortinet/Cisco | 1 | (c) |  | "
+  },
+  {
+   "bbox": [
+    185.52,
+    489.12,
+    253.68,
+    536.88
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    44.88,
+    756.24,
+    506.88,
+    778.8
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "d758b03ea3b53a0cf5389abd8e65a2fe6cf556e3ca767230cad03af9080dce4a",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.0,
+    25.92,
+    130.56,
+    78.24
+   ],
+   "label": "header",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    155.28,
+    52.8,
+    242.4,
+    78.96
+   ],
+   "label": "header",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    493.92,
+    3.6,
+    578.88,
+    69.84
+   ],
+   "label": "header_image",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    501.84,
+    85.44,
+    573.6,
+    98.88
+   ],
+   "label": "text",
+   "score": 0.841
+  },
+  {
+   "bbox": [
+    193.2,
+    110.88,
+    418.56,
+    125.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    37.44,
+    136.08,
+    523.68,
+    203.52
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    68.64,
+    211.2,
+    604.08,
+    384.48
+   ],
+   "label": "table",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    37.68,
+    396.48,
+    499.2,
+    438.48
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    42.0,
+    473.76,
+    162.96,
+    502.08
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    185.52,
+    489.12,
+    253.68,
+    536.88
+   ],
+   "label": "image",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    42.24,
+    528.96,
+    271.68,
+    591.36
+   ],
+   "label": "text",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    45.36,
+    756.0,
+    394.32,
+    765.84
+   ],
+   "label": "footer",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    44.88,
+    756.24,
+    506.88,
+    778.8
+   ],
+   "label": "footer",
+   "score": 0.655
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 228,
+ "page_id": "c5fbca510b61714a-p0228",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    68.64,
+    211.2,
+    604.08,
+    384.48
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>SN</td><td>Item proposed to be deployed</td><td>Description, make, model &amp; capacity</td><td>Numbers</td><td>Category (a) or (b) or (c) above</td><td>Location</td><td>Remarks</td></tr><tr><td>1</td><td>Router</td><td>Fortinet/Cisco</td><td>1</td><td>(c)</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item proposed to be deployed"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description, make, model & capacity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numbers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Category (a) or (b) or (c) above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Router"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fortinet/Cisco"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(c)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure 2.4\n**Declaration of Equipment’s Tools & Tackles**\nThe bidder shall submit herein details of equipment’s, tools, tackles proposed to be deployed for this work and shall indicate in each case whether the same is (a) already owned by bidder and available for use on this Contract.(b) anticipated to be hired by Contractor or (c) anticipated to be purchased by Contractor. In case of (a) present location shall be stated. In case of (b) and (c) location of hirer or supplier shall be stated.\nContractor agrees to augment the above chart with additional number/categories of equipment if required to complete the work within the agreed time schedule of completion, as directed by the Engineer-in-Charge.\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nSN | Item proposed to be deployed | Description, make, model & capacity | Numbers | Category (a) or (b) or (c) above | Location | Remarks\n1 | Router | Fortinet/Cisco | 1 | (c) |  | \n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

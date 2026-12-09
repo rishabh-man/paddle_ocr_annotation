@@ -1,0 +1,1141 @@
+{
+ "answer_key": "36523d6e77916b34b82907d330c62244b07c7a47a4dc7e96557515d96d7af2a7",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    242.08,
+    38.87,
+    313.33,
+    52.55
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "अनुबंध | Contract"
+  },
+  {
+   "bbox": [
+    40.79,
+    98.86,
+    210.41,
+    109.9
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "अनुसूची नाम | Schedule Name: Schedule 4,Schedule 3"
+  },
+  {
+   "bbox": [
+    335.65,
+    59.03,
+    508.87,
+    70.07
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "अनुबंध क्रमांक | Contract No: GEMC-511687733107159"
+  },
+  {
+   "bbox": [
+    335.89,
+    72.47,
+    474.32,
+    83.02
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "अनुबंध तिथि|Generated Date : 27-Jan-2026"
+  },
+  {
+   "bbox": [
+    335.89,
+    85.42,
+    541.02,
+    96.7
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "बोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2025/B/7046552"
+  },
+  {
+   "bbox": [
+    45.82,
+    118.78,
+    168.18,
+    129.82
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "संगठन विवरण | Organisation Details"
+  },
+  {
+   "bbox": [
+    306.86,
+    118.54,
+    405.22,
+    129.58
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "खरीदार विवरण | Buyer Details"
+  },
+  {
+   "bbox": [
+    45.34,
+    201.8,
+    206.57,
+    214.04
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "वित्तीय स्वीकृति विवरण | Financial Approval Detail"
+  },
+  {
+   "bbox": [
+    306.62,
+    201.8,
+    474.32,
+    214.52
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "भुगतान प्राधिकरण विवरण|Paying Authority Details"
+  },
+  {
+   "bbox": [
+    45.34,
+    319.38,
+    140.83,
+    330.9
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "विक्रैता विवरण | Seller Details"
+  },
+  {
+   "bbox": [
+    46.54,
+    455.91,
+    488.96,
+    471.27
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee"
+  },
+  {
+   "bbox": [
+    45.82,
+    480.39,
+    209.21,
+    494.79
+   ],
+   "id": "p012",
+   "label": "paragraph_title",
+   "order": 12,
+   "text": "वितरण निर्देश | Delivery Instructions : NA"
+  },
+  {
+   "bbox": [
+    45.58,
+    505.1,
+    147.79,
+    517.34
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "उत्पाद विवरण | Product Details"
+  },
+  {
+   "bbox": [
+    39.83,
+    56.15,
+    111.32,
+    89.02
+   ],
+   "id": "p014",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    116.36,
+    58.55,
+    186.42,
+    90.94
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    305.9,
+    130.3,
+    523.02,
+    189.08
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "पद| Designation : | KALPESH\nसंपर्क नंबर|Contact No. : | 0180-2522392-\nईमेल आईडी|Email ID : | ingalekk@indianoil.in\nजीएसटीआईएन|GSTIN : | 06AAACI1681G1ZT\nपता|Address : | MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India"
+  },
+  {
+   "bbox": [
+    45.1,
+    131.26,
+    276.39,
+    182.61
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "प्ररूप | Type : | Central PSU\nमंत्रालय | Ministry : | Ministry of Petroleum and Natural Gas\nविभाग | Department : | INDIAN OIL CORPORATION LIMITED\nसंगठन का नाम | Organisation Name : | INDIAN OIL Corporation Limited\nकार्यालय क्षेत्र | Office Zone: | Panipat Refinery"
+  },
+  {
+   "bbox": [
+    45.58,
+    214.52,
+    267.03,
+    266.35
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "आईएफडी सहमति|IFD Concurrence : | No\nप्रशासनिक अनुमोदन का पदनाम | | GM(MN)\nDesignation of Administrative Approval: | \nवित्तीय अनुमोदन का पदनाम | | SMTM\nDesignation of Financial Approval : | "
+  },
+  {
+   "bbox": [
+    305.66,
+    214.52,
+    523.26,
+    292.74
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "Role: | PAO\nभुगतान का तरीका| | IOCL\nPayment Mode: | \nपद| Designation : | PRAVEEN KUMAR\nईमेल आईडी|Email ID : | pao4.iocl.panipat@gembuyer.in\nजीएसटीआईएन|GSTIN : | 06AAACI1681G1ZT\nपता|Address: | MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India"
+  },
+  {
+   "bbox": [
+    43.67,
+    329.46,
+    553.49,
+    454.47
+   ],
+   "id": "p020",
+   "label": "table",
+   "order": null,
+   "text": "जेम विक्रेता आईडी | GeM Seller ID : | 417E180000630968\nकंपनी का नाम | Company Name : | MODERN MACHINERY MART\nसंपर्क नंबर | Contact No. : | 09831713982\nईमेल आईडी | Email ID : | mm_mart@rediffmail.com\nपता | Address : | 18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -\nएमएसएमई पंजीकरण संख्या | MSME Registration number : | UDYAM-WB-10-0007504\nजीएसटीआईएन | GSTIN: | 19AAEFM9702F1Z8 (B) , (R) , (M)\nखरीदार द्वारा सत्यापित एमएसएमई स्थिति | MSME Status as verified by buyer : | Verified\nएमएसई सामाजिक श्रेणी | MSE Social Category : | General\nएमएसई लिंग श्रेणी | MSE Gender : | Male"
+  },
+  {
+   "bbox": [
+    39.11,
+    516.38,
+    553.97,
+    778.41
+   ],
+   "id": "p021",
+   "label": "table",
+   "order": null,
+   "text": "# | आइटम विवरण|Item Description | आइटम विवरण|Ordered Quantity | इकाई | Unit | इकाई मूल्य (INR)| Unit Price (INR) | कर विभाजन (INR)| Tax Bifurcation (INR) | मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052074ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487 | 400 | pieces | 239 | NA | 95,600\n2 | उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052064ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487 | 200 | pieces | 208 | NA | 41,600\nकुल ऑर्डर मूल्य |Total Order Value (in INR) | 137,200"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "d1561cc2b254fa0edfb3502d6a396e0d7b44ccd0236b776633994ced2868b9eb",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    39.83,
+    56.15,
+    111.32,
+    89.02
+   ],
+   "label": "header_image",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    116.36,
+    58.55,
+    186.42,
+    90.94
+   ],
+   "label": "image",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    242.08,
+    38.87,
+    313.33,
+    52.55
+   ],
+   "label": "doc_title",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    40.79,
+    98.86,
+    210.41,
+    109.9
+   ],
+   "label": "paragraph_title",
+   "score": 0.669
+  },
+  {
+   "bbox": [
+    335.65,
+    59.03,
+    508.87,
+    70.07
+   ],
+   "label": "text",
+   "score": 0.908
+  },
+  {
+   "bbox": [
+    335.89,
+    72.47,
+    474.32,
+    83.02
+   ],
+   "label": "text",
+   "score": 0.898
+  },
+  {
+   "bbox": [
+    335.89,
+    85.42,
+    541.02,
+    96.7
+   ],
+   "label": "text",
+   "score": 0.855
+  },
+  {
+   "bbox": [
+    45.82,
+    118.78,
+    168.18,
+    129.82
+   ],
+   "label": "paragraph_title",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    45.1,
+    131.26,
+    276.39,
+    182.61
+   ],
+   "label": "table",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    306.86,
+    118.54,
+    405.22,
+    129.58
+   ],
+   "label": "paragraph_title",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    305.9,
+    130.3,
+    523.02,
+    189.08
+   ],
+   "label": "table",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    45.34,
+    201.8,
+    206.57,
+    214.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    45.1,
+    215.24,
+    206.57,
+    267.55
+   ],
+   "label": "text",
+   "score": 0.435
+  },
+  {
+   "bbox": [
+    45.58,
+    214.52,
+    267.03,
+    266.35
+   ],
+   "label": "table",
+   "score": 0.407
+  },
+  {
+   "bbox": [
+    235.12,
+    216.2,
+    268.47,
+    243.55
+   ],
+   "label": "text",
+   "score": 0.525
+  },
+  {
+   "bbox": [
+    234.64,
+    215.0,
+    269.43,
+    266.83
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    240.64,
+    248.59,
+    261.99,
+    259.63
+   ],
+   "label": "text",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    306.62,
+    201.8,
+    474.32,
+    214.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    305.66,
+    214.52,
+    523.26,
+    292.74
+   ],
+   "label": "table",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    45.34,
+    319.38,
+    140.83,
+    330.9
+   ],
+   "label": "paragraph_title",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    44.86,
+    331.14,
+    330.13,
+    451.35
+   ],
+   "label": "table",
+   "score": 0.703
+  },
+  {
+   "bbox": [
+    43.67,
+    329.46,
+    553.49,
+    454.47
+   ],
+   "label": "table",
+   "score": 0.479
+  },
+  {
+   "bbox": [
+    46.54,
+    455.91,
+    488.96,
+    471.27
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    45.82,
+    480.39,
+    209.21,
+    494.79
+   ],
+   "label": "paragraph_title",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    45.58,
+    505.1,
+    147.79,
+    517.34
+   ],
+   "label": "paragraph_title",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    39.11,
+    516.38,
+    553.97,
+    778.41
+   ],
+   "label": "table",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    42.47,
+    769.29,
+    155.95,
+    779.61
+   ],
+   "label": "text",
+   "score": 0.314
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 10,
+ "page_id": "7605d34cd44d7082-p0010",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    305.9,
+    130.3,
+    523.02,
+    189.08
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>पद| Designation :</td><td>KALPESH</td></tr><tr><td>संपर्क नंबर|Contact No. :</td><td>0180-2522392-</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>ingalekk@indianoil.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>06AAACI1681G1ZT</td></tr><tr><td>पता|Address :</td><td>MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद| Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KALPESH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर|Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0180-2522392-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ingalekk@indianoil.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "06AAACI1681G1ZT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.1,
+    131.26,
+    276.39,
+    182.61
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>प्ररूप | Type :</td><td>Central PSU</td></tr><tr><td>मंत्रालय | Ministry :</td><td>Ministry of Petroleum and Natural Gas</td></tr><tr><td>विभाग | Department :</td><td>INDIAN OIL CORPORATION LIMITED</td></tr><tr><td>संगठन का नाम | Organisation Name :</td><td>INDIAN OIL Corporation Limited</td></tr><tr><td>कार्यालय क्षेत्र | Office Zone:</td><td>Panipat Refinery</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "प्ररूप | Type :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Central PSU"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मंत्रालय | Ministry :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ministry of Petroleum and Natural Gas"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विभाग | Department :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INDIAN OIL CORPORATION LIMITED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संगठन का नाम | Organisation Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INDIAN OIL Corporation Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कार्यालय क्षेत्र | Office Zone:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Panipat Refinery"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.58,
+    214.52,
+    267.03,
+    266.35
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>आईएफडी सहमति|IFD Concurrence :</td><td>No</td></tr><tr><td>प्रशासनिक अनुमोदन का पदनाम |</td><td>GM(MN)</td></tr><tr><td>Designation of Administrative Approval:</td><td></td></tr><tr><td>वित्तीय अनुमोदन का पदनाम |</td><td>SMTM</td></tr><tr><td>Designation of Financial Approval :</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आईएफडी सहमति|IFD Concurrence :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "प्रशासनिक अनुमोदन का पदनाम |"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GM(MN)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation of Administrative Approval:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वित्तीय अनुमोदन का पदनाम |"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SMTM"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation of Financial Approval :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    305.66,
+    214.52,
+    523.26,
+    292.74
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>Role:</td><td>PAO</td></tr><tr><td>भुगतान का तरीका|</td><td>IOCL</td></tr><tr><td>Payment Mode:</td><td></td></tr><tr><td>पद| Designation :</td><td>PRAVEEN KUMAR</td></tr><tr><td>ईमेल आईडी|Email ID :</td><td>pao4.iocl.panipat@gembuyer.in</td></tr><tr><td>जीएसटीआईएन|GSTIN :</td><td>06AAACI1681G1ZT</td></tr><tr><td>पता|Address:</td><td>MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Role:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "भुगतान का तरीका|"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IOCL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment Mode:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पद| Designation :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PRAVEEN KUMAR"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी|Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pao4.iocl.panipat@gembuyer.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन|GSTIN :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "06AAACI1681G1ZT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता|Address:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    43.67,
+    329.46,
+    553.49,
+    454.47
+   ],
+   "block": "p020",
+   "html": "<table><tr><td>जेम विक्रेता आईडी | GeM Seller ID :</td><td>417E180000630968</td></tr><tr><td>कंपनी का नाम | Company Name :</td><td>MODERN MACHINERY MART</td></tr><tr><td>संपर्क नंबर | Contact No. :</td><td>09831713982</td></tr><tr><td>ईमेल आईडी | Email ID :</td><td>mm_mart@rediffmail.com</td></tr><tr><td>पता | Address :</td><td>18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -</td></tr><tr><td>एमएसएमई पंजीकरण संख्या | MSME Registration number :</td><td>UDYAM-WB-10-0007504</td></tr><tr><td>जीएसटीआईएन | GSTIN:</td><td>19AAEFM9702F1Z8 (B) , (R) , (M)</td></tr><tr><td>खरीदार द्वारा सत्यापित एमएसएमई स्थिति | MSME Status as verified by buyer :</td><td>Verified</td></tr><tr><td>एमएसई सामाजिक श्रेणी | MSE Social Category :</td><td>General</td></tr><tr><td>एमएसई लिंग श्रेणी | MSE Gender :</td><td>Male</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जेम विक्रेता आईडी | GeM Seller ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "417E180000630968"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कंपनी का नाम | Company Name :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संपर्क नंबर | Contact No. :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09831713982"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईमेल आईडी | Email ID :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "mm_mart@rediffmail.com"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता | Address :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसएमई पंजीकरण संख्या | MSME Registration number :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM-WB-10-0007504"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "जीएसटीआईएन | GSTIN:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19AAEFM9702F1Z8 (B) , (R) , (M)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "खरीदार द्वारा सत्यापित एमएसएमई स्थिति | MSME Status as verified by buyer :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Verified"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई सामाजिक श्रेणी | MSE Social Category :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "General"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसई लिंग श्रेणी | MSE Gender :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    39.11,
+    516.38,
+    553.97,
+    778.41
+   ],
+   "block": "p021",
+   "html": "<table><tr><td>#</td><td>आइटम विवरण|Item Description</td><td>आइटम विवरण|Ordered Quantity</td><td>इकाई | Unit</td><td>इकाई मूल्य (INR)| Unit Price (INR)</td><td>कर विभाजन (INR)| Tax Bifurcation (INR)</td><td>मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)</td></tr><tr><td>1</td><td>उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052074ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name &amp; Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487</td><td>400</td><td>pieces</td><td>239</td><td>NA</td><td>95,600</td></tr><tr><td>2</td><td>उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052064ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name &amp; Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487</td><td>200</td><td>pieces</td><td>208</td><td>NA</td><td>41,600</td></tr><tr><td colspan=\"6\">कुल ऑर्डर मूल्य |Total Order Value (in INR)</td><td>137,200</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "#"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण|Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आइटम विवरण|Ordered Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई | Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "इकाई मूल्य (INR)| Unit Price (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कर विभाजन (INR)| Tax Bifurcation (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052074ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "239"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "95,600"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052064ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pieces"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "208"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41,600"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "कुल ऑर्डर मूल्य |Total Order Value (in INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "137,200"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "अनुबंध | Contract\nअनुसूची नाम | Schedule Name: Schedule 4,Schedule 3\nअनुबंध क्रमांक | Contract No: GEMC-511687733107159\nअनुबंध तिथि|Generated Date : 27-Jan-2026\nबोली/आरए/पीबीपी संख्या | Bid/RA/PBP No.: GEM/2025/B/7046552\nसंगठन विवरण | Organisation Details\nखरीदार विवरण | Buyer Details\nवित्तीय स्वीकृति विवरण | Financial Approval Detail\nभुगतान प्राधिकरण विवरण|Paying Authority Details\nविक्रैता विवरण | Seller Details\n*जिसके नाम के पक्ष में GST/TAX इनवाँइस पेश किया जाएगा | GST / Tax invoice to be raised in the name of - Consignee\nवितरण निर्देश | Delivery Instructions : NA\nउत्पाद विवरण | Product Details\n\n\nपद| Designation : | KALPESH\nसंपर्क नंबर|Contact No. : | 0180-2522392-\nईमेल आईडी|Email ID : | ingalekk@indianoil.in\nजीएसटीआईएन|GSTIN : | 06AAACI1681G1ZT\nपता|Address : | MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India\nप्ररूप | Type : | Central PSU\nमंत्रालय | Ministry : | Ministry of Petroleum and Natural Gas\nविभाग | Department : | INDIAN OIL CORPORATION LIMITED\nसंगठन का नाम | Organisation Name : | INDIAN OIL Corporation Limited\nकार्यालय क्षेत्र | Office Zone: | Panipat Refinery\nआईएफडी सहमति|IFD Concurrence : | No\nप्रशासनिक अनुमोदन का पदनाम | | GM(MN)\nDesignation of Administrative Approval: | \nवित्तीय अनुमोदन का पदनाम | | SMTM\nDesignation of Financial Approval : | \nRole: | PAO\nभुगतान का तरीका| | IOCL\nPayment Mode: | \nपद| Designation : | PRAVEEN KUMAR\nईमेल आईडी|Email ID : | pao4.iocl.panipat@gembuyer.in\nजीएसटीआईएन|GSTIN : | 06AAACI1681G1ZT\nपता|Address: | MATERIALS DEPTT , PANIPAT REFINERY PANIPAT, Panipat, HARYANA-132140, India\nजेम विक्रेता आईडी | GeM Seller ID : | 417E180000630968\nकंपनी का नाम | Company Name : | MODERN MACHINERY MART\nसंपर्क नंबर | Contact No. : | 09831713982\nईमेल आईडी | Email ID : | mm_mart@rediffmail.com\nपता | Address : | 18 NETAJI SUBHAS ROAD KOLKATA,N S ROAD, Kolkata, WEST BENGAL-700001, -\nएमएसएमई पंजीकरण संख्या | MSME Registration number : | UDYAM-WB-10-0007504\nजीएसटीआईएन | GSTIN: | 19AAEFM9702F1Z8 (B) , (R) , (M)\nखरीदार द्वारा सत्यापित एमएसएमई स्थिति | MSME Status as verified by buyer : | Verified\nएमएसई सामाजिक श्रेणी | MSE Social Category : | General\nएमएसई लिंग श्रेणी | MSE Gender : | Male\n# | आइटम विवरण|Item Description | आइटम विवरण|Ordered Quantity | इकाई | Unit | इकाई मूल्य (INR)| Unit Price (INR) | कर विभाजन (INR)| Tax Bifurcation (INR) | मूल्य (INR में सभी शुल्क और कर सहित)। Price (Inclusive of all Duties and Taxes in INR)\n1 | उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052074ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487 | 400 | pieces | 239 | NA | 95,600\n2 | उत्पाद का नाम |Product Name : Valve Wheel Key as per tender specs-6185052064ब्रांड|Brand : MMMब्रांड प्रकार|Brand Type : NAकैटलॉग की स्थिति|Catalogue Status: NAकैसे बेचा जा रहा है|Selling As : NAश्रेणी का नाम और चतुर्थांश|Category Name & Quadrant : NA (-)मॉडल|Model: MMMएचएसएन कोड|HSN Code: 8487 | 200 | pieces | 208 | NA | 41,600\nकुल ऑर्डर मूल्य |Total Order Value (in INR) | 137,200"
+}

@@ -1,0 +1,996 @@
+{
+ "answer_key": "1e4a98066f756c4f5b765d5d55aa8ec7dd44d899ee8f8d11137f7f775f7abe8b",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    52.08,
+    90.0,
+    153.6,
+    101.04
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Bank Account Detail"
+  },
+  {
+   "bbox": [
+    50.4,
+    227.28,
+    268.56,
+    239.76
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Head wise Summary on Income and TDS thereon"
+  },
+  {
+   "bbox": [
+    382.32,
+    512.64,
+    485.04,
+    541.92
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "(SURAJIT MAHANTA)\nDate-25.09.2023"
+  },
+  {
+   "bbox": [
+    420.0,
+    650.4,
+    544.32,
+    702.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    535.2,
+    7.2,
+    572.4,
+    53.28
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    54.0,
+    37.44,
+    470.4,
+    52.56
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSESSEE : SURAJIT MAHANTA A.Y. 2023-2024 PAN : AIGPM1020J Code :07"
+  },
+  {
+   "bbox": [
+    52.08,
+    101.76,
+    534.72,
+    132.96
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "S. No. | Bank | Address | Account No | MICR NO | IFSC Code | Type\n1 | STATE BANK OF INDIA | CHANDMARI,REGALIA COMPLEX | 10029433110 |  | SBIN0013248 | Saving(Primary)"
+  },
+  {
+   "bbox": [
+    51.36,
+    145.2,
+    303.36,
+    156.72
+   ],
+   "id": "p008",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of T.D.S. on Non-Salary(26 AS Import Date:21 Sep 2023)"
+  },
+  {
+   "bbox": [
+    49.92,
+    155.76,
+    539.52,
+    219.12
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "S.No | Name of the Deductor | Tax deduction A/C No. of the deductor | Amount Paid/credited | Total Tax deducted | Amount out of (5) claimed for this year\n1 | CENTRAL WAREHOUSING CORPORATION REGIONAL OFFICE GU TOTAL | SHLC00203A | 81868 | 819 | 819\n81868 | 819 | 819"
+  },
+  {
+   "bbox": [
+    48.96,
+    239.04,
+    516.96,
+    314.16
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Head | Section | Amount Paid/Credited As per 26AS | As per Computation | Location of Income for Comparison | TDS\nBusiness | 194C | 81868 | 7674853 | Gross Receipt/Turnover 44AD:7674853 | 819\nTotal | 81868 | 7674853 |  | 819"
+  },
+  {
+   "bbox": [
+    49.92,
+    320.88,
+    217.68,
+    332.16
+   ],
+   "id": "p011",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of Taxpayer Information Summary (TIS)"
+  },
+  {
+   "bbox": [
+    53.52,
+    333.84,
+    534.24,
+    406.8
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "S.NO | INFORMATION CATEGORY | DERIVED VALUE(Rs.) | As Per Computation | Difference\n1 | Business receipts | 81868 | No account case gross receipts business/profession | \n |  |  | Total Gross Receipts/Turnover (44AD) | 7674853\n |  |  |  | 7674853"
+  },
+  {
+   "bbox": [
+    55.2,
+    406.08,
+    532.08,
+    459.6
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "2 | GST purchases | 2753824 |  | \n3 | GST turnover | 7200972 |  | \n4 | Interest from deposit | 27260 |  | \n5 | Interest from savings bank | 2036 Interest from saving bank a/c | 2040 | -4"
+  },
+  {
+   "bbox": [
+    410.64,
+    501.84,
+    456.48,
+    514.08
+   ],
+   "id": "p014",
+   "label": "figure_title",
+   "order": null,
+   "text": "Signature"
+  },
+  {
+   "bbox": [
+    51.84,
+    537.6,
+    217.2,
+    550.08
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": "CompuTax : 07 [SURAJIT MAHANTA]"
+  },
+  {
+   "bbox": [
+    465.12,
+    616.32,
+    505.92,
+    653.04
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    504.24,
+    715.68,
+    536.64,
+    727.92
+   ],
+   "id": "p017",
+   "label": "number",
+   "order": null,
+   "text": "Page 3"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3470,
+  "sha256": "4f4bf998d4ada7c3ab06b79758b3afbd627f13ac5633cc3d5b6d83b65c0d37d9",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    54.0,
+    37.44,
+    470.4,
+    52.56
+   ],
+   "label": "header",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    535.2,
+    7.2,
+    572.4,
+    53.28
+   ],
+   "label": "header_image",
+   "score": 0.73
+  },
+  {
+   "bbox": [
+    52.08,
+    90.0,
+    153.6,
+    101.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.751
+  },
+  {
+   "bbox": [
+    52.08,
+    101.76,
+    534.72,
+    132.96
+   ],
+   "label": "table",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    51.36,
+    145.2,
+    303.36,
+    156.72
+   ],
+   "label": "figure_title",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    49.92,
+    155.76,
+    539.52,
+    219.12
+   ],
+   "label": "table",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    50.4,
+    227.28,
+    268.56,
+    239.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.834
+  },
+  {
+   "bbox": [
+    48.96,
+    239.04,
+    516.96,
+    314.16
+   ],
+   "label": "table",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    49.92,
+    320.88,
+    217.68,
+    332.16
+   ],
+   "label": "figure_title",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    49.68,
+    329.28,
+    532.32,
+    351.12
+   ],
+   "label": "table",
+   "score": 0.53
+  },
+  {
+   "bbox": [
+    53.52,
+    333.84,
+    534.24,
+    406.8
+   ],
+   "label": "table",
+   "score": 0.715
+  },
+  {
+   "bbox": [
+    57.36,
+    408.72,
+    128.16,
+    419.04
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    57.12,
+    420.0,
+    120.72,
+    429.84
+   ],
+   "label": "text",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    57.36,
+    430.8,
+    144.0,
+    440.64
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    55.2,
+    406.08,
+    532.08,
+    459.6
+   ],
+   "label": "table",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    57.36,
+    441.36,
+    162.48,
+    451.68
+   ],
+   "label": "text",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    410.64,
+    501.84,
+    456.48,
+    514.08
+   ],
+   "label": "figure_title",
+   "score": 0.686
+  },
+  {
+   "bbox": [
+    382.32,
+    512.64,
+    485.04,
+    541.92
+   ],
+   "label": "text",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    394.32,
+    529.68,
+    472.32,
+    541.92
+   ],
+   "label": "text",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    51.84,
+    537.6,
+    217.2,
+    550.08
+   ],
+   "label": "footer",
+   "score": 0.706
+  },
+  {
+   "bbox": [
+    465.12,
+    616.32,
+    505.92,
+    653.04
+   ],
+   "label": "image",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    420.0,
+    650.4,
+    544.32,
+    702.0
+   ],
+   "label": "text",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    504.24,
+    715.68,
+    536.64,
+    727.92
+   ],
+   "label": "number",
+   "score": 0.974
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 63,
+ "page_id": "54a05e0e1699993a-p0063",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    52.08,
+    101.76,
+    534.72,
+    132.96
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>S. No.</td><td>Bank</td><td>Address</td><td>Account No</td><td>MICR NO</td><td>IFSC Code</td><td>Type</td></tr><tr><td>1</td><td>STATE BANK OF INDIA</td><td>CHANDMARI,REGALIA COMPLEX</td><td>10029433110</td><td></td><td>SBIN0013248</td><td>Saving(Primary)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Account No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MICR NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IFSC Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "STATE BANK OF INDIA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CHANDMARI,REGALIA COMPLEX"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10029433110"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBIN0013248"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving(Primary)"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    49.92,
+    155.76,
+    539.52,
+    219.12
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>S.No</td><td>Name of the Deductor</td><td>Tax deduction A/C No. of the deductor</td><td>Amount Paid/credited</td><td>Total Tax deducted</td><td>Amount out of (5) claimed for this year</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">CENTRAL WAREHOUSING CORPORATION REGIONAL OFFICE GU TOTAL</td><td rowspan=\"2\">SHLC00203A</td><td>81868</td><td>819</td><td>819</td></tr><tr><td>81868</td><td>819</td><td>819</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Deductor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax deduction A/C No. of the deductor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount Paid/credited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Tax deducted"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount out of (5) claimed for this year"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "CENTRAL WAREHOUSING CORPORATION REGIONAL OFFICE GU TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "SHLC00203A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "819"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "819"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "819"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "819"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    48.96,
+    239.04,
+    516.96,
+    314.16
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Head</td><td>Section</td><td>Amount Paid/Credited As per 26AS</td><td>As per Computation</td><td>Location of Income for Comparison</td><td>TDS</td></tr><tr><td>Business</td><td>194C</td><td>81868</td><td>7674853</td><td>Gross Receipt/Turnover 44AD:7674853</td><td>819</td></tr><tr><td colspan=\"2\">Total</td><td>81868</td><td>7674853</td><td></td><td>819</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Head"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount Paid/Credited As per 26AS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per Computation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location of Income for Comparison"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7674853"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Receipt/Turnover 44AD:7674853"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "819"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7674853"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "819"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    53.52,
+    333.84,
+    534.24,
+    406.8
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>S.NO</td><td>INFORMATION CATEGORY</td><td>DERIVED VALUE(Rs.)</td><td>As Per Computation</td><td>Difference</td></tr><tr><td>1</td><td>Business receipts</td><td>81868</td><td>No account case gross receipts business/profession</td><td></td></tr><tr><td></td><td></td><td></td><td>Total Gross Receipts/Turnover (44AD)</td><td>7674853</td></tr><tr><td></td><td></td><td></td><td></td><td>7674853</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INFORMATION CATEGORY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DERIVED VALUE(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As Per Computation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Difference"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business receipts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No account case gross receipts business/profession"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Gross Receipts/Turnover (44AD)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7674853"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7674853"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    55.2,
+    406.08,
+    532.08,
+    459.6
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>2</td><td>GST purchases</td><td>2753824</td><td></td><td></td></tr><tr><td>3</td><td>GST turnover</td><td>7200972</td><td></td><td></td></tr><tr><td>4</td><td>Interest from deposit</td><td>27260</td><td></td><td></td></tr><tr><td>5</td><td>Interest from savings bank</td><td>2036 Interest from saving bank a/c</td><td>2040</td><td>-4</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST purchases"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2753824"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7200972"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from deposit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27260"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from savings bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2036 Interest from saving bank a/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2040"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-4"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Bank Account Detail\nHead wise Summary on Income and TDS thereon\n(SURAJIT MAHANTA)\nDate-25.09.2023\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nNAME OF ASSESSEE : SURAJIT MAHANTA A.Y. 2023-2024 PAN : AIGPM1020J Code :07\nS. No. | Bank | Address | Account No | MICR NO | IFSC Code | Type\n1 | STATE BANK OF INDIA | CHANDMARI,REGALIA COMPLEX | 10029433110 |  | SBIN0013248 | Saving(Primary)\nDetails of T.D.S. on Non-Salary(26 AS Import Date:21 Sep 2023)\nS.No | Name of the Deductor | Tax deduction A/C No. of the deductor | Amount Paid/credited | Total Tax deducted | Amount out of (5) claimed for this year\n1 | CENTRAL WAREHOUSING CORPORATION REGIONAL OFFICE GU TOTAL | SHLC00203A | 81868 | 819 | 819\n81868 | 819 | 819\nHead | Section | Amount Paid/Credited As per 26AS | As per Computation | Location of Income for Comparison | TDS\nBusiness | 194C | 81868 | 7674853 | Gross Receipt/Turnover 44AD:7674853 | 819\nTotal | 81868 | 7674853 |  | 819\nDetails of Taxpayer Information Summary (TIS)\nS.NO | INFORMATION CATEGORY | DERIVED VALUE(Rs.) | As Per Computation | Difference\n1 | Business receipts | 81868 | No account case gross receipts business/profession | \n |  |  | Total Gross Receipts/Turnover (44AD) | 7674853\n |  |  |  | 7674853\n2 | GST purchases | 2753824 |  | \n3 | GST turnover | 7200972 |  | \n4 | Interest from deposit | 27260 |  | \n5 | Interest from savings bank | 2036 Interest from saving bank a/c | 2040 | -4\nSignature\nCompuTax : 07 [SURAJIT MAHANTA]\n\nPage 3"
+}

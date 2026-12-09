@@ -1,0 +1,600 @@
+{
+ "answer_key": "e3ce829e45793de028feb66dfab732be81f1e1b66d2912e9eed0377e46019fdc",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    272.0,
+    2247.0,
+    1666.0,
+    2298.0
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Certified that the particulars furnished above at Sl. No. 10 to 19 are correct as per our records."
+  },
+  {
+   "bbox": [
+    1421.0,
+    2580.0,
+    2197.0,
+    2637.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Signatureof theAuthorizedOfficial fromtheBank"
+  },
+  {
+   "bbox": [
+    1652.0,
+    2668.0,
+    2110.0,
+    2785.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Pinkish brown"
+  },
+  {
+   "bbox": [
+    1926.0,
+    2780.0,
+    2192.0,
+    2830.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Seal of the Bank"
+  },
+  {
+   "bbox": [
+    2094.0,
+    2568.0,
+    2393.0,
+    2873.0
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "NO D A\n201301\nOERATO"
+  },
+  {
+   "bbox": [
+    133.0,
+    126.0,
+    773.0,
+    293.0
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    1830.0,
+    179.0,
+    2346.0,
+    460.0
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "HDFC Bank Ltd.\nCash Management Services\nA-111, Sector-4,\nNoida - 201 301. (UP)\nTel. : 0120-4894207\nEmail : support@hdfcbank.com"
+  },
+  {
+   "bbox": [
+    1123.0,
+    779.0,
+    1344.0,
+    824.0
+   ],
+   "id": "p008",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bank Details"
+  },
+  {
+   "bbox": [
+    255.0,
+    897.0,
+    2162.0,
+    2008.0
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "A. PARTY DETAILS:- | \n1. PartyName (As Per Bank) | Bharti Airtel Limited\n2. Address | Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj Phase II, New Delhi - 110070\n3. City | New Delhi\n4. State | New Delhi\n5. Pin Code | 110070\n6. Telephone No. with Fax | 01244222222 01244243252\n7. E-mail Address (for payment alerts) | complane.officer@bharti.in\n8. PAN No. | AAACB2894G\n9. Mobile No. (for payment alerts) | +919560508455\nB. PARTY BANK DETAILS :- | \n10. BankName | HDFC Bank Limited\n11. BankType (RBI/SBI/PSB/PVT.) | Private\n12. BranchName, Address with pin code and Telephone Nos. | 209- 214,KAILASH BUILDING, 26,KASTURBA GANDHI MARG, NEW DELHI , DELHI- 110001\n13. BranchCode | 0003\n14. BankAccount No. (as appearing on the Cheque Book) | 00030310003791\n15. Account Type (S.B. Account/Current Account/Cash Credit etc.) | Current Account\n16. Ledger No. | \n17. 7-Digit BankBSR Code No.* | \n18. 9-Digit MICR Code No. | 110240001\n19. 12-Digit IFSC Code No. | HDFC0000003"
+  },
+  {
+   "bbox": [
+    278.0,
+    2001.0,
+    691.0,
+    2044.0
+   ],
+   "id": "p010",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "* BSR Code is Mandatory."
+  },
+  {
+   "bbox": [
+    1029.0,
+    3023.0,
+    1316.0,
+    3233.0
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    986.0,
+    3233.0,
+    1467.0,
+    3276.0
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "www.hdfcbank.com"
+  },
+  {
+   "bbox": [
+    240.0,
+    3287.0,
+    2205.0,
+    3396.0
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office : HDFC Bank Ltd., HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai - 400 013.\nCorporate Identity No. : L65920MH1994PLC080618"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (2484 x 3509)",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "fc629c1bbbe265e118e4b44c6bd0cb6ce9d49e6a54d1f95b1b547f51eaa8f057",
+  "variant": "original",
+  "width_px": 2484
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    133.0,
+    126.0,
+    773.0,
+    293.0
+   ],
+   "label": "header_image",
+   "score": 0.635
+  },
+  {
+   "bbox": [
+    1830.0,
+    179.0,
+    2346.0,
+    460.0
+   ],
+   "label": "header",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    1123.0,
+    779.0,
+    1344.0,
+    824.0
+   ],
+   "label": "figure_title",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    255.0,
+    897.0,
+    2162.0,
+    2008.0
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    278.0,
+    2001.0,
+    691.0,
+    2044.0
+   ],
+   "label": "vision_footnote",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    272.0,
+    2247.0,
+    1666.0,
+    2298.0
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    1421.0,
+    2580.0,
+    2197.0,
+    2637.0
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    1652.0,
+    2668.0,
+    2110.0,
+    2785.0
+   ],
+   "label": "text",
+   "score": 0.721
+  },
+  {
+   "bbox": [
+    1926.0,
+    2780.0,
+    2192.0,
+    2830.0
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    2094.0,
+    2568.0,
+    2393.0,
+    2873.0
+   ],
+   "label": "seal",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    1029.0,
+    3023.0,
+    1316.0,
+    3233.0
+   ],
+   "label": "footer_image",
+   "score": 0.599
+  },
+  {
+   "bbox": [
+    986.0,
+    3233.0,
+    1467.0,
+    3276.0
+   ],
+   "label": "footer",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    240.0,
+    3287.0,
+    2205.0,
+    3396.0
+   ],
+   "label": "footer",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    764.0,
+    3350.0,
+    1693.0,
+    3397.0
+   ],
+   "label": "footer",
+   "score": 0.531
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 65,
+ "page_id": "c5fbca510b61714a-p0065",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    255.0,
+    897.0,
+    2162.0,
+    2008.0
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>A. PARTY DETAILS:-</td><td></td></tr><tr><td>1. PartyName (As Per Bank)</td><td>Bharti Airtel Limited</td></tr><tr><td>2. Address</td><td>Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj Phase II, New Delhi - 110070</td></tr><tr><td>3. City</td><td>New Delhi</td></tr><tr><td>4. State</td><td>New Delhi</td></tr><tr><td>5. Pin Code</td><td>110070</td></tr><tr><td>6. Telephone No. with Fax</td><td>01244222222 01244243252</td></tr><tr><td>7. E-mail Address (for payment alerts)</td><td>complane.officer@bharti.in</td></tr><tr><td>8. PAN No.</td><td>AAACB2894G</td></tr><tr><td>9. Mobile No. (for payment alerts)</td><td>+919560508455</td></tr><tr><td>B. PARTY BANK DETAILS :-</td><td></td></tr><tr><td>10. BankName</td><td>HDFC Bank Limited</td></tr><tr><td>11. BankType (RBI/SBI/PSB/PVT.)</td><td>Private</td></tr><tr><td>12. BranchName, Address with pin code and Telephone Nos.</td><td>209- 214,KAILASH BUILDING, 26,KASTURBA GANDHI MARG, NEW DELHI , DELHI- 110001</td></tr><tr><td>13. BranchCode</td><td>0003</td></tr><tr><td>14. BankAccount No. (as appearing on the Cheque Book)</td><td>00030310003791</td></tr><tr><td>15. Account Type (S.B. Account/Current Account/Cash Credit etc.)</td><td>Current Account</td></tr><tr><td>16. Ledger No.</td><td></td></tr><tr><td>17. 7-Digit BankBSR Code No.*</td><td></td></tr><tr><td>18. 9-Digit MICR Code No.</td><td>110240001</td></tr><tr><td>19. 12-Digit IFSC Code No.</td><td>HDFC0000003</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A. PARTY DETAILS:-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. PartyName (As Per Bank)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2. Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj Phase II, New Delhi - 110070"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3. City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "New Delhi"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4. State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "New Delhi"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5. Pin Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "110070"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6. Telephone No. with Fax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01244222222 01244243252"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7. E-mail Address (for payment alerts)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "complane.officer@bharti.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8. PAN No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AAACB2894G"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9. Mobile No. (for payment alerts)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "+919560508455"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B. PARTY BANK DETAILS :-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10. BankName"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11. BankType (RBI/SBI/PSB/PVT.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Private"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12. BranchName, Address with pin code and Telephone Nos."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "209- 214,KAILASH BUILDING, 26,KASTURBA GANDHI MARG, NEW DELHI , DELHI- 110001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13. BranchCode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14. BankAccount No. (as appearing on the Cheque Book)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00030310003791"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15. Account Type (S.B. Account/Current Account/Cash Credit etc.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current Account"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16. Ledger No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17. 7-Digit BankBSR Code No.*"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18. 9-Digit MICR Code No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "110240001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19. 12-Digit IFSC Code No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0000003"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Certified that the particulars furnished above at Sl. No. 10 to 19 are correct as per our records.\nSignatureof theAuthorizedOfficial fromtheBank\nPinkish brown\nSeal of the Bank\nNO D A\n201301\nOERATO\n\nHDFC Bank Ltd.\nCash Management Services\nA-111, Sector-4,\nNoida - 201 301. (UP)\nTel. : 0120-4894207\nEmail : support@hdfcbank.com\nBank Details\nA. PARTY DETAILS:- | \n1. PartyName (As Per Bank) | Bharti Airtel Limited\n2. Address | Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj Phase II, New Delhi - 110070\n3. City | New Delhi\n4. State | New Delhi\n5. Pin Code | 110070\n6. Telephone No. with Fax | 01244222222 01244243252\n7. E-mail Address (for payment alerts) | complane.officer@bharti.in\n8. PAN No. | AAACB2894G\n9. Mobile No. (for payment alerts) | +919560508455\nB. PARTY BANK DETAILS :- | \n10. BankName | HDFC Bank Limited\n11. BankType (RBI/SBI/PSB/PVT.) | Private\n12. BranchName, Address with pin code and Telephone Nos. | 209- 214,KAILASH BUILDING, 26,KASTURBA GANDHI MARG, NEW DELHI , DELHI- 110001\n13. BranchCode | 0003\n14. BankAccount No. (as appearing on the Cheque Book) | 00030310003791\n15. Account Type (S.B. Account/Current Account/Cash Credit etc.) | Current Account\n16. Ledger No. | \n17. 7-Digit BankBSR Code No.* | \n18. 9-Digit MICR Code No. | 110240001\n19. 12-Digit IFSC Code No. | HDFC0000003\n* BSR Code is Mandatory.\n\nwww.hdfcbank.com\nRegd. Office : HDFC Bank Ltd., HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai - 400 013.\nCorporate Identity No. : L65920MH1994PLC080618"
+}

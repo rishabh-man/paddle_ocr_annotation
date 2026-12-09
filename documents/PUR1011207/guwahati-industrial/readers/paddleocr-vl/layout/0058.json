@@ -1,0 +1,347 @@
+{
+ "answer_key": "009bffd5caa8ce806ca0164e1260637b49b97dba15908738fdada2a4d02bbbfa",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    425.48,
+    236.59,
+    481.63,
+    245.71
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Please sign above"
+  },
+  {
+   "bbox": [
+    185.26,
+    257.46,
+    396.68,
+    273.54
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "49969111 7810020451: 00000511 30"
+  },
+  {
+   "bbox": [
+    443.0,
+    306.17,
+    489.31,
+    335.45
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Gury"
+  },
+  {
+   "bbox": [
+    392.36,
+    330.89,
+    520.03,
+    388.48
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNoar Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    326.61,
+    427.11,
+    456.43,
+    467.18
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Gladstone"
+  },
+  {
+   "bbox": [
+    518.35,
+    17.28,
+    564.9,
+    63.35
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    418.28,
+    81.34,
+    511.39,
+    90.22
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "केवल 3 महीने के लिए जीव : VALD FOR 3 MONTHS ONLY"
+  },
+  {
+   "bbox": [
+    113.99,
+    84.7,
+    222.22,
+    110.14
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    227.5,
+    93.82,
+    316.53,
+    113.02
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "(12259) · SME G S ROAD BRANCH\nCHRISTIAN BASTI G S ROAD , GUWAHATI\nKAMRUP , ASSAM 781006"
+  },
+  {
+   "bbox": [
+    101.03,
+    108.7,
+    511.15,
+    241.39
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "पाय | को या उनके आदेश पर OR ORDER\nरुपये RUPEES | अदा करें\nवर्ग, Al, No. | 31359202103For, Guwahali Industrial ArtVALID FOR Rs. 5,000,000 & UNDERPrefix : 1515000001GUWAHATI INDUSTRIAL ART\nMULTI-CITY CHEQUE Payable at Par at All Branches of SBI"
+  },
+  {
+   "bbox": [
+    94.31,
+    120.93,
+    101.75,
+    223.15
+   ],
+   "id": "p011",
+   "label": "aside_text",
+   "order": null,
+   "text": "SECURITY PRINTERS OF INDIA PVT. LTD. KANPUR / CTS-2018"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3492,
+  "sha256": "99082cc392f0f38f4d0eb5efc164043d9c12ed7b5b3e6e93d20a7e8830997bc7",
+  "variant": "original",
+  "width_px": 2499
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    518.35,
+    17.28,
+    564.9,
+    63.35
+   ],
+   "label": "header_image",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    94.31,
+    120.93,
+    101.75,
+    223.15
+   ],
+   "label": "aside_text",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    113.99,
+    84.7,
+    222.22,
+    110.14
+   ],
+   "label": "header_image",
+   "score": 0.763
+  },
+  {
+   "bbox": [
+    227.5,
+    93.82,
+    316.53,
+    113.02
+   ],
+   "label": "header",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    418.28,
+    81.34,
+    511.39,
+    90.22
+   ],
+   "label": "header",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    101.03,
+    108.7,
+    511.15,
+    241.39
+   ],
+   "label": "table",
+   "score": 0.724
+  },
+  {
+   "bbox": [
+    106.07,
+    229.15,
+    291.09,
+    242.59
+   ],
+   "label": "text",
+   "score": 0.415
+  },
+  {
+   "bbox": [
+    425.48,
+    236.59,
+    481.63,
+    245.71
+   ],
+   "label": "text",
+   "score": 0.376
+  },
+  {
+   "bbox": [
+    185.26,
+    257.46,
+    396.68,
+    273.54
+   ],
+   "label": "text",
+   "score": 0.485
+  },
+  {
+   "bbox": [
+    443.0,
+    306.17,
+    489.31,
+    335.45
+   ],
+   "label": "text",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    392.36,
+    330.89,
+    520.03,
+    388.48
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    326.61,
+    427.11,
+    456.43,
+    467.18
+   ],
+   "label": "text",
+   "score": 0.863
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 58,
+ "page_id": "54a05e0e1699993a-p0058",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    101.03,
+    108.7,
+    511.15,
+    241.39
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>पाय</td><td>को या उनके आदेश पर OR ORDER</td></tr><tr><td>रुपये RUPEES</td><td>अदा करें</td></tr><tr><td>वर्ग, Al, No.</td><td>31359202103For, Guwahali Industrial ArtVALID FOR Rs. 5,000,000 &amp; UNDERPrefix : 1515000001GUWAHATI INDUSTRIAL ART</td></tr><tr><td colspan=\"2\">MULTI-CITY CHEQUE Payable at Par at All Branches of SBI</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पाय"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "को या उनके आदेश पर OR ORDER"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "रुपये RUPEES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "अदा करें"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वर्ग, Al, No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31359202103For, Guwahali Industrial ArtVALID FOR Rs. 5,000,000 & UNDERPrefix : 1515000001GUWAHATI INDUSTRIAL ART"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "MULTI-CITY CHEQUE Payable at Par at All Branches of SBI"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Please sign above\n49969111 7810020451: 00000511 30\nGury\nGuwahati Industrial Art\nG. N. B. Road\nNoar Guwahati Club\nGuwahati- 781003\nGladstone\n\nकेवल 3 महीने के लिए जीव : VALD FOR 3 MONTHS ONLY\n\n(12259) · SME G S ROAD BRANCH\nCHRISTIAN BASTI G S ROAD , GUWAHATI\nKAMRUP , ASSAM 781006\nपाय | को या उनके आदेश पर OR ORDER\nरुपये RUPEES | अदा करें\nवर्ग, Al, No. | 31359202103For, Guwahali Industrial ArtVALID FOR Rs. 5,000,000 & UNDERPrefix : 1515000001GUWAHATI INDUSTRIAL ART\nMULTI-CITY CHEQUE Payable at Par at All Branches of SBI\nSECURITY PRINTERS OF INDIA PVT. LTD. KANPUR / CTS-2018"
+}

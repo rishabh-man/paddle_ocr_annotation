@@ -1,0 +1,1358 @@
+{
+ "answer_key": "13b689120bd7451e5acc30af9d98c899d04288aecdfeff53ea191493825a5ded",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    122.64,
+    108.46,
+    449.52,
+    126.22
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "UDYAM REGISTRATION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    60.0,
+    143.5,
+    222.0,
+    155.26
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "UDYAM REGISTRATION NUMBER"
+  },
+  {
+   "bbox": [
+    320.88,
+    142.54,
+    439.68,
+    154.78
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "UDYAM-AS-03-0007229"
+  },
+  {
+   "bbox": [
+    84.72,
+    168.94,
+    198.24,
+    180.69
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "NAME OF ENTERPRISE"
+  },
+  {
+   "bbox": [
+    297.84,
+    168.22,
+    462.72,
+    179.97
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    83.28,
+    224.13,
+    199.68,
+    237.33
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "TYPE OF ENTERPRISE *"
+  },
+  {
+   "bbox": [
+    97.92,
+    279.8,
+    187.92,
+    291.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "MAJOR ACTIVITY"
+  },
+  {
+   "bbox": [
+    318.96,
+    278.36,
+    446.16,
+    292.52
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "MANUFACTURING"
+  },
+  {
+   "bbox": [
+    86.64,
+    305.96,
+    199.68,
+    329.47
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "SOCIAL CATEGORY OF ENTREPRENEUR"
+  },
+  {
+   "bbox": [
+    357.36,
+    311.48,
+    408.48,
+    323.71
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "GENERAL"
+  },
+  {
+   "bbox": [
+    100.32,
+    357.55,
+    187.92,
+    370.27
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "NAME OF UNIT(S)"
+  },
+  {
+   "bbox": [
+    58.08,
+    451.85,
+    231.6,
+    464.09
+   ],
+   "id": "p012",
+   "label": "paragraph_title",
+   "order": 12,
+   "text": "OFFICAL ADDRESS OF ENTERPRISE"
+  },
+  {
+   "bbox": [
+    66.96,
+    530.8,
+    225.12,
+    553.36
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "DATE OF INCORPORATION / REGISTRATION OF ENTERPRISE"
+  },
+  {
+   "bbox": [
+    362.4,
+    535.84,
+    409.2,
+    547.12
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "02/05/1998"
+  },
+  {
+   "bbox": [
+    501.36,
+    520.96,
+    542.4,
+    548.56
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Sony"
+  },
+  {
+   "bbox": [
+    442.32,
+    543.52,
+    565.92,
+    565.6
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Guwahati Industrial Art\nG. M. R. D."
+  },
+  {
+   "bbox": [
+    70.8,
+    566.32,
+    222.96,
+    589.84
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "DATE OF COMMENCEMENT OF\nPRODUCTION/BUSINESS"
+  },
+  {
+   "bbox": [
+    465.36,
+    559.6,
+    542.16,
+    573.28
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "G. N. B. Road"
+  },
+  {
+   "bbox": [
+    363.12,
+    572.32,
+    409.2,
+    583.36
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "02/05/1998"
+  },
+  {
+   "bbox": [
+    448.56,
+    568.0,
+    557.52,
+    597.51
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "Near Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    83.28,
+    618.39,
+    211.68,
+    641.19
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "NATIONAL INDUSTRY\nCLASSIFICATION CODE(S)"
+  },
+  {
+   "bbox": [
+    67.44,
+    668.54,
+    228.48,
+    680.54
+   ],
+   "id": "p022",
+   "label": "paragraph_title",
+   "order": 22,
+   "text": "DATE OF UDYAM REGISTRATION"
+  },
+  {
+   "bbox": [
+    364.32,
+    668.54,
+    409.68,
+    679.82
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "28/08/2021"
+  },
+  {
+   "bbox": [
+    61.2,
+    688.7,
+    527.28,
+    710.06
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "* In case of graduation (upward/reverse) of status of an enterprise, the benefit of the Government Schemes will be availed as per the provisions of Notification No. S.O. 2119(E) dated 26.06.2020 issued by the M/o MSME."
+  },
+  {
+   "bbox": [
+    61.92,
+    711.5,
+    525.84,
+    727.1
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "Disclaimer: This is computer generated statement, no signature required. Printed from https://udyamregistration.gov.in & Date of printing:-\n18/10/2022"
+  },
+  {
+   "bbox": [
+    274.8,
+    722.78,
+    315.6,
+    732.37
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "18/10/2023"
+  },
+  {
+   "bbox": [
+    380.64,
+    727.82,
+    488.64,
+    738.85
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "For, Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    529.68,
+    12.48,
+    561.6,
+    59.75
+   ],
+   "id": "p028",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    267.36,
+    12.96,
+    391.68,
+    23.76
+   ],
+   "id": "p029",
+   "label": "header",
+   "order": null,
+   "text": "Print : Udyam Registration Certificate"
+  },
+  {
+   "bbox": [
+    33.84,
+    13.92,
+    95.52,
+    23.52
+   ],
+   "id": "p030",
+   "label": "header",
+   "order": null,
+   "text": "10/18/23, 4:24 AM"
+  },
+  {
+   "bbox": [
+    437.28,
+    38.39,
+    512.16,
+    75.59
+   ],
+   "id": "p031",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    179.28,
+    38.87,
+    402.0,
+    95.99
+   ],
+   "id": "p032",
+   "label": "header",
+   "order": null,
+   "text": "भारत सरकार\nGovernment of India\nसूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय\nMinistry of Micro, Small and Medium Enterprises"
+  },
+  {
+   "bbox": [
+    67.68,
+    42.71,
+    94.32,
+    89.27
+   ],
+   "id": "p033",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    246.0,
+    197.49,
+    515.52,
+    258.92
+   ],
+   "id": "p034",
+   "label": "table",
+   "order": null,
+   "text": "SNo. | Classification Year | Enterprise Type | Classification Date\n1 | 2023-24 | Micro | 09/05/2023\n2 | 2022-23 | Micro | 26/06/2022\n3 | 2021-22 | Micro | 28/08/2021"
+  },
+  {
+   "bbox": [
+    244.32,
+    342.91,
+    521.76,
+    384.66
+   ],
+   "id": "p035",
+   "label": "table",
+   "order": null,
+   "text": "S.No. | Udyog Aadhaar Memorandum | Unit(s) Name\n1 | AS03A0000644 | Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    245.04,
+    397.86,
+    523.2,
+    516.65
+   ],
+   "id": "p036",
+   "label": "table",
+   "order": null,
+   "text": "Flat/Door/Block No. | 2 | Name of Premises/Building | Bora Complex\nVillage/Town | Guwahati | Block | 10\nRoad/Street/Lane | G.N.B. Road | City | Guwahati\nState | ASSAM | District | KAMRUP METRO, Pin 781003\nMobile | 9864358658 | Email: | ghyindart@gmail.com"
+  },
+  {
+   "bbox": [
+    498.48,
+    521.44,
+    565.92,
+    560.56
+   ],
+   "id": "p037",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    247.44,
+    602.07,
+    525.12,
+    656.31
+   ],
+   "id": "p038",
+   "label": "table",
+   "order": null,
+   "text": "SNo. | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit | Activity\n1 | 32 - Other manufacturing | 3230 - Manufacture of sports goods | 32300 - Manufacture of sports goods | Manufacturing"
+  },
+  {
+   "bbox": [
+    446.4,
+    735.25,
+    496.08,
+    768.61
+   ],
+   "id": "p039",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    534.96,
+    756.61,
+    547.44,
+    765.73
+   ],
+   "id": "p040",
+   "label": "number",
+   "order": null,
+   "text": "1/4"
+  },
+  {
+   "bbox": [
+    42.96,
+    756.85,
+    291.6,
+    767.41
+   ],
+   "id": "p041",
+   "label": "footer",
+   "order": null,
+   "text": "https://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx"
+  },
+  {
+   "bbox": [
+    446.64,
+    765.73,
+    485.76,
+    775.09
+   ],
+   "id": "p042",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3473,
+  "sha256": "742c90ac1dd102e2d5ad3590d27b36140445e88971c6ba1b6bc963ae55d37698",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    33.84,
+    13.92,
+    95.52,
+    23.52
+   ],
+   "label": "header",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    267.36,
+    12.96,
+    391.68,
+    23.76
+   ],
+   "label": "header",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    67.68,
+    42.71,
+    94.32,
+    89.27
+   ],
+   "label": "header_image",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    261.6,
+    43.19,
+    312.0,
+    54.23
+   ],
+   "label": "header",
+   "score": 0.646
+  },
+  {
+   "bbox": [
+    241.44,
+    57.35,
+    336.72,
+    67.91
+   ],
+   "label": "header",
+   "score": 0.496
+  },
+  {
+   "bbox": [
+    221.28,
+    41.75,
+    358.56,
+    83.99
+   ],
+   "label": "header",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    179.28,
+    38.87,
+    402.0,
+    95.99
+   ],
+   "label": "header",
+   "score": 0.34
+  },
+  {
+   "bbox": [
+    223.92,
+    71.03,
+    354.48,
+    82.55
+   ],
+   "label": "header",
+   "score": 0.589
+  },
+  {
+   "bbox": [
+    179.52,
+    85.43,
+    398.4,
+    96.47
+   ],
+   "label": "header",
+   "score": 0.764
+  },
+  {
+   "bbox": [
+    437.28,
+    38.39,
+    512.16,
+    75.59
+   ],
+   "label": "header_image",
+   "score": 0.77
+  },
+  {
+   "bbox": [
+    529.68,
+    12.48,
+    561.6,
+    59.75
+   ],
+   "label": "header_image",
+   "score": 0.801
+  },
+  {
+   "bbox": [
+    122.64,
+    108.46,
+    449.52,
+    126.22
+   ],
+   "label": "doc_title",
+   "score": 0.788
+  },
+  {
+   "bbox": [
+    60.0,
+    143.5,
+    222.0,
+    155.26
+   ],
+   "label": "text",
+   "score": 0.801
+  },
+  {
+   "bbox": [
+    320.88,
+    142.54,
+    439.68,
+    154.78
+   ],
+   "label": "text",
+   "score": 0.797
+  },
+  {
+   "bbox": [
+    84.72,
+    168.94,
+    198.24,
+    180.69
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    297.84,
+    168.22,
+    462.72,
+    179.97
+   ],
+   "label": "text",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    83.28,
+    224.13,
+    199.68,
+    237.33
+   ],
+   "label": "text",
+   "score": 0.789
+  },
+  {
+   "bbox": [
+    246.0,
+    197.49,
+    515.52,
+    258.92
+   ],
+   "label": "table",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    97.92,
+    279.8,
+    187.92,
+    291.56
+   ],
+   "label": "text",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    318.96,
+    278.36,
+    446.16,
+    292.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    86.64,
+    305.96,
+    199.68,
+    329.47
+   ],
+   "label": "paragraph_title",
+   "score": 0.679
+  },
+  {
+   "bbox": [
+    357.36,
+    311.48,
+    408.48,
+    323.71
+   ],
+   "label": "paragraph_title",
+   "score": 0.717
+  },
+  {
+   "bbox": [
+    100.32,
+    357.55,
+    187.92,
+    370.27
+   ],
+   "label": "text",
+   "score": 0.603
+  },
+  {
+   "bbox": [
+    244.32,
+    342.91,
+    521.76,
+    384.66
+   ],
+   "label": "table",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    245.04,
+    397.86,
+    523.2,
+    516.65
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    58.08,
+    451.85,
+    231.6,
+    464.09
+   ],
+   "label": "paragraph_title",
+   "score": 0.626
+  },
+  {
+   "bbox": [
+    66.96,
+    530.8,
+    225.12,
+    553.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.75
+  },
+  {
+   "bbox": [
+    362.4,
+    535.84,
+    409.2,
+    547.12
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    501.36,
+    520.96,
+    542.4,
+    548.56
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    498.48,
+    521.44,
+    565.92,
+    560.56
+   ],
+   "label": "image",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    442.32,
+    543.52,
+    565.92,
+    565.6
+   ],
+   "label": "text",
+   "score": 0.749
+  },
+  {
+   "bbox": [
+    70.8,
+    566.32,
+    222.96,
+    589.84
+   ],
+   "label": "text",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    465.36,
+    559.6,
+    542.16,
+    573.28
+   ],
+   "label": "text",
+   "score": 0.421
+  },
+  {
+   "bbox": [
+    363.12,
+    572.32,
+    409.2,
+    583.36
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    448.56,
+    568.0,
+    557.52,
+    597.51
+   ],
+   "label": "text",
+   "score": 0.824
+  },
+  {
+   "bbox": [
+    453.36,
+    583.84,
+    553.68,
+    597.27
+   ],
+   "label": "text",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    83.28,
+    618.39,
+    211.68,
+    641.19
+   ],
+   "label": "text",
+   "score": 0.783
+  },
+  {
+   "bbox": [
+    247.44,
+    602.07,
+    525.12,
+    656.31
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    67.44,
+    668.54,
+    228.48,
+    680.54
+   ],
+   "label": "paragraph_title",
+   "score": 0.659
+  },
+  {
+   "bbox": [
+    364.32,
+    668.54,
+    409.68,
+    679.82
+   ],
+   "label": "text",
+   "score": 0.741
+  },
+  {
+   "bbox": [
+    61.2,
+    688.7,
+    527.28,
+    710.06
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    61.92,
+    711.5,
+    525.84,
+    727.1
+   ],
+   "label": "text",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    274.8,
+    722.78,
+    315.6,
+    732.37
+   ],
+   "label": "text",
+   "score": 0.41
+  },
+  {
+   "bbox": [
+    380.64,
+    727.82,
+    488.64,
+    738.85
+   ],
+   "label": "text",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    42.96,
+    756.85,
+    291.6,
+    767.41
+   ],
+   "label": "footer",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    446.4,
+    735.25,
+    496.08,
+    768.61
+   ],
+   "label": "footer_image",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    446.64,
+    765.73,
+    485.76,
+    775.09
+   ],
+   "label": "footer",
+   "score": 0.699
+  },
+  {
+   "bbox": [
+    534.96,
+    756.61,
+    547.44,
+    765.73
+   ],
+   "label": "number",
+   "score": 0.961
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 74,
+ "page_id": "54a05e0e1699993a-p0074",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    246.0,
+    197.49,
+    515.52,
+    258.92
+   ],
+   "block": "p034",
+   "html": "<table><tr><td>SNo.</td><td>Classification Year</td><td>Enterprise Type</td><td>Classification Date</td></tr><tr><td>1</td><td>2023-24</td><td>Micro</td><td>09/05/2023</td></tr><tr><td>2</td><td>2022-23</td><td>Micro</td><td>26/06/2022</td></tr><tr><td>3</td><td>2021-22</td><td>Micro</td><td>28/08/2021</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SNo."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Classification Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Enterprise Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Classification Date"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Micro"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09/05/2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Micro"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26/06/2022"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2021-22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Micro"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28/08/2021"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    244.32,
+    342.91,
+    521.76,
+    384.66
+   ],
+   "block": "p035",
+   "html": "<table><tr><td>S.No.</td><td>Udyog Aadhaar Memorandum</td><td>Unit(s) Name</td></tr><tr><td>1</td><td>AS03A0000644</td><td>Guwahati Industrial Art</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Udyog Aadhaar Memorandum"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit(s) Name"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AS03A0000644"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati Industrial Art"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    245.04,
+    397.86,
+    523.2,
+    516.65
+   ],
+   "block": "p036",
+   "html": "<table><tr><td>Flat/Door/Block No.</td><td>2</td><td>Name of Premises/Building</td><td>Bora Complex</td></tr><tr><td>Village/Town</td><td>Guwahati</td><td>Block</td><td>10</td></tr><tr><td>Road/Street/Lane</td><td>G.N.B. Road</td><td>City</td><td>Guwahati</td></tr><tr><td>State</td><td>ASSAM</td><td>District</td><td>KAMRUP METRO, Pin 781003</td></tr><tr><td>Mobile</td><td>9864358658</td><td>Email:</td><td>ghyindart@gmail.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Flat/Door/Block No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Premises/Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bora Complex"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Village/Town"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road/Street/Lane"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "G.N.B. Road"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KAMRUP METRO, Pin 781003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9864358658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ghyindart@gmail.com"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    247.44,
+    602.07,
+    525.12,
+    656.31
+   ],
+   "block": "p038",
+   "html": "<table><tr><td>SNo.</td><td>NIC 2 Digit</td><td>NIC 4 Digit</td><td>NIC 5 Digit</td><td>Activity</td></tr><tr><td>1</td><td>32 - Other manufacturing</td><td>3230 - Manufacture of sports goods</td><td>32300 - Manufacture of sports goods</td><td>Manufacturing</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SNo."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 2 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 4 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 5 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Activity"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32 - Other manufacturing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3230 - Manufacture of sports goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32300 - Manufacture of sports goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "UDYAM REGISTRATION CERTIFICATE\nUDYAM REGISTRATION NUMBER\nUDYAM-AS-03-0007229\nNAME OF ENTERPRISE\nM/S- GUWAHATI INDUSTRIAL ART\nTYPE OF ENTERPRISE *\nMAJOR ACTIVITY\nMANUFACTURING\nSOCIAL CATEGORY OF ENTREPRENEUR\nGENERAL\nNAME OF UNIT(S)\nOFFICAL ADDRESS OF ENTERPRISE\nDATE OF INCORPORATION / REGISTRATION OF ENTERPRISE\n02/05/1998\nSony\nGuwahati Industrial Art\nG. M. R. D.\nDATE OF COMMENCEMENT OF\nPRODUCTION/BUSINESS\nG. N. B. Road\n02/05/1998\nNear Guwahati Club\nGuwahati- 781003\nNATIONAL INDUSTRY\nCLASSIFICATION CODE(S)\nDATE OF UDYAM REGISTRATION\n28/08/2021\n* In case of graduation (upward/reverse) of status of an enterprise, the benefit of the Government Schemes will be availed as per the provisions of Notification No. S.O. 2119(E) dated 26.06.2020 issued by the M/o MSME.\nDisclaimer: This is computer generated statement, no signature required. Printed from https://udyamregistration.gov.in & Date of printing:-\n18/10/2022\n18/10/2023\nFor, Guwahati Industrial Art\n\nPrint : Udyam Registration Certificate\n10/18/23, 4:24 AM\n\nभारत सरकार\nGovernment of India\nसूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय\nMinistry of Micro, Small and Medium Enterprises\n\nSNo. | Classification Year | Enterprise Type | Classification Date\n1 | 2023-24 | Micro | 09/05/2023\n2 | 2022-23 | Micro | 26/06/2022\n3 | 2021-22 | Micro | 28/08/2021\nS.No. | Udyog Aadhaar Memorandum | Unit(s) Name\n1 | AS03A0000644 | Guwahati Industrial Art\nFlat/Door/Block No. | 2 | Name of Premises/Building | Bora Complex\nVillage/Town | Guwahati | Block | 10\nRoad/Street/Lane | G.N.B. Road | City | Guwahati\nState | ASSAM | District | KAMRUP METRO, Pin 781003\nMobile | 9864358658 | Email: | ghyindart@gmail.com\n\nSNo. | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit | Activity\n1 | 32 - Other manufacturing | 3230 - Manufacture of sports goods | 32300 - Manufacture of sports goods | Manufacturing\n\n1/4\nhttps://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx\nProprietor"
+}

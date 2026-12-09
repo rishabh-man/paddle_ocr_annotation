@@ -1,0 +1,482 @@
+{
+ "answer_key": "e830946f962e8fce3261ef301faecf5cf3efb924b846bd1e94f0266b7c8ac97b",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    161.73,
+    194.88,
+    398.81,
+    213.12
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "TO WHOM IT MAY CONCERN"
+  },
+  {
+   "bbox": [
+    58.07,
+    229.92,
+    501.75,
+    285.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "This is to Certify that the Annual Turnover of B. BORUAH CONSTRUCTION (PROP. BINOD BORUAH), PAN: ACQPB2050F, Address : Telgaram, Kanaighat Dist. Golaghat, Assam for last 3 Years ( As per Income Tax return ) were as given in the following table."
+  },
+  {
+   "bbox": [
+    50.63,
+    504.24,
+    477.04,
+    523.2
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "The above certificate issued on the basis of data Produced before us."
+  },
+  {
+   "bbox": [
+    47.51,
+    556.56,
+    244.76,
+    608.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Place : Golaghat\nDate : 15.11.2023\nUDIN: 23309755BGVRME1600"
+  },
+  {
+   "bbox": [
+    74.63,
+    681.84,
+    207.32,
+    732.24
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "B. Boruah Construction\nProprietor"
+  },
+  {
+   "bbox": [
+    223.16,
+    625.44,
+    347.7,
+    726.96
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "PVAR ASSOCIATES\nFRN-005223C\nCHARTERED ACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    425.21,
+    619.92,
+    554.06,
+    663.6
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "P V A R & A S S O C I A T E S\nChartered Accountants\nFirm Regd. No : 005223C"
+  },
+  {
+   "bbox": [
+    399.05,
+    665.52,
+    556.7,
+    713.76
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Prichowoti\nC. A. Priya Maheswari (Partner)\nM. No. 309751"
+  },
+  {
+   "bbox": [
+    65.27,
+    75.6,
+    239.72,
+    111.12
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    339.78,
+    77.52,
+    498.15,
+    125.04
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "G.F. Road, Bengenakhowa\nGolaghat – 785702\n🏠 283136"
+  },
+  {
+   "bbox": [
+    70.79,
+    335.04,
+    450.4,
+    457.92
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "FINANCIAL YEAR | TURNOVER (Rs.)\n2020-2021 | 18,90,658.00\n2021-2022 | 19,79,009.00\n2022-2023 | 69,77,508.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "be21851f8e4f4f0efe40981516e448268c4b4fa4b157bdd7873d40e14fa6a8db",
+  "variant": "original",
+  "width_px": 2380
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    65.27,
+    75.6,
+    239.72,
+    111.12
+   ],
+   "label": "header",
+   "score": 0.73
+  },
+  {
+   "bbox": [
+    339.78,
+    77.52,
+    498.15,
+    125.04
+   ],
+   "label": "header",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    431.44,
+    110.4,
+    497.67,
+    124.8
+   ],
+   "label": "text",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    161.73,
+    194.88,
+    398.81,
+    213.12
+   ],
+   "label": "doc_title",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    58.07,
+    229.92,
+    501.75,
+    285.36
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    71.27,
+    336.96,
+    201.8,
+    353.28
+   ],
+   "label": "text",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    330.18,
+    335.76,
+    451.84,
+    353.52
+   ],
+   "label": "text",
+   "score": 0.502
+  },
+  {
+   "bbox": [
+    70.79,
+    335.04,
+    450.4,
+    457.92
+   ],
+   "label": "table",
+   "score": 0.692
+  },
+  {
+   "bbox": [
+    90.22,
+    369.84,
+    157.41,
+    386.64
+   ],
+   "label": "text",
+   "score": 0.529
+  },
+  {
+   "bbox": [
+    356.34,
+    368.88,
+    438.4,
+    386.64
+   ],
+   "label": "text",
+   "score": 0.458
+  },
+  {
+   "bbox": [
+    89.26,
+    402.96,
+    157.41,
+    421.2
+   ],
+   "label": "text",
+   "score": 0.434
+  },
+  {
+   "bbox": [
+    356.34,
+    402.24,
+    437.2,
+    420.96
+   ],
+   "label": "text",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    88.3,
+    436.8,
+    156.93,
+    454.56
+   ],
+   "label": "text",
+   "score": 0.429
+  },
+  {
+   "bbox": [
+    356.82,
+    436.32,
+    438.16,
+    454.32
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    50.63,
+    504.24,
+    477.04,
+    523.2
+   ],
+   "label": "text",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    48.71,
+    557.28,
+    159.33,
+    574.32
+   ],
+   "label": "text",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    47.51,
+    556.56,
+    244.76,
+    608.64
+   ],
+   "label": "text",
+   "score": 0.534
+  },
+  {
+   "bbox": [
+    48.23,
+    573.6,
+    166.05,
+    590.64
+   ],
+   "label": "text",
+   "score": 0.509
+  },
+  {
+   "bbox": [
+    48.23,
+    591.12,
+    244.52,
+    609.12
+   ],
+   "label": "text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    74.63,
+    681.84,
+    207.32,
+    732.24
+   ],
+   "label": "text",
+   "score": 0.76
+  },
+  {
+   "bbox": [
+    223.16,
+    625.44,
+    347.7,
+    726.96
+   ],
+   "label": "seal",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    429.76,
+    620.4,
+    551.66,
+    635.52
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    425.21,
+    619.92,
+    554.06,
+    663.6
+   ],
+   "label": "text",
+   "score": 0.836
+  },
+  {
+   "bbox": [
+    416.81,
+    666.48,
+    497.43,
+    688.08
+   ],
+   "label": "text",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    399.05,
+    665.52,
+    556.7,
+    713.76
+   ],
+   "label": "text",
+   "score": 0.86
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 15,
+ "page_id": "ce8bcfc7c4a76e97-p0015",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    70.79,
+    335.04,
+    450.4,
+    457.92
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>FINANCIAL YEAR</td><td>TURNOVER (Rs.)</td></tr><tr><td>2020-2021</td><td>18,90,658.00</td></tr><tr><td>2021-2022</td><td>19,79,009.00</td></tr><tr><td>2022-2023</td><td>69,77,508.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FINANCIAL YEAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TURNOVER (Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2020-2021"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,90,658.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2021-2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19,79,009.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2022-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "69,77,508.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "TO WHOM IT MAY CONCERN\nThis is to Certify that the Annual Turnover of B. BORUAH CONSTRUCTION (PROP. BINOD BORUAH), PAN: ACQPB2050F, Address : Telgaram, Kanaighat Dist. Golaghat, Assam for last 3 Years ( As per Income Tax return ) were as given in the following table.\nThe above certificate issued on the basis of data Produced before us.\nPlace : Golaghat\nDate : 15.11.2023\nUDIN: 23309755BGVRME1600\nB. Boruah Construction\nProprietor\nPVAR ASSOCIATES\nFRN-005223C\nCHARTERED ACCOUNTANTS\nP V A R & A S S O C I A T E S\nChartered Accountants\nFirm Regd. No : 005223C\nPrichowoti\nC. A. Priya Maheswari (Partner)\nM. No. 309751\nP V A R & Associates\nChartered Accountants\nG.F. Road, Bengenakhowa\nGolaghat – 785702\n🏠 283136\nFINANCIAL YEAR | TURNOVER (Rs.)\n2020-2021 | 18,90,658.00\n2021-2022 | 19,79,009.00\n2022-2023 | 69,77,508.00"
+}

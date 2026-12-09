@@ -1,0 +1,1119 @@
+{
+ "answer_key": "849dd0c511b140579af47ff8136dcb400d522b475b8a782469a69516a822a87e",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    90.96,
+    660.24,
+    134.88,
+    680.16
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Oatta"
+  },
+  {
+   "bbox": [
+    57.12,
+    681.6,
+    176.16,
+    731.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "KISHORE KUMAR DUTTA\nKISHORE KUMAR DUTTA\nB.E (CVI)\nCHARTERED ENGINEER\nM-143077-1"
+  },
+  {
+   "bbox": [
+    214.32,
+    650.4,
+    327.84,
+    690.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "M/s B.R.Construction\nGauror Agarwal"
+  },
+  {
+   "bbox": [
+    398.16,
+    630.96,
+    464.88,
+    662.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Suvao"
+  },
+  {
+   "bbox": [
+    356.4,
+    662.4,
+    495.6,
+    708.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "उप मुख्य बिजली इंजीनियर/निर्माण ए०\nपू० सी० रेल, मालीगाँद\nDy. Chief Electrical Engineers/CONMLG\nN.F. Railway, Maligoon"
+  },
+  {
+   "bbox": [
+    288.48,
+    702.24,
+    353.76,
+    737.04
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Gammal"
+  },
+  {
+   "bbox": [
+    400.08,
+    27.36,
+    420.72,
+    45.6
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "ᠪᠠᠢᠨ"
+  },
+  {
+   "bbox": [
+    198.48,
+    56.88,
+    287.76,
+    72.96
+   ],
+   "id": "p008",
+   "label": "figure_title",
+   "order": null,
+   "text": "K. F. Railway (Construction)"
+  },
+  {
+   "bbox": [
+    175.44,
+    77.04,
+    311.52,
+    91.68
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "Tender Case: EJCONCH 2017-18H0-LMO"
+  },
+  {
+   "bbox": [
+    35.76,
+    103.92,
+    493.44,
+    632.16
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "No. | 2 | Each | 25550.51 | 51101.0\nNo. | 4 | Each | 31636.24 | 126544.9\nNo. | 5 | Each | 18357.11 | 73428.4\nNo. | 6 | Each | 8003.47 | 46360.8\nNo. | 7 | Each | 5162.57 | 30975.4\nNo. | 8 | Each | 5003.81 | 22015.2\nNo. | 9 | Each | 606.39 | 1212.7\nNo. | 10 | Each | 606.39 | 1212.7\nNo. | 11 | Each | 100.05 | 200.1\nNo. | 12 | Each | 109.62 | 219.2\nNo. | 13 | P/Set | 2350.74 | 4701.4\nNo. | 14 | P/set | 332.34 | 854.6\nNo. | 15 | P/set | 47665.05 | 188340.2\nNo. | 16 | Each | 17485.63 | 69942.5\nNo. | 17 | Each | 18357.11 | 146656.8\nNo. | 18 | Each | 7110.11 | 56660.8\nNo. | 19 | Each | 5162.57 | 61950.8\nNo. | 20 | Each | 690.25 | 5522.0\nNo. | 21 | Each | 606.39 | 1212.7\nNo. | 22 | Each | 606.39 | 2425.5\nNo. | 23 | Each | 100.05 | 400.2\nNo. | 24 | Each | 100.05 | 438.4\nNo. | 25 | P/Set | 2350.74 | 9402.9\nNo. | 26 | P/set | 332.34 | 1329.3\nNo. | 27 | P/set | 9475.76 | 3392329.2\nNo. | 28 | Each | 17913.06 | 1701740.7\nNo. | 29 | Each | 655.02 | 235807.2\nNo. | 30 | Each | 1329.20 | 115640.4\nNo. | 31 | Each | 326.37 | 132832.5\nNo. | 32 | Each | 3013.03 | 120521.2\nNo. | 33 | Each | 5523.86 | 2729901.6"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "dce43a8fa97f9172010428a114fcb47f028e6697e94ca5d3a60cda1c15b010a8",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    400.08,
+    27.36,
+    420.72,
+    45.6
+   ],
+   "label": "number",
+   "score": 0.502
+  },
+  {
+   "bbox": [
+    198.48,
+    56.88,
+    287.76,
+    72.96
+   ],
+   "label": "figure_title",
+   "score": 0.581
+  },
+  {
+   "bbox": [
+    175.44,
+    77.04,
+    311.52,
+    91.68
+   ],
+   "label": "figure_title",
+   "score": 0.563
+  },
+  {
+   "bbox": [
+    35.76,
+    103.92,
+    493.44,
+    632.16
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    90.96,
+    660.24,
+    134.88,
+    680.16
+   ],
+   "label": "text",
+   "score": 0.638
+  },
+  {
+   "bbox": [
+    57.12,
+    681.6,
+    176.16,
+    731.52
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    214.08,
+    649.68,
+    315.36,
+    663.84
+   ],
+   "label": "text",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    214.32,
+    650.4,
+    327.84,
+    690.72
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    398.16,
+    630.96,
+    464.88,
+    662.88
+   ],
+   "label": "text",
+   "score": 0.687
+  },
+  {
+   "bbox": [
+    356.4,
+    662.4,
+    495.6,
+    708.96
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    288.48,
+    702.24,
+    353.76,
+    737.04
+   ],
+   "label": "text",
+   "score": 0.663
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 97,
+ "page_id": "8da967d430e3c03d-p0097",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    35.76,
+    103.92,
+    493.44,
+    632.16
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>No.</td><td>2</td><td>Each</td><td>25550.51</td><td>51101.0</td></tr><tr><td>No.</td><td>4</td><td>Each</td><td>31636.24</td><td>126544.9</td></tr><tr><td>No.</td><td>5</td><td>Each</td><td>18357.11</td><td>73428.4</td></tr><tr><td>No.</td><td>6</td><td>Each</td><td>8003.47</td><td>46360.8</td></tr><tr><td>No.</td><td>7</td><td>Each</td><td>5162.57</td><td>30975.4</td></tr><tr><td>No.</td><td>8</td><td>Each</td><td>5003.81</td><td>22015.2</td></tr><tr><td>No.</td><td>9</td><td>Each</td><td>606.39</td><td>1212.7</td></tr><tr><td>No.</td><td>10</td><td>Each</td><td>606.39</td><td>1212.7</td></tr><tr><td>No.</td><td>11</td><td>Each</td><td>100.05</td><td>200.1</td></tr><tr><td>No.</td><td>12</td><td>Each</td><td>109.62</td><td>219.2</td></tr><tr><td>No.</td><td>13</td><td>P/Set</td><td>2350.74</td><td>4701.4</td></tr><tr><td>No.</td><td>14</td><td>P/set</td><td>332.34</td><td>854.6</td></tr><tr><td>No.</td><td>15</td><td>P/set</td><td>47665.05</td><td>188340.2</td></tr><tr><td>No.</td><td>16</td><td>Each</td><td>17485.63</td><td>69942.5</td></tr><tr><td>No.</td><td>17</td><td>Each</td><td>18357.11</td><td>146656.8</td></tr><tr><td>No.</td><td>18</td><td>Each</td><td>7110.11</td><td>56660.8</td></tr><tr><td>No.</td><td>19</td><td>Each</td><td>5162.57</td><td>61950.8</td></tr><tr><td>No.</td><td>20</td><td>Each</td><td>690.25</td><td>5522.0</td></tr><tr><td>No.</td><td>21</td><td>Each</td><td>606.39</td><td>1212.7</td></tr><tr><td>No.</td><td>22</td><td>Each</td><td>606.39</td><td>2425.5</td></tr><tr><td>No.</td><td>23</td><td>Each</td><td>100.05</td><td>400.2</td></tr><tr><td>No.</td><td>24</td><td>Each</td><td>100.05</td><td>438.4</td></tr><tr><td>No.</td><td>25</td><td>P/Set</td><td>2350.74</td><td>9402.9</td></tr><tr><td>No.</td><td>26</td><td>P/set</td><td>332.34</td><td>1329.3</td></tr><tr><td>No.</td><td>27</td><td>P/set</td><td>9475.76</td><td>3392329.2</td></tr><tr><td>No.</td><td>28</td><td>Each</td><td>17913.06</td><td>1701740.7</td></tr><tr><td>No.</td><td>29</td><td>Each</td><td>655.02</td><td>235807.2</td></tr><tr><td>No.</td><td>30</td><td>Each</td><td>1329.20</td><td>115640.4</td></tr><tr><td>No.</td><td>31</td><td>Each</td><td>326.37</td><td>132832.5</td></tr><tr><td>No.</td><td>32</td><td>Each</td><td>3013.03</td><td>120521.2</td></tr><tr><td>No.</td><td>33</td><td>Each</td><td>5523.86</td><td>2729901.6</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25550.51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51101.0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31636.24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "126544.9"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18357.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "73428.4"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8003.47"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46360.8"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5162.57"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30975.4"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5003.81"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22015.2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "606.39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1212.7"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "606.39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1212.7"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.1"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "109.62"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "219.2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/Set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2350.74"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4701.4"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "332.34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "854.6"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47665.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "188340.2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17485.63"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "69942.5"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18357.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "146656.8"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7110.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "56660.8"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5162.57"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "61950.8"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "690.25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5522.0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "606.39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1212.7"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "606.39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2425.5"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400.2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "438.4"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/Set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2350.74"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9402.9"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "332.34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1329.3"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9475.76"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3392329.2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17913.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1701740.7"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "655.02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235807.2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1329.20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "115640.4"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "326.37"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "132832.5"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3013.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "120521.2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5523.86"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2729901.6"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Oatta\nKISHORE KUMAR DUTTA\nKISHORE KUMAR DUTTA\nB.E (CVI)\nCHARTERED ENGINEER\nM-143077-1\nM/s B.R.Construction\nGauror Agarwal\nSuvao\nउप मुख्य बिजली इंजीनियर/निर्माण ए०\nपू० सी० रेल, मालीगाँद\nDy. Chief Electrical Engineers/CONMLG\nN.F. Railway, Maligoon\nGammal\nᠪᠠᠢᠨ\nK. F. Railway (Construction)\nTender Case: EJCONCH 2017-18H0-LMO\nNo. | 2 | Each | 25550.51 | 51101.0\nNo. | 4 | Each | 31636.24 | 126544.9\nNo. | 5 | Each | 18357.11 | 73428.4\nNo. | 6 | Each | 8003.47 | 46360.8\nNo. | 7 | Each | 5162.57 | 30975.4\nNo. | 8 | Each | 5003.81 | 22015.2\nNo. | 9 | Each | 606.39 | 1212.7\nNo. | 10 | Each | 606.39 | 1212.7\nNo. | 11 | Each | 100.05 | 200.1\nNo. | 12 | Each | 109.62 | 219.2\nNo. | 13 | P/Set | 2350.74 | 4701.4\nNo. | 14 | P/set | 332.34 | 854.6\nNo. | 15 | P/set | 47665.05 | 188340.2\nNo. | 16 | Each | 17485.63 | 69942.5\nNo. | 17 | Each | 18357.11 | 146656.8\nNo. | 18 | Each | 7110.11 | 56660.8\nNo. | 19 | Each | 5162.57 | 61950.8\nNo. | 20 | Each | 690.25 | 5522.0\nNo. | 21 | Each | 606.39 | 1212.7\nNo. | 22 | Each | 606.39 | 2425.5\nNo. | 23 | Each | 100.05 | 400.2\nNo. | 24 | Each | 100.05 | 438.4\nNo. | 25 | P/Set | 2350.74 | 9402.9\nNo. | 26 | P/set | 332.34 | 1329.3\nNo. | 27 | P/set | 9475.76 | 3392329.2\nNo. | 28 | Each | 17913.06 | 1701740.7\nNo. | 29 | Each | 655.02 | 235807.2\nNo. | 30 | Each | 1329.20 | 115640.4\nNo. | 31 | Each | 326.37 | 132832.5\nNo. | 32 | Each | 3013.03 | 120521.2\nNo. | 33 | Each | 5523.86 | 2729901.6"
+}

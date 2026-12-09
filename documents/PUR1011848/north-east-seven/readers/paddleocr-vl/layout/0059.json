@@ -1,0 +1,645 @@
+{
+ "answer_key": "a32e5f4e178b5f70e83a632f03a329549f2fed6f09b29669ebbb38046c8c6924",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    247.92,
+    54.24,
+    544.56,
+    90.24
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    52.32,
+    106.08,
+    510.24,
+    117.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "SCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2025"
+  },
+  {
+   "bbox": [
+    52.32,
+    133.68,
+    221.52,
+    144.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "SCHEDULE \"2\" : FIXED ASSETS"
+  },
+  {
+   "bbox": [
+    113.04,
+    518.4,
+    282.48,
+    566.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "North East Seven Sisters Const. Co\nAuthorised Signatory"
+  },
+  {
+   "bbox": [
+    566.88,
+    414.72,
+    726.96,
+    576.48
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "N O T A R Y\nRAJ PRAKASH\nJAISWAL\nM.COM, LLB\nArea Bokakhat\nRegd. No. BKT-01\nGovt. OF ASSAM"
+  },
+  {
+   "bbox": [
+    51.12,
+    159.12,
+    741.84,
+    414.96
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Rate of Depreciation | WDV as on 01.04.2024 | ADDITION | Total | Depreciation | WDV as on 31.03.2025\nBefore 30.09.2024 | After 01.10.2024\nGrinding Machine | 15% | 20,703.00 | - | - | 20,703.00 | 3,105.00 | 17,598.00\nTools & equipments | 15% | 25,841.00 | - | - | 25,841.00 | 3,876.00 | 21,965.00\nWelding Machine | 15% | 42,397.00 | - | - | 42,397.00 | 6,360.00 | 36,037.00\nBolero Camper | 15% | 89,615.00 | - | - | 89,615.00 | 13,442.00 | 76,173.00\nFurniture & Fixtures | 10% | 27971.16 | - |  | 27,971.16 | 2,797.00 | 25,174.16\nPrinter | 15% | 9171.26 |  |  | 9,171.26 | 1,376.00 | 7,795.26\nComputer | 40% |  | 40,288.14 |  | 40,288.14 | 16,115.00 | 24,173.14\nTOTAL |  | 2,15,698.42 | 40,288.14 | - | 2,55,986.56 | 47,071.00 | 2,08,915.56"
+  },
+  {
+   "bbox": [
+    436.08,
+    432.24,
+    527.52,
+    470.88
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    285.36,
+    444.72,
+    420.0,
+    504.96
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    438.0,
+    505.68,
+    552.0,
+    599.52
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2550,
+  "sha256": "b838239dc18d5663063491b9a85552538abbb67602e98148fd716838f3474303",
+  "variant": "original",
+  "width_px": 3300
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    247.92,
+    54.24,
+    544.56,
+    90.24
+   ],
+   "label": "doc_title",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    52.32,
+    106.08,
+    510.24,
+    117.84
+   ],
+   "label": "text",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    52.32,
+    133.68,
+    221.52,
+    144.72
+   ],
+   "label": "text",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    51.12,
+    159.12,
+    741.84,
+    414.96
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    285.36,
+    444.72,
+    420.0,
+    504.96
+   ],
+   "label": "image",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    436.08,
+    432.24,
+    527.52,
+    470.88
+   ],
+   "label": "image",
+   "score": 0.518
+  },
+  {
+   "bbox": [
+    113.04,
+    518.4,
+    282.48,
+    566.64
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    149.28,
+    552.0,
+    249.6,
+    565.68
+   ],
+   "label": "text",
+   "score": 0.401
+  },
+  {
+   "bbox": [
+    438.0,
+    505.68,
+    552.0,
+    599.52
+   ],
+   "label": "image",
+   "score": 0.616
+  },
+  {
+   "bbox": [
+    566.88,
+    414.72,
+    726.96,
+    576.48
+   ],
+   "label": "seal",
+   "score": 0.956
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 59,
+ "page_id": "0c73f69a697c5f2a-p0059",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    51.12,
+    159.12,
+    741.84,
+    414.96
+   ],
+   "block": "p006",
+   "html": "<table><tr><td rowspan=\"2\">Particulars</td><td rowspan=\"2\">Rate of Depreciation</td><td rowspan=\"2\">WDV as on 01.04.2024</td><td colspan=\"2\">ADDITION</td><td rowspan=\"2\">Total</td><td rowspan=\"2\">Depreciation</td><td rowspan=\"2\">WDV as on 31.03.2025</td></tr><tr><td>Before 30.09.2024</td><td>After 01.10.2024</td></tr><tr><td>Grinding Machine</td><td>15%</td><td>20,703.00</td><td>-</td><td>-</td><td>20,703.00</td><td>3,105.00</td><td>17,598.00</td></tr><tr><td>Tools &amp; equipments</td><td>15%</td><td>25,841.00</td><td>-</td><td>-</td><td>25,841.00</td><td>3,876.00</td><td>21,965.00</td></tr><tr><td>Welding Machine</td><td>15%</td><td>42,397.00</td><td>-</td><td>-</td><td>42,397.00</td><td>6,360.00</td><td>36,037.00</td></tr><tr><td>Bolero Camper</td><td>15%</td><td>89,615.00</td><td>-</td><td>-</td><td>89,615.00</td><td>13,442.00</td><td>76,173.00</td></tr><tr><td>Furniture &amp; Fixtures</td><td>10%</td><td>27971.16</td><td>-</td><td></td><td>27,971.16</td><td>2,797.00</td><td>25,174.16</td></tr><tr><td>Printer</td><td>15%</td><td>9171.26</td><td></td><td></td><td>9,171.26</td><td>1,376.00</td><td>7,795.26</td></tr><tr><td>Computer</td><td>40%</td><td></td><td>40,288.14</td><td></td><td>40,288.14</td><td>16,115.00</td><td>24,173.14</td></tr><tr><td>TOTAL</td><td></td><td>2,15,698.42</td><td>40,288.14</td><td>-</td><td>2,55,986.56</td><td>47,071.00</td><td>2,08,915.56</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Rate of Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "WDV as on 01.04.2024"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "ADDITION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "WDV as on 31.03.2025"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Before 30.09.2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "After 01.10.2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Grinding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,703.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,703.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,105.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,598.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tools & equipments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,841.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,841.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,876.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,965.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Welding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,397.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,397.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,360.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36,037.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bolero Camper"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "89,615.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "89,615.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,442.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "76,173.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Furniture & Fixtures"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27971.16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27,971.16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,797.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,174.16"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Printer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9171.26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,171.26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,376.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,795.26"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Computer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40,288.14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40,288.14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,115.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24,173.14"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,15,698.42"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40,288.14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,55,986.56"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47,071.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,08,915.56"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nSCHEDULE ANNEXED TO AND FORMING PART OF BALANCE SHEET AS ON 31-03-2025\nSCHEDULE \"2\" : FIXED ASSETS\nNorth East Seven Sisters Const. Co\nAuthorised Signatory\nN O T A R Y\nRAJ PRAKASH\nJAISWAL\nM.COM, LLB\nArea Bokakhat\nRegd. No. BKT-01\nGovt. OF ASSAM\nParticulars | Rate of Depreciation | WDV as on 01.04.2024 | ADDITION | Total | Depreciation | WDV as on 31.03.2025\nBefore 30.09.2024 | After 01.10.2024\nGrinding Machine | 15% | 20,703.00 | - | - | 20,703.00 | 3,105.00 | 17,598.00\nTools & equipments | 15% | 25,841.00 | - | - | 25,841.00 | 3,876.00 | 21,965.00\nWelding Machine | 15% | 42,397.00 | - | - | 42,397.00 | 6,360.00 | 36,037.00\nBolero Camper | 15% | 89,615.00 | - | - | 89,615.00 | 13,442.00 | 76,173.00\nFurniture & Fixtures | 10% | 27971.16 | - |  | 27,971.16 | 2,797.00 | 25,174.16\nPrinter | 15% | 9171.26 |  |  | 9,171.26 | 1,376.00 | 7,795.26\nComputer | 40% |  | 40,288.14 |  | 40,288.14 | 16,115.00 | 24,173.14\nTOTAL |  | 2,15,698.42 | 40,288.14 | - | 2,55,986.56 | 47,071.00 | 2,08,915.56\n\n\n"
+}

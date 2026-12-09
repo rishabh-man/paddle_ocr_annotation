@@ -1,0 +1,1233 @@
+{
+ "answer_key": "d990c59b262e45670a826f095f6fc396fab88cdfc10d737cae93799f369f4e3e",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    91.68,
+    704.4,
+    163.92,
+    773.28
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "Bharti Airtel Limited\nairtel\nM"
+  },
+  {
+   "bbox": [
+    267.12,
+    686.88,
+    363.36,
+    779.76
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "Daiuti Airtel Lin lsp. & Seils LLP"
+  },
+  {
+   "bbox": [
+    72.48,
+    70.32,
+    287.04,
+    81.36
+   ],
+   "id": "p003",
+   "label": "figure_title",
+   "order": null,
+   "text": "Audited Standalone Balance Sheet as of March 31, 2025"
+  },
+  {
+   "bbox": [
+    483.12,
+    80.64,
+    532.56,
+    89.52
+   ],
+   "id": "p004",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "(Rs. in Millions)"
+  },
+  {
+   "bbox": [
+    72.72,
+    87.6,
+    534.0,
+    726.72
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | As of\nMarch 31, 2025 | March 31, 2024\nAudited | Audited\nAssets |  | \nNon-current assets |  | \nProperty, plant and equipment | 827,599 | 784,639\nCapital work-in-progress | 50,946 | 43,226\nRight-of-use assets | 448,142 | 406,491\nGoodwill | 1,083 | 1,083\nOther intangible assets | 1,066,057 | 1,024,961\nIntangible assets under development | 1,629 | 76,891\nInvestments in subsidiaries, associates and joint ventures | 878,287 | 575,680\nFinancial assets |  | \n- Investments | 5,235 | 726\n- Derivative instruments | - | 65\n- Other financial assets | 18,199 | 18,323\nIncome tax assets (net) | 5,731 | 7,982\nDeferred tax assets (net) | 190,412 | 129,938\nOther non-current assets | 64,044 | 67,784\n | 3,557,364 | 3,137,789\nCurrent assets |  | \nFinancial assets |  | \n- Investments | 0 | 0\n- Derivative instruments | 736 | 352\n- Trade receivables | 31,715 | 25,003\n- Cash and cash equivalents | 6,628 | 5,344\n- Other bank balances | 403 | 2,064\n- Loans | 410 | 42,162\n- Other financial assets | 234,993 | 228,089\nOther current assets | 92,539 | 77,330\n | 367,424 | 380,344\nTotal assets | 3,924,788 | 3,518,133\nEquity and liabilities |  | \nEquity |  | \nEquity share capital | 29,001 | 28,766\nOther equity | 1,372,310 | 979,853\n | 1,401,311 | 1,008,619\nNon-current liabilities |  | \nFinancial liabilities |  | \n- Borrowings | 902,801 | 1,194,996\n- Lease liabilities | 427,261 | 368,910\n- Derivative instruments | - | 139\n- Other financial liabilities | 19,551 | 42,550\nDeferred revenue | 17,005 | 17,162\nProvisions | 2,703 | 2,849\n | 1,369,321 | 1,626,606\nCurrent liabilities |  | \nFinancial liabilities |  | \n- Borrowings | 205,595 | 64,826\n- Lease liabilities | 78,917 | 64,259\n- Derivative instruments | 999 | 228\n- Trade payables |  | \n- Total outstanding dues of micro enterprises and small enterprises | 822 | 776\n- Total outstanding dues of creditors other than micro enterprises and small enterprises | 322,655 | 286,755\n- Other financial liabilities | 127,926 | 129,245\nDeferred revenue | 70,152 | 60,283\nProvisions | 300,699 | 233,035\nCurrent tax liabilities (net) | 4,737 | 12,463\nOther current liabilities | 41,654 | 31,038\n | 1,154,156 | 882,908\nTotal liabilities | 2,523,477 | 2,509,514\nTotal equity and liabilities | 3,924,788 | 3,518,133"
+  },
+  {
+   "bbox": [
+    348.72,
+    770.88,
+    363.84,
+    785.76
+   ],
+   "id": "p006",
+   "label": "number",
+   "order": null,
+   "text": "RS"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "362dfde57cd24ccc3eb9c9a46408ec2e2be276a4a151001c92a7165caea27e71",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    72.48,
+    70.32,
+    287.04,
+    81.36
+   ],
+   "label": "figure_title",
+   "score": 0.685
+  },
+  {
+   "bbox": [
+    483.12,
+    80.64,
+    532.56,
+    89.52
+   ],
+   "label": "vision_footnote",
+   "score": 0.738
+  },
+  {
+   "bbox": [
+    72.72,
+    87.6,
+    534.0,
+    726.72
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    79.2,
+    710.64,
+    170.88,
+    722.4
+   ],
+   "label": "text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    91.68,
+    704.4,
+    163.92,
+    773.28
+   ],
+   "label": "seal",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    267.12,
+    686.88,
+    363.36,
+    779.76
+   ],
+   "label": "seal",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    348.72,
+    770.88,
+    363.84,
+    785.76
+   ],
+   "label": "number",
+   "score": 0.761
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 96,
+ "page_id": "c5fbca510b61714a-p0096",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    72.72,
+    87.6,
+    534.0,
+    726.72
+   ],
+   "block": "p005",
+   "html": "<table><tr><td rowspan=\"3\">Particulars</td><td colspan=\"2\">As of</td></tr><tr><td>March 31, 2025</td><td>March 31, 2024</td></tr><tr><td>Audited</td><td>Audited</td></tr><tr><td>Assets</td><td></td><td></td></tr><tr><td>Non-current assets</td><td></td><td></td></tr><tr><td>Property, plant and equipment</td><td>827,599</td><td>784,639</td></tr><tr><td>Capital work-in-progress</td><td>50,946</td><td>43,226</td></tr><tr><td>Right-of-use assets</td><td>448,142</td><td>406,491</td></tr><tr><td>Goodwill</td><td>1,083</td><td>1,083</td></tr><tr><td>Other intangible assets</td><td>1,066,057</td><td>1,024,961</td></tr><tr><td>Intangible assets under development</td><td>1,629</td><td>76,891</td></tr><tr><td>Investments in subsidiaries, associates and joint ventures</td><td>878,287</td><td>575,680</td></tr><tr><td>Financial assets</td><td></td><td></td></tr><tr><td>- Investments</td><td>5,235</td><td>726</td></tr><tr><td>- Derivative instruments</td><td>-</td><td>65</td></tr><tr><td>- Other financial assets</td><td>18,199</td><td>18,323</td></tr><tr><td>Income tax assets (net)</td><td>5,731</td><td>7,982</td></tr><tr><td>Deferred tax assets (net)</td><td>190,412</td><td>129,938</td></tr><tr><td>Other non-current assets</td><td>64,044</td><td>67,784</td></tr><tr><td></td><td>3,557,364</td><td>3,137,789</td></tr><tr><td>Current assets</td><td></td><td></td></tr><tr><td>Financial assets</td><td></td><td></td></tr><tr><td>- Investments</td><td>0</td><td>0</td></tr><tr><td>- Derivative instruments</td><td>736</td><td>352</td></tr><tr><td>- Trade receivables</td><td>31,715</td><td>25,003</td></tr><tr><td>- Cash and cash equivalents</td><td>6,628</td><td>5,344</td></tr><tr><td>- Other bank balances</td><td>403</td><td>2,064</td></tr><tr><td>- Loans</td><td>410</td><td>42,162</td></tr><tr><td>- Other financial assets</td><td>234,993</td><td>228,089</td></tr><tr><td>Other current assets</td><td>92,539</td><td>77,330</td></tr><tr><td></td><td>367,424</td><td>380,344</td></tr><tr><td>Total assets</td><td>3,924,788</td><td>3,518,133</td></tr><tr><td>Equity and liabilities</td><td></td><td></td></tr><tr><td>Equity</td><td></td><td></td></tr><tr><td>Equity share capital</td><td>29,001</td><td>28,766</td></tr><tr><td>Other equity</td><td>1,372,310</td><td>979,853</td></tr><tr><td></td><td>1,401,311</td><td>1,008,619</td></tr><tr><td>Non-current liabilities</td><td></td><td></td></tr><tr><td>Financial liabilities</td><td></td><td></td></tr><tr><td>- Borrowings</td><td>902,801</td><td>1,194,996</td></tr><tr><td>- Lease liabilities</td><td>427,261</td><td>368,910</td></tr><tr><td>- Derivative instruments</td><td>-</td><td>139</td></tr><tr><td>- Other financial liabilities</td><td>19,551</td><td>42,550</td></tr><tr><td>Deferred revenue</td><td>17,005</td><td>17,162</td></tr><tr><td>Provisions</td><td>2,703</td><td>2,849</td></tr><tr><td></td><td>1,369,321</td><td>1,626,606</td></tr><tr><td>Current liabilities</td><td></td><td></td></tr><tr><td>Financial liabilities</td><td></td><td></td></tr><tr><td>- Borrowings</td><td>205,595</td><td>64,826</td></tr><tr><td>- Lease liabilities</td><td>78,917</td><td>64,259</td></tr><tr><td>- Derivative instruments</td><td>999</td><td>228</td></tr><tr><td>- Trade payables</td><td></td><td></td></tr><tr><td>- Total outstanding dues of micro enterprises and small enterprises</td><td>822</td><td>776</td></tr><tr><td>- Total outstanding dues of creditors other than micro enterprises and small enterprises</td><td>322,655</td><td>286,755</td></tr><tr><td>- Other financial liabilities</td><td>127,926</td><td>129,245</td></tr><tr><td>Deferred revenue</td><td>70,152</td><td>60,283</td></tr><tr><td>Provisions</td><td>300,699</td><td>233,035</td></tr><tr><td>Current tax liabilities (net)</td><td>4,737</td><td>12,463</td></tr><tr><td>Other current liabilities</td><td>41,654</td><td>31,038</td></tr><tr><td></td><td>1,154,156</td><td>882,908</td></tr><tr><td>Total liabilities</td><td>2,523,477</td><td>2,509,514</td></tr><tr><td>Total equity and liabilities</td><td>3,924,788</td><td>3,518,133</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "As of"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Audited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Audited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Property, plant and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "827,599"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "784,639"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capital work-in-progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50,946"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,226"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Right-of-use assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "448,142"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "406,491"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Goodwill"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,083"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,083"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other intangible assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,066,057"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,024,961"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Intangible assets under development"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,629"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "76,891"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Investments in subsidiaries, associates and joint ventures"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "878,287"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "575,680"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Investments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,235"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "726"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Derivative instruments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "65"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Other financial assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,199"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,323"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income tax assets (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,731"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,982"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deferred tax assets (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "190,412"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129,938"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other non-current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,044"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "67,784"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,557,364"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,137,789"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Investments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Derivative instruments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "736"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "352"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Trade receivables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,715"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Cash and cash equivalents"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,628"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,344"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Other bank balances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "403"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,064"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Loans"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "410"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,162"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Other financial assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "234,993"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "228,089"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other current assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "92,539"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77,330"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "367,424"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "380,344"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,924,788"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,518,133"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Equity and liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Equity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Equity share capital"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,001"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28,766"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other equity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,372,310"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "979,853"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,401,311"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,008,619"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-current liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Borrowings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "902,801"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,194,996"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Lease liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "427,261"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "368,910"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Derivative instruments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "139"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Other financial liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19,551"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,550"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deferred revenue"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,005"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,162"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,703"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,849"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,369,321"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,626,606"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Borrowings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "205,595"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,826"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Lease liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78,917"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,259"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Derivative instruments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "999"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "228"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Trade payables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Total outstanding dues of micro enterprises and small enterprises"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "822"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "776"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Total outstanding dues of creditors other than micro enterprises and small enterprises"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "322,655"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "286,755"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Other financial liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "127,926"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129,245"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deferred revenue"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70,152"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60,283"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "300,699"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "233,035"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current tax liabilities (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,737"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,463"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other current liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41,654"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,038"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,154,156"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "882,908"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,523,477"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,509,514"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total equity and liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,924,788"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,518,133"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Bharti Airtel Limited\nairtel\nM\nDaiuti Airtel Lin lsp. & Seils LLP\nAudited Standalone Balance Sheet as of March 31, 2025\n(Rs. in Millions)\nParticulars | As of\nMarch 31, 2025 | March 31, 2024\nAudited | Audited\nAssets |  | \nNon-current assets |  | \nProperty, plant and equipment | 827,599 | 784,639\nCapital work-in-progress | 50,946 | 43,226\nRight-of-use assets | 448,142 | 406,491\nGoodwill | 1,083 | 1,083\nOther intangible assets | 1,066,057 | 1,024,961\nIntangible assets under development | 1,629 | 76,891\nInvestments in subsidiaries, associates and joint ventures | 878,287 | 575,680\nFinancial assets |  | \n- Investments | 5,235 | 726\n- Derivative instruments | - | 65\n- Other financial assets | 18,199 | 18,323\nIncome tax assets (net) | 5,731 | 7,982\nDeferred tax assets (net) | 190,412 | 129,938\nOther non-current assets | 64,044 | 67,784\n | 3,557,364 | 3,137,789\nCurrent assets |  | \nFinancial assets |  | \n- Investments | 0 | 0\n- Derivative instruments | 736 | 352\n- Trade receivables | 31,715 | 25,003\n- Cash and cash equivalents | 6,628 | 5,344\n- Other bank balances | 403 | 2,064\n- Loans | 410 | 42,162\n- Other financial assets | 234,993 | 228,089\nOther current assets | 92,539 | 77,330\n | 367,424 | 380,344\nTotal assets | 3,924,788 | 3,518,133\nEquity and liabilities |  | \nEquity |  | \nEquity share capital | 29,001 | 28,766\nOther equity | 1,372,310 | 979,853\n | 1,401,311 | 1,008,619\nNon-current liabilities |  | \nFinancial liabilities |  | \n- Borrowings | 902,801 | 1,194,996\n- Lease liabilities | 427,261 | 368,910\n- Derivative instruments | - | 139\n- Other financial liabilities | 19,551 | 42,550\nDeferred revenue | 17,005 | 17,162\nProvisions | 2,703 | 2,849\n | 1,369,321 | 1,626,606\nCurrent liabilities |  | \nFinancial liabilities |  | \n- Borrowings | 205,595 | 64,826\n- Lease liabilities | 78,917 | 64,259\n- Derivative instruments | 999 | 228\n- Trade payables |  | \n- Total outstanding dues of micro enterprises and small enterprises | 822 | 776\n- Total outstanding dues of creditors other than micro enterprises and small enterprises | 322,655 | 286,755\n- Other financial liabilities | 127,926 | 129,245\nDeferred revenue | 70,152 | 60,283\nProvisions | 300,699 | 233,035\nCurrent tax liabilities (net) | 4,737 | 12,463\nOther current liabilities | 41,654 | 31,038\n | 1,154,156 | 882,908\nTotal liabilities | 2,523,477 | 2,509,514\nTotal equity and liabilities | 3,924,788 | 3,518,133\nRS"
+}

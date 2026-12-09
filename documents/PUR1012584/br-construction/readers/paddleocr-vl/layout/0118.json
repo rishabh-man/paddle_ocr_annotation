@@ -1,0 +1,414 @@
+{
+ "answer_key": "b056d688592ca06536061fa291eb5cfc45d1eafde11c2270ef14eb80bf8e2c24",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    41.28,
+    42.0,
+    303.84,
+    91.44
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Acknowledgement Receipt of Income Tax Forms"
+  },
+  {
+   "bbox": [
+    42.48,
+    90.0,
+    225.84,
+    107.04
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "(Other Than Income Tax Return)"
+  },
+  {
+   "bbox": [
+    42.72,
+    122.16,
+    305.04,
+    149.28
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "e-Filing Acknowledgement Number / Quarterly Statement Receipt Number\n501910500170922"
+  },
+  {
+   "bbox": [
+    397.44,
+    123.12,
+    456.24,
+    148.32
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Date of a Filing\n17-Sep-2022"
+  },
+  {
+   "bbox": [
+    353.28,
+    551.28,
+    467.52,
+    599.04
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/S B.R. CONSTRUCTION\nCarver Agency\nPARTNER"
+  },
+  {
+   "bbox": [
+    341.28,
+    53.52,
+    458.16,
+    85.92
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    42.96,
+    161.28,
+    455.04,
+    433.68
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Name | M/S B R CONSTRUCTION\nPAN/TAN | AALFB4612N\nAddress | A T ROAD, BOKAKHAT, BOKAKHAT, BOKAKHAT, GOLAGHAT, 04, 785612\nForm No. | Form 3CB-3CD\nForm Description | Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G\nAssessment Year | 2022-23\nFinancial Year | -\nMonth | -\nQuarter | -\nFiling Type | Original\nCapacity | Chartered Accountant\nVerified By | 054610"
+  },
+  {
+   "bbox": [
+    42.0,
+    442.08,
+    346.08,
+    454.56
+   ],
+   "id": "p008",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "[This is a computer generated Awareness Report and does not contain a chart or a table]"
+  },
+  {
+   "bbox": [
+    115.2,
+    513.84,
+    273.84,
+    626.88
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "293d9046433e9021d40e2509537922022a9b1d88422d9d22694a0fdc659d5989",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    41.28,
+    42.0,
+    303.84,
+    91.44
+   ],
+   "label": "doc_title",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    42.48,
+    90.0,
+    225.84,
+    107.04
+   ],
+   "label": "doc_title",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    341.28,
+    53.52,
+    458.16,
+    85.92
+   ],
+   "label": "header_image",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    42.72,
+    122.16,
+    305.04,
+    149.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    399.12,
+    122.88,
+    454.8,
+    133.2
+   ],
+   "label": "text",
+   "score": 0.635
+  },
+  {
+   "bbox": [
+    397.44,
+    123.12,
+    456.24,
+    148.32
+   ],
+   "label": "text",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    398.4,
+    136.08,
+    455.76,
+    148.32
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    42.96,
+    161.28,
+    455.04,
+    433.68
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    42.0,
+    442.08,
+    346.08,
+    454.56
+   ],
+   "label": "vision_footnote",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    115.2,
+    513.84,
+    273.84,
+    626.88
+   ],
+   "label": "image",
+   "score": 0.659
+  },
+  {
+   "bbox": [
+    353.28,
+    551.28,
+    467.52,
+    599.04
+   ],
+   "label": "text",
+   "score": 0.602
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 118,
+ "page_id": "8da967d430e3c03d-p0118",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    42.96,
+    161.28,
+    455.04,
+    433.68
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Name</td><td>M/S B R CONSTRUCTION</td></tr><tr><td>PAN/TAN</td><td>AALFB4612N</td></tr><tr><td>Address</td><td>A T ROAD, BOKAKHAT, BOKAKHAT, BOKAKHAT, GOLAGHAT, 04, 785612</td></tr><tr><td>Form No.</td><td>Form 3CB-3CD</td></tr><tr><td>Form Description</td><td>Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G</td></tr><tr><td>Assessment Year</td><td>2022-23</td></tr><tr><td>Financial Year</td><td>-</td></tr><tr><td>Month</td><td>-</td></tr><tr><td>Quarter</td><td>-</td></tr><tr><td>Filing Type</td><td>Original</td></tr><tr><td>Capacity</td><td>Chartered Accountant</td></tr><tr><td>Verified By</td><td>054610</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S B R CONSTRUCTION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN/TAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AALFB4612N"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A T ROAD, BOKAKHAT, BOKAKHAT, BOKAKHAT, GOLAGHAT, 04, 785612"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form 3CB-3CD"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assessment Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2022-23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Month"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quarter"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Filing Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Original"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capacity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chartered Accountant"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Verified By"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "054610"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Acknowledgement Receipt of Income Tax Forms\n(Other Than Income Tax Return)\ne-Filing Acknowledgement Number / Quarterly Statement Receipt Number\n501910500170922\nDate of a Filing\n17-Sep-2022\nM/S B.R. CONSTRUCTION\nCarver Agency\nPARTNER\n\nName | M/S B R CONSTRUCTION\nPAN/TAN | AALFB4612N\nAddress | A T ROAD, BOKAKHAT, BOKAKHAT, BOKAKHAT, GOLAGHAT, 04, 785612\nForm No. | Form 3CB-3CD\nForm Description | Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G\nAssessment Year | 2022-23\nFinancial Year | -\nMonth | -\nQuarter | -\nFiling Type | Original\nCapacity | Chartered Accountant\nVerified By | 054610\n[This is a computer generated Awareness Report and does not contain a chart or a table]\n"
+}

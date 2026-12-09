@@ -1,0 +1,369 @@
+{
+ "answer_key": "3bbfed64978ceb402579ec12edc471641f4b1e2019a39337fa6571f5bda14e3d",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    86.63,
+    107.02,
+    117.35,
+    118.54
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "GSTIN"
+  },
+  {
+   "bbox": [
+    190.78,
+    106.78,
+    268.29,
+    118.78
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "18AIGPM1020J1ZI"
+  },
+  {
+   "bbox": [
+    84.47,
+    125.26,
+    134.15,
+    137.5
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Legal Name"
+  },
+  {
+   "bbox": [
+    190.3,
+    125.02,
+    282.45,
+    137.02
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "SURAJIT MAHANTA"
+  },
+  {
+   "bbox": [
+    84.47,
+    143.74,
+    159.34,
+    155.98
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Trade Name, if any\nM/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    190.3,
+    143.74,
+    344.13,
+    155.5
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    83.51,
+    180.69,
+    241.9,
+    192.69
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Details of Additional Places of Business"
+  },
+  {
+   "bbox": [
+    87.59,
+    210.45,
+    311.25,
+    222.69
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Total Number of Additional Places of Business in the State"
+  },
+  {
+   "bbox": [
+    377.72,
+    408.18,
+    505.87,
+    466.49
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    87.11,
+    38.39,
+    121.91,
+    93.59
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    490.27,
+    47.99,
+    540.67,
+    58.79
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "Annexure A"
+  },
+  {
+   "bbox": [
+    510.91,
+    75.11,
+    547.86,
+    118.06
+   ],
+   "id": "p012",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    339.57,
+    211.41,
+    346.77,
+    221.01
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    416.36,
+    372.91,
+    461.47,
+    414.18
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    269.01,
+    786.13,
+    322.53,
+    820.92
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3473,
+  "sha256": "d45b71c486b0203fa815d40261ba214d7872e9ac1d8b1f3089e2ac80e01b0b80",
+  "variant": "original",
+  "width_px": 2489
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    87.11,
+    38.39,
+    121.91,
+    93.59
+   ],
+   "label": "header_image",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    490.27,
+    47.99,
+    540.67,
+    58.79
+   ],
+   "label": "header",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    510.91,
+    75.11,
+    547.86,
+    118.06
+   ],
+   "label": "header_image",
+   "score": 0.522
+  },
+  {
+   "bbox": [
+    86.63,
+    107.02,
+    117.35,
+    118.54
+   ],
+   "label": "text",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    190.78,
+    106.78,
+    268.29,
+    118.78
+   ],
+   "label": "text",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    84.47,
+    125.26,
+    134.15,
+    137.5
+   ],
+   "label": "text",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    190.3,
+    125.02,
+    282.45,
+    137.02
+   ],
+   "label": "text",
+   "score": 0.858
+  },
+  {
+   "bbox": [
+    84.47,
+    143.74,
+    159.34,
+    155.98
+   ],
+   "label": "text",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    190.3,
+    143.74,
+    344.13,
+    155.5
+   ],
+   "label": "text",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    83.51,
+    180.69,
+    241.9,
+    192.69
+   ],
+   "label": "text",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    87.59,
+    210.45,
+    311.25,
+    222.69
+   ],
+   "label": "text",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    339.57,
+    211.41,
+    346.77,
+    221.01
+   ],
+   "label": "image",
+   "score": 0.399
+  },
+  {
+   "bbox": [
+    416.36,
+    372.91,
+    461.47,
+    414.18
+   ],
+   "label": "image",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    377.72,
+    408.18,
+    505.87,
+    466.49
+   ],
+   "label": "text",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    269.01,
+    786.13,
+    322.53,
+    820.92
+   ],
+   "label": "footer",
+   "score": 0.397
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 29,
+ "page_id": "54a05e0e1699993a-p0029",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "GSTIN\n18AIGPM1020J1ZI\nLegal Name\nSURAJIT MAHANTA\nTrade Name, if any\nM/S- GUWAHATI INDUSTRIAL ART\n\nDetails of Additional Places of Business\nTotal Number of Additional Places of Business in the State\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nAnnexure A\n\n\n\n"
+}

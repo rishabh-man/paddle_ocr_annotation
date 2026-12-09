@@ -1,0 +1,489 @@
+{
+ "answer_key": "2c7ce2e62930313eaf16ef91fb8f4328b086e8932bd90e18dd7c74c99d4e8bcb",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    193.2,
+    69.6,
+    331.2,
+    81.6
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Independent Auditor's Report"
+  },
+  {
+   "bbox": [
+    42.24,
+    80.64,
+    79.2,
+    92.4
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Opinion"
+  },
+  {
+   "bbox": [
+    41.52,
+    95.76,
+    482.4,
+    127.44
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "We have audited the financial statements of M/s B. R. CONSTRUCTION (the entity), which comprise the balance sheet as at 31st March 2025, and the Profit and Loss for the year then ended and notes to the financial statements, including a summary of significant accounting policies."
+  },
+  {
+   "bbox": [
+    41.76,
+    135.6,
+    453.36,
+    156.72
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "In our opinion, the accompanying financial statements of the entity are prepared, in all material respects, in accordance with applicable Laws."
+  },
+  {
+   "bbox": [
+    42.48,
+    165.36,
+    118.56,
+    176.4
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "i\nBasis for Opinion"
+  },
+  {
+   "bbox": [
+    41.52,
+    180.0,
+    482.88,
+    242.16
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "We conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. Our responsibilities under those Standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are independent of the entity in accordance with the ethical requirements that are relevant to our audit of the financial statements, and we have fulfilled our other responsibilities in accordance with these requirements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion."
+  },
+  {
+   "bbox": [
+    41.76,
+    250.08,
+    482.16,
+    272.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Responsibilities of Management and Those Charged with Governance for the Standalone Financial Statements"
+  },
+  {
+   "bbox": [
+    41.52,
+    279.36,
+    481.92,
+    311.04
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Management is responsible for the preparation of the financial statements in accordance with applicable Law and for such internal control as management determines is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error."
+  },
+  {
+   "bbox": [
+    41.52,
+    320.16,
+    482.64,
+    359.52
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "In preparing the financial statements, management is responsible for assessing the entity's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so."
+  },
+  {
+   "bbox": [
+    42.0,
+    359.76,
+    436.56,
+    371.04
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Those charged with governance are responsible for overseeing the entity's financial reporting process."
+  },
+  {
+   "bbox": [
+    42.0,
+    379.44,
+    321.84,
+    390.48
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "Auditor's Responsibilities for the Audit of the Financial Statements"
+  },
+  {
+   "bbox": [
+    41.28,
+    394.32,
+    482.64,
+    456.0
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements."
+  },
+  {
+   "bbox": [
+    41.76,
+    464.16,
+    481.68,
+    485.76
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "As part of an audit in accordance with SAs, we exercise professional judgment and maintain professional skepticism throughout the audit. We also:"
+  },
+  {
+   "bbox": [
+    57.84,
+    493.92,
+    482.64,
+    545.76
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "• Identify and assess the risks of material misstatement of the financial statements, whether due to fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control."
+  },
+  {
+   "bbox": [
+    58.32,
+    553.2,
+    482.88,
+    584.64
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "• Obtain an understanding of internal control relevant to the audit in order to design audit procedures that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the effectiveness of the entity's internal control."
+  },
+  {
+   "bbox": [
+    42.48,
+    593.52,
+    469.68,
+    614.4
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "i. The evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates and related disclosures made by management."
+  },
+  {
+   "bbox": [
+    58.08,
+    623.04,
+    482.64,
+    644.4
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "• Conclude on the appropriateness of management’s use of the going concern basis of accounting and, based on the audit evidence obtained, whether a material uncertainty exists related to events or"
+  },
+  {
+   "bbox": [
+    37.2,
+    3.36,
+    231.36,
+    38.16
+   ],
+   "id": "p018",
+   "label": "header",
+   "order": null,
+   "text": "AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    348.48,
+    3.36,
+    486.96,
+    45.12
+   ],
+   "id": "p019",
+   "label": "header",
+   "order": null,
+   "text": "1st Floor, Ansari Plaza, Babu Patty,\nJorhat 785001\ncaakhilagarwal@hotmail.com\n9706710975"
+  },
+  {
+   "bbox": [
+    238.32,
+    4.56,
+    294.96,
+    51.12
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "900b1cc17384391db9c71e0a27fdcc4409db019b07025a7d208016e0fae920b2",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    372.24,
+    24.96,
+    486.48,
+    33.84
+   ],
+   "label": "header",
+   "score": 0.331
+  },
+  {
+   "bbox": [
+    37.2,
+    3.36,
+    231.36,
+    38.16
+   ],
+   "label": "header",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    238.32,
+    4.56,
+    294.96,
+    51.12
+   ],
+   "label": "header_image",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    348.48,
+    3.36,
+    486.96,
+    45.12
+   ],
+   "label": "header",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    193.2,
+    69.6,
+    331.2,
+    81.6
+   ],
+   "label": "doc_title",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    42.24,
+    80.64,
+    79.2,
+    92.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    41.52,
+    95.76,
+    482.4,
+    127.44
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    41.76,
+    135.6,
+    453.36,
+    156.72
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    42.48,
+    165.36,
+    118.56,
+    176.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    41.52,
+    180.0,
+    482.88,
+    242.16
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    41.76,
+    250.08,
+    482.16,
+    272.16
+   ],
+   "label": "text",
+   "score": 0.794
+  },
+  {
+   "bbox": [
+    41.52,
+    279.36,
+    481.92,
+    311.04
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    41.52,
+    320.16,
+    482.64,
+    359.52
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    42.0,
+    359.76,
+    436.56,
+    371.04
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    42.0,
+    379.44,
+    321.84,
+    390.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    41.28,
+    394.32,
+    482.64,
+    456.0
+   ],
+   "label": "text",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    41.76,
+    464.16,
+    481.68,
+    485.76
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    57.84,
+    493.92,
+    482.64,
+    545.76
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    58.32,
+    553.2,
+    482.88,
+    584.64
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    42.48,
+    593.52,
+    469.68,
+    614.4
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    58.08,
+    623.04,
+    482.64,
+    644.4
+   ],
+   "label": "text",
+   "score": 0.983
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 139,
+ "page_id": "8da967d430e3c03d-p0139",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "Independent Auditor's Report\nOpinion\nWe have audited the financial statements of M/s B. R. CONSTRUCTION (the entity), which comprise the balance sheet as at 31st March 2025, and the Profit and Loss for the year then ended and notes to the financial statements, including a summary of significant accounting policies.\nIn our opinion, the accompanying financial statements of the entity are prepared, in all material respects, in accordance with applicable Laws.\ni\nBasis for Opinion\nWe conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. Our responsibilities under those Standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are independent of the entity in accordance with the ethical requirements that are relevant to our audit of the financial statements, and we have fulfilled our other responsibilities in accordance with these requirements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion.\nResponsibilities of Management and Those Charged with Governance for the Standalone Financial Statements\nManagement is responsible for the preparation of the financial statements in accordance with applicable Law and for such internal control as management determines is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error.\nIn preparing the financial statements, management is responsible for assessing the entity's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so.\nThose charged with governance are responsible for overseeing the entity's financial reporting process.\nAuditor's Responsibilities for the Audit of the Financial Statements\nOur objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements.\nAs part of an audit in accordance with SAs, we exercise professional judgment and maintain professional skepticism throughout the audit. We also:\n• Identify and assess the risks of material misstatement of the financial statements, whether due to fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.\n• Obtain an understanding of internal control relevant to the audit in order to design audit procedures that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the effectiveness of the entity's internal control.\ni. The evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates and related disclosures made by management.\n• Conclude on the appropriateness of management’s use of the going concern basis of accounting and, based on the audit evidence obtained, whether a material uncertainty exists related to events or\nAKHIL AGARWAL AND ASSOCIATES\nChartered Accountants\n1st Floor, Ansari Plaza, Babu Patty,\nJorhat 785001\ncaakhilagarwal@hotmail.com\n9706710975\n"
+}

@@ -1,0 +1,725 @@
+{
+ "answer_key": "28d2b5d9d42b10e834a10835f4a3bea4df1486f464f6d0f5ae41bbac6fc88181",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    33.84,
+    314.13,
+    268.56,
+    336.45
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "The item covers the following services:"
+  },
+  {
+   "bbox": [
+    90.0,
+    374.37,
+    201.36,
+    390.45
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "PIPING-OFFSITES"
+  },
+  {
+   "bbox": [
+    90.72,
+    389.25,
+    569.04,
+    709.62
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "PIPING (ABOVE GROUND) :-Transportation of all piping Items from Owner's storage point to work site/work shop; fabrication including cutting, edge preparation, (inclusive of grinding the edges of pipe, fittings, flanges etc. to match with the mating edges of uneven/different thickness wherever required); fitup, bending, preheating wherever required, welding, threading, and laying of pipes of all types and thickness over sleepers, overhead on racks and at all elevations, connecting with equipment nozzles, strainers, steam traps, orifice assemblies, spray nozzles, rotameters, tappings for pressure gauges, thermowells, sample connections, springs, sample coolers etc. and fixing of gaskets, bolts, nuts including application of torque wherever required & all other inline instruments and fittings, like elbows, reducers, tees, vents, drains (but excluding reinforcing pads), SW valves upto 1.5 Inch NB, Steam Supply/ Condensate Recovery stations(Cast/Fabricated), Supply & welding of Strip to all pipes before hydro-testing at exit points of Units for earthing purpose; alignment, cleaning & flushing by water/compressed air, hydrostatic, pneumatic, vacuum, spark testing and any other type of testing as specified draining, drying by compressed air, performing Positive Material Identification (PMI) using alloy analysers, Torquing/Bolt tensioning, Hot bolting with non sparking tools completing all such works in all respects (including preparation of isometrics as mentioned in the Scope of Work for the job) as per the specifications, drawings and instructions of Engineer-in-Charge.PMI shall be performed by third party as defined in PMI spec. Rates for tubing (if any) shall include rates for valves, fittings, all in line instruments and testing etc. Carbon steel piping includes LTCS piping also."
+  },
+  {
+   "bbox": [
+    101.76,
+    701.22,
+    559.92,
+    738.18
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "FABRICATION (BUTT WELD) CARBON STEEL PIPING (NON IBR); THK. ≪ 10MM\nNB 2 INCH - 6 INCH"
+  },
+  {
+   "bbox": [
+    105.12,
+    784.26,
+    214.32,
+    800.82
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "PIPING-OFFSITES"
+  },
+  {
+   "bbox": [
+    104.64,
+    794.1,
+    570.96,
+    855.29
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "PIPING (ABOVE GROUND) :-Transportation of all piping items from Owner's storage\npoint to work site/work shop; fabrication including cutting, edge preparation, (inclusive\nof grinding the edges of pipe, fittings, flanges etc. to match with the mating edges of"
+  },
+  {
+   "bbox": [
+    572.16,
+    30.96,
+    626.4,
+    62.16
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "3 OF 19"
+  },
+  {
+   "bbox": [
+    439.68,
+    66.71,
+    667.2,
+    112.79
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "WO number/date\n4300060485-SAR/22.06.2017"
+  },
+  {
+   "bbox": [
+    28.32,
+    112.55,
+    666.48,
+    315.33
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Item No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n00010 | Mechanical works |  | 1 | Activity unit | 7,036,668.00\nAbatement 2 for ST |  |  | 2.80 - % | \nAbatement 3 for ST |  |  | -0.10 % | \nAbatement 4 for ST |  |  | -0.10 % | \nA/PSer tax INV-SB |  |  | 0.10 % | \nA/P KK Cess ND |  |  | 0.10 % | \nA/PService tax INV |  |  | 2.80 % | "
+  },
+  {
+   "bbox": [
+    38.4,
+    342.69,
+    660.0,
+    373.41
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "10 | 2,250 | ID | 650.00 | 1,462,500.00"
+  },
+  {
+   "bbox": [
+    52.8,
+    756.9,
+    70.08,
+    769.86
+   ],
+   "id": "p011",
+   "label": "number",
+   "order": null,
+   "text": "20"
+  },
+  {
+   "bbox": [
+    312.72,
+    760.5,
+    362.16,
+    776.34
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "50 | ID"
+  },
+  {
+   "bbox": [
+    491.52,
+    765.06,
+    531.36,
+    779.7
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "550.00"
+  },
+  {
+   "bbox": [
+    602.64,
+    766.74,
+    660.48,
+    782.82
+   ],
+   "id": "p014",
+   "label": "aside_text",
+   "order": null,
+   "text": "27,500.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 4167,
+  "sha256": "bf59c3d004d4e19155529176f319c0e75b1994c836fe4c5a706af7d8d08a374e",
+  "variant": "original",
+  "width_px": 3000
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    572.16,
+    30.96,
+    626.4,
+    62.16
+   ],
+   "label": "header",
+   "score": 0.793
+  },
+  {
+   "bbox": [
+    439.68,
+    66.71,
+    667.2,
+    112.79
+   ],
+   "label": "table",
+   "score": 0.514
+  },
+  {
+   "bbox": [
+    28.32,
+    112.55,
+    666.48,
+    315.33
+   ],
+   "label": "table",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    33.84,
+    314.13,
+    268.56,
+    336.45
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    36.72,
+    343.89,
+    53.76,
+    358.05
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    282.96,
+    349.89,
+    352.32,
+    366.69
+   ],
+   "label": "text",
+   "score": 0.463
+  },
+  {
+   "bbox": [
+    38.4,
+    342.69,
+    660.0,
+    373.41
+   ],
+   "label": "table",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    281.52,
+    348.93,
+    659.52,
+    372.93
+   ],
+   "label": "text",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    483.6,
+    353.73,
+    526.08,
+    369.33
+   ],
+   "label": "text",
+   "score": 0.341
+  },
+  {
+   "bbox": [
+    483.6,
+    353.01,
+    660.0,
+    372.45
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    90.0,
+    374.37,
+    201.36,
+    390.45
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    90.72,
+    389.25,
+    569.04,
+    709.62
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    101.76,
+    701.22,
+    559.92,
+    738.18
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    52.8,
+    756.9,
+    70.08,
+    769.86
+   ],
+   "label": "number",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    312.72,
+    760.5,
+    362.16,
+    776.34
+   ],
+   "label": "table",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    491.52,
+    765.06,
+    531.36,
+    779.7
+   ],
+   "label": "footer",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    105.12,
+    784.26,
+    214.32,
+    800.82
+   ],
+   "label": "text",
+   "score": 0.841
+  },
+  {
+   "bbox": [
+    104.64,
+    794.1,
+    570.96,
+    855.29
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    602.64,
+    766.74,
+    660.48,
+    782.82
+   ],
+   "label": "aside_text",
+   "score": 0.95
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 37,
+ "page_id": "0c73f69a697c5f2a-p0037",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    439.68,
+    66.71,
+    667.2,
+    112.79
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>WO number/date</td></tr><tr><td>4300060485-SAR/22.06.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WO number/date"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300060485-SAR/22.06.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    28.32,
+    112.55,
+    666.48,
+    315.33
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>Item No.</td><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr><tr><td rowspan=\"7\">00010</td><td>Mechanical works</td><td></td><td>1</td><td>Activity unit</td><td>7,036,668.00</td></tr><tr><td>Abatement 2 for ST</td><td></td><td></td><td>2.80 - %</td><td></td></tr><tr><td>Abatement 3 for ST</td><td></td><td></td><td>-0.10 %</td><td></td></tr><tr><td>Abatement 4 for ST</td><td></td><td></td><td>-0.10 %</td><td></td></tr><tr><td>A/PSer tax INV-SB</td><td></td><td></td><td>0.10 %</td><td></td></tr><tr><td>A/P KK Cess ND</td><td></td><td></td><td>0.10 %</td><td></td></tr><tr><td>A/PService tax INV</td><td></td><td></td><td>2.80 %</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 7,
+      "text": "00010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mechanical works"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Activity unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,036,668.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Abatement 2 for ST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.80 - %"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Abatement 3 for ST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-0.10 %"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Abatement 4 for ST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-0.10 %"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A/PSer tax INV-SB"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.10 %"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A/P KK Cess ND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.10 %"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A/PService tax INV"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.80 %"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    38.4,
+    342.69,
+    660.0,
+    373.41
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>10</td><td>2,250</td><td>ID</td><td>650.00</td><td>1,462,500.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,250"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ID"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "650.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,462,500.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    312.72,
+    760.5,
+    362.16,
+    776.34
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>50</td><td>ID</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ID"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "The item covers the following services:\nPIPING-OFFSITES\nPIPING (ABOVE GROUND) :-Transportation of all piping Items from Owner's storage point to work site/work shop; fabrication including cutting, edge preparation, (inclusive of grinding the edges of pipe, fittings, flanges etc. to match with the mating edges of uneven/different thickness wherever required); fitup, bending, preheating wherever required, welding, threading, and laying of pipes of all types and thickness over sleepers, overhead on racks and at all elevations, connecting with equipment nozzles, strainers, steam traps, orifice assemblies, spray nozzles, rotameters, tappings for pressure gauges, thermowells, sample connections, springs, sample coolers etc. and fixing of gaskets, bolts, nuts including application of torque wherever required & all other inline instruments and fittings, like elbows, reducers, tees, vents, drains (but excluding reinforcing pads), SW valves upto 1.5 Inch NB, Steam Supply/ Condensate Recovery stations(Cast/Fabricated), Supply & welding of Strip to all pipes before hydro-testing at exit points of Units for earthing purpose; alignment, cleaning & flushing by water/compressed air, hydrostatic, pneumatic, vacuum, spark testing and any other type of testing as specified draining, drying by compressed air, performing Positive Material Identification (PMI) using alloy analysers, Torquing/Bolt tensioning, Hot bolting with non sparking tools completing all such works in all respects (including preparation of isometrics as mentioned in the Scope of Work for the job) as per the specifications, drawings and instructions of Engineer-in-Charge.PMI shall be performed by third party as defined in PMI spec. Rates for tubing (if any) shall include rates for valves, fittings, all in line instruments and testing etc. Carbon steel piping includes LTCS piping also.\nFABRICATION (BUTT WELD) CARBON STEEL PIPING (NON IBR); THK. ≪ 10MM\nNB 2 INCH - 6 INCH\nPIPING-OFFSITES\nPIPING (ABOVE GROUND) :-Transportation of all piping items from Owner's storage\npoint to work site/work shop; fabrication including cutting, edge preparation, (inclusive\nof grinding the edges of pipe, fittings, flanges etc. to match with the mating edges of\n3 OF 19\nWO number/date\n4300060485-SAR/22.06.2017\nItem No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n00010 | Mechanical works |  | 1 | Activity unit | 7,036,668.00\nAbatement 2 for ST |  |  | 2.80 - % | \nAbatement 3 for ST |  |  | -0.10 % | \nAbatement 4 for ST |  |  | -0.10 % | \nA/PSer tax INV-SB |  |  | 0.10 % | \nA/P KK Cess ND |  |  | 0.10 % | \nA/PService tax INV |  |  | 2.80 % | \n10 | 2,250 | ID | 650.00 | 1,462,500.00\n20\n50 | ID\n550.00\n27,500.00"
+}

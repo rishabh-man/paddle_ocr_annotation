@@ -1,0 +1,719 @@
+{
+ "answer_key": "2101d49a2bd0aa769e65b3f842328ef1b414554f84cc5a03c5eda47d31d8bf23",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    255.84,
+    110.4,
+    382.32,
+    125.04
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Bid Security Declaration"
+  },
+  {
+   "bbox": [
+    64.8,
+    124.32,
+    158.88,
+    137.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    64.32,
+    150.96,
+    308.88,
+    202.56
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "To,\nNumaligarh Refinery Limited,\nChief General Manager (Commercial)\nPO-NRP, Numaligarh Warehouse office -785699"
+  },
+  {
+   "bbox": [
+    64.8,
+    214.56,
+    234.72,
+    228.0
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Subject: Bid Security Declaration"
+  },
+  {
+   "bbox": [
+    65.28,
+    240.24,
+    160.56,
+    254.16
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "Dear Sir / Madam,"
+  },
+  {
+   "bbox": [
+    63.84,
+    265.92,
+    572.4,
+    318.96
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "After examining / reviewing provisions of above referred tender documents (including all corrigendum/Addenda), we M/s Bharti Airtel Limited have submitted our Offer/ Bid no: GEM/2026/B/7541016\nWe, M/s Bharti Airtel Limited, hereby understand that, according to your conditions, we are submitting this Bid Security Declaration."
+  },
+  {
+   "bbox": [
+    65.04,
+    330.24,
+    572.88,
+    356.88
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "We understand that we will be put on holiday/ banning list (as per Holiday Listing Policy of Numaligarh Refinery Limited in this regard), if we are in breach of our obligation(s) as per following:"
+  },
+  {
+   "bbox": [
+    69.6,
+    356.4,
+    569.28,
+    369.6
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "1. We withdraw or amend our tender suo-moto after opening of bid & within the period of bid validity; or"
+  },
+  {
+   "bbox": [
+    68.88,
+    370.32,
+    551.28,
+    383.52
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "2. We impair or derogate from the tender in any respect within the period of validity of the tender; or"
+  },
+  {
+   "bbox": [
+    70.32,
+    384.0,
+    573.84,
+    410.64
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "3. We do not accept the 'arithmetical corrections' of our bid price during evaluation, as per provision of tender document; or"
+  },
+  {
+   "bbox": [
+    69.36,
+    412.08,
+    489.84,
+    425.28
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "4. We become successful bidder and fail to sign / accept the contract, if awarded to us; or"
+  },
+  {
+   "bbox": [
+    70.56,
+    425.76,
+    573.36,
+    453.12
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "5. We refuse or fail to furnish Contract Performance Security within the stipulated time as per tender / LOA or within the extended time allowed by NRL (if any); or"
+  },
+  {
+   "bbox": [
+    70.56,
+    453.84,
+    401.28,
+    467.04
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "6. We are found to have neglected / abandoned the LOA / contract; or"
+  },
+  {
+   "bbox": [
+    70.32,
+    467.76,
+    556.08,
+    481.2
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "7. We refuse or fail to execute the awarded Contract as per the terms and conditions of the Contract; or"
+  },
+  {
+   "bbox": [
+    70.08,
+    480.72,
+    572.88,
+    507.84
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "8. We are found to be having indulged in corrupt/fraudulent /collusive/coercive practice as per procedure or"
+  },
+  {
+   "bbox": [
+    69.36,
+    509.28,
+    444.0,
+    523.2
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "9. We commit any breach of tender conditions during execution of the contract."
+  },
+  {
+   "bbox": [
+    64.32,
+    530.4,
+    572.88,
+    557.76
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "This declaration is valid till the validity of our offer and shall extend automatically if the bid validity date is extended from our side."
+  },
+  {
+   "bbox": [
+    64.8,
+    596.16,
+    185.76,
+    622.32
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    64.8,
+    672.96,
+    166.56,
+    686.4
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "Name: Vipanchy Das"
+  },
+  {
+   "bbox": [
+    64.8,
+    686.64,
+    294.24,
+    699.36
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "Designation: Senior Manager, Government Sales"
+  },
+  {
+   "bbox": [
+    65.28,
+    699.36,
+    208.56,
+    712.08
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "Contact No.: +917099964617"
+  },
+  {
+   "bbox": [
+    65.52,
+    712.8,
+    219.6,
+    725.52
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Email: vipanchy.das@airtel.com"
+  },
+  {
+   "bbox": [
+    494.16,
+    3.6,
+    578.4,
+    70.08
+   ],
+   "id": "p023",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.24,
+    26.16,
+    130.32,
+    77.76
+   ],
+   "id": "p024",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.28,
+    53.28,
+    242.4,
+    79.2
+   ],
+   "id": "p025",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    495.12,
+    98.64,
+    572.64,
+    111.6
+   ],
+   "id": "p026",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 14.1"
+  },
+  {
+   "bbox": [
+    203.76,
+    622.8,
+    272.16,
+    671.76
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    585.6,
+    750.72,
+    590.88,
+    756.72
+   ],
+   "id": "p028",
+   "label": "number",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    46.56,
+    755.76,
+    393.84,
+    765.84
+   ],
+   "id": "p029",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India"
+  },
+  {
+   "bbox": [
+    46.8,
+    766.08,
+    507.36,
+    777.12
+   ],
+   "id": "p030",
+   "label": "footer",
+   "order": null,
+   "text": "Tel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "145a5a69868ef99f66e030d1436cdfbc4ea931ff89cf0386dc618a2441176fc2",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    494.16,
+    3.6,
+    578.4,
+    70.08
+   ],
+   "label": "header_image",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    36.24,
+    26.16,
+    130.32,
+    77.76
+   ],
+   "label": "header",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    155.28,
+    53.28,
+    242.4,
+    79.2
+   ],
+   "label": "header",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    495.12,
+    98.64,
+    572.64,
+    111.6
+   ],
+   "label": "header",
+   "score": 0.721
+  },
+  {
+   "bbox": [
+    255.84,
+    110.4,
+    382.32,
+    125.04
+   ],
+   "label": "doc_title",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    64.8,
+    124.32,
+    158.88,
+    137.52
+   ],
+   "label": "text",
+   "score": 0.688
+  },
+  {
+   "bbox": [
+    64.32,
+    150.96,
+    308.88,
+    202.56
+   ],
+   "label": "text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    64.8,
+    214.56,
+    234.72,
+    228.0
+   ],
+   "label": "paragraph_title",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    65.28,
+    240.24,
+    160.56,
+    254.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    64.56,
+    264.72,
+    559.92,
+    291.6
+   ],
+   "label": "text",
+   "score": 0.426
+  },
+  {
+   "bbox": [
+    63.84,
+    265.92,
+    572.4,
+    318.96
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    65.04,
+    330.24,
+    572.88,
+    356.88
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    69.6,
+    356.4,
+    569.28,
+    369.6
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    68.88,
+    370.32,
+    551.28,
+    383.52
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    70.32,
+    384.0,
+    573.84,
+    410.64
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    69.36,
+    412.08,
+    489.84,
+    425.28
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    70.56,
+    425.76,
+    573.36,
+    453.12
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    70.56,
+    453.84,
+    401.28,
+    467.04
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    70.32,
+    467.76,
+    556.08,
+    481.2
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    70.08,
+    480.72,
+    572.88,
+    507.84
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    69.36,
+    509.28,
+    444.0,
+    523.2
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    64.32,
+    530.4,
+    572.88,
+    557.76
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    65.28,
+    596.4,
+    144.24,
+    608.64
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    64.8,
+    596.16,
+    185.76,
+    622.32
+   ],
+   "label": "text",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    203.76,
+    622.8,
+    272.16,
+    671.76
+   ],
+   "label": "image",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    64.8,
+    672.96,
+    166.56,
+    686.4
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    64.8,
+    686.64,
+    294.24,
+    699.36
+   ],
+   "label": "text",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    65.28,
+    699.36,
+    208.56,
+    712.08
+   ],
+   "label": "text",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    65.52,
+    712.8,
+    219.6,
+    725.52
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    46.56,
+    755.76,
+    393.84,
+    765.84
+   ],
+   "label": "footer",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    46.8,
+    766.08,
+    507.36,
+    777.12
+   ],
+   "label": "footer",
+   "score": 0.814
+  },
+  {
+   "bbox": [
+    585.6,
+    750.72,
+    590.88,
+    756.72
+   ],
+   "label": "number",
+   "score": 0.317
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 240,
+ "page_id": "c5fbca510b61714a-p0240",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Bid Security Declaration\nDate: 08 Jun 2026\nTo,\nNumaligarh Refinery Limited,\nChief General Manager (Commercial)\nPO-NRP, Numaligarh Warehouse office -785699\nSubject: Bid Security Declaration\nDear Sir / Madam,\nAfter examining / reviewing provisions of above referred tender documents (including all corrigendum/Addenda), we M/s Bharti Airtel Limited have submitted our Offer/ Bid no: GEM/2026/B/7541016\nWe, M/s Bharti Airtel Limited, hereby understand that, according to your conditions, we are submitting this Bid Security Declaration.\nWe understand that we will be put on holiday/ banning list (as per Holiday Listing Policy of Numaligarh Refinery Limited in this regard), if we are in breach of our obligation(s) as per following:\n1. We withdraw or amend our tender suo-moto after opening of bid & within the period of bid validity; or\n2. We impair or derogate from the tender in any respect within the period of validity of the tender; or\n3. We do not accept the 'arithmetical corrections' of our bid price during evaluation, as per provision of tender document; or\n4. We become successful bidder and fail to sign / accept the contract, if awarded to us; or\n5. We refuse or fail to furnish Contract Performance Security within the stipulated time as per tender / LOA or within the extended time allowed by NRL (if any); or\n6. We are found to have neglected / abandoned the LOA / contract; or\n7. We refuse or fail to execute the awarded Contract as per the terms and conditions of the Contract; or\n8. We are found to be having indulged in corrupt/fraudulent /collusive/coercive practice as per procedure or\n9. We commit any breach of tender conditions during execution of the contract.\nThis declaration is valid till the validity of our offer and shall extend automatically if the bid validity date is extended from our side.\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail: vipanchy.das@airtel.com\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nAnnexure 14.1\n\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

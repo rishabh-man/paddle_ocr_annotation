@@ -1,0 +1,596 @@
+{
+ "answer_key": "54a5702aa2838c88017a3b3d26e2a445d1d067df221e66f675e693ac2a0321c4",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    180.66,
+    744.58,
+    344.04,
+    833.84
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "NAYANK SUAN & CO\nPHARCA\nCHICAGEN\nCARTERED ACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    29.75,
+    18.96,
+    568.13,
+    771.69
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": " | Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion from a person, during the previous year, where such receipt is otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account | Nil\n | Name of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Nature of transaction | Amount of receipt | Date of receipt\n |  |  |  |  |  |  |  | \nb | b) | Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transaction relating to one event or occasion from a person, received by cheque or bank draft, not being an account payee cheque or an account payee bank draft, during the previous year | Nil\n |  | Name of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Amount of receipt\n |  |  |  |  |  | \nb | c) | Particulars of each payment made in an amount exceeding the limit specified in section 269ST, in aggregate to a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion to a person, made by a cheque or bank draft, not being the an account payee cheque or an account payee bank draft, during the previous year | PAN of the Payer | Aadhaar no. | Nature of transaction | Amount of payment | Date of payment\n |  | Name of the Payer | Address of the Payer | PAN of the Payer | Aadhaar no. | Amount of payment\n |  | Name of the Payer | Address of the Payer | PAN of the Payer | Aadhaar no. | Amount of payment\nc) | Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year.\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Amount of the repayment | Maximum amount outstanding in the account at any time during the Previous Year | Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account | In case the repayment was made by cheque or bank draft, whether the same was repaid by an account payee cheque or an account payee bank draft\nBORNALI PHUKAN DEKA | GOLAGHAT,ASS AM | AUUPD6771D |  | 1055710 | 21900000 | Electronic clearing system | \nd) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year | Nil\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Amount of repayment of loan or deposit or any specified advance received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year"
+  },
+  {
+   "bbox": [
+    471.44,
+    795.93,
+    559.25,
+    826.64
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "Propener\nMia Dipak Kumar Daka\nPurabangla, Lekuban\nSolaghat Assam, 7544"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "3a9f0c523c29afa2f36d2f0968176d5388979479eeb578f4d7a096754a5cf23a",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    29.75,
+    18.96,
+    568.13,
+    771.69
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    180.9,
+    738.34,
+    256.95,
+    827.84
+   ],
+   "label": "seal",
+   "score": 0.803
+  },
+  {
+   "bbox": [
+    180.66,
+    744.58,
+    344.04,
+    833.84
+   ],
+   "label": "seal",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    256.71,
+    751.78,
+    342.36,
+    833.6
+   ],
+   "label": "seal",
+   "score": 0.748
+  },
+  {
+   "bbox": [
+    471.44,
+    795.93,
+    559.25,
+    826.64
+   ],
+   "label": "footer",
+   "score": 0.532
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 56,
+ "page_id": "85999b0380b67fee-p0056",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    29.75,
+    18.96,
+    568.13,
+    771.69
+   ],
+   "block": "p002",
+   "html": "<table><tr><td rowspan=\"2\"></td><td colspan=\"4\">Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion from a person, during the previous year, where such receipt is otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account</td><td colspan=\"7\">Nil</td></tr><tr><td></td><td>Name of the payer</td><td colspan=\"2\">Address of the payer</td><td>PAN of the payer</td><td>Aadhaar no.</td><td>Nature of transaction</td><td colspan=\"2\">Amount of receipt</td><td colspan=\"2\">Date of receipt</td></tr><tr><td></td><td></td><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td colspan=\"2\"></td><td colspan=\"2\"></td></tr><tr><td>b</td><td>b)</td><td colspan=\"3\">Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transaction relating to one event or occasion from a person, received by cheque or bank draft, not being an account payee cheque or an account payee bank draft, during the previous year</td><td colspan=\"7\">Nil</td></tr><tr><td></td><td></td><td>Name of the payer</td><td colspan=\"2\">Address of the payer</td><td colspan=\"2\">PAN of the payer</td><td colspan=\"2\">Aadhaar no.</td><td colspan=\"3\">Amount of receipt</td></tr><tr><td></td><td></td><td></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"3\"></td></tr><tr><td>b</td><td>c)</td><td colspan=\"3\">Particulars of each payment made in an amount exceeding the limit specified in section 269ST, in aggregate to a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion to a person, made by a cheque or bank draft, not being the an account payee cheque or an account payee bank draft, during the previous year</td><td colspan=\"2\">PAN of the Payer</td><td>Aadhaar no.</td><td>Nature of transaction</td><td colspan=\"2\">Amount of payment</td><td>Date of payment</td></tr><tr><td></td><td></td><td>Name of the Payer</td><td colspan=\"2\">Address of the Payer</td><td colspan=\"2\">PAN of the Payer</td><td colspan=\"2\">Aadhaar no.</td><td colspan=\"3\">Amount of payment</td></tr><tr><td></td><td></td><td>Name of the Payer</td><td colspan=\"2\">Address of the Payer</td><td colspan=\"2\">PAN of the Payer</td><td colspan=\"2\">Aadhaar no.</td><td colspan=\"3\">Amount of payment</td></tr><tr><td rowspan=\"3\">c)</td><td colspan=\"11\">Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year.</td></tr><tr><td>Name of the payer</td><td>Address of the payer</td><td>PAN of the payer</td><td>Aadhaar no.</td><td>Amount of the repayment</td><td>Maximum amount outstanding in the account at any time during the Previous Year</td><td>Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account</td><td colspan=\"4\">In case the repayment was made by cheque or bank draft, whether the same was repaid by an account payee cheque or an account payee bank draft</td></tr><tr><td>BORNALI PHUKAN DEKA</td><td>GOLAGHAT,ASS AM</td><td>AUUPD6771D</td><td></td><td>1055710</td><td>21900000</td><td>Electronic clearing system</td><td colspan=\"4\"></td></tr><tr><td rowspan=\"2\">d)</td><td colspan=\"4\">Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year</td><td colspan=\"7\">Nil</td></tr><tr><td colspan=\"2\">Name of the payer</td><td colspan=\"4\">Address of the payer</td><td>PAN of the payer</td><td>Aadhaar no.</td><td colspan=\"3\">Amount of repayment of loan or deposit or any specified advance received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion from a person, during the previous year, where such receipt is otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of transaction"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount of receipt"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date of receipt"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b)"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transaction relating to one event or occasion from a person, received by cheque or bank draft, not being an account payee cheque or an account payee bank draft, during the previous year"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address of the payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount of receipt"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c)"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Particulars of each payment made in an amount exceeding the limit specified in section 269ST, in aggregate to a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion to a person, made by a cheque or bank draft, not being the an account payee cheque or an account payee bank draft, during the previous year"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the Payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of transaction"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address of the Payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the Payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address of the Payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the Payer"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "c)"
+     },
+     {
+      "colspan": 11,
+      "rowspan": 1,
+      "text": "Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of the repayment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Maximum amount outstanding in the account at any time during the Previous Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "In case the repayment was made by cheque or bank draft, whether the same was repaid by an account payee cheque or an account payee bank draft"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BORNALI PHUKAN DEKA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GOLAGHAT,ASS AM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AUUPD6771D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1055710"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21900000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electronic clearing system"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "d)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of the payer"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Address of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount of repayment of loan or deposit or any specified advance received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "NAYANK SUAN & CO\nPHARCA\nCHICAGEN\nCARTERED ACCOUNTANTS\n | Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion from a person, during the previous year, where such receipt is otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account | Nil\n | Name of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Nature of transaction | Amount of receipt | Date of receipt\n |  |  |  |  |  |  |  | \nb | b) | Particulars of each receipt in an amount exceeding the limit specified in section 269ST, in aggregate from a person in a day or in respect of a single transaction or in respect of transaction relating to one event or occasion from a person, received by cheque or bank draft, not being an account payee cheque or an account payee bank draft, during the previous year | Nil\n |  | Name of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Amount of receipt\n |  |  |  |  |  | \nb | c) | Particulars of each payment made in an amount exceeding the limit specified in section 269ST, in aggregate to a person in a day or in respect of a single transaction or in respect of transactions relating to one event or occasion to a person, made by a cheque or bank draft, not being the an account payee cheque or an account payee bank draft, during the previous year | PAN of the Payer | Aadhaar no. | Nature of transaction | Amount of payment | Date of payment\n |  | Name of the Payer | Address of the Payer | PAN of the Payer | Aadhaar no. | Amount of payment\n |  | Name of the Payer | Address of the Payer | PAN of the Payer | Aadhaar no. | Amount of payment\nc) | Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year.\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Amount of the repayment | Maximum amount outstanding in the account at any time during the Previous Year | Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account | In case the repayment was made by cheque or bank draft, whether the same was repaid by an account payee cheque or an account payee bank draft\nBORNALI PHUKAN DEKA | GOLAGHAT,ASS AM | AUUPD6771D |  | 1055710 | 21900000 | Electronic clearing system | \nd) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year | Nil\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no. | Amount of repayment of loan or deposit or any specified advance received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year\nPropener\nMia Dipak Kumar Daka\nPurabangla, Lekuban\nSolaghat Assam, 7544"
+}

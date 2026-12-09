@@ -1,0 +1,385 @@
+{
+ "answer_key": "f52ef350e2510879d89f0e66fa19b8ee40e25b8495c8622dea31fd8db9b22daa",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    369.0,
+    344.81,
+    479.36,
+    404.8
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Summa\n25/09/2024"
+  },
+  {
+   "bbox": [
+    374.03,
+    413.92,
+    462.32,
+    434.8
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(MAYANK SOMANI)\nPROPRIETOR"
+  },
+  {
+   "bbox": [
+    363.96,
+    434.8,
+    471.44,
+    445.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Membership No: 066959"
+  },
+  {
+   "bbox": [
+    33.11,
+    418.96,
+    115.4,
+    429.52
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Place :DERGAON"
+  },
+  {
+   "bbox": [
+    33.59,
+    429.76,
+    113.0,
+    439.84
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Date : 25/09/2024"
+  },
+  {
+   "bbox": [
+    33.35,
+    440.08,
+    170.34,
+    451.59
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "UDIN : 24066959BKCPHR9114"
+  },
+  {
+   "bbox": [
+    350.28,
+    313.14,
+    488.24,
+    345.05
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "For MAYANK SOMANI AND CO\nChartered Accountants\n(Firm Regn No.: 0328645E)"
+  },
+  {
+   "bbox": [
+    251.92,
+    353.21,
+    337.09,
+    433.6
+   ],
+   "id": "p008",
+   "label": "seal",
+   "order": 8,
+   "text": "CHAPTERED OCCUANTAL\nPHC ROAD\nDERGADH"
+  },
+  {
+   "bbox": [
+    271.35,
+    735.46,
+    361.08,
+    818.72
+   ],
+   "id": "p009",
+   "label": "seal",
+   "order": 9,
+   "text": "YUNXIAO\nE"
+  },
+  {
+   "bbox": [
+    50.38,
+    30.95,
+    549.18,
+    305.22
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "2 | Records produced for verification of payments through account payee cheque were not sufficient | The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.\n3 | Others | Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST\n4 | Others | According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement"
+  },
+  {
+   "bbox": [
+    470.72,
+    769.53,
+    564.29,
+    828.08
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "0275b44faee147b2e4c376ddb406b924b898d06e5c71fd6f54b8f184dc06459d",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    369.0,
+    344.81,
+    479.36,
+    404.8
+   ],
+   "label": "text",
+   "score": 0.633
+  },
+  {
+   "bbox": [
+    374.03,
+    413.92,
+    462.32,
+    434.8
+   ],
+   "label": "text",
+   "score": 0.825
+  },
+  {
+   "bbox": [
+    386.75,
+    425.92,
+    448.89,
+    434.8
+   ],
+   "label": "text",
+   "score": 0.544
+  },
+  {
+   "bbox": [
+    363.96,
+    434.8,
+    471.44,
+    445.84
+   ],
+   "label": "text",
+   "score": 0.824
+  },
+  {
+   "bbox": [
+    50.38,
+    30.95,
+    549.18,
+    305.22
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    33.11,
+    418.96,
+    115.4,
+    429.52
+   ],
+   "label": "text",
+   "score": 0.787
+  },
+  {
+   "bbox": [
+    33.59,
+    429.76,
+    113.0,
+    439.84
+   ],
+   "label": "text",
+   "score": 0.779
+  },
+  {
+   "bbox": [
+    33.35,
+    440.08,
+    170.34,
+    451.59
+   ],
+   "label": "text",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    350.28,
+    313.14,
+    488.24,
+    345.05
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    251.92,
+    353.21,
+    337.09,
+    433.6
+   ],
+   "label": "seal",
+   "score": 0.995
+  },
+  {
+   "bbox": [
+    271.35,
+    735.46,
+    361.08,
+    818.72
+   ],
+   "label": "seal",
+   "score": 0.501
+  },
+  {
+   "bbox": [
+    496.39,
+    770.25,
+    563.57,
+    793.53
+   ],
+   "label": "footer_image",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    470.72,
+    769.53,
+    564.29,
+    828.08
+   ],
+   "label": "footer_image",
+   "score": 0.52
+  },
+  {
+   "bbox": [
+    498.79,
+    795.45,
+    534.78,
+    804.33
+   ],
+   "label": "footer",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    470.96,
+    797.37,
+    560.93,
+    827.6
+   ],
+   "label": "footer",
+   "score": 0.775
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 47,
+ "page_id": "85999b0380b67fee-p0047",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    50.38,
+    30.95,
+    549.18,
+    305.22
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>2</td><td>Records produced for verification of payments through account payee cheque were not sufficient</td><td>The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.</td></tr><tr><td>3</td><td>Others</td><td>Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST</td></tr><tr><td>4</td><td>Others</td><td>According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Records produced for verification of payments through account payee cheque were not sufficient"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Others"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Others"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Summa\n25/09/2024\n(MAYANK SOMANI)\nPROPRIETOR\nMembership No: 066959\nPlace :DERGAON\nDate : 25/09/2024\nUDIN : 24066959BKCPHR9114\nFor MAYANK SOMANI AND CO\nChartered Accountants\n(Firm Regn No.: 0328645E)\nCHAPTERED OCCUANTAL\nPHC ROAD\nDERGADH\nYUNXIAO\nE\n2 | Records produced for verification of payments through account payee cheque were not sufficient | The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.\n3 | Others | Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST\n4 | Others | According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement\n"
+}

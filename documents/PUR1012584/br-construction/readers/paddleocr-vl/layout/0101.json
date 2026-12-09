@@ -1,0 +1,748 @@
+{
+ "answer_key": "fa925fb88fdf5e9aea4c8f49c916000517eda912c78fbcef0c0c464d86d24ccb",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    173.52,
+    71.04,
+    315.84,
+    89.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Tender Case: ELICON01/2017-18IHJI-LMG"
+  },
+  {
+   "bbox": [
+    103.2,
+    668.16,
+    147.36,
+    687.12
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Oatta"
+  },
+  {
+   "bbox": [
+    69.6,
+    688.8,
+    190.56,
+    739.44
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1"
+  },
+  {
+   "bbox": [
+    243.6,
+    664.32,
+    348.72,
+    678.48
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "i\nM/s B.R.Construction"
+  },
+  {
+   "bbox": [
+    256.56,
+    677.52,
+    369.36,
+    703.44
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Gaurar Agamval\nPartner 39"
+  },
+  {
+   "bbox": [
+    410.64,
+    651.12,
+    457.92,
+    684.0
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Sheldon"
+  },
+  {
+   "bbox": [
+    306.72,
+    692.64,
+    501.36,
+    738.72
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Partner उप मुख्य बिजली इजीनियर/निर्माण\n५० सी० रेत, मालीगाँध\nDy. Cnk. r electrical Engineer/CONMLG\nN.F. Railway, Maligaon"
+  },
+  {
+   "bbox": [
+    235.44,
+    708.0,
+    301.92,
+    741.84
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "NEBR. CONSTRUCTION\nGeneral Partner"
+  },
+  {
+   "bbox": [
+    447.6,
+    9.12,
+    502.8,
+    67.92
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    394.08,
+    17.04,
+    420.0,
+    39.84
+   ],
+   "id": "p010",
+   "label": "number",
+   "order": null,
+   "text": "198"
+  },
+  {
+   "bbox": [
+    198.0,
+    51.84,
+    291.84,
+    68.4
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "N. F. Railway (Construction)"
+  },
+  {
+   "bbox": [
+    30.72,
+    102.48,
+    500.88,
+    649.2
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "No. | 1530 | Each | 273.00 | 417590.00\nNo. | 505 | Each | 480.50 | 245882.50\nNo. | 352 | Each | 703.50 | 247632.00\nNo. | 140 | Each | 202.41 | 28337.40\nNo. | 25000 | pimir | 24.67 | 041420.00\nNo. | 12500 | pimir | 29.75 | 371875.00\nNo. | 5000 | pimir | 118.38 | 591900.00\nNo. | 680 | Each | 542.04 | 358587.20\nNo. | 140 | Each | 129.73 | 18162.20\nNo. | 70 | Each | 971.11 | 57977.70\nNo. | 140 | P/Sai | 2940.93 | 411730.20\nNo. | 140 | P/Sai | 1245.43 | 174360.20\nNo. | 350 | Each | 158.88 | 55808.00\nNo. | 1 | Each | 10036.82 | 10535.62\nNo. | 149 | Each | 2453.61 | 343505.40\nNo. | 2 | Each | 1958.47 | 3915.94"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "5d674899830e10f95138a0600d7389ef64cf3318b69278c973b1077c49fb217d",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    394.08,
+    17.04,
+    420.0,
+    39.84
+   ],
+   "label": "number",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    447.6,
+    9.12,
+    502.8,
+    67.92
+   ],
+   "label": "header_image",
+   "score": 0.566
+  },
+  {
+   "bbox": [
+    198.0,
+    51.84,
+    291.84,
+    68.4
+   ],
+   "label": "header",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    173.52,
+    71.04,
+    315.84,
+    89.04
+   ],
+   "label": "text",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    30.72,
+    102.48,
+    500.88,
+    649.2
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    103.2,
+    668.16,
+    147.36,
+    687.12
+   ],
+   "label": "text",
+   "score": 0.759
+  },
+  {
+   "bbox": [
+    69.6,
+    688.8,
+    190.56,
+    739.44
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    243.6,
+    664.32,
+    348.72,
+    678.48
+   ],
+   "label": "text",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    256.56,
+    677.52,
+    369.36,
+    703.44
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    410.64,
+    651.12,
+    457.92,
+    684.0
+   ],
+   "label": "text",
+   "score": 0.778
+  },
+  {
+   "bbox": [
+    306.72,
+    692.64,
+    501.36,
+    738.72
+   ],
+   "label": "text",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    235.44,
+    708.0,
+    301.92,
+    741.84
+   ],
+   "label": "text",
+   "score": 0.796
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 101,
+ "page_id": "8da967d430e3c03d-p0101",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    30.72,
+    102.48,
+    500.88,
+    649.2
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>No.</td><td>1530</td><td>Each</td><td>273.00</td><td>417590.00</td></tr><tr><td>No.</td><td>505</td><td>Each</td><td>480.50</td><td>245882.50</td></tr><tr><td>No.</td><td>352</td><td>Each</td><td>703.50</td><td>247632.00</td></tr><tr><td>No.</td><td>140</td><td>Each</td><td>202.41</td><td>28337.40</td></tr><tr><td>No.</td><td>25000</td><td>pimir</td><td>24.67</td><td>041420.00</td></tr><tr><td>No.</td><td>12500</td><td>pimir</td><td>29.75</td><td>371875.00</td></tr><tr><td>No.</td><td>5000</td><td>pimir</td><td>118.38</td><td>591900.00</td></tr><tr><td>No.</td><td>680</td><td>Each</td><td>542.04</td><td>358587.20</td></tr><tr><td>No.</td><td>140</td><td>Each</td><td>129.73</td><td>18162.20</td></tr><tr><td>No.</td><td>70</td><td>Each</td><td>971.11</td><td>57977.70</td></tr><tr><td>No.</td><td>140</td><td>P/Sai</td><td>2940.93</td><td>411730.20</td></tr><tr><td>No.</td><td>140</td><td>P/Sai</td><td>1245.43</td><td>174360.20</td></tr><tr><td>No.</td><td>350</td><td>Each</td><td>158.88</td><td>55808.00</td></tr><tr><td>No.</td><td>1</td><td>Each</td><td>10036.82</td><td>10535.62</td></tr><tr><td>No.</td><td>149</td><td>Each</td><td>2453.61</td><td>343505.40</td></tr><tr><td>No.</td><td>2</td><td>Each</td><td>1958.47</td><td>3915.94</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1530"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "273.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "417590.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "505"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "480.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "245882.50"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "352"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "703.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "247632.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "140"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "202.41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28337.40"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pimir"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24.67"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "041420.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12500"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pimir"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29.75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "371875.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "pimir"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "118.38"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "591900.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "680"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "542.04"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "358587.20"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "140"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129.73"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18162.20"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "971.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57977.70"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "140"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/Sai"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2940.93"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "411730.20"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "140"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P/Sai"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1245.43"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "174360.20"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "350"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "158.88"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "55808.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10036.82"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10535.62"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "149"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2453.61"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "343505.40"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1958.47"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3915.94"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Tender Case: ELICON01/2017-18IHJI-LMG\nOatta\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1\ni\nM/s B.R.Construction\nGaurar Agamval\nPartner 39\nSheldon\nPartner उप मुख्य बिजली इजीनियर/निर्माण\n५० सी० रेत, मालीगाँध\nDy. Cnk. r electrical Engineer/CONMLG\nN.F. Railway, Maligaon\nNEBR. CONSTRUCTION\nGeneral Partner\n\n198\nN. F. Railway (Construction)\nNo. | 1530 | Each | 273.00 | 417590.00\nNo. | 505 | Each | 480.50 | 245882.50\nNo. | 352 | Each | 703.50 | 247632.00\nNo. | 140 | Each | 202.41 | 28337.40\nNo. | 25000 | pimir | 24.67 | 041420.00\nNo. | 12500 | pimir | 29.75 | 371875.00\nNo. | 5000 | pimir | 118.38 | 591900.00\nNo. | 680 | Each | 542.04 | 358587.20\nNo. | 140 | Each | 129.73 | 18162.20\nNo. | 70 | Each | 971.11 | 57977.70\nNo. | 140 | P/Sai | 2940.93 | 411730.20\nNo. | 140 | P/Sai | 1245.43 | 174360.20\nNo. | 350 | Each | 158.88 | 55808.00\nNo. | 1 | Each | 10036.82 | 10535.62\nNo. | 149 | Each | 2453.61 | 343505.40\nNo. | 2 | Each | 1958.47 | 3915.94"
+}

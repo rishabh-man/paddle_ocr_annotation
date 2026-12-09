@@ -1,0 +1,717 @@
+{
+ "answer_key": "e571a2b0eb29af40e885320f9ffbf1d2bf56bcf82454bae0d9f63a9f215a4078",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    183.6,
+    48.24,
+    426.48,
+    115.2
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "File No.: FP-20013/2/2017-FP-PNG-Part(I)(E-36682)\nGovernment of India\nMinistry of Petroleum and Natural Gas\n(Flagship Programme Cell)\n****"
+  },
+  {
+   "bbox": [
+    293.04,
+    109.44,
+    318.24,
+    118.56
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "*****"
+  },
+  {
+   "bbox": [
+    407.04,
+    135.36,
+    550.08,
+    166.08
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Shastri Bhawan, New Delhi\nDate 11th July, 2023"
+  },
+  {
+   "bbox": [
+    25.92,
+    166.08,
+    46.8,
+    179.76
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "To,"
+  },
+  {
+   "bbox": [
+    53.52,
+    194.64,
+    149.04,
+    206.88
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "1. Chairman, IOCL"
+  },
+  {
+   "bbox": [
+    52.56,
+    207.6,
+    354.48,
+    220.56
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "2. CMD, ONGC/ OIL/ BPCL/GAIL/ HPCL/ EIL/ Balmer Lawrie"
+  },
+  {
+   "bbox": [
+    52.08,
+    220.56,
+    318.0,
+    233.76
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "3. Managing Director, MRPL/ NRL/ CPCL/ BCPL/ OVL"
+  },
+  {
+   "bbox": [
+    52.32,
+    234.72,
+    119.76,
+    246.48
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "4. DG, DGH"
+  },
+  {
+   "bbox": [
+    52.32,
+    247.44,
+    122.88,
+    259.2
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "5. DG, PPAC"
+  },
+  {
+   "bbox": [
+    52.8,
+    259.44,
+    147.6,
+    271.92
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "6. Secretary, OIDB"
+  },
+  {
+   "bbox": [
+    52.8,
+    272.88,
+    119.28,
+    285.12
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "7. ED, OISD"
+  },
+  {
+   "bbox": [
+    52.56,
+    285.6,
+    116.88,
+    297.6
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "8. ED, CHT"
+  },
+  {
+   "bbox": [
+    52.56,
+    298.32,
+    170.88,
+    311.04
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "9. Director, RGIPT/ 11PE"
+  },
+  {
+   "bbox": [
+    53.76,
+    312.0,
+    156.72,
+    324.0
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "10. Secretary, PNGRB"
+  },
+  {
+   "bbox": [
+    53.76,
+    324.48,
+    161.76,
+    337.44
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "11. CEO & MD, ISPRL"
+  },
+  {
+   "bbox": [
+    25.2,
+    348.96,
+    549.6,
+    393.84
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Subject: Public Procurement (Preference to Make in India) Order, 2017: notifying revised Minimum Local Content (MLC) for getting purchase preference and Margin of Purchase Preference (PP) for high value oil and gas LSTK/ EPC contacts/projects- reg."
+  },
+  {
+   "bbox": [
+    25.44,
+    399.84,
+    477.12,
+    413.52
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Reference: MoPNG letter no. FP-20013/2/2017-FP-PNG-Part (4) (E-41432) dated 26.04.2022."
+  },
+  {
+   "bbox": [
+    26.16,
+    420.48,
+    85.2,
+    433.44
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Sir/ Madam,"
+  },
+  {
+   "bbox": [
+    25.2,
+    439.44,
+    549.6,
+    510.24
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "I am directed to refer to this Ministry's above mentioned letter and to say that in order to increase competition and to incentivize progressive increase in Minimum Local Content in high value oil and gas LSTK/EPC contracts/projects, it has been decided under para 14 of the Public Procurement (Preference to Make in India) Order, 2017, to revise Minimum Local Content (MLC) for getting purchase preference and Margin of Purchase Preference (PP) for such contacts/projects on progressive basis with predictable trajectory."
+  },
+  {
+   "bbox": [
+    26.4,
+    510.96,
+    548.4,
+    539.52
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "2. The Minimum Local Content (MLC) for getting purchase preference and Margin of Purchase Preference (PP) for high value oil and gas LSTK/ EPC contracts/projects shall be as under:"
+  },
+  {
+   "bbox": [
+    433.2,
+    715.44,
+    509.28,
+    752.88
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "PARTNER\nM/S B.R. CONSTRUCTION\nGarnay Agenel"
+  },
+  {
+   "bbox": [
+    28.08,
+    550.56,
+    526.32,
+    627.36
+   ],
+   "id": "p022",
+   "label": "table",
+   "order": null,
+   "text": "Estimated cost |  | 2023-24 | 2024-26 | 2026 onwards\nBetween USO 25 Million to USD 50 Millions | MLC | 50% | 50% | 50%\nPP | 10%\nBetween USO 50 Millions to USO 100 Millions | MLC | 30% | 50% | 50%\nPP | 10%"
+  },
+  {
+   "bbox": [
+    438.72,
+    654.48,
+    509.28,
+    704.88
+   ],
+   "id": "p023",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    446.88,
+    770.4,
+    600.96,
+    782.88
+   ],
+   "id": "p024",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012584 Page 52 of 160"
+  },
+  {
+   "bbox": [
+    10.32,
+    770.88,
+    49.92,
+    783.12
+   ],
+   "id": "p025",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "34b4ddaae4f29d8356f868930974518ac92c16241eac3b79bd3b5b46229a0f65",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    183.6,
+    48.24,
+    426.48,
+    115.2
+   ],
+   "label": "doc_title",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    293.04,
+    109.44,
+    318.24,
+    118.56
+   ],
+   "label": "text",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    407.04,
+    135.36,
+    550.08,
+    166.08
+   ],
+   "label": "text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    446.64,
+    150.96,
+    548.88,
+    165.6
+   ],
+   "label": "text",
+   "score": 0.457
+  },
+  {
+   "bbox": [
+    25.92,
+    166.08,
+    46.8,
+    179.76
+   ],
+   "label": "text",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    53.52,
+    194.64,
+    149.04,
+    206.88
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    52.56,
+    207.6,
+    354.48,
+    220.56
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    52.08,
+    220.56,
+    318.0,
+    233.76
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    52.32,
+    234.72,
+    119.76,
+    246.48
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    52.32,
+    247.44,
+    122.88,
+    259.2
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    52.8,
+    259.44,
+    147.6,
+    271.92
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    52.8,
+    272.88,
+    119.28,
+    285.12
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    52.56,
+    285.6,
+    116.88,
+    297.6
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    52.56,
+    298.32,
+    170.88,
+    311.04
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    53.76,
+    312.0,
+    156.72,
+    324.0
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    53.76,
+    324.48,
+    161.76,
+    337.44
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    25.2,
+    348.96,
+    549.6,
+    393.84
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    25.44,
+    399.84,
+    477.12,
+    413.52
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    26.16,
+    420.48,
+    85.2,
+    433.44
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    25.2,
+    439.44,
+    549.6,
+    510.24
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    26.4,
+    510.96,
+    548.4,
+    539.52
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    28.08,
+    550.56,
+    526.32,
+    627.36
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    438.72,
+    654.48,
+    509.28,
+    704.88
+   ],
+   "label": "image",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    433.2,
+    715.44,
+    509.28,
+    752.88
+   ],
+   "label": "text",
+   "score": 0.739
+  },
+  {
+   "bbox": [
+    10.32,
+    770.88,
+    49.92,
+    783.12
+   ],
+   "label": "footer",
+   "score": 0.678
+  },
+  {
+   "bbox": [
+    446.88,
+    770.4,
+    600.96,
+    782.88
+   ],
+   "label": "footer",
+   "score": 0.927
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 212,
+ "page_id": "8da967d430e3c03d-p0212",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    28.08,
+    550.56,
+    526.32,
+    627.36
+   ],
+   "block": "p022",
+   "html": "<table><tr><td>Estimated cost</td><td></td><td>2023-24</td><td>2024-26</td><td>2026 onwards</td></tr><tr><td rowspan=\"2\">Between USO 25 Million to USD 50 Millions</td><td>MLC</td><td>50%</td><td>50%</td><td>50%</td></tr><tr><td>PP</td><td colspan=\"3\">10%</td></tr><tr><td rowspan=\"2\">Between USO 50 Millions to USO 100 Millions</td><td>MLC</td><td>30%</td><td>50%</td><td>50%</td></tr><tr><td>PP</td><td colspan=\"3\">10%</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Estimated cost"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2024-26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2026 onwards"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Between USO 25 Million to USD 50 Millions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MLC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PP"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "10%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Between USO 50 Millions to USO 100 Millions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MLC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PP"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "10%"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "File No.: FP-20013/2/2017-FP-PNG-Part(I)(E-36682)\nGovernment of India\nMinistry of Petroleum and Natural Gas\n(Flagship Programme Cell)\n****\n*****\nShastri Bhawan, New Delhi\nDate 11th July, 2023\nTo,\n1. Chairman, IOCL\n2. CMD, ONGC/ OIL/ BPCL/GAIL/ HPCL/ EIL/ Balmer Lawrie\n3. Managing Director, MRPL/ NRL/ CPCL/ BCPL/ OVL\n4. DG, DGH\n5. DG, PPAC\n6. Secretary, OIDB\n7. ED, OISD\n8. ED, CHT\n9. Director, RGIPT/ 11PE\n10. Secretary, PNGRB\n11. CEO & MD, ISPRL\nSubject: Public Procurement (Preference to Make in India) Order, 2017: notifying revised Minimum Local Content (MLC) for getting purchase preference and Margin of Purchase Preference (PP) for high value oil and gas LSTK/ EPC contacts/projects- reg.\nReference: MoPNG letter no. FP-20013/2/2017-FP-PNG-Part (4) (E-41432) dated 26.04.2022.\nSir/ Madam,\nI am directed to refer to this Ministry's above mentioned letter and to say that in order to increase competition and to incentivize progressive increase in Minimum Local Content in high value oil and gas LSTK/EPC contracts/projects, it has been decided under para 14 of the Public Procurement (Preference to Make in India) Order, 2017, to revise Minimum Local Content (MLC) for getting purchase preference and Margin of Purchase Preference (PP) for such contacts/projects on progressive basis with predictable trajectory.\n2. The Minimum Local Content (MLC) for getting purchase preference and Margin of Purchase Preference (PP) for high value oil and gas LSTK/ EPC contracts/projects shall be as under:\nPARTNER\nM/S B.R. CONSTRUCTION\nGarnay Agenel\nEstimated cost |  | 2023-24 | 2024-26 | 2026 onwards\nBetween USO 25 Million to USD 50 Millions | MLC | 50% | 50% | 50%\nPP | 10%\nBetween USO 50 Millions to USO 100 Millions | MLC | 30% | 50% | 50%\nPP | 10%\n\nTender: PUR1012584 Page 52 of 160\nSys. Gen."
+}

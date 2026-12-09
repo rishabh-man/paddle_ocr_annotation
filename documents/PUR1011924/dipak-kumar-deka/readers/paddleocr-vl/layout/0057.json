@@ -1,0 +1,172 @@
+{
+ "answer_key": "faa06f8682366c264539a08ba07432ba6ef20bc07482565c664696ec9438b227",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    521.58,
+    0.0,
+    595.0,
+    103.66
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "Number (TAN)\nSHC"
+  },
+  {
+   "bbox": [
+    325.57,
+    740.74,
+    407.14,
+    823.28
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "CHANTERED ACOUD NTNS CO\nPHGIAD\nDERQAOI781614\n(ASSAM)"
+  },
+  {
+   "bbox": [
+    7.68,
+    8.64,
+    569.09,
+    779.85
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " | e) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year | Nil"
+  },
+  {
+   "bbox": [
+    471.92,
+    795.93,
+    557.81,
+    826.88
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "Propnetor\nMia Dipok Kumar Daka\nPurabangla, Lekubulan\nSolaehat Assam, T.C."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "62646ee8f4ac5579e98b11d154f0a7cf6c493fa667fd120ff6a036d1c18fd550",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    7.68,
+    8.64,
+    569.09,
+    779.85
+   ],
+   "label": "table",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    521.58,
+    0.0,
+    595.0,
+    103.66
+   ],
+   "label": "seal",
+   "score": 0.604
+  },
+  {
+   "bbox": [
+    325.57,
+    740.74,
+    407.14,
+    823.28
+   ],
+   "label": "seal",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    498.79,
+    795.45,
+    534.3,
+    804.81
+   ],
+   "label": "footer",
+   "score": 0.569
+  },
+  {
+   "bbox": [
+    471.92,
+    795.93,
+    557.81,
+    826.88
+   ],
+   "label": "footer",
+   "score": 0.874
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 57,
+ "page_id": "85999b0380b67fee-p0057",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    7.68,
+    8.64,
+    569.09,
+    779.85
+   ],
+   "block": "p003",
+   "html": "<table><tr><td></td><td>e)</td><td colspan=\"5\">Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year</td><td>Nil</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "e)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Number (TAN)\nSHC\nCHANTERED ACOUD NTNS CO\nPHGIAD\nDERQAOI781614\n(ASSAM)\n | e) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year | Nil\nPropnetor\nMia Dipok Kumar Daka\nPurabangla, Lekubulan\nSolaehat Assam, T.C."
+}

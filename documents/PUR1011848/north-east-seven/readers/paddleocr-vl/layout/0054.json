@@ -1,0 +1,171 @@
+{
+ "answer_key": "7bbf5ae639b4505f76c1bf5eeff533d581124c45536f0bba92fc9f5df3f5d411",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    286.46,
+    256.27,
+    313.09,
+    272.59
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(P/6)"
+  },
+  {
+   "bbox": [
+    354.6,
+    101.74,
+    470.48,
+    275.47
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "baule- der Breite\nsi Binnod Bande.\nSes Nacht Bisch"
+  },
+  {
+   "bbox": [
+    157.15,
+    276.91,
+    458.97,
+    383.21
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "9. Account of the Partnership Business shall be continued with the present Bank and may further be opened with such bank or Banks as the parties hereto may mutually agree upon from time to time and shall be operated by all partners namely SRI BINOD BARUAH and SRI NAITIK BORGOAHIN."
+  },
+  {
+   "bbox": [
+    156.67,
+    385.13,
+    457.05,
+    510.14
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "10. If any partner desires to retire from the Partnership he/she shall give three Calendar months' notice in writing to the other Partners expressing clearly his/her intention to retire from the Partnership and on the expiry of the period mentioned in the notice such Partner shall be deemed to have retired from the Partnership."
+  },
+  {
+   "bbox": [
+    150.67,
+    513.5,
+    454.17,
+    675.23
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "11. That, any dispute or difference which may arise amongst the partners with regard to the construction or meaning and effect of this deed or respecting the accounts, transactions, profit & losses of the business or otherwise in relation to the PARTNERSHIP shall be referred to the Arbitrations are to nominated by each partner and in case of difference of opinion another Arbitrator shall be appointed as unripe whose opinion shall be binding to all the partners."
+  },
+  {
+   "bbox": [
+    394.43,
+    712.9,
+    449.85,
+    727.54
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Contd...P/7"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "6f933fc6452d1bc9d0344fc1fab633fcf1dcbafd9d662bb4fbf21f6fb9db560f",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    286.46,
+    256.27,
+    313.09,
+    272.59
+   ],
+   "label": "text",
+   "score": 0.614
+  },
+  {
+   "bbox": [
+    354.6,
+    101.74,
+    470.48,
+    275.47
+   ],
+   "label": "text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    157.15,
+    276.91,
+    458.97,
+    383.21
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    156.67,
+    385.13,
+    457.05,
+    510.14
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    150.67,
+    513.5,
+    454.17,
+    675.23
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    394.43,
+    712.9,
+    449.85,
+    727.54
+   ],
+   "label": "footer",
+   "score": 0.917
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 54,
+ "page_id": "0c73f69a697c5f2a-p0054",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "(P/6)\nbaule- der Breite\nsi Binnod Bande.\nSes Nacht Bisch\n9. Account of the Partnership Business shall be continued with the present Bank and may further be opened with such bank or Banks as the parties hereto may mutually agree upon from time to time and shall be operated by all partners namely SRI BINOD BARUAH and SRI NAITIK BORGOAHIN.\n10. If any partner desires to retire from the Partnership he/she shall give three Calendar months' notice in writing to the other Partners expressing clearly his/her intention to retire from the Partnership and on the expiry of the period mentioned in the notice such Partner shall be deemed to have retired from the Partnership.\n11. That, any dispute or difference which may arise amongst the partners with regard to the construction or meaning and effect of this deed or respecting the accounts, transactions, profit & losses of the business or otherwise in relation to the PARTNERSHIP shall be referred to the Arbitrations are to nominated by each partner and in case of difference of opinion another Arbitrator shall be appointed as unripe whose opinion shall be binding to all the partners.\nContd...P/7"
+}

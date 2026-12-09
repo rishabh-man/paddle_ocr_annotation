@@ -1,0 +1,1175 @@
+{
+ "answer_key": "9d17935f71a593b0717bcb2f1bc5bab532800a70ef0f16aad646f794a03e4fc2",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    402.72,
+    141.36,
+    478.32,
+    151.68
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "THIRTEEN ONLY"
+  },
+  {
+   "bbox": [
+    59.04,
+    374.64,
+    149.04,
+    384.96
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "00100 CE106025XX"
+  },
+  {
+   "bbox": [
+    58.08,
+    385.68,
+    270.0,
+    492.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "DISMANTLING OF POWER DISTRIBUTION\nEQUIPMENTS\npower distribution equipments without\nanydamage to it and returning it to our\nstores or reinstallation of same at a\nplace within a lead of 3 KM\n(reinstallation charges not\nincludes) all complete with labour and\nmaterials as per the direction of the\nEIC."
+  },
+  {
+   "bbox": [
+    58.56,
+    587.04,
+    266.4,
+    599.04
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "00120 CEL0602502                                      5.000"
+  },
+  {
+   "bbox": [
+    58.56,
+    598.8,
+    270.24,
+    620.88
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Equipment weighing above 500 kg and\nrequiring hydra and tractor trolleveto."
+  },
+  {
+   "bbox": [
+    65.28,
+    654.24,
+    252.0,
+    708.24
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER"
+  },
+  {
+   "bbox": [
+    128.88,
+    708.96,
+    190.8,
+    716.64
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": ""
+  },
+  {
+   "bbox": [
+    284.4,
+    587.28,
+    487.44,
+    653.28
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "EA 3,044.53 15,222.65\nRs.THREE Rs.FIFTEEN\nTHOUSAND THOUSAND TWO\nFORTY-FOUR & HUNDRED\nPAISE TWENTY-TWO &\nFIFTY-THREE ONLY PAISE"
+  },
+  {
+   "bbox": [
+    331.44,
+    660.72,
+    496.8,
+    707.76
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "MS B.R. CONSTRUCTION\nPage 5\nGourmet\nNUTNER"
+  },
+  {
+   "bbox": [
+    56.4,
+    33.6,
+    462.24,
+    60.24
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Voucher No. 11166446 | W.D. No.: 24976719\nContractor Name:B.R. CONSTRUCTION | Date:12.01.2017"
+  },
+  {
+   "bbox": [
+    58.08,
+    97.2,
+    486.72,
+    123.6
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    58.32,
+    160.56,
+    487.2,
+    228.48
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "00070 CEL1000202 | 100.000 | BA | 125.23 | 12,523.00\nOverall diameter > 35 MM but upto 55 MM | Rs.ONE HUNDRED | Rs.TWELVE\n |  |  | TWENTY-FIVE & | THOUSAND FIVE\n |  |  | PAISE | HUNDRED\n |  |  | TWENTY-THREE | TWENTY-THREE\n |  |  | ONLY | ONLY"
+  },
+  {
+   "bbox": [
+    57.6,
+    234.0,
+    488.88,
+    291.36
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "00080 CEL1000203 | 100.000 | EA | 150.28 | 15,028.00\nOverall diameter >55 MM but upto 75 MM | Rs.ONE HUNDRED | Rs.FIFTEEN\n |  |  | FIFTY & PAISE | THOUSAND\n |  |  | TWENTY-EIGHT | TWENTY-EIGHT\n |  |  | ONLY | ONLY"
+  },
+  {
+   "bbox": [
+    57.84,
+    297.36,
+    490.56,
+    366.96
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "00090 CEL1000204 | 100.000 | EA | 175.33 | 17,533.00\nOverall diameter > 75 mm |  |  | Rs.ONE HUNDRED | Rs.SEVENTEEN\n |  |  | SEVENTY-FIVE & | THOUSAND FIVE\n |  |  | PAISE | HUNDRED\n |  |  | THIRTY-THREE | THIRTY-THREE\n |  |  | ONLY | ONLY"
+  },
+  {
+   "bbox": [
+    54.72,
+    499.68,
+    486.0,
+    577.2
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "00110 CEL0602501 | 20.000 | EA | 1,198.11 | 23,962.20\nSmall equipment requiring tractor trailer but not requiring crane/hydra etc. (beyond 100 kg.) | Rs.ONE THOUSAND ONE HUNDRED NINETY-EIGHT & PAISE ELEVEN ONLY | Rs.TWENTY-THREE THOUSAND NINE HUNDRED SIXTY-TWO & PAISE TWENTY ONLY"
+  },
+  {
+   "bbox": [
+    118.8,
+    623.76,
+    186.96,
+    650.64
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "76dece4d30c438bc50538ed2ef495f94eeafbdb0834f5d0d639b85f2aae21f02",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    58.56,
+    36.0,
+    133.68,
+    44.64
+   ],
+   "label": "header",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    57.6,
+    35.52,
+    187.68,
+    56.4
+   ],
+   "label": "header",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    56.4,
+    33.6,
+    462.24,
+    60.24
+   ],
+   "label": "table",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    347.28,
+    35.76,
+    420.48,
+    55.68
+   ],
+   "label": "header",
+   "score": 0.636
+  },
+  {
+   "bbox": [
+    58.08,
+    97.2,
+    486.72,
+    123.6
+   ],
+   "label": "table",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    402.72,
+    141.36,
+    478.32,
+    151.68
+   ],
+   "label": "text",
+   "score": 0.688
+  },
+  {
+   "bbox": [
+    58.32,
+    160.56,
+    487.2,
+    228.48
+   ],
+   "label": "table",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    57.6,
+    234.0,
+    488.88,
+    291.36
+   ],
+   "label": "table",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    57.84,
+    297.36,
+    490.56,
+    366.96
+   ],
+   "label": "table",
+   "score": 0.863
+  },
+  {
+   "bbox": [
+    59.04,
+    374.64,
+    149.04,
+    384.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    58.08,
+    385.68,
+    270.0,
+    492.72
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    57.84,
+    503.28,
+    264.96,
+    548.4
+   ],
+   "label": "text",
+   "score": 0.854
+  },
+  {
+   "bbox": [
+    54.72,
+    499.68,
+    486.0,
+    577.2
+   ],
+   "label": "table",
+   "score": 0.392
+  },
+  {
+   "bbox": [
+    283.92,
+    501.84,
+    481.92,
+    576.24
+   ],
+   "label": "table",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    287.04,
+    505.92,
+    382.56,
+    566.64
+   ],
+   "label": "text",
+   "score": 0.547
+  },
+  {
+   "bbox": [
+    392.88,
+    510.72,
+    479.28,
+    575.52
+   ],
+   "label": "text",
+   "score": 0.611
+  },
+  {
+   "bbox": [
+    58.56,
+    587.04,
+    266.4,
+    599.04
+   ],
+   "label": "text",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    58.56,
+    598.8,
+    270.24,
+    620.88
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    118.8,
+    623.76,
+    186.96,
+    650.64
+   ],
+   "label": "image",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    66.96,
+    654.96,
+    251.52,
+    671.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    65.28,
+    654.24,
+    252.0,
+    708.24
+   ],
+   "label": "text",
+   "score": 0.757
+  },
+  {
+   "bbox": [
+    131.76,
+    674.16,
+    186.48,
+    688.8
+   ],
+   "label": "text",
+   "score": 0.419
+  },
+  {
+   "bbox": [
+    83.04,
+    690.96,
+    236.64,
+    706.32
+   ],
+   "label": "text",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    128.88,
+    708.96,
+    190.8,
+    716.64
+   ],
+   "label": "text",
+   "score": 0.59
+  },
+  {
+   "bbox": [
+    284.4,
+    587.28,
+    487.44,
+    653.28
+   ],
+   "label": "text",
+   "score": 0.626
+  },
+  {
+   "bbox": [
+    335.04,
+    663.84,
+    417.84,
+    675.84
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    333.36,
+    661.68,
+    495.36,
+    676.32
+   ],
+   "label": "text",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    331.92,
+    670.08,
+    422.16,
+    707.52
+   ],
+   "label": "text",
+   "score": 0.775
+  },
+  {
+   "bbox": [
+    331.44,
+    660.72,
+    496.8,
+    707.76
+   ],
+   "label": "text",
+   "score": 0.389
+  },
+  {
+   "bbox": [
+    464.4,
+    662.4,
+    495.12,
+    674.4
+   ],
+   "label": "text",
+   "score": 0.53
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 43,
+ "page_id": "8da967d430e3c03d-p0043",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    56.4,
+    33.6,
+    462.24,
+    60.24
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Voucher No. 11166446</td><td>W.D. No.: 24976719</td></tr><tr><td>Contractor Name:B.R. CONSTRUCTION</td><td>Date:12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Voucher No. 11166446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "W.D. No.: 24976719"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contractor Name:B.R. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date:12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    58.08,
+    97.2,
+    486.72,
+    123.6
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    58.32,
+    160.56,
+    487.2,
+    228.48
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>00070 CEL1000202</td><td>100.000</td><td>BA</td><td>125.23</td><td>12,523.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt; 35 MM but upto 55 MM</td><td>Rs.ONE HUNDRED</td><td>Rs.TWELVE</td></tr><tr><td></td><td></td><td></td><td>TWENTY-FIVE &amp;</td><td>THOUSAND FIVE</td></tr><tr><td></td><td></td><td></td><td>PAISE</td><td>HUNDRED</td></tr><tr><td></td><td></td><td></td><td>TWENTY-THREE</td><td>TWENTY-THREE</td></tr><tr><td></td><td></td><td></td><td>ONLY</td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00070 CEL1000202"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "125.23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,523.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter > 35 MM but upto 55 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWELVE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-FIVE &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND FIVE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-THREE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-THREE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    57.6,
+    234.0,
+    488.88,
+    291.36
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>00080 CEL1000203</td><td>100.000</td><td>EA</td><td>150.28</td><td>15,028.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt;55 MM but upto 75 MM</td><td>Rs.ONE HUNDRED</td><td>Rs.FIFTEEN</td></tr><tr><td></td><td></td><td></td><td>FIFTY &amp; PAISE</td><td>THOUSAND</td></tr><tr><td></td><td></td><td></td><td>TWENTY-EIGHT</td><td>TWENTY-EIGHT</td></tr><tr><td></td><td></td><td></td><td>ONLY</td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00080 CEL1000203"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,028.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter >55 MM but upto 75 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIFTY & PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-EIGHT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    57.84,
+    297.36,
+    490.56,
+    366.96
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>00090 CEL1000204</td><td>100.000</td><td>EA</td><td>175.33</td><td>17,533.00</td></tr><tr><td>Overall diameter &gt; 75 mm</td><td></td><td></td><td>Rs.ONE HUNDRED</td><td>Rs.SEVENTEEN</td></tr><tr><td></td><td></td><td></td><td>SEVENTY-FIVE &amp;</td><td>THOUSAND FIVE</td></tr><tr><td></td><td></td><td></td><td>PAISE</td><td>HUNDRED</td></tr><tr><td></td><td></td><td></td><td>THIRTY-THREE</td><td>THIRTY-THREE</td></tr><tr><td></td><td></td><td></td><td>ONLY</td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00090 CEL1000204"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "175.33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,533.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Overall diameter > 75 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVENTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SEVENTY-FIVE &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND FIVE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THIRTY-THREE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THIRTY-THREE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    54.72,
+    499.68,
+    486.0,
+    577.2
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>00110 CEL0602501</td><td>20.000</td><td>EA</td><td>1,198.11</td><td>23,962.20</td></tr><tr><td colspan=\"3\">Small equipment requiring tractor trailer but not requiring crane/hydra etc. (beyond 100 kg.)</td><td>Rs.ONE THOUSAND ONE HUNDRED NINETY-EIGHT &amp; PAISE ELEVEN ONLY</td><td>Rs.TWENTY-THREE THOUSAND NINE HUNDRED SIXTY-TWO &amp; PAISE TWENTY ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00110 CEL0602501"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,198.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,962.20"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Small equipment requiring tractor trailer but not requiring crane/hydra etc. (beyond 100 kg.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE THOUSAND ONE HUNDRED NINETY-EIGHT & PAISE ELEVEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWENTY-THREE THOUSAND NINE HUNDRED SIXTY-TWO & PAISE TWENTY ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "THIRTEEN ONLY\n00100 CE106025XX\nDISMANTLING OF POWER DISTRIBUTION\nEQUIPMENTS\npower distribution equipments without\nanydamage to it and returning it to our\nstores or reinstallation of same at a\nplace within a lead of 3 KM\n(reinstallation charges not\nincludes) all complete with labour and\nmaterials as per the direction of the\nEIC.\n00120 CEL0602502                                      5.000\nEquipment weighing above 500 kg and\nrequiring hydra and tractor trolleveto.\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\n\nEA 3,044.53 15,222.65\nRs.THREE Rs.FIFTEEN\nTHOUSAND THOUSAND TWO\nFORTY-FOUR & HUNDRED\nPAISE TWENTY-TWO &\nFIFTY-THREE ONLY PAISE\nMS B.R. CONSTRUCTION\nPage 5\nGourmet\nNUTNER\nVoucher No. 11166446 | W.D. No.: 24976719\nContractor Name:B.R. CONSTRUCTION | Date:12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n00070 CEL1000202 | 100.000 | BA | 125.23 | 12,523.00\nOverall diameter > 35 MM but upto 55 MM | Rs.ONE HUNDRED | Rs.TWELVE\n |  |  | TWENTY-FIVE & | THOUSAND FIVE\n |  |  | PAISE | HUNDRED\n |  |  | TWENTY-THREE | TWENTY-THREE\n |  |  | ONLY | ONLY\n00080 CEL1000203 | 100.000 | EA | 150.28 | 15,028.00\nOverall diameter >55 MM but upto 75 MM | Rs.ONE HUNDRED | Rs.FIFTEEN\n |  |  | FIFTY & PAISE | THOUSAND\n |  |  | TWENTY-EIGHT | TWENTY-EIGHT\n |  |  | ONLY | ONLY\n00090 CEL1000204 | 100.000 | EA | 175.33 | 17,533.00\nOverall diameter > 75 mm |  |  | Rs.ONE HUNDRED | Rs.SEVENTEEN\n |  |  | SEVENTY-FIVE & | THOUSAND FIVE\n |  |  | PAISE | HUNDRED\n |  |  | THIRTY-THREE | THIRTY-THREE\n |  |  | ONLY | ONLY\n00110 CEL0602501 | 20.000 | EA | 1,198.11 | 23,962.20\nSmall equipment requiring tractor trailer but not requiring crane/hydra etc. (beyond 100 kg.) | Rs.ONE THOUSAND ONE HUNDRED NINETY-EIGHT & PAISE ELEVEN ONLY | Rs.TWENTY-THREE THOUSAND NINE HUNDRED SIXTY-TWO & PAISE TWENTY ONLY\n"
+}

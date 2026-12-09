@@ -1,0 +1,766 @@
+{
+ "answer_key": "6c1da025ef4e575be3f814197a07454721de05e0ab3ecd82c643159a0796832e",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    147.35,
+    19.44,
+    425.24,
+    40.8
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    49.68,
+    100.32,
+    567.54,
+    126.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Job Name: Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township."
+  },
+  {
+   "bbox": [
+    49.91,
+    125.52,
+    180.94,
+    138.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "NRL Tender No.: PUR1011207"
+  },
+  {
+   "bbox": [
+    436.28,
+    158.4,
+    495.79,
+    170.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Annexure 8"
+  },
+  {
+   "bbox": [
+    60.23,
+    179.52,
+    423.8,
+    193.92
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Self-Declaration Of Debarment / Blacklisting / Holiday Listing & Allied Firms"
+  },
+  {
+   "bbox": [
+    14.64,
+    224.16,
+    477.79,
+    238.32
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "(1) SELF DECLARATION OF DEBARMENT / BLACKLISTING / HOLIDAY LISTING"
+  },
+  {
+   "bbox": [
+    13.92,
+    251.28,
+    535.63,
+    289.2
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "I/We hereby declare that I am / we are currently not serving any holiday listing/blacklisting/debarment orders issued by Numaligarh Refinery Limited (NRL) or Ministry of Petroleum & Natural Gas (MoPNG) debarring me/us from participation in tendering or carrying on business dealings with NRL/MoPNG."
+  },
+  {
+   "bbox": [
+    13.92,
+    300.0,
+    456.19,
+    313.2
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "I/We understand that bids from the bidders who are on holiday list by NRL or MoPNG will not be considered."
+  },
+  {
+   "bbox": [
+    13.92,
+    325.68,
+    533.71,
+    350.88
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "It is understood that any wrong declaration in this context shall make me / my agency / company liable for action under Holiday Listing procedure of NRL."
+  },
+  {
+   "bbox": [
+    13.68,
+    362.16,
+    534.43,
+    387.6
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Note: \"Ministry of Petroleum & Natural Gas (MoPNG)\" is the Administrative Ministry of NRL and the term in this context shall mean the ministry itself and not the other PSUs or Departments under it."
+  },
+  {
+   "bbox": [
+    13.68,
+    398.4,
+    286.05,
+    412.08
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "2) DECLARATION OF ALLIED FIRMS OF THE BIDDER"
+  },
+  {
+   "bbox": [
+    13.44,
+    424.32,
+    437.48,
+    438.0
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "I/We hereby declare that following are my/our allied firm(s) (as defined in NRL's holiday listing policy):-"
+  },
+  {
+   "bbox": [
+    13.44,
+    449.28,
+    298.53,
+    462.24
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Name(s), PAN and GST number(s) of our allied firms are as follows:-"
+  },
+  {
+   "bbox": [
+    12.72,
+    588.24,
+    534.43,
+    614.64
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "It is understood that in case of debarment of me / my agency / company by NRL, the debarment shall be automatically extended to my/our allied firms."
+  },
+  {
+   "bbox": [
+    469.15,
+    579.6,
+    534.91,
+    609.6
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "I am\ntically extended"
+  },
+  {
+   "bbox": [
+    403.64,
+    606.72,
+    527.71,
+    620.16
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    15.84,
+    625.44,
+    184.78,
+    638.16
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "SURAJIT MAHANTA,PROPREITOR"
+  },
+  {
+   "bbox": [
+    428.36,
+    618.96,
+    504.19,
+    630.48
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "G. N. B. Road"
+  },
+  {
+   "bbox": [
+    14.16,
+    648.96,
+    185.02,
+    661.68
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    410.12,
+    631.2,
+    518.11,
+    643.92
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "Near Guwahati Club"
+  },
+  {
+   "bbox": [
+    415.16,
+    642.0,
+    514.51,
+    654.72
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "Gunwahati- 781003"
+  },
+  {
+   "bbox": [
+    300.93,
+    649.44,
+    550.26,
+    663.6
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "(Signature of the authorised signatory stamp, date & place)"
+  },
+  {
+   "bbox": [
+    533.71,
+    8.64,
+    562.26,
+    55.44
+   ],
+   "id": "p023",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    170.62,
+    42.48,
+    404.36,
+    73.68
+   ],
+   "id": "p024",
+   "label": "header",
+   "order": null,
+   "text": "G.N.B. ROAD, NEAR GUWAHATI CLUB, GUWAHATI-781003 (ASSAM)\nPHONE Nos. +91 70021 07177, +91 98643 58658\ne-mail : gyindart@gmail.com"
+  },
+  {
+   "bbox": [
+    15.36,
+    481.44,
+    527.95,
+    578.4
+   ],
+   "id": "p025",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Name of Allied Firm | PAN | GSTN\n | NA | NA | NA\n |  |  | \n |  |  | \n |  |  | \n |  |  | "
+  },
+  {
+   "bbox": [
+    12.48,
+    761.28,
+    532.99,
+    799.44
+   ],
+   "id": "p026",
+   "label": "footer",
+   "order": null,
+   "text": "Note: Please refer NRL's current \"Policy for Holiday listing/ Banning/ Debarring of Contractors/ Suppliers\" available in NRL website www.nrl.co.in for details. [www.nrl.co.in → Tenders → Download Manuals → Holiday Listing Policy]. The definition of \"Allied Firm\" is elaborated therein."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3475,
+  "sha256": "d511e4a2d79be5569d605f79cd758a01f78594ed637e4e620a1681cecd5c17fc",
+  "variant": "original",
+  "width_px": 2489
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    147.35,
+    19.44,
+    425.24,
+    40.8
+   ],
+   "label": "doc_title",
+   "score": 0.833
+  },
+  {
+   "bbox": [
+    170.62,
+    42.48,
+    404.36,
+    73.68
+   ],
+   "label": "header",
+   "score": 0.743
+  },
+  {
+   "bbox": [
+    533.71,
+    8.64,
+    562.26,
+    55.44
+   ],
+   "label": "header_image",
+   "score": 0.812
+  },
+  {
+   "bbox": [
+    50.15,
+    101.52,
+    98.87,
+    113.04
+   ],
+   "label": "text",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    49.68,
+    100.32,
+    567.54,
+    126.0
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    49.91,
+    125.52,
+    180.94,
+    138.0
+   ],
+   "label": "text",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    436.28,
+    158.4,
+    495.79,
+    170.88
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    60.23,
+    179.52,
+    423.8,
+    193.92
+   ],
+   "label": "text",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    14.64,
+    224.16,
+    477.79,
+    238.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    13.92,
+    251.28,
+    535.63,
+    289.2
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    13.92,
+    300.0,
+    456.19,
+    313.2
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    13.92,
+    325.68,
+    533.71,
+    350.88
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    13.68,
+    362.16,
+    534.43,
+    387.6
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    13.68,
+    398.4,
+    286.05,
+    412.08
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    13.44,
+    424.32,
+    437.48,
+    438.0
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    13.44,
+    449.28,
+    298.53,
+    462.24
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    15.36,
+    481.44,
+    527.95,
+    578.4
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    12.72,
+    588.24,
+    534.43,
+    614.64
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    469.15,
+    579.6,
+    534.91,
+    609.6
+   ],
+   "label": "text",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    403.64,
+    606.72,
+    527.71,
+    620.16
+   ],
+   "label": "text",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    15.84,
+    625.44,
+    184.78,
+    638.16
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    428.36,
+    618.96,
+    504.19,
+    630.48
+   ],
+   "label": "text",
+   "score": 0.542
+  },
+  {
+   "bbox": [
+    14.16,
+    648.96,
+    185.02,
+    661.68
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    410.12,
+    631.2,
+    518.11,
+    643.92
+   ],
+   "label": "text",
+   "score": 0.745
+  },
+  {
+   "bbox": [
+    415.16,
+    642.0,
+    514.51,
+    654.72
+   ],
+   "label": "text",
+   "score": 0.557
+  },
+  {
+   "bbox": [
+    300.93,
+    649.44,
+    550.26,
+    663.6
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    12.48,
+    761.28,
+    532.99,
+    799.44
+   ],
+   "label": "footer",
+   "score": 0.816
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 19,
+ "page_id": "54a05e0e1699993a-p0019",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    15.36,
+    481.44,
+    527.95,
+    578.4
+   ],
+   "block": "p025",
+   "html": "<table><tr><td>Sl. No.</td><td>Name of Allied Firm</td><td>PAN</td><td>GSTN</td></tr><tr><td></td><td>NA</td><td>NA</td><td>NA</td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Allied Firm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "GUWAHATI INDUSTRIAL ART\nJob Name: Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No.: PUR1011207\nAnnexure 8\nSelf-Declaration Of Debarment / Blacklisting / Holiday Listing & Allied Firms\n(1) SELF DECLARATION OF DEBARMENT / BLACKLISTING / HOLIDAY LISTING\nI/We hereby declare that I am / we are currently not serving any holiday listing/blacklisting/debarment orders issued by Numaligarh Refinery Limited (NRL) or Ministry of Petroleum & Natural Gas (MoPNG) debarring me/us from participation in tendering or carrying on business dealings with NRL/MoPNG.\nI/We understand that bids from the bidders who are on holiday list by NRL or MoPNG will not be considered.\nIt is understood that any wrong declaration in this context shall make me / my agency / company liable for action under Holiday Listing procedure of NRL.\nNote: \"Ministry of Petroleum & Natural Gas (MoPNG)\" is the Administrative Ministry of NRL and the term in this context shall mean the ministry itself and not the other PSUs or Departments under it.\n2) DECLARATION OF ALLIED FIRMS OF THE BIDDER\nI/We hereby declare that following are my/our allied firm(s) (as defined in NRL's holiday listing policy):-\nName(s), PAN and GST number(s) of our allied firms are as follows:-\nIt is understood that in case of debarment of me / my agency / company by NRL, the debarment shall be automatically extended to my/our allied firms.\nI am\ntically extended\nGuwahati Industrial Art\nSURAJIT MAHANTA,PROPREITOR\nG. N. B. Road\nM/S- GUWAHATI INDUSTRIAL ART\nNear Guwahati Club\nGunwahati- 781003\n(Signature of the authorised signatory stamp, date & place)\n\nG.N.B. ROAD, NEAR GUWAHATI CLUB, GUWAHATI-781003 (ASSAM)\nPHONE Nos. +91 70021 07177, +91 98643 58658\ne-mail : gyindart@gmail.com\nSl. No. | Name of Allied Firm | PAN | GSTN\n | NA | NA | NA\n |  |  | \n |  |  | \n |  |  | \n |  |  | \nNote: Please refer NRL's current \"Policy for Holiday listing/ Banning/ Debarring of Contractors/ Suppliers\" available in NRL website www.nrl.co.in for details. [www.nrl.co.in → Tenders → Download Manuals → Holiday Listing Policy]. The definition of \"Allied Firm\" is elaborated therein."
+}

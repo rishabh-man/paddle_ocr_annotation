@@ -1,0 +1,727 @@
+{
+ "answer_key": "82a823d8e0d75777b631290dfcf7a99c9fb6e30cbbf0233370e7414899b3cef7",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    523.33,
+    15.6,
+    564.85,
+    54.0
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "23"
+  },
+  {
+   "bbox": [
+    21.84,
+    53.04,
+    539.17,
+    90.24
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "ix. Notwithstanding anything contained in the contract between the parties, the aforementioned clause nos. (i) to (viii) shall be applicable only in case where the value of dispute between the parties, including the claim, counter claim, or set off is less than Rs. 10 Crores, for contracts of domestic procurements."
+  },
+  {
+   "bbox": [
+    21.36,
+    102.48,
+    537.01,
+    127.92
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "X. In case of a value of the dispute is above Rs. 10 Crores for contracts of domestic procurements, the party shall have to approach the Managing Director, NRL for Mediation."
+  },
+  {
+   "bbox": [
+    15.84,
+    137.28,
+    80.86,
+    149.76
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "MEDIATION"
+  },
+  {
+   "bbox": [
+    22.08,
+    162.72,
+    124.77,
+    174.72
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "I. Initiation of Mediation"
+  },
+  {
+   "bbox": [
+    21.84,
+    185.52,
+    536.77,
+    221.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "For disputes valued above Rs. 10 Crores, the concerned party shall approach the Managing Director of NRL with their claim. Upon receiving such a request, the Managing Director shall refer the matter to a High-Level Committee (HLC) for mediation, where applicable."
+  },
+  {
+   "bbox": [
+    22.08,
+    230.88,
+    158.85,
+    242.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "II. High-Level Committee (HLC)"
+  },
+  {
+   "bbox": [
+    22.32,
+    242.64,
+    536.77,
+    266.64
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "A High-Level Committee will be constituted by the MD of NRL, comprising a Chairman and two Members, following these guidelines:"
+  },
+  {
+   "bbox": [
+    22.8,
+    276.96,
+    73.91,
+    287.76
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "a. Chairman"
+  },
+  {
+   "bbox": [
+    23.04,
+    288.0,
+    407.92,
+    300.96
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "The Chairman will be selected from individuals of high integrity from the following categories:-"
+  },
+  {
+   "bbox": [
+    32.87,
+    310.08,
+    289.38,
+    321.84
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "• Retired Civil Servant not below the rank of Joint Secretary."
+  },
+  {
+   "bbox": [
+    32.87,
+    322.32,
+    503.18,
+    335.28
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "• An officer who has served as an Independent External Monitor (IEM) at any Public Sector Undertakings (PSUs)."
+  },
+  {
+   "bbox": [
+    32.63,
+    334.32,
+    232.99,
+    346.56
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "• Retired High Court or Supreme Court Judge."
+  },
+  {
+   "bbox": [
+    22.8,
+    356.64,
+    72.95,
+    367.44
+   ],
+   "id": "p014",
+   "label": "paragraph_title",
+   "order": 14,
+   "text": "b. Members"
+  },
+  {
+   "bbox": [
+    22.32,
+    368.16,
+    460.95,
+    381.84
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Members will be individuals who had superannuated from any Central Oil PSUs not below the rank of CGM."
+  },
+  {
+   "bbox": [
+    22.56,
+    390.96,
+    123.58,
+    402.72
+   ],
+   "id": "p016",
+   "label": "paragraph_title",
+   "order": 16,
+   "text": "III. Mediation Procedure"
+  },
+  {
+   "bbox": [
+    21.6,
+    414.0,
+    537.73,
+    450.96
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Mediation shall be conducted within the territorial jurisdiction of a court or tribunal competent to decide the subject matter of the dispute in accordance with the Mediation Act 2023. Mediation under this Act must be completed within one hundred and twenty days from the date fixed for the first appearance before the mediators."
+  },
+  {
+   "bbox": [
+    21.84,
+    459.84,
+    141.33,
+    471.6
+   ],
+   "id": "p018",
+   "label": "paragraph_title",
+   "order": 18,
+   "text": "IV. Post-Mediation Recourse"
+  },
+  {
+   "bbox": [
+    21.36,
+    482.88,
+    480.38,
+    496.8
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "In the event of the failure of the mediation process, the parties retain the right to pursue appropriate legal recourse."
+  },
+  {
+   "bbox": [
+    14.16,
+    507.84,
+    547.81,
+    534.48
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "FOR THE SETTLEMENT OF DISPUTES WITH PSEs / Government (except a dispute or difference concerning the Railways, Income Tax, Customs and Excise Duties):-"
+  },
+  {
+   "bbox": [
+    14.4,
+    544.08,
+    397.84,
+    557.52
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "As per Government guidelines / circulars, etc prevailing at the time of reference of the disputes."
+  },
+  {
+   "bbox": [
+    14.64,
+    566.64,
+    538.45,
+    591.36
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "JURIDICTION: All disputes, actions and proceedings arising out of this contract shall be under the jurisdictions of the courts in the city of Golaghat or Guwahati."
+  },
+  {
+   "bbox": [
+    374.32,
+    620.88,
+    498.86,
+    646.08
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    399.52,
+    634.08,
+    478.7,
+    651.6
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "G. N. B. Road"
+  },
+  {
+   "bbox": [
+    385.84,
+    645.6,
+    494.3,
+    664.56
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "Near Guwahati Club"
+  },
+  {
+   "bbox": [
+    388.72,
+    658.32,
+    489.98,
+    674.88
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "Gurwahati-781003"
+  },
+  {
+   "bbox": [
+    321.3,
+    673.68,
+    523.57,
+    716.64
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "Name of\nBidder\n(Signature of the authorised\nsignatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    427.83,
+    598.08,
+    497.66,
+    635.04
+   ],
+   "id": "p028",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    255.31,
+    788.16,
+    322.02,
+    801.84
+   ],
+   "id": "p029",
+   "label": "footer",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3480,
+  "sha256": "ece0ca5ee7e1e7ca10a1e31adb49fc2bbe2e8e491f141601b9ae94404720043f",
+  "variant": "original",
+  "width_px": 2488
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    523.33,
+    15.6,
+    564.85,
+    54.0
+   ],
+   "label": "seal",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    21.84,
+    53.04,
+    539.17,
+    90.24
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    21.36,
+    102.48,
+    537.01,
+    127.92
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    15.84,
+    137.28,
+    80.86,
+    149.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    22.08,
+    162.72,
+    124.77,
+    174.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    21.84,
+    185.52,
+    536.77,
+    221.52
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    22.08,
+    230.88,
+    158.85,
+    242.4
+   ],
+   "label": "text",
+   "score": 0.776
+  },
+  {
+   "bbox": [
+    22.32,
+    242.64,
+    536.77,
+    266.64
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    22.8,
+    276.96,
+    73.91,
+    287.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    23.04,
+    288.0,
+    407.92,
+    300.96
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    32.87,
+    310.08,
+    289.38,
+    321.84
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    32.87,
+    322.32,
+    503.18,
+    335.28
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    32.63,
+    334.32,
+    232.99,
+    346.56
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    22.8,
+    356.64,
+    72.95,
+    367.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    22.32,
+    368.16,
+    460.95,
+    381.84
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    22.56,
+    390.96,
+    123.58,
+    402.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.812
+  },
+  {
+   "bbox": [
+    21.6,
+    414.0,
+    537.73,
+    450.96
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    21.84,
+    459.84,
+    141.33,
+    471.6
+   ],
+   "label": "paragraph_title",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    21.36,
+    482.88,
+    480.38,
+    496.8
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    14.16,
+    507.84,
+    547.81,
+    534.48
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    14.4,
+    544.08,
+    397.84,
+    557.52
+   ],
+   "label": "text",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    14.64,
+    566.64,
+    538.45,
+    591.36
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    427.83,
+    598.08,
+    497.66,
+    635.04
+   ],
+   "label": "image",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    374.32,
+    620.88,
+    498.86,
+    646.08
+   ],
+   "label": "text",
+   "score": 0.372
+  },
+  {
+   "bbox": [
+    399.52,
+    634.08,
+    478.7,
+    651.6
+   ],
+   "label": "text",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    385.84,
+    645.6,
+    494.3,
+    664.56
+   ],
+   "label": "text",
+   "score": 0.515
+  },
+  {
+   "bbox": [
+    388.72,
+    658.32,
+    489.98,
+    674.88
+   ],
+   "label": "text",
+   "score": 0.566
+  },
+  {
+   "bbox": [
+    321.3,
+    672.24,
+    524.05,
+    684.96
+   ],
+   "label": "text",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    321.54,
+    679.92,
+    523.33,
+    690.0
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    322.02,
+    682.32,
+    523.09,
+    700.8
+   ],
+   "label": "text",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    321.3,
+    673.68,
+    523.57,
+    716.64
+   ],
+   "label": "text",
+   "score": 0.519
+  },
+  {
+   "bbox": [
+    374.08,
+    693.6,
+    493.58,
+    704.4
+   ],
+   "label": "text",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    321.54,
+    702.96,
+    515.42,
+    716.16
+   ],
+   "label": "text",
+   "score": 0.624
+  },
+  {
+   "bbox": [
+    255.31,
+    788.16,
+    322.02,
+    801.84
+   ],
+   "label": "footer",
+   "score": 0.498
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 23,
+ "page_id": "54a05e0e1699993a-p0023",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "23\nix. Notwithstanding anything contained in the contract between the parties, the aforementioned clause nos. (i) to (viii) shall be applicable only in case where the value of dispute between the parties, including the claim, counter claim, or set off is less than Rs. 10 Crores, for contracts of domestic procurements.\nX. In case of a value of the dispute is above Rs. 10 Crores for contracts of domestic procurements, the party shall have to approach the Managing Director, NRL for Mediation.\nMEDIATION\nI. Initiation of Mediation\nFor disputes valued above Rs. 10 Crores, the concerned party shall approach the Managing Director of NRL with their claim. Upon receiving such a request, the Managing Director shall refer the matter to a High-Level Committee (HLC) for mediation, where applicable.\nII. High-Level Committee (HLC)\nA High-Level Committee will be constituted by the MD of NRL, comprising a Chairman and two Members, following these guidelines:\na. Chairman\nThe Chairman will be selected from individuals of high integrity from the following categories:-\n• Retired Civil Servant not below the rank of Joint Secretary.\n• An officer who has served as an Independent External Monitor (IEM) at any Public Sector Undertakings (PSUs).\n• Retired High Court or Supreme Court Judge.\nb. Members\nMembers will be individuals who had superannuated from any Central Oil PSUs not below the rank of CGM.\nIII. Mediation Procedure\nMediation shall be conducted within the territorial jurisdiction of a court or tribunal competent to decide the subject matter of the dispute in accordance with the Mediation Act 2023. Mediation under this Act must be completed within one hundred and twenty days from the date fixed for the first appearance before the mediators.\nIV. Post-Mediation Recourse\nIn the event of the failure of the mediation process, the parties retain the right to pursue appropriate legal recourse.\nFOR THE SETTLEMENT OF DISPUTES WITH PSEs / Government (except a dispute or difference concerning the Railways, Income Tax, Customs and Excise Duties):-\nAs per Government guidelines / circulars, etc prevailing at the time of reference of the disputes.\nJURIDICTION: All disputes, actions and proceedings arising out of this contract shall be under the jurisdictions of the courts in the city of Golaghat or Guwahati.\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGurwahati-781003\nName of\nBidder\n(Signature of the authorised\nsignatory of bidder with stamp, date & place)\n\n"
+}

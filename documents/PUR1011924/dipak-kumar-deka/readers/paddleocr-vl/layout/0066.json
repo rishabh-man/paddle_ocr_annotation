@@ -1,0 +1,689 @@
+{
+ "answer_key": "ede23a0641a9e26e2c9665f894d694c9919d96f1c3bb3d9c197f959c5add2baf",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    198.65,
+    412.72,
+    287.9,
+    494.55
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "CHARTERED ACOUANTS\nPHG R\nDERGOA\n(ASSAM)"
+  },
+  {
+   "bbox": [
+    82.77,
+    39.35,
+    520.39,
+    338.58
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "Current Liabilities & Provisions\na) Current Liabilities\nSundry Creditors for Goods\nAssam Hardware | 51390.45 |  | 1401152.00\nHindustan Hardware | 0.00 |  | .3681.12\nM/S Archana Machinery Stores | 35550.00 |  | 0.00\nNational Marketing Co. | 67000.00 |  | 0.00\nOja Earthmovers | 89988.00 |  | 36988.00\nRamesh Hardware Store | 2940.99 |  | 0.00\nRhino Industrial Equipment | 57777.00 |  | 0.00\nSchwing Settlers (India) Pvt Ltd | 48896.99 |  | 10725.00\nSiddhartha Earthmovers | 11556.00 |  | 0.00\nShree Shyam Steel | 134425.00 |  | 0.00\nShyam Glass | 77910.00 |  | 37210.00\n |  | 577434.43 | \nb) Advances from parties\nG B Construction |  | 100000.00 | \nc) Provisions\nEPF Payable |  | 260465.00 | \nTDS Payable |  | 1225.00 | \nGST Payable |  | 86289.23 | \nWages Payable |  | 705420.00 | \nAccounting Charges Payable |  | 60000.00 | \nProvision for Income Tax |  | 527892.00 | \nAudit Fees Payable |  | 25000.00 | \nTOTAL (E) |  | 2343725.66 | "
+  },
+  {
+   "bbox": [
+    5.04,
+    621.48,
+    16.31,
+    632.52
+   ],
+   "id": "p003",
+   "label": "number",
+   "order": null,
+   "text": "4"
+  },
+  {
+   "bbox": [
+    5.04,
+    658.91,
+    16.31,
+    670.91
+   ],
+   "id": "p004",
+   "label": "number",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    462.8,
+    739.54,
+    565.49,
+    829.04
+   ],
+   "id": "p005",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "18407d1388f40409f8a3f9d5c50b30338d75cae000d069ea55bc38e5e2a92e36",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    80.61,
+    39.11,
+    515.11,
+    197.24
+   ],
+   "label": "table",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    82.77,
+    39.35,
+    520.39,
+    338.58
+   ],
+   "label": "table",
+   "score": 0.728
+  },
+  {
+   "bbox": [
+    84.93,
+    208.76,
+    520.39,
+    336.42
+   ],
+   "label": "table",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    198.65,
+    412.72,
+    287.9,
+    494.55
+   ],
+   "label": "seal",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    5.04,
+    621.48,
+    16.31,
+    632.52
+   ],
+   "label": "number",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    5.04,
+    658.91,
+    16.31,
+    670.91
+   ],
+   "label": "number",
+   "score": 0.534
+  },
+  {
+   "bbox": [
+    462.8,
+    739.54,
+    565.49,
+    829.04
+   ],
+   "label": "footer_image",
+   "score": 0.51
+  },
+  {
+   "bbox": [
+    468.56,
+    796.17,
+    561.41,
+    828.8
+   ],
+   "label": "footer",
+   "score": 0.563
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 66,
+ "page_id": "85999b0380b67fee-p0066",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    82.77,
+    39.35,
+    520.39,
+    338.58
+   ],
+   "block": "p002",
+   "html": "<table><tr><td colspan=\"4\">Current Liabilities &amp; Provisions</td></tr><tr><td colspan=\"4\">a) Current Liabilities</td></tr><tr><td colspan=\"4\">Sundry Creditors for Goods</td></tr><tr><td>Assam Hardware</td><td>51390.45</td><td></td><td>1401152.00</td></tr><tr><td>Hindustan Hardware</td><td>0.00</td><td></td><td>.3681.12</td></tr><tr><td>M/S Archana Machinery Stores</td><td>35550.00</td><td></td><td>0.00</td></tr><tr><td>National Marketing Co.</td><td>67000.00</td><td></td><td>0.00</td></tr><tr><td>Oja Earthmovers</td><td>89988.00</td><td></td><td>36988.00</td></tr><tr><td>Ramesh Hardware Store</td><td>2940.99</td><td></td><td>0.00</td></tr><tr><td>Rhino Industrial Equipment</td><td>57777.00</td><td></td><td>0.00</td></tr><tr><td>Schwing Settlers (India) Pvt Ltd</td><td>48896.99</td><td></td><td>10725.00</td></tr><tr><td>Siddhartha Earthmovers</td><td>11556.00</td><td></td><td>0.00</td></tr><tr><td>Shree Shyam Steel</td><td>134425.00</td><td></td><td>0.00</td></tr><tr><td>Shyam Glass</td><td>77910.00</td><td></td><td>37210.00</td></tr><tr><td></td><td></td><td>577434.43</td><td></td></tr><tr><td colspan=\"4\">b) Advances from parties</td></tr><tr><td>G B Construction</td><td></td><td>100000.00</td><td></td></tr><tr><td colspan=\"4\">c) Provisions</td></tr><tr><td>EPF Payable</td><td></td><td>260465.00</td><td></td></tr><tr><td>TDS Payable</td><td></td><td>1225.00</td><td></td></tr><tr><td>GST Payable</td><td></td><td>86289.23</td><td></td></tr><tr><td>Wages Payable</td><td></td><td>705420.00</td><td></td></tr><tr><td>Accounting Charges Payable</td><td></td><td>60000.00</td><td></td></tr><tr><td>Provision for Income Tax</td><td></td><td>527892.00</td><td></td></tr><tr><td>Audit Fees Payable</td><td></td><td>25000.00</td><td></td></tr><tr><td>TOTAL (E)</td><td></td><td>2343725.66</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Current Liabilities & Provisions"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "a) Current Liabilities"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Sundry Creditors for Goods"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam Hardware"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51390.45"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1401152.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hindustan Hardware"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ".3681.12"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S Archana Machinery Stores"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35550.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "National Marketing Co."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "67000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Oja Earthmovers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "89988.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36988.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ramesh Hardware Store"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2940.99"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rhino Industrial Equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57777.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Schwing Settlers (India) Pvt Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48896.99"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10725.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Siddhartha Earthmovers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11556.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Shree Shyam Steel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "134425.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Shyam Glass"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77910.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37210.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "577434.43"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "b) Advances from parties"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "G B Construction"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "c) Provisions"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EPF Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "260465.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1225.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "86289.23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Wages Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "705420.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Accounting Charges Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provision for Income Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "527892.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Audit Fees Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (E)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2343725.66"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "CHARTERED ACOUANTS\nPHG R\nDERGOA\n(ASSAM)\nCurrent Liabilities & Provisions\na) Current Liabilities\nSundry Creditors for Goods\nAssam Hardware | 51390.45 |  | 1401152.00\nHindustan Hardware | 0.00 |  | .3681.12\nM/S Archana Machinery Stores | 35550.00 |  | 0.00\nNational Marketing Co. | 67000.00 |  | 0.00\nOja Earthmovers | 89988.00 |  | 36988.00\nRamesh Hardware Store | 2940.99 |  | 0.00\nRhino Industrial Equipment | 57777.00 |  | 0.00\nSchwing Settlers (India) Pvt Ltd | 48896.99 |  | 10725.00\nSiddhartha Earthmovers | 11556.00 |  | 0.00\nShree Shyam Steel | 134425.00 |  | 0.00\nShyam Glass | 77910.00 |  | 37210.00\n |  | 577434.43 | \nb) Advances from parties\nG B Construction |  | 100000.00 | \nc) Provisions\nEPF Payable |  | 260465.00 | \nTDS Payable |  | 1225.00 | \nGST Payable |  | 86289.23 | \nWages Payable |  | 705420.00 | \nAccounting Charges Payable |  | 60000.00 | \nProvision for Income Tax |  | 527892.00 | \nAudit Fees Payable |  | 25000.00 | \nTOTAL (E) |  | 2343725.66 | \n4\n\n"
+}

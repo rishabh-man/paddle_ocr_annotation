@@ -1,0 +1,585 @@
+{
+ "answer_key": "d15cdbe898506bcfafb585b3cab8ece9e0ef99c654b8a340dc0afdb2727de042",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    324.24,
+    687.12,
+    421.44,
+    737.52
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "M/S B.R. CONSTRUCTION\nGourvet Agent\nPARTNER"
+  },
+  {
+   "bbox": [
+    411.84,
+    67.44,
+    453.36,
+    86.16
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "Page\n13 OF 23"
+  },
+  {
+   "bbox": [
+    74.64,
+    105.6,
+    475.2,
+    610.56
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Item | Description | Unit | Price per unit | Total value\n70 | S/F of End termination 4CX6 sqmm | NOS | 200.00 | 10,000.00\n | S/F of End termination 4CX6 sqmm |  |  | \n | \"Supplying and making end termination with PVC gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade 4CX6 sqmm (28 mm) and direction of Engineer-in-Charge/Representative. |  |  | \n80 | S/D of 3CX1.5 sqmm unarmoured Cu cable 300.000 M | 78.00 | 23,400.00 | \n | S/D of 3CX1.5 sqmm unarmoured Cu cable |  |  | \n | \"Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX1.5 sqmm unarmoured cable including connection and termination in boilard light and other places as per direction of Engineer-in-Charge/Representative. |  |  | \n90 | S/D of 3CX2.5 sqmm unarmoured cu cable 1,500.000 M | 115.00 | 172,500.00 | \n | S/D of 3CX2.5 sqmm unarmoured cu cable |  |  | \n | \"Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX2.5 sqmm unarmoured cable in post top light pole and street light pole and in other areas as per direction of Engineer-in-Charge/Representative. |  |  | \n100 | SITC of End termination of 4CX10 sqmm 100 NOS |  | 200.00 | 20,000.00\n | SITC of End termination of 4CX10 sqmm |  |  | \n | \"Supplying and making end termination with brass compression gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade as required 4CX10 sqmm and direction of Engineer-in-Charge/Representative. |  |  | "
+  },
+  {
+   "bbox": [
+    67.44,
+    266.64,
+    83.28,
+    279.6
+   ],
+   "id": "p004",
+   "label": "aside_text",
+   "order": null,
+   "text": "i"
+  },
+  {
+   "bbox": [
+    66.72,
+    391.2,
+    83.52,
+    402.0
+   ],
+   "id": "p005",
+   "label": "aside_text",
+   "order": null,
+   "text": "200"
+  },
+  {
+   "bbox": [
+    67.2,
+    512.64,
+    83.52,
+    526.08
+   ],
+   "id": "p006",
+   "label": "aside_text",
+   "order": null,
+   "text": "300"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "9d9b08a03db3204b91d7c87653a2760b3e900d79cbcc1fc37b82804f33cc40c0",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    66.48,
+    124.08,
+    473.76,
+    179.52
+   ],
+   "label": "table",
+   "score": 0.525
+  },
+  {
+   "bbox": [
+    99.84,
+    209.52,
+    405.36,
+    248.16
+   ],
+   "label": "text",
+   "score": 0.404
+  },
+  {
+   "bbox": [
+    67.44,
+    266.64,
+    83.28,
+    279.6
+   ],
+   "label": "aside_text",
+   "score": 0.469
+  },
+  {
+   "bbox": [
+    66.72,
+    391.2,
+    83.52,
+    402.0
+   ],
+   "label": "aside_text",
+   "score": 0.719
+  },
+  {
+   "bbox": [
+    67.2,
+    512.64,
+    83.52,
+    526.08
+   ],
+   "label": "aside_text",
+   "score": 0.583
+  },
+  {
+   "bbox": [
+    413.04,
+    68.4,
+    432.0,
+    76.08
+   ],
+   "label": "header",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    411.84,
+    67.44,
+    453.36,
+    86.16
+   ],
+   "label": "header",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    74.64,
+    105.6,
+    475.2,
+    610.56
+   ],
+   "label": "table",
+   "score": 0.569
+  },
+  {
+   "bbox": [
+    100.8,
+    560.64,
+    406.32,
+    605.52
+   ],
+   "label": "text",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    327.12,
+    687.6,
+    418.8,
+    702.24
+   ],
+   "label": "footer",
+   "score": 0.355
+  },
+  {
+   "bbox": [
+    324.24,
+    687.12,
+    421.44,
+    737.52
+   ],
+   "label": "text",
+   "score": 0.605
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 79,
+ "page_id": "8da967d430e3c03d-p0079",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    74.64,
+    105.6,
+    475.2,
+    610.56
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Item</td><td>Description</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr><tr><td>70</td><td>S/F of End termination 4CX6 sqmm</td><td>NOS</td><td>200.00</td><td>10,000.00</td></tr><tr><td></td><td>S/F of End termination 4CX6 sqmm</td><td></td><td></td><td></td></tr><tr><td></td><td>&quot;Supplying and making end termination with PVC gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade 4CX6 sqmm (28 mm) and direction of Engineer-in-Charge/Representative.</td><td></td><td></td><td></td></tr><tr><td>80</td><td>S/D of 3CX1.5 sqmm unarmoured Cu cable 300.000 M</td><td>78.00</td><td>23,400.00</td><td></td></tr><tr><td></td><td>S/D of 3CX1.5 sqmm unarmoured Cu cable</td><td></td><td></td><td></td></tr><tr><td></td><td>&quot;Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX1.5 sqmm unarmoured cable including connection and termination in boilard light and other places as per direction of Engineer-in-Charge/Representative.</td><td></td><td></td><td></td></tr><tr><td>90</td><td>S/D of 3CX2.5 sqmm unarmoured cu cable 1,500.000 M</td><td>115.00</td><td>172,500.00</td><td></td></tr><tr><td></td><td>S/D of 3CX2.5 sqmm unarmoured cu cable</td><td></td><td></td><td></td></tr><tr><td></td><td>&quot;Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX2.5 sqmm unarmoured cable in post top light pole and street light pole and in other areas as per direction of Engineer-in-Charge/Representative.</td><td></td><td></td><td></td></tr><tr><td>100</td><td>SITC of End termination of 4CX10 sqmm 100 NOS</td><td></td><td>200.00</td><td>20,000.00</td></tr><tr><td></td><td>SITC of End termination of 4CX10 sqmm</td><td></td><td></td><td></td></tr><tr><td></td><td>&quot;Supplying and making end termination with brass compression gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade as required 4CX10 sqmm and direction of Engineer-in-Charge/Representative.</td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S/F of End termination 4CX6 sqmm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S/F of End termination 4CX6 sqmm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\"Supplying and making end termination with PVC gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade 4CX6 sqmm (28 mm) and direction of Engineer-in-Charge/Representative."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S/D of 3CX1.5 sqmm unarmoured Cu cable 300.000 M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,400.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S/D of 3CX1.5 sqmm unarmoured Cu cable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\"Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX1.5 sqmm unarmoured cable including connection and termination in boilard light and other places as per direction of Engineer-in-Charge/Representative."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "90"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S/D of 3CX2.5 sqmm unarmoured cu cable 1,500.000 M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "115.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "172,500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S/D of 3CX2.5 sqmm unarmoured cu cable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\"Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX2.5 sqmm unarmoured cable in post top light pole and street light pole and in other areas as per direction of Engineer-in-Charge/Representative."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of End termination of 4CX10 sqmm 100 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of End termination of 4CX10 sqmm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "\"Supplying and making end termination with brass compression gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade as required 4CX10 sqmm and direction of Engineer-in-Charge/Representative."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "M/S B.R. CONSTRUCTION\nGourvet Agent\nPARTNER\nPage\n13 OF 23\nItem | Description | Unit | Price per unit | Total value\n70 | S/F of End termination 4CX6 sqmm | NOS | 200.00 | 10,000.00\n | S/F of End termination 4CX6 sqmm |  |  | \n | \"Supplying and making end termination with PVC gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade 4CX6 sqmm (28 mm) and direction of Engineer-in-Charge/Representative. |  |  | \n80 | S/D of 3CX1.5 sqmm unarmoured Cu cable 300.000 M | 78.00 | 23,400.00 | \n | S/D of 3CX1.5 sqmm unarmoured Cu cable |  |  | \n | \"Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX1.5 sqmm unarmoured cable including connection and termination in boilard light and other places as per direction of Engineer-in-Charge/Representative. |  |  | \n90 | S/D of 3CX2.5 sqmm unarmoured cu cable 1,500.000 M | 115.00 | 172,500.00 | \n | S/D of 3CX2.5 sqmm unarmoured cu cable |  |  | \n | \"Supplying and drawing of following sizes of FRLS PVC insulated copper conductor, single core cable in the existing surface/ recessed steel PVC conduit as required 3CX2.5 sqmm unarmoured cable in post top light pole and street light pole and in other areas as per direction of Engineer-in-Charge/Representative. |  |  | \n100 | SITC of End termination of 4CX10 sqmm 100 NOS |  | 200.00 | 20,000.00\n | SITC of End termination of 4CX10 sqmm |  |  | \n | \"Supplying and making end termination with brass compression gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 KV grade as required 4CX10 sqmm and direction of Engineer-in-Charge/Representative. |  |  | \ni\n200\n300"
+}

@@ -1,0 +1,335 @@
+{
+ "answer_key": "25b15f317bedfee34190753c21a51170c70877b03d2d4f433ac6ced147d64c52",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    34.79,
+    478.95,
+    111.32,
+    490.47
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Place :DERGAON"
+  },
+  {
+   "bbox": [
+    35.51,
+    490.47,
+    108.92,
+    500.54
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date : 22/09/2023"
+  },
+  {
+   "bbox": [
+    35.27,
+    500.3,
+    165.3,
+    513.5
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "UDIN : 23066959BGQPAR9485"
+  },
+  {
+   "bbox": [
+    218.09,
+    454.95,
+    303.26,
+    543.5
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "NARCHARTED ACOOHTANTS\nPHTNHD\nDEGRAS\n(ASSAM)"
+  },
+  {
+   "bbox": [
+    342.12,
+    365.93,
+    479.84,
+    400.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For MAYANK SOMANI AND CO\nChartered Accountants\n(Firm Regn No.: 328645E)"
+  },
+  {
+   "bbox": [
+    372.83,
+    402.4,
+    485.6,
+    468.87
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": " $$ \\frac{2}{3} $$ "
+  },
+  {
+   "bbox": [
+    360.12,
+    472.47,
+    468.32,
+    507.5
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "(MAYANK SOMANI)\nPROPRIETOR\nMembership No: 066959"
+  },
+  {
+   "bbox": [
+    47.74,
+    28.31,
+    538.86,
+    358.01
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "SN | Qualification Type | Observations/Qualifications\n1 | Creditors under Micro, Small and Medium Enterprises Development Act, 2006 are not ascertainable | The information regarding applicability of MSMED Act, 2006 to the various suppliers/parties is not available with the assessee, hence information as required vide Clause 22 of Chapter V of MSMED Act, 2006 is not been given.\n2 | Records produced for verification of payments through account payee cheque were not sufficient | The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.\n3 | Others | Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST\n4 | Others | According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement"
+  },
+  {
+   "bbox": [
+    383.39,
+    820.4,
+    479.6,
+    830.24
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "68385678eee51769e3d206dc3a0b935e0c24157fd6a57518e2021f936bd7897c",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    47.74,
+    28.31,
+    538.86,
+    358.01
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    34.79,
+    478.95,
+    111.32,
+    490.47
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    35.51,
+    490.47,
+    108.92,
+    500.54
+   ],
+   "label": "text",
+   "score": 0.72
+  },
+  {
+   "bbox": [
+    35.27,
+    500.3,
+    165.3,
+    513.5
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    218.09,
+    454.95,
+    303.26,
+    543.5
+   ],
+   "label": "seal",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    342.12,
+    365.93,
+    479.84,
+    400.0
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    372.83,
+    402.4,
+    485.6,
+    468.87
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    360.12,
+    472.47,
+    468.32,
+    507.5
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    383.39,
+    820.4,
+    479.6,
+    830.24
+   ],
+   "label": "footer",
+   "score": 0.898
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 14,
+ "page_id": "85999b0380b67fee-p0014",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    47.74,
+    28.31,
+    538.86,
+    358.01
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>SN</td><td>Qualification Type</td><td>Observations/Qualifications</td></tr><tr><td>1</td><td>Creditors under Micro, Small and Medium Enterprises Development Act, 2006 are not ascertainable</td><td>The information regarding applicability of MSMED Act, 2006 to the various suppliers/parties is not available with the assessee, hence information as required vide Clause 22 of Chapter V of MSMED Act, 2006 is not been given.</td></tr><tr><td>2</td><td>Records produced for verification of payments through account payee cheque were not sufficient</td><td>The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.</td></tr><tr><td>3</td><td>Others</td><td>Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST</td></tr><tr><td>4</td><td>Others</td><td>According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qualification Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Observations/Qualifications"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Creditors under Micro, Small and Medium Enterprises Development Act, 2006 are not ascertainable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The information regarding applicability of MSMED Act, 2006 to the various suppliers/parties is not available with the assessee, hence information as required vide Clause 22 of Chapter V of MSMED Act, 2006 is not been given."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Records produced for verification of payments through account payee cheque were not sufficient"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Others"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Others"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Place :DERGAON\nDate : 22/09/2023\nUDIN : 23066959BGQPAR9485\nNARCHARTED ACOOHTANTS\nPHTNHD\nDEGRAS\n(ASSAM)\nFor MAYANK SOMANI AND CO\nChartered Accountants\n(Firm Regn No.: 328645E)\n $$ \\frac{2}{3} $$ \n(MAYANK SOMANI)\nPROPRIETOR\nMembership No: 066959\nSN | Qualification Type | Observations/Qualifications\n1 | Creditors under Micro, Small and Medium Enterprises Development Act, 2006 are not ascertainable | The information regarding applicability of MSMED Act, 2006 to the various suppliers/parties is not available with the assessee, hence information as required vide Clause 22 of Chapter V of MSMED Act, 2006 is not been given.\n2 | Records produced for verification of payments through account payee cheque were not sufficient | The assessee has not made any payments exceeding the limit in section 40A(3)/269SS/269T in Cash. However, it is not possible for us to verify whether the payments in excess the specified limit in section 40A(3)/269SS/269T have been made otherwise than by account payee cheque or account payee bank draft, as the necessary evidence are not in possession of the assessee.\n3 | Others | Particulars in clause 44 of Form No. 3CD have been furnished to the extent information was available from the books of accounts maintained by the assessee. Such books, however, do not facilitate bifurcation of GST registered dealers into entities falling under Composition scheme and other registered entities. In absence of the requisite bifurcation/information in the books of accounts, expenditure other than those relating to other registered entities under GST have been furnished under the column expenditure relating to entities not registered under GST\n4 | Others | According to the information and explanation given to us and on the basis of records of the assessee, nothing has come to our knowledge, which causes us to believe that assessee has entered into an impressible avoidance arrangement as referred to section 96 during the previous year. We however, state that this is not assurance, our reporting is based on the facts up to the date of the audit report and we neither give any guarantee nor any assurance that assessee had not entered into an impermissible avoidance arrangement\nScanned with CamScanner"
+}

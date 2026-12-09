@@ -1,0 +1,1152 @@
+{
+ "answer_key": "f6de0d2784904aa4e386a61584f3f66725a23416d76606f2697e0c9ea9eb2e28",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    204.96,
+    0.72,
+    363.6,
+    12.96
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "सूक्ष्म, त्वधू एवं मय्यम उधमं मन्त्रालय"
+  },
+  {
+   "bbox": [
+    150.24,
+    16.08,
+    419.04,
+    30.0
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "Ministry of Micro, Small and Medium Enterprises"
+  },
+  {
+   "bbox": [
+    159.6,
+    34.56,
+    384.72,
+    45.83
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "Udyam Registration Number : UDYAM-WB-10-0007504"
+  },
+  {
+   "bbox": [
+    0.0,
+    202.29,
+    35.28,
+    214.05
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "k Details"
+  },
+  {
+   "bbox": [
+    0.0,
+    281.72,
+    64.56,
+    293.48
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "ployment Details"
+  },
+  {
+   "bbox": [
+    0.0,
+    376.27,
+    209.28,
+    389.46
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "estment in Plant and Machinery OR Equipment (in Rs.)"
+  },
+  {
+   "bbox": [
+    0.0,
+    503.93,
+    39.84,
+    515.93
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "(s) Details"
+  },
+  {
+   "bbox": [
+    0.48,
+    575.2,
+    95.76,
+    586.96
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": ":ial address of Enterprise"
+  },
+  {
+   "bbox": [
+    1.2,
+    686.3,
+    136.8,
+    698.78
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "onal Industry Classification Code(S)"
+  },
+  {
+   "bbox": [
+    0.0,
+    55.19,
+    561.84,
+    195.09
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Type of Enterprise | MICRO | Major Activity | Manufacturing\nType of Organisation | Partnership | Name of Enterprise | M/S MODERN MACHINERY MART\nOwner Name | M/S MODERN MACHINERY MART | PAN | AAEFM9702F\nITR for Previous Year | Yes | ITR Type | ITR - 3, 5, 6\nDo you have GSTIN | Yes | Mobile No. | 9831713982\nEmail Id | mm_mart@rediffmail.com | Social Category | General\nGender | Male | Specially Abled(DIVYANG) | No\nDate of Incorporation | 23/04/1965 | Date of Commencement of Production/Business | 23/04/1965"
+  },
+  {
+   "bbox": [
+    0.72,
+    221.25,
+    559.44,
+    274.76
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Bank Name | STATE BANK OF INDIA\nIFS Code | SBIN0003691\nBank Account Number | 30057174127"
+  },
+  {
+   "bbox": [
+    0.0,
+    299.0,
+    560.4,
+    372.91
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Male | 8\nFemale | 0\nOther | 0\nTotal | 8"
+  },
+  {
+   "bbox": [
+    0.48,
+    395.94,
+    559.2,
+    498.89
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "titten Down Value (WDV) as on 31st March of the Previous Year 2018-19 (A) | 424494\nelusion of cost of Pollution Control, Research & Development and Industrial Safety Devices during 2018-19 | 124028\nInvestment in Plant and Machinery OR Equipment[(A)-(B)] | 300466\nal Turnover (A) during 2018-19 | 13531700\nort Turnover (B) during 2018-19 | 208000\nTurnover [(A)-(B)] | 13323700"
+  },
+  {
+   "bbox": [
+    0.48,
+    522.65,
+    558.48,
+    566.32
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": " | Unit Name | Flat | Building | Village/Town | Block | Road | City | Pin | State | District\n | MODERN MACHINERY MART | 172/1 | MODERN MACHINERY MART | HOWRAH | HOWRAH | MADHUSUDHAN PAUL CHOUDHRY LANE | HOWRAH | 711101 | WEST BENGAL | HOWRA"
+  },
+  {
+   "bbox": [
+    0.0,
+    596.08,
+    558.24,
+    675.26
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "t/Door/Block No. | 18 | Name of Premises/ Building | PNB BULIDING\nage/Town | KOLKATA | Block | KOLKATA\nud/Street/Lane | N S ROAD | City | Kolkata\nte | WEST BENGAL | District | KOLKOTA, Pin: 700001\nbile | 9831713982 | Email: | mm_mart@rediffmail.com"
+  },
+  {
+   "bbox": [
+    2.64,
+    707.9,
+    558.72,
+    759.01
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Nic 2 Digit | Nic 4 Digit | Nic 5 Digit | Activity\n25 - Manufacture of fabricated metal products, except machinery and equipment | 2599 - Manufacture of other fabricated metal products n.e.c. | 25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products) | Manufacturing"
+  },
+  {
+   "bbox": [
+    0.24,
+    771.49,
+    557.76,
+    791.89
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "you interested to get registered on Government e-Market (GeM) Portal | Yes"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "f0c58deeff6d8dd9e154470b8e1fdd592c2f8430bd841e43b8dd9b685b76b487",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    204.96,
+    0.72,
+    363.6,
+    12.96
+   ],
+   "label": "text",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    150.24,
+    16.08,
+    419.04,
+    30.0
+   ],
+   "label": "doc_title",
+   "score": 0.722
+  },
+  {
+   "bbox": [
+    159.6,
+    34.56,
+    384.72,
+    45.83
+   ],
+   "label": "paragraph_title",
+   "score": 0.583
+  },
+  {
+   "bbox": [
+    0.0,
+    55.19,
+    561.84,
+    195.09
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    0.0,
+    202.29,
+    35.28,
+    214.05
+   ],
+   "label": "paragraph_title",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    0.0,
+    221.73,
+    232.8,
+    273.8
+   ],
+   "label": "table",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    0.72,
+    221.25,
+    559.44,
+    274.76
+   ],
+   "label": "table",
+   "score": 0.589
+  },
+  {
+   "bbox": [
+    0.0,
+    281.72,
+    64.56,
+    293.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    0.0,
+    301.4,
+    142.8,
+    368.83
+   ],
+   "label": "table",
+   "score": 0.432
+  },
+  {
+   "bbox": [
+    0.0,
+    299.0,
+    560.4,
+    372.91
+   ],
+   "label": "table",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    0.0,
+    376.27,
+    209.28,
+    389.46
+   ],
+   "label": "paragraph_title",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    0.48,
+    395.94,
+    559.2,
+    498.89
+   ],
+   "label": "table",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    0.0,
+    503.93,
+    39.84,
+    515.93
+   ],
+   "label": "paragraph_title",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    0.48,
+    522.65,
+    558.48,
+    566.32
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    0.48,
+    575.2,
+    95.76,
+    586.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    0.0,
+    596.08,
+    558.24,
+    675.26
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    1.2,
+    686.3,
+    136.8,
+    698.78
+   ],
+   "label": "paragraph_title",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    2.64,
+    707.9,
+    558.72,
+    759.01
+   ],
+   "label": "table",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    1.44,
+    774.85,
+    251.52,
+    786.37
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    0.24,
+    771.49,
+    557.76,
+    791.89
+   ],
+   "label": "table",
+   "score": 0.543
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 59,
+ "page_id": "7605d34cd44d7082-p0059",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    0.0,
+    55.19,
+    561.84,
+    195.09
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Type of Enterprise</td><td>MICRO</td><td>Major Activity</td><td>Manufacturing</td></tr><tr><td>Type of Organisation</td><td>Partnership</td><td>Name of Enterprise</td><td>M/S MODERN MACHINERY MART</td></tr><tr><td>Owner Name</td><td>M/S MODERN MACHINERY MART</td><td>PAN</td><td>AAEFM9702F</td></tr><tr><td>ITR for Previous Year</td><td>Yes</td><td>ITR Type</td><td>ITR - 3, 5, 6</td></tr><tr><td>Do you have GSTIN</td><td>Yes</td><td>Mobile No.</td><td>9831713982</td></tr><tr><td>Email Id</td><td>mm_mart@rediffmail.com</td><td>Social Category</td><td>General</td></tr><tr><td>Gender</td><td>Male</td><td>Specially Abled(DIVYANG)</td><td>No</td></tr><tr><td>Date of Incorporation</td><td>23/04/1965</td><td>Date of Commencement of Production/Business</td><td>23/04/1965</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Enterprise"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MICRO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Major Activity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Organisation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Partnership"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Enterprise"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S MODERN MACHINERY MART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Owner Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S MODERN MACHINERY MART"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AAEFM9702F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR for Previous Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR - 3, 5, 6"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Do you have GSTIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9831713982"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email Id"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "mm_mart@rediffmail.com"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Social Category"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "General"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gender"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Specially Abled(DIVYANG)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Incorporation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23/04/1965"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Commencement of Production/Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23/04/1965"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    0.72,
+    221.25,
+    559.44,
+    274.76
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>Bank Name</td><td>STATE BANK OF INDIA</td></tr><tr><td>IFS Code</td><td>SBIN0003691</td></tr><tr><td>Bank Account Number</td><td>30057174127</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "STATE BANK OF INDIA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IFS Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBIN0003691"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank Account Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30057174127"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    0.0,
+    299.0,
+    560.4,
+    372.91
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Male</td><td>8</td></tr><tr><td>Female</td><td>0</td></tr><tr><td>Other</td><td>0</td></tr><tr><td>Total</td><td>8</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Female"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    0.48,
+    395.94,
+    559.2,
+    498.89
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>titten Down Value (WDV) as on 31st March of the Previous Year 2018-19 (A)</td><td>424494</td></tr><tr><td>elusion of cost of Pollution Control, Research &amp; Development and Industrial Safety Devices during 2018-19</td><td>124028</td></tr><tr><td>Investment in Plant and Machinery OR Equipment[(A)-(B)]</td><td>300466</td></tr><tr><td>al Turnover (A) during 2018-19</td><td>13531700</td></tr><tr><td>ort Turnover (B) during 2018-19</td><td>208000</td></tr><tr><td>Turnover [(A)-(B)]</td><td>13323700</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "titten Down Value (WDV) as on 31st March of the Previous Year 2018-19 (A)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "424494"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "elusion of cost of Pollution Control, Research & Development and Industrial Safety Devices during 2018-19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "124028"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Investment in Plant and Machinery OR Equipment[(A)-(B)]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "300466"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "al Turnover (A) during 2018-19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13531700"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ort Turnover (B) during 2018-19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "208000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Turnover [(A)-(B)]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13323700"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    0.48,
+    522.65,
+    558.48,
+    566.32
+   ],
+   "block": "p014",
+   "html": "<table><tr><td></td><td>Unit Name</td><td>Flat</td><td>Building</td><td>Village/Town</td><td>Block</td><td>Road</td><td>City</td><td>Pin</td><td>State</td><td>District</td></tr><tr><td></td><td>MODERN MACHINERY MART</td><td>172/1</td><td>MODERN MACHINERY MART</td><td>HOWRAH</td><td>HOWRAH</td><td>MADHUSUDHAN PAUL CHOUDHRY LANE</td><td>HOWRAH</td><td>711101</td><td>WEST BENGAL</td><td>HOWRA</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Flat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Village/Town"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pin"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "172/1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HOWRAH"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HOWRAH"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MADHUSUDHAN PAUL CHOUDHRY LANE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HOWRAH"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "711101"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WEST BENGAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HOWRA"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    0.0,
+    596.08,
+    558.24,
+    675.26
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>t/Door/Block No.</td><td>18</td><td>Name of Premises/ Building</td><td>PNB BULIDING</td></tr><tr><td>age/Town</td><td>KOLKATA</td><td>Block</td><td>KOLKATA</td></tr><tr><td>ud/Street/Lane</td><td>N S ROAD</td><td>City</td><td>Kolkata</td></tr><tr><td>te</td><td>WEST BENGAL</td><td>District</td><td>KOLKOTA, Pin: 700001</td></tr><tr><td>bile</td><td>9831713982</td><td>Email:</td><td>mm_mart@rediffmail.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "t/Door/Block No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Premises/ Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB BULIDING"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "age/Town"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KOLKATA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KOLKATA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ud/Street/Lane"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N S ROAD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kolkata"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "te"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WEST BENGAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KOLKOTA, Pin: 700001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "bile"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9831713982"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "mm_mart@rediffmail.com"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    2.64,
+    707.9,
+    558.72,
+    759.01
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Nic 2 Digit</td><td>Nic 4 Digit</td><td>Nic 5 Digit</td><td>Activity</td></tr><tr><td>25 - Manufacture of fabricated metal products, except machinery and equipment</td><td>2599 - Manufacture of other fabricated metal products n.e.c.</td><td>25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products)</td><td>Manufacturing</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nic 2 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nic 4 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nic 5 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Activity"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25 - Manufacture of fabricated metal products, except machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2599 - Manufacture of other fabricated metal products n.e.c."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    0.24,
+    771.49,
+    557.76,
+    791.89
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>you interested to get registered on Government e-Market (GeM) Portal</td><td>Yes</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "you interested to get registered on Government e-Market (GeM) Portal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "सूक्ष्म, त्वधू एवं मय्यम उधमं मन्त्रालय\nMinistry of Micro, Small and Medium Enterprises\nUdyam Registration Number : UDYAM-WB-10-0007504\nk Details\nployment Details\nestment in Plant and Machinery OR Equipment (in Rs.)\n(s) Details\n:ial address of Enterprise\nonal Industry Classification Code(S)\nType of Enterprise | MICRO | Major Activity | Manufacturing\nType of Organisation | Partnership | Name of Enterprise | M/S MODERN MACHINERY MART\nOwner Name | M/S MODERN MACHINERY MART | PAN | AAEFM9702F\nITR for Previous Year | Yes | ITR Type | ITR - 3, 5, 6\nDo you have GSTIN | Yes | Mobile No. | 9831713982\nEmail Id | mm_mart@rediffmail.com | Social Category | General\nGender | Male | Specially Abled(DIVYANG) | No\nDate of Incorporation | 23/04/1965 | Date of Commencement of Production/Business | 23/04/1965\nBank Name | STATE BANK OF INDIA\nIFS Code | SBIN0003691\nBank Account Number | 30057174127\nMale | 8\nFemale | 0\nOther | 0\nTotal | 8\ntitten Down Value (WDV) as on 31st March of the Previous Year 2018-19 (A) | 424494\nelusion of cost of Pollution Control, Research & Development and Industrial Safety Devices during 2018-19 | 124028\nInvestment in Plant and Machinery OR Equipment[(A)-(B)] | 300466\nal Turnover (A) during 2018-19 | 13531700\nort Turnover (B) during 2018-19 | 208000\nTurnover [(A)-(B)] | 13323700\n | Unit Name | Flat | Building | Village/Town | Block | Road | City | Pin | State | District\n | MODERN MACHINERY MART | 172/1 | MODERN MACHINERY MART | HOWRAH | HOWRAH | MADHUSUDHAN PAUL CHOUDHRY LANE | HOWRAH | 711101 | WEST BENGAL | HOWRA\nt/Door/Block No. | 18 | Name of Premises/ Building | PNB BULIDING\nage/Town | KOLKATA | Block | KOLKATA\nud/Street/Lane | N S ROAD | City | Kolkata\nte | WEST BENGAL | District | KOLKOTA, Pin: 700001\nbile | 9831713982 | Email: | mm_mart@rediffmail.com\nNic 2 Digit | Nic 4 Digit | Nic 5 Digit | Activity\n25 - Manufacture of fabricated metal products, except machinery and equipment | 2599 - Manufacture of other fabricated metal products n.e.c. | 25991 - Manufacture of metal fasteners (nails, rivets, tacks, pins, staples, washers and similar non-threaded products and nuts, bolts, screws and other threaded products) | Manufacturing\nyou interested to get registered on Government e-Market (GeM) Portal | Yes"
+}

@@ -1,0 +1,672 @@
+{
+ "answer_key": "b31675dc6466f86a469e11c17fdcccd9fea18697c0ce2ea57692cae8fd96656c",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    59.52,
+    73.92,
+    469.92,
+    700.08
+   ],
+   "id": "p001",
+   "label": "table",
+   "order": null,
+   "text": "SL NO. | NAME OF WORK | Workorder No./Date | POSTAL ADDRESS OF CLIENT & NAME OF OFFICER IN CHARGE | CONTRACT Value | Executed Value | ACTUAL START DATE | ACTUAL COMPLY DATE | Remarks\n1 | ARC for Illumination System in Refinery & Marketing Terminal Area | 430003650C/03.07.2014 | Numaligarh Refinery Ltd | 87,57,886.41 | 87,57,886.41 | 07.07.2014 | 18.08.2016 | Job has been Completed within schedule time.\n2 | ARC for Telecommunication system in Refinery | 4300017833/03.11.2009 | M/S Numaligarh Refinery Ltd | 18,81,192.88 | 18,81,192.88 | 01.12.2009 | 31.01.2012 | Job has been Completed within schedule time.\n3 | Contract for cable laying Electrical work | 4300021081/03.08.2010 | M/S Numaligarh Refinery Ltd | 37,04,062.82 | 37,04,062.82 | 03.08.2010 | 02.08.2013 | Job has been Completed within schedule time.\n4 | Maintenance of Illumination & Misc. Electrical work | 4300018408/11.12.2009 | M/S Numaligarh Refinery Ltd | 47,51,378.58 | 47,51,378.58 | 11.12.2009 | 08.04.2012 | Job has been Completed within schedule time.\n5 | Miscellaneous Electrical Work DHDT Project | 4300043264 | M/S Numaligarh Refinery Ltd | 79,49,233.00 | 79,49,233.00 | 01.03.2016 | 28.02.2017 | Final Bill has been under process. Completion Certificate has not issued.\n4300053283 | 10488640.00 | 1,51,55,920.95 | 01.09.2017 | 31.08.2018\n6 | Supply & Installation of Transformer Earthings Material at SS-7 Wax Project | NRL/PROJWAX/ELEC/000/07.10.2014 | M/S Numaligarh Refinery Ltd | 1,55,035.00 | 1,55,035.00 | 09.10.2014 | 08.11.2014 | Job has been Completed within schedule time.\n7 | Electrical work for NSU project | FOA/NRL/NSU/067 | M/S Numaligarh Refinery Ltd | 58,31,888.36 | 58,31,888.36 | 26.03.2012 | 12.08.2013 | Quantity Exceed\n8 | Assistance in Maintenance of Electrical Sub-stations. Distribution System and Field Equipments of Electrical System in NRL (COMMIC1772814). | 4300042869-ABH08.01.2016(4300052325) | M/S Numaligarh Refinery Ltd | 1,03,28,750.00 | 1,03,28,750.00 | 01.02.2016 | 31.01.2018 | Final Bill has been under process. Completion Certificate has not issued."
+  },
+  {
+   "bbox": [
+    43.68,
+    337.44,
+    57.6,
+    422.88
+   ],
+   "id": "p002",
+   "label": "figure_title",
+   "order": null,
+   "text": "PAST EXPERIENCE"
+  },
+  {
+   "bbox": [
+    469.44,
+    355.92,
+    505.44,
+    467.28
+   ],
+   "id": "p003",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "RAJ PRAKASH JAISVAS\nNOTARY PUBLIC, Bokakhat Regd. No: BKT-01"
+  },
+  {
+   "bbox": [
+    488.4,
+    621.6,
+    526.56,
+    719.28
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "MIS B.R. CONSTRUCTION\nGourmet Agirard\nPARTNER"
+  },
+  {
+   "bbox": [
+    34.08,
+    671.52,
+    54.24,
+    721.44
+   ],
+   "id": "p005",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "ab50a17f88b4bc870db41e48e399027433b77da32c6c3cd83dbeb196f32bec7e",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    43.68,
+    337.44,
+    57.6,
+    422.88
+   ],
+   "label": "figure_title",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    59.52,
+    73.92,
+    469.92,
+    700.08
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    470.64,
+    360.48,
+    486.72,
+    460.56
+   ],
+   "label": "vision_footnote",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    488.64,
+    622.8,
+    499.44,
+    716.88
+   ],
+   "label": "footer",
+   "score": 0.524
+  },
+  {
+   "bbox": [
+    469.44,
+    355.92,
+    505.44,
+    467.28
+   ],
+   "label": "vision_footnote",
+   "score": 0.57
+  },
+  {
+   "bbox": [
+    486.0,
+    378.72,
+    496.8,
+    442.08
+   ],
+   "label": "vision_footnote",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    488.4,
+    621.6,
+    526.56,
+    719.28
+   ],
+   "label": "footer",
+   "score": 0.619
+  },
+  {
+   "bbox": [
+    512.4,
+    622.56,
+    525.36,
+    714.96
+   ],
+   "label": "footer",
+   "score": 0.325
+  },
+  {
+   "bbox": [
+    495.84,
+    356.4,
+    505.44,
+    469.44
+   ],
+   "label": "header",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    515.52,
+    623.28,
+    524.88,
+    658.8
+   ],
+   "label": "footer",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    34.08,
+    671.52,
+    54.24,
+    721.44
+   ],
+   "label": "footer_image",
+   "score": 0.377
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 85,
+ "page_id": "8da967d430e3c03d-p0085",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    59.52,
+    73.92,
+    469.92,
+    700.08
+   ],
+   "block": "p001",
+   "html": "<table><tr><td>SL NO.</td><td>NAME OF WORK</td><td>Workorder No./Date</td><td>POSTAL ADDRESS OF CLIENT &amp; NAME OF OFFICER IN CHARGE</td><td>CONTRACT Value</td><td>Executed Value</td><td>ACTUAL START DATE</td><td>ACTUAL COMPLY DATE</td><td>Remarks</td></tr><tr><td>1</td><td>ARC for Illumination System in Refinery &amp; Marketing Terminal Area</td><td>430003650C/03.07.2014</td><td>Numaligarh Refinery Ltd</td><td>87,57,886.41</td><td>87,57,886.41</td><td>07.07.2014</td><td>18.08.2016</td><td>Job has been Completed within schedule time.</td></tr><tr><td>2</td><td>ARC for Telecommunication system in Refinery</td><td>4300017833/03.11.2009</td><td>M/S Numaligarh Refinery Ltd</td><td>18,81,192.88</td><td>18,81,192.88</td><td>01.12.2009</td><td>31.01.2012</td><td>Job has been Completed within schedule time.</td></tr><tr><td>3</td><td>Contract for cable laying Electrical work</td><td>4300021081/03.08.2010</td><td>M/S Numaligarh Refinery Ltd</td><td>37,04,062.82</td><td>37,04,062.82</td><td>03.08.2010</td><td>02.08.2013</td><td>Job has been Completed within schedule time.</td></tr><tr><td>4</td><td>Maintenance of Illumination &amp; Misc. Electrical work</td><td>4300018408/11.12.2009</td><td>M/S Numaligarh Refinery Ltd</td><td>47,51,378.58</td><td>47,51,378.58</td><td>11.12.2009</td><td>08.04.2012</td><td>Job has been Completed within schedule time.</td></tr><tr><td rowspan=\"2\">5</td><td rowspan=\"2\">Miscellaneous Electrical Work DHDT Project</td><td>4300043264</td><td rowspan=\"2\">M/S Numaligarh Refinery Ltd</td><td>79,49,233.00</td><td>79,49,233.00</td><td>01.03.2016</td><td>28.02.2017</td><td rowspan=\"2\">Final Bill has been under process. Completion Certificate has not issued.</td></tr><tr><td>4300053283</td><td>10488640.00</td><td>1,51,55,920.95</td><td>01.09.2017</td><td>31.08.2018</td></tr><tr><td>6</td><td>Supply &amp; Installation of Transformer Earthings Material at SS-7 Wax Project</td><td>NRL/PROJWAX/ELEC/000/07.10.2014</td><td>M/S Numaligarh Refinery Ltd</td><td>1,55,035.00</td><td>1,55,035.00</td><td>09.10.2014</td><td>08.11.2014</td><td>Job has been Completed within schedule time.</td></tr><tr><td>7</td><td>Electrical work for NSU project</td><td>FOA/NRL/NSU/067</td><td>M/S Numaligarh Refinery Ltd</td><td>58,31,888.36</td><td>58,31,888.36</td><td>26.03.2012</td><td>12.08.2013</td><td>Quantity Exceed</td></tr><tr><td>8</td><td>Assistance in Maintenance of Electrical Sub-stations. Distribution System and Field Equipments of Electrical System in NRL (COMMIC1772814).</td><td>4300042869-ABH08.01.2016(4300052325)</td><td>M/S Numaligarh Refinery Ltd</td><td>1,03,28,750.00</td><td>1,03,28,750.00</td><td>01.02.2016</td><td>31.01.2018</td><td>Final Bill has been under process. Completion Certificate has not issued.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SL NO."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF WORK"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Workorder No./Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "POSTAL ADDRESS OF CLIENT & NAME OF OFFICER IN CHARGE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CONTRACT Value"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Executed Value"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ACTUAL START DATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ACTUAL COMPLY DATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ARC for Illumination System in Refinery & Marketing Terminal Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "430003650C/03.07.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "87,57,886.41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "87,57,886.41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "07.07.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18.08.2016"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been Completed within schedule time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ARC for Telecommunication system in Refinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300017833/03.11.2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,81,192.88"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,81,192.88"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01.12.2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.01.2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been Completed within schedule time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract for cable laying Electrical work"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300021081/03.08.2010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37,04,062.82"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37,04,062.82"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "03.08.2010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "02.08.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been Completed within schedule time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Maintenance of Illumination & Misc. Electrical work"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300018408/11.12.2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47,51,378.58"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47,51,378.58"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11.12.2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08.04.2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been Completed within schedule time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Miscellaneous Electrical Work DHDT Project"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300043264"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "M/S Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79,49,233.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79,49,233.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01.03.2016"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.02.2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Final Bill has been under process. Completion Certificate has not issued."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300053283"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10488640.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,51,55,920.95"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01.09.2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.08.2018"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply & Installation of Transformer Earthings Material at SS-7 Wax Project"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL/PROJWAX/ELEC/000/07.10.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,55,035.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,55,035.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09.10.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08.11.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been Completed within schedule time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical work for NSU project"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FOA/NRL/NSU/067"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58,31,888.36"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58,31,888.36"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26.03.2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.08.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity Exceed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assistance in Maintenance of Electrical Sub-stations. Distribution System and Field Equipments of Electrical System in NRL (COMMIC1772814)."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300042869-ABH08.01.2016(4300052325)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,03,28,750.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,03,28,750.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01.02.2016"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.01.2018"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Final Bill has been under process. Completion Certificate has not issued."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "SL NO. | NAME OF WORK | Workorder No./Date | POSTAL ADDRESS OF CLIENT & NAME OF OFFICER IN CHARGE | CONTRACT Value | Executed Value | ACTUAL START DATE | ACTUAL COMPLY DATE | Remarks\n1 | ARC for Illumination System in Refinery & Marketing Terminal Area | 430003650C/03.07.2014 | Numaligarh Refinery Ltd | 87,57,886.41 | 87,57,886.41 | 07.07.2014 | 18.08.2016 | Job has been Completed within schedule time.\n2 | ARC for Telecommunication system in Refinery | 4300017833/03.11.2009 | M/S Numaligarh Refinery Ltd | 18,81,192.88 | 18,81,192.88 | 01.12.2009 | 31.01.2012 | Job has been Completed within schedule time.\n3 | Contract for cable laying Electrical work | 4300021081/03.08.2010 | M/S Numaligarh Refinery Ltd | 37,04,062.82 | 37,04,062.82 | 03.08.2010 | 02.08.2013 | Job has been Completed within schedule time.\n4 | Maintenance of Illumination & Misc. Electrical work | 4300018408/11.12.2009 | M/S Numaligarh Refinery Ltd | 47,51,378.58 | 47,51,378.58 | 11.12.2009 | 08.04.2012 | Job has been Completed within schedule time.\n5 | Miscellaneous Electrical Work DHDT Project | 4300043264 | M/S Numaligarh Refinery Ltd | 79,49,233.00 | 79,49,233.00 | 01.03.2016 | 28.02.2017 | Final Bill has been under process. Completion Certificate has not issued.\n4300053283 | 10488640.00 | 1,51,55,920.95 | 01.09.2017 | 31.08.2018\n6 | Supply & Installation of Transformer Earthings Material at SS-7 Wax Project | NRL/PROJWAX/ELEC/000/07.10.2014 | M/S Numaligarh Refinery Ltd | 1,55,035.00 | 1,55,035.00 | 09.10.2014 | 08.11.2014 | Job has been Completed within schedule time.\n7 | Electrical work for NSU project | FOA/NRL/NSU/067 | M/S Numaligarh Refinery Ltd | 58,31,888.36 | 58,31,888.36 | 26.03.2012 | 12.08.2013 | Quantity Exceed\n8 | Assistance in Maintenance of Electrical Sub-stations. Distribution System and Field Equipments of Electrical System in NRL (COMMIC1772814). | 4300042869-ABH08.01.2016(4300052325) | M/S Numaligarh Refinery Ltd | 1,03,28,750.00 | 1,03,28,750.00 | 01.02.2016 | 31.01.2018 | Final Bill has been under process. Completion Certificate has not issued.\nPAST EXPERIENCE\nRAJ PRAKASH JAISVAS\nNOTARY PUBLIC, Bokakhat Regd. No: BKT-01\nMIS B.R. CONSTRUCTION\nGourmet Agirard\nPARTNER\n"
+}

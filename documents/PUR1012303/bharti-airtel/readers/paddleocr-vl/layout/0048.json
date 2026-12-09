@@ -1,0 +1,348 @@
+{
+ "answer_key": "4a1e52cca882131a911360ca6d48a7e993451c1b9a2baff9b8210b8c2dd12d2a",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    63.34,
+    121.9,
+    524.7,
+    147.81
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "The Bank's right to terminate a contract will be in addition to the penalties mentioned in the SLA/Contract."
+  },
+  {
+   "bbox": [
+    64.06,
+    160.29,
+    525.18,
+    189.08
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Any cost to be incurred on termination or transitioning of service should be identified or if the cost cannot be quantified, a basis for arriving at the cost can be identified & agreed to in the contract."
+  },
+  {
+   "bbox": [
+    64.78,
+    201.32,
+    322.69,
+    216.2
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "i) Bandwidth upgrade and downgrade calculation method:"
+  },
+  {
+   "bbox": [
+    63.58,
+    407.68,
+    171.3,
+    420.88
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "j) Planned Maintenance"
+  },
+  {
+   "bbox": [
+    62.86,
+    434.32,
+    524.46,
+    513.26
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Bharti Airtel will intimate SBI of the Planned Maintenance of the equipment, Network or any component of the Network owned and operated by Bharti Airtel at least fourteen (14) days in advance. Planned Maintenance shall not exceed 3 hour in a quarter subject to a maximum of 180 minutes at a stretch. Notice of Planned Maintenance will be provided to SBI designated point of contact by a method mutually agreed upon by Bharti Airtel and SBI i.e. either through letter/email / fax or any other acceptable means. Planned downtime should not be from 6 am to 11:59 pm."
+  },
+  {
+   "bbox": [
+    448.65,
+    528.62,
+    539.58,
+    607.32
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "STATE BANK OF\n(NETWORNING"
+  },
+  {
+   "bbox": [
+    71.98,
+    226.04,
+    478.88,
+    382.49
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Bandwidth Upgrade Multiplication factor: | Bandwidth downgrade Multiplication factor:\n40 Mbps Discovered price=Y | 40 Mbps Discovered price=Y\n100 Mbps = 1.5 \\times Y | 30 Mbps = 0.5050 \\times Y\n500 Mbps = 3.00 \\times Y | 20 Mbps = 0.4500 \\times Y\n1 Gbps = 5.00 \\times Y = Z | 10 Mbps = 0.3950 \\times Y\n2 Gbps = Z \\times 1.50 | \n4 Gbps = Z \\times 1.75 | \n6 Gbps = Z \\times 2.25 | \n8 Gbps = Z \\times 2.50 | \n10 Gbps = Z \\times 3.00 | "
+  },
+  {
+   "bbox": [
+    265.59,
+    713.86,
+    332.05,
+    766.65
+   ],
+   "id": "p008",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "aa591e14d79a6fd96bb2e84a8566f044bf521acc0334845cb73f358f67e3dcf3",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    63.34,
+    121.9,
+    524.7,
+    147.81
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    64.06,
+    160.29,
+    525.18,
+    189.08
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    64.78,
+    201.32,
+    322.69,
+    216.2
+   ],
+   "label": "text",
+   "score": 0.806
+  },
+  {
+   "bbox": [
+    71.98,
+    226.04,
+    478.88,
+    382.49
+   ],
+   "label": "table",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    63.58,
+    407.68,
+    171.3,
+    420.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    62.86,
+    434.32,
+    524.46,
+    513.26
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    448.65,
+    528.62,
+    539.58,
+    607.32
+   ],
+   "label": "seal",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    265.59,
+    713.86,
+    332.05,
+    766.65
+   ],
+   "label": "footer_image",
+   "score": 0.62
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 48,
+ "page_id": "c5fbca510b61714a-p0048",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    71.98,
+    226.04,
+    478.88,
+    382.49
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Bandwidth Upgrade Multiplication factor:</td><td>Bandwidth downgrade Multiplication factor:</td></tr><tr><td>40 Mbps Discovered price=Y</td><td>40 Mbps Discovered price=Y</td></tr><tr><td>100 Mbps = 1.5 \\times Y</td><td>30 Mbps = 0.5050 \\times Y</td></tr><tr><td>500 Mbps = 3.00 \\times Y</td><td>20 Mbps = 0.4500 \\times Y</td></tr><tr><td>1 Gbps = 5.00 \\times Y = Z</td><td>10 Mbps = 0.3950 \\times Y</td></tr><tr><td>2 Gbps = Z \\times 1.50</td><td></td></tr><tr><td>4 Gbps = Z \\times 1.75</td><td></td></tr><tr><td>6 Gbps = Z \\times 2.25</td><td></td></tr><tr><td>8 Gbps = Z \\times 2.50</td><td></td></tr><tr><td>10 Gbps = Z \\times 3.00</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth Upgrade Multiplication factor:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth downgrade Multiplication factor:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40 Mbps Discovered price=Y"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40 Mbps Discovered price=Y"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100 Mbps = 1.5 \\times Y"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30 Mbps = 0.5050 \\times Y"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "500 Mbps = 3.00 \\times Y"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20 Mbps = 0.4500 \\times Y"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Gbps = 5.00 \\times Y = Z"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 Mbps = 0.3950 \\times Y"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Gbps = Z \\times 1.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4 Gbps = Z \\times 1.75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6 Gbps = Z \\times 2.25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8 Gbps = Z \\times 2.50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 Gbps = Z \\times 3.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "The Bank's right to terminate a contract will be in addition to the penalties mentioned in the SLA/Contract.\nAny cost to be incurred on termination or transitioning of service should be identified or if the cost cannot be quantified, a basis for arriving at the cost can be identified & agreed to in the contract.\ni) Bandwidth upgrade and downgrade calculation method:\nj) Planned Maintenance\nBharti Airtel will intimate SBI of the Planned Maintenance of the equipment, Network or any component of the Network owned and operated by Bharti Airtel at least fourteen (14) days in advance. Planned Maintenance shall not exceed 3 hour in a quarter subject to a maximum of 180 minutes at a stretch. Notice of Planned Maintenance will be provided to SBI designated point of contact by a method mutually agreed upon by Bharti Airtel and SBI i.e. either through letter/email / fax or any other acceptable means. Planned downtime should not be from 6 am to 11:59 pm.\nSTATE BANK OF\n(NETWORNING\nBandwidth Upgrade Multiplication factor: | Bandwidth downgrade Multiplication factor:\n40 Mbps Discovered price=Y | 40 Mbps Discovered price=Y\n100 Mbps = 1.5 \\times Y | 30 Mbps = 0.5050 \\times Y\n500 Mbps = 3.00 \\times Y | 20 Mbps = 0.4500 \\times Y\n1 Gbps = 5.00 \\times Y = Z | 10 Mbps = 0.3950 \\times Y\n2 Gbps = Z \\times 1.50 | \n4 Gbps = Z \\times 1.75 | \n6 Gbps = Z \\times 2.25 | \n8 Gbps = Z \\times 2.50 | \n10 Gbps = Z \\times 3.00 | \n"
+}

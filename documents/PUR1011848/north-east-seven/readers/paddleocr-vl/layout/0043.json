@@ -1,0 +1,225 @@
+{
+ "answer_key": "d02f65e128072008232fcaa4e9d9e17d81a669cf988a7aecc7bbff9c21d56d26",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    319.2,
+    48.48,
+    406.32,
+    81.36
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "भारत सरकार\nGOVE OF INDIA"
+  },
+  {
+   "bbox": [
+    168.96,
+    89.52,
+    296.4,
+    111.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NORTH EAST SEVEN SISTERS\nCONSTRUCTION CO"
+  },
+  {
+   "bbox": [
+    338.64,
+    86.64,
+    395.04,
+    142.32
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    170.16,
+    165.84,
+    232.56,
+    177.6
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "AAHFN5400E"
+  },
+  {
+   "bbox": [
+    358.56,
+    423.84,
+    511.44,
+    466.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "North East Seven Sisters Const. Co\nAuthorised Signatory"
+  },
+  {
+   "bbox": [
+    160.8,
+    40.08,
+    412.32,
+    199.68
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    298.56,
+    566.88,
+    308.16,
+    576.48
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "71:"
+  },
+  {
+   "bbox": [
+    359.28,
+    649.68,
+    370.32,
+    661.2
+   ],
+   "id": "p008",
+   "label": "number",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "8d5e57e96d91bdd4d14474f2d1cf790fc6eb61566f30a171028489ee75aaafd5",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    319.2,
+    48.48,
+    406.32,
+    81.36
+   ],
+   "label": "text",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    160.8,
+    40.08,
+    412.32,
+    199.68
+   ],
+   "label": "image",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    168.96,
+    89.52,
+    296.4,
+    111.36
+   ],
+   "label": "text",
+   "score": 0.376
+  },
+  {
+   "bbox": [
+    338.64,
+    86.64,
+    395.04,
+    142.32
+   ],
+   "label": "seal",
+   "score": 0.425
+  },
+  {
+   "bbox": [
+    170.16,
+    165.84,
+    232.56,
+    177.6
+   ],
+   "label": "text",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    358.56,
+    423.84,
+    511.44,
+    466.32
+   ],
+   "label": "text",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    390.96,
+    452.88,
+    480.24,
+    466.56
+   ],
+   "label": "text",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    298.56,
+    566.88,
+    308.16,
+    576.48
+   ],
+   "label": "number",
+   "score": 0.549
+  },
+  {
+   "bbox": [
+    359.28,
+    649.68,
+    370.32,
+    661.2
+   ],
+   "label": "number",
+   "score": 0.395
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 43,
+ "page_id": "0c73f69a697c5f2a-p0043",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "भारत सरकार\nGOVE OF INDIA\nNORTH EAST SEVEN SISTERS\nCONSTRUCTION CO\n\nAAHFN5400E\nNorth East Seven Sisters Const. Co\nAuthorised Signatory\n\n71:\n"
+}

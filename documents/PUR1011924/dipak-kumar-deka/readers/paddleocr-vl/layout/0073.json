@@ -1,0 +1,864 @@
+{
+ "answer_key": "bee8f81c7ddcfeb1ff22ac4ab4613b83208766bf78c73a89a1da51176c617926",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    27.83,
+    47.27,
+    555.17,
+    336.18
+   ],
+   "id": "p001",
+   "label": "table",
+   "order": null,
+   "text": "Name of Assessee | DIPAK KUMAR DEKA\nFather's Name | AMRIT DEKA\nAddress | X,USHA AMRIT COMPLEX,PURA BANGLA,LETEKUJAN,GOLAGHAT,GOLAGHAT,ASSAM,785613\nStatus | Individual | Assessment Year | 2025-2026\nWard |  | Year Ended | 31.3.2025\nPAN | AGFPD5109G | Date of Birth | 26/11/1977\nResidential Status | Resident | Gender | Male\nNature of Business | CONSTRUCTION-Construction and maintenance of industrial plants(06007),Trade Name:DIPAK KUMAR DEKA\nGSTIN No. | 18AGFPD5109G2ZP\nFiling Status | Original\nReturn Filed On | 26/10/2025 | Acknowledgement No.: | 272055780261025\nLast Year Return Filed On | 29/09/2024 | Acknowledgement No.: | 543671571290924\nLast Year Return Filed u/s | 115BAC\nAadhaar No: | 877174321841 | Mobile No Linked with Aadhaar\nBank Name | State Bank of India, A/C NO:11288856369 ,Type:Saving ,IFSC: SBIN0005377,Prevalidated:Yes,Nominate for refund:Yes\nTele: | Mob:9706967917"
+  },
+  {
+   "bbox": [
+    109.4,
+    338.34,
+    488.48,
+    355.85
+   ],
+   "id": "p002",
+   "label": "figure_title",
+   "order": null,
+   "text": "Computation of Total Income [As per Section 115BAC (New Tax Regime)]"
+  },
+  {
+   "bbox": [
+    35.03,
+    363.05,
+    557.57,
+    383.93
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    38.15,
+    396.88,
+    482.72,
+    548.3
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "USHA AMRIT COMPLEX KURABANGLA |  | \nGOLAGHAT(ASSAM)-785613 |  | \nTenant Name: G B CONSTRUCTION |  | \nAnnual Lettable Value 0 |  | \nRent Receivable 6823000 |  | \nHigher of above | 68,23,000 | \nAnnual Rental Value u/s 23 |  | 68,23,000\nLess: |  | \nDeduction u/s 24(a) | 20,46,900 | \n |  | 20,46,900\n |  | 47,76,100"
+  },
+  {
+   "bbox": [
+    36.47,
+    561.97,
+    563.57,
+    581.89
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "11,53,973"
+  },
+  {
+   "bbox": [
+    41.51,
+    591.01,
+    485.12,
+    770.25
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Dipak Kumar Deka | \nProfit as per Profit and Loss a/c | 78,36,850\nAdd: | \nDepreciation Debited in P&L A/c | 17,46,555\nDisallowable under section 37 (Transfer from other information) | 78\nDisallowable under section 36 (Transfer from other information) | 1,40,045\nTotal | 97,23,528\nLess: | \nRent | 68,23,000\nDepreciation as per Chart u/s 32 | 17,46,555\n | 85,69,555"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "9b9e92ba6dda4a709ff47e2b6eea5f445279e96a88ed555f74f6b626e6aecc15",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    24.95,
+    48.47,
+    550.14,
+    119.26
+   ],
+   "label": "table",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    26.63,
+    108.7,
+    554.45,
+    184.52
+   ],
+   "label": "table",
+   "score": 0.41
+  },
+  {
+   "bbox": [
+    27.83,
+    47.27,
+    555.17,
+    336.18
+   ],
+   "label": "table",
+   "score": 0.571
+  },
+  {
+   "bbox": [
+    109.4,
+    338.34,
+    488.48,
+    355.85
+   ],
+   "label": "figure_title",
+   "score": 0.818
+  },
+  {
+   "bbox": [
+    35.99,
+    364.49,
+    269.19,
+    381.05
+   ],
+   "label": "paragraph_title",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    35.03,
+    363.05,
+    557.57,
+    383.93
+   ],
+   "label": "table",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    37.43,
+    393.29,
+    254.07,
+    420.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    38.15,
+    396.88,
+    482.72,
+    548.3
+   ],
+   "label": "table",
+   "score": 0.767
+  },
+  {
+   "bbox": [
+    40.31,
+    561.49,
+    309.98,
+    579.49
+   ],
+   "label": "figure_title",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    36.47,
+    561.97,
+    563.57,
+    581.89
+   ],
+   "label": "table",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    41.51,
+    591.01,
+    485.12,
+    770.25
+   ],
+   "label": "table",
+   "score": 0.93
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 73,
+ "page_id": "85999b0380b67fee-p0073",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    27.83,
+    47.27,
+    555.17,
+    336.18
+   ],
+   "block": "p001",
+   "html": "<table><tr><td>Name of Assessee</td><td colspan=\"3\">DIPAK KUMAR DEKA</td></tr><tr><td>Father&#x27;s Name</td><td colspan=\"3\">AMRIT DEKA</td></tr><tr><td>Address</td><td colspan=\"3\">X,USHA AMRIT COMPLEX,PURA BANGLA,LETEKUJAN,GOLAGHAT,GOLAGHAT,ASSAM,785613</td></tr><tr><td>Status</td><td>Individual</td><td>Assessment Year</td><td>2025-2026</td></tr><tr><td>Ward</td><td></td><td>Year Ended</td><td>31.3.2025</td></tr><tr><td>PAN</td><td>AGFPD5109G</td><td>Date of Birth</td><td>26/11/1977</td></tr><tr><td>Residential Status</td><td>Resident</td><td>Gender</td><td>Male</td></tr><tr><td>Nature of Business</td><td colspan=\"3\">CONSTRUCTION-Construction and maintenance of industrial plants(06007),Trade Name:DIPAK KUMAR DEKA</td></tr><tr><td>GSTIN No.</td><td colspan=\"3\">18AGFPD5109G2ZP</td></tr><tr><td>Filing Status</td><td colspan=\"3\">Original</td></tr><tr><td>Return Filed On</td><td>26/10/2025</td><td>Acknowledgement No.:</td><td>272055780261025</td></tr><tr><td>Last Year Return Filed On</td><td>29/09/2024</td><td>Acknowledgement No.:</td><td>543671571290924</td></tr><tr><td>Last Year Return Filed u/s</td><td colspan=\"3\">115BAC</td></tr><tr><td>Aadhaar No:</td><td>877174321841</td><td colspan=\"2\">Mobile No Linked with Aadhaar</td></tr><tr><td>Bank Name</td><td colspan=\"3\">State Bank of India, A/C NO:11288856369 ,Type:Saving ,IFSC: SBIN0005377,Prevalidated:Yes,Nominate for refund:Yes</td></tr><tr><td>Tele:</td><td colspan=\"3\">Mob:9706967917</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Assessee"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "DIPAK KUMAR DEKA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Father's Name"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "AMRIT DEKA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "X,USHA AMRIT COMPLEX,PURA BANGLA,LETEKUJAN,GOLAGHAT,GOLAGHAT,ASSAM,785613"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Individual"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assessment Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2025-2026"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ward"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year Ended"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.3.2025"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AGFPD5109G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Birth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26/11/1977"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Residential Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Resident"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gender"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Male"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of Business"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "CONSTRUCTION-Construction and maintenance of industrial plants(06007),Trade Name:DIPAK KUMAR DEKA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTIN No."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "18AGFPD5109G2ZP"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Filing Status"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Original"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Return Filed On"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26/10/2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Acknowledgement No.:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "272055780261025"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Last Year Return Filed On"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29/09/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Acknowledgement No.:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "543671571290924"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Last Year Return Filed u/s"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "115BAC"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar No:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "877174321841"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Mobile No Linked with Aadhaar"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank Name"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "State Bank of India, A/C NO:11288856369 ,Type:Saving ,IFSC: SBIN0005377,Prevalidated:Yes,Nominate for refund:Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tele:"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Mob:9706967917"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    35.03,
+    363.05,
+    557.57,
+    383.93
+   ],
+   "block": "p003",
+   "html": "Income from House Property (Chapter IV C)\n47,76,100",
+   "rows": []
+  },
+  {
+   "bbox": [
+    38.15,
+    396.88,
+    482.72,
+    548.3
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>USHA AMRIT COMPLEX KURABANGLA</td><td></td><td></td></tr><tr><td>GOLAGHAT(ASSAM)-785613</td><td></td><td></td></tr><tr><td>Tenant Name: G B CONSTRUCTION</td><td></td><td></td></tr><tr><td>Annual Lettable Value 0</td><td></td><td></td></tr><tr><td>Rent Receivable 6823000</td><td></td><td></td></tr><tr><td>Higher of above</td><td>68,23,000</td><td></td></tr><tr><td>Annual Rental Value u/s 23</td><td></td><td>68,23,000</td></tr><tr><td>Less:</td><td></td><td></td></tr><tr><td>Deduction u/s 24(a)</td><td>20,46,900</td><td></td></tr><tr><td></td><td></td><td>20,46,900</td></tr><tr><td></td><td></td><td>47,76,100</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "USHA AMRIT COMPLEX KURABANGLA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GOLAGHAT(ASSAM)-785613"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tenant Name: G B CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Annual Lettable Value 0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent Receivable 6823000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Higher of above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68,23,000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Annual Rental Value u/s 23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68,23,000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deduction u/s 24(a)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,46,900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,46,900"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47,76,100"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    36.47,
+    561.97,
+    563.57,
+    581.89
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>11,53,973</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,53,973"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    41.51,
+    591.01,
+    485.12,
+    770.25
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Dipak Kumar Deka</td><td></td></tr><tr><td>Profit as per Profit and Loss a/c</td><td>78,36,850</td></tr><tr><td>Add:</td><td></td></tr><tr><td>Depreciation Debited in P&amp;L A/c</td><td>17,46,555</td></tr><tr><td>Disallowable under section 37 (Transfer from other information)</td><td>78</td></tr><tr><td>Disallowable under section 36 (Transfer from other information)</td><td>1,40,045</td></tr><tr><td>Total</td><td>97,23,528</td></tr><tr><td>Less:</td><td></td></tr><tr><td>Rent</td><td>68,23,000</td></tr><tr><td>Depreciation as per Chart u/s 32</td><td>17,46,555</td></tr><tr><td></td><td>85,69,555</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dipak Kumar Deka"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit as per Profit and Loss a/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78,36,850"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Add:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation Debited in P&L A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,46,555"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Disallowable under section 37 (Transfer from other information)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Disallowable under section 36 (Transfer from other information)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,40,045"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "97,23,528"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68,23,000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation as per Chart u/s 32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,46,555"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85,69,555"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Name of Assessee | DIPAK KUMAR DEKA\nFather's Name | AMRIT DEKA\nAddress | X,USHA AMRIT COMPLEX,PURA BANGLA,LETEKUJAN,GOLAGHAT,GOLAGHAT,ASSAM,785613\nStatus | Individual | Assessment Year | 2025-2026\nWard |  | Year Ended | 31.3.2025\nPAN | AGFPD5109G | Date of Birth | 26/11/1977\nResidential Status | Resident | Gender | Male\nNature of Business | CONSTRUCTION-Construction and maintenance of industrial plants(06007),Trade Name:DIPAK KUMAR DEKA\nGSTIN No. | 18AGFPD5109G2ZP\nFiling Status | Original\nReturn Filed On | 26/10/2025 | Acknowledgement No.: | 272055780261025\nLast Year Return Filed On | 29/09/2024 | Acknowledgement No.: | 543671571290924\nLast Year Return Filed u/s | 115BAC\nAadhaar No: | 877174321841 | Mobile No Linked with Aadhaar\nBank Name | State Bank of India, A/C NO:11288856369 ,Type:Saving ,IFSC: SBIN0005377,Prevalidated:Yes,Nominate for refund:Yes\nTele: | Mob:9706967917\nComputation of Total Income [As per Section 115BAC (New Tax Regime)]\n\nUSHA AMRIT COMPLEX KURABANGLA |  | \nGOLAGHAT(ASSAM)-785613 |  | \nTenant Name: G B CONSTRUCTION |  | \nAnnual Lettable Value 0 |  | \nRent Receivable 6823000 |  | \nHigher of above | 68,23,000 | \nAnnual Rental Value u/s 23 |  | 68,23,000\nLess: |  | \nDeduction u/s 24(a) | 20,46,900 | \n |  | 20,46,900\n |  | 47,76,100\n11,53,973\nDipak Kumar Deka | \nProfit as per Profit and Loss a/c | 78,36,850\nAdd: | \nDepreciation Debited in P&L A/c | 17,46,555\nDisallowable under section 37 (Transfer from other information) | 78\nDisallowable under section 36 (Transfer from other information) | 1,40,045\nTotal | 97,23,528\nLess: | \nRent | 68,23,000\nDepreciation as per Chart u/s 32 | 17,46,555\n | 85,69,555"
+}

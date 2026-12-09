@@ -1,0 +1,127 @@
+{
+ "answer_key": "e0e082841915735d25c42615808af5cd6412921e1dd7aaf8f645d98152a025bd",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    33.84,
+    427.68,
+    147.84,
+    444.0
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Network Details"
+  },
+  {
+   "bbox": [
+    33.6,
+    457.68,
+    214.08,
+    471.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Internet Network Last Mile Diagram"
+  },
+  {
+   "bbox": [
+    480.0,
+    54.24,
+    558.96,
+    90.0
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    38.64,
+    477.84,
+    516.48,
+    742.8
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "eba08358d769e1ca02770c04ea887bfe84bfc3ceb6cbbc8e149657a78143827d",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    480.0,
+    54.24,
+    558.96,
+    90.0
+   ],
+   "label": "header_image",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    33.84,
+    427.68,
+    147.84,
+    444.0
+   ],
+   "label": "paragraph_title",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    33.6,
+    457.68,
+    214.08,
+    471.84
+   ],
+   "label": "text",
+   "score": 0.614
+  },
+  {
+   "bbox": [
+    38.64,
+    477.84,
+    516.48,
+    742.8
+   ],
+   "label": "image",
+   "score": 0.941
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 74,
+ "page_id": "c5fbca510b61714a-p0074",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Network Details\nInternet Network Last Mile Diagram\n\n"
+}

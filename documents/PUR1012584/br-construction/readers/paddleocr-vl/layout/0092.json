@@ -1,0 +1,579 @@
+{
+ "answer_key": "0803b28a24e39c485322f26ebdbe01e9c0a4efa27dbaeaa0e25a3f2f63d33c7c",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    46.8,
+    22.56,
+    492.96,
+    99.12
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Earnest Money submitted Rs.3,71,340/- ( rupees three lakhs seventy one thousand eight hundred\nforty) only vide CKD 4162301 dt. 3:08.2017\nPG Bond No. submitted Rs. 21,0: 177/- (Rupees twenty one lakhs seven thousand four hundred\nseventy seven) only vide TDR No.0015438 dt. 04.12.2017 on Indian Bank, Guwahati Branch.\nNOF:THEAST FRONTIER RAILWAY"
+  },
+  {
+   "bbox": [
+    186.48,
+    83.28,
+    358.8,
+    111.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NOF: THEAST FRONTIER RAILWAY\n( C : 1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1"
+  },
+  {
+   "bbox": [
+    429.12,
+    107.28,
+    483.36,
+    120.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Annexure-V"
+  },
+  {
+   "bbox": [
+    209.28,
+    120.96,
+    338.88,
+    150.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "*agreement of works\n*Valued at over Rs.10,000/-)"
+  },
+  {
+   "bbox": [
+    57.6,
+    145.68,
+    490.08,
+    176.16
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Total approximates value of the work Rs.4,21,49,548/-( Rupees four crore twenty one lakhs forty nine thousand five hundred forty eight)only"
+  },
+  {
+   "bbox": [
+    58.8,
+    173.28,
+    472.32,
+    206.16
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Acceptance Letter No. EL/CON/01/2017-18/Hojai-Lumding Dated 04.11.2017\nCONTRACTAGREEMENT No. EL/CON/01/2017-18/Hojai-Lumding Dated:26/1/8"
+  },
+  {
+   "bbox": [
+    62.16,
+    214.32,
+    490.08,
+    272.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "ARTICLES OF AGREEMENT MADE this 24th February,2018 between the President of India acting through the Railway Administration hereinafter called the \"Railway\" of the One part and M/s. B.R.Construction, Hospital Road, Udaynagar, Bokakhat, Dist-Golaghat hereinafter called \"Contractor\" of the other part."
+  },
+  {
+   "bbox": [
+    67.44,
+    268.56,
+    490.56,
+    385.2
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "WHEREAS the contractor has agreed with the Railway of the performance of the works for\nelectrification of station building, F1' shed, Platform lighting, FOB lighting, staff Qrs. Passenger\ncirculating area, goods circulating area etc at Hojai, Dhalpukhuri, Lanka, Habirpur, Lamsakhang\nand Patharkhole Railway station and electrification of 140 Units staff Qrs and other service\nbuildings etc in between section 11, LMG under patch doubling project. set forth in the\nschedule hereto annexed upon the General Conditions of Contract and the specifications of the\nNortheast Frontier Railway 1998 edition corrected up-to-date and the special conditions and\nspecial specifications, if any, and in conformity with drawings hereinto annexed AND WHEREAS\nthe performance of the said works; an act in which the public are interested.\nNOW THIS INDENTURE PRESERT WITNESSETH that in consideration of the payments to be\nmade by the Railway, the contract will duly perform the said works in the said schedule set forth\nand shall execute the same with great promptness, care and accuracy in a workmanlike manner\nto the satisfaction of the Railwa, and will complete the same in accordance with the said\nspecification and said drawings and said conditions of contract on or before the  $ 03^{rd} $ May '2018\nand will maintain the said works for a period of 12 (twelve) calendar months from the certified\ndate of their completion and will observe, fulfill & keep all the conditions therein mentioned (which\nshall be deemed and taken to be part of this contract as if the same had been fully set forth\nherein), and the Railway do thereby agree that if the Contractor shall duly perform the said works\nin the manner aforesaid and observe and keep the same terms and conditions the Railway will\npay or cause to be paid to the contractor for the said works on the final completion thereof the\namount due in respect thereof at the rates specified in the schedule hereto annexed."
+  },
+  {
+   "bbox": [
+    78.24,
+    386.4,
+    489.36,
+    528.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": ""
+  },
+  {
+   "bbox": [
+    108.96,
+    543.36,
+    233.52,
+    592.08
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "M/s B.R.Construction\n(B.C. Des)\nDEPUTY CHIEF ELECTRICAL ENGINEER\nN.F. RAILWAY, MALIGAON, GUWAHATI-781011\nFOR & ON BEHALE OF PRESIDENT OF INDIA"
+  },
+  {
+   "bbox": [
+    271.2,
+    543.6,
+    477.12,
+    592.32
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": ""
+  },
+  {
+   "bbox": [
+    93.84,
+    589.92,
+    452.88,
+    644.88
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Signature of Contractor...Gouray Agamod\nBy Chief Electrical Engineer/CONMLG\nN.F. Railway, Maligson\nAddress...Hospital Road, UD5YNAGAR OOKHAT"
+  },
+  {
+   "bbox": [
+    97.2,
+    645.36,
+    196.56,
+    663.12
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Date...08/07/2019..."
+  },
+  {
+   "bbox": [
+    98.16,
+    666.0,
+    315.6,
+    696.72
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Signature of Witnessed (1) ....................................\n(2) ............................................"
+  },
+  {
+   "bbox": [
+    381.36,
+    649.44,
+    431.04,
+    671.04
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Tota"
+  },
+  {
+   "bbox": [
+    343.92,
+    672.72,
+    476.16,
+    728.64
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1"
+  },
+  {
+   "bbox": [
+    105.6,
+    709.68,
+    180.0,
+    752.16
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Gourmet\nFarmier"
+  },
+  {
+   "bbox": [
+    381.6,
+    4.56,
+    400.32,
+    20.4
+   ],
+   "id": "p018",
+   "label": "number",
+   "order": null,
+   "text": "17"
+  },
+  {
+   "bbox": [
+    27.84,
+    132.24,
+    88.56,
+    752.4
+   ],
+   "id": "p019",
+   "label": "aside_text",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    332.16,
+    520.32,
+    401.76,
+    544.8
+   ],
+   "id": "p020",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "95014bb321b8cdbb79eb3e7644d2980719025891db1eb8f4025e3c6f7b3e9379",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    27.84,
+    132.24,
+    88.56,
+    752.4
+   ],
+   "label": "aside_text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    381.6,
+    4.56,
+    400.32,
+    20.4
+   ],
+   "label": "number",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    46.8,
+    23.28,
+    493.68,
+    56.88
+   ],
+   "label": "text",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    46.8,
+    22.56,
+    492.96,
+    99.12
+   ],
+   "label": "text",
+   "score": 0.423
+  },
+  {
+   "bbox": [
+    48.96,
+    53.52,
+    491.76,
+    91.44
+   ],
+   "label": "text",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    187.44,
+    83.04,
+    358.8,
+    97.44
+   ],
+   "label": "text",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    186.48,
+    83.28,
+    358.8,
+    111.84
+   ],
+   "label": "text",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    214.08,
+    97.44,
+    331.68,
+    112.08
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    429.12,
+    107.28,
+    483.36,
+    120.48
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    209.28,
+    120.96,
+    338.88,
+    150.0
+   ],
+   "label": "text",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    57.6,
+    145.68,
+    490.08,
+    176.16
+   ],
+   "label": "text",
+   "score": 0.862
+  },
+  {
+   "bbox": [
+    58.8,
+    173.28,
+    472.32,
+    206.16
+   ],
+   "label": "text",
+   "score": 0.833
+  },
+  {
+   "bbox": [
+    62.16,
+    214.32,
+    490.08,
+    272.16
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    67.44,
+    268.56,
+    490.56,
+    385.2
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    78.24,
+    386.4,
+    489.36,
+    528.0
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    106.8,
+    542.16,
+    211.68,
+    562.08
+   ],
+   "label": "text",
+   "score": 0.423
+  },
+  {
+   "bbox": [
+    108.96,
+    543.36,
+    233.52,
+    592.08
+   ],
+   "label": "text",
+   "score": 0.825
+  },
+  {
+   "bbox": [
+    332.4,
+    520.8,
+    374.16,
+    544.08
+   ],
+   "label": "image",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    332.16,
+    520.32,
+    401.76,
+    544.8
+   ],
+   "label": "image",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    271.2,
+    543.6,
+    477.12,
+    592.32
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    94.32,
+    596.64,
+    324.96,
+    647.76
+   ],
+   "label": "text",
+   "score": 0.51
+  },
+  {
+   "bbox": [
+    315.6,
+    589.44,
+    454.32,
+    632.4
+   ],
+   "label": "text",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    93.84,
+    589.92,
+    452.88,
+    644.88
+   ],
+   "label": "text",
+   "score": 0.378
+  },
+  {
+   "bbox": [
+    97.2,
+    645.36,
+    196.56,
+    663.12
+   ],
+   "label": "text",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    97.92,
+    667.68,
+    210.24,
+    693.12
+   ],
+   "label": "text",
+   "score": 0.524
+  },
+  {
+   "bbox": [
+    98.16,
+    666.0,
+    315.6,
+    696.72
+   ],
+   "label": "text",
+   "score": 0.547
+  },
+  {
+   "bbox": [
+    381.36,
+    649.44,
+    431.04,
+    671.04
+   ],
+   "label": "text",
+   "score": 0.687
+  },
+  {
+   "bbox": [
+    343.92,
+    672.72,
+    476.16,
+    728.64
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    388.56,
+    717.36,
+    432.96,
+    728.4
+   ],
+   "label": "text",
+   "score": 0.333
+  },
+  {
+   "bbox": [
+    105.6,
+    709.68,
+    180.0,
+    752.16
+   ],
+   "label": "text",
+   "score": 0.603
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 92,
+ "page_id": "8da967d430e3c03d-p0092",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "Earnest Money submitted Rs.3,71,340/- ( rupees three lakhs seventy one thousand eight hundred\nforty) only vide CKD 4162301 dt. 3:08.2017\nPG Bond No. submitted Rs. 21,0: 177/- (Rupees twenty one lakhs seven thousand four hundred\nseventy seven) only vide TDR No.0015438 dt. 04.12.2017 on Indian Bank, Guwahati Branch.\nNOF:THEAST FRONTIER RAILWAY\nNOF: THEAST FRONTIER RAILWAY\n( C : 1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1\nAnnexure-V\n*agreement of works\n*Valued at over Rs.10,000/-)\nTotal approximates value of the work Rs.4,21,49,548/-( Rupees four crore twenty one lakhs forty nine thousand five hundred forty eight)only\nAcceptance Letter No. EL/CON/01/2017-18/Hojai-Lumding Dated 04.11.2017\nCONTRACTAGREEMENT No. EL/CON/01/2017-18/Hojai-Lumding Dated:26/1/8\nARTICLES OF AGREEMENT MADE this 24th February,2018 between the President of India acting through the Railway Administration hereinafter called the \"Railway\" of the One part and M/s. B.R.Construction, Hospital Road, Udaynagar, Bokakhat, Dist-Golaghat hereinafter called \"Contractor\" of the other part.\nWHEREAS the contractor has agreed with the Railway of the performance of the works for\nelectrification of station building, F1' shed, Platform lighting, FOB lighting, staff Qrs. Passenger\ncirculating area, goods circulating area etc at Hojai, Dhalpukhuri, Lanka, Habirpur, Lamsakhang\nand Patharkhole Railway station and electrification of 140 Units staff Qrs and other service\nbuildings etc in between section 11, LMG under patch doubling project. set forth in the\nschedule hereto annexed upon the General Conditions of Contract and the specifications of the\nNortheast Frontier Railway 1998 edition corrected up-to-date and the special conditions and\nspecial specifications, if any, and in conformity with drawings hereinto annexed AND WHEREAS\nthe performance of the said works; an act in which the public are interested.\nNOW THIS INDENTURE PRESERT WITNESSETH that in consideration of the payments to be\nmade by the Railway, the contract will duly perform the said works in the said schedule set forth\nand shall execute the same with great promptness, care and accuracy in a workmanlike manner\nto the satisfaction of the Railwa, and will complete the same in accordance with the said\nspecification and said drawings and said conditions of contract on or before the  $ 03^{rd} $ May '2018\nand will maintain the said works for a period of 12 (twelve) calendar months from the certified\ndate of their completion and will observe, fulfill & keep all the conditions therein mentioned (which\nshall be deemed and taken to be part of this contract as if the same had been fully set forth\nherein), and the Railway do thereby agree that if the Contractor shall duly perform the said works\nin the manner aforesaid and observe and keep the same terms and conditions the Railway will\npay or cause to be paid to the contractor for the said works on the final completion thereof the\namount due in respect thereof at the rates specified in the schedule hereto annexed.\n\nM/s B.R.Construction\n(B.C. Des)\nDEPUTY CHIEF ELECTRICAL ENGINEER\nN.F. RAILWAY, MALIGAON, GUWAHATI-781011\nFOR & ON BEHALE OF PRESIDENT OF INDIA\n\nSignature of Contractor...Gouray Agamod\nBy Chief Electrical Engineer/CONMLG\nN.F. Railway, Maligson\nAddress...Hospital Road, UD5YNAGAR OOKHAT\nDate...08/07/2019...\nSignature of Witnessed (1) ....................................\n(2) ............................................\nTota\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1\nGourmet\nFarmier\n17\n\n"
+}

@@ -1,0 +1,387 @@
+{
+ "answer_key": "a303d165057e87ba0d66751ee5d0baeb80abedd6aa239bc8a56aa15659b31b29",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    91.92,
+    86.64,
+    522.96,
+    128.16
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Declaration in respect of Audit Reports with unmodified opinion on Audited Financial Results (Standalone and Consolidated) of the Company for the fourth quarter and year ended March 31, 2025"
+  },
+  {
+   "bbox": [
+    92.4,
+    138.48,
+    522.72,
+    219.12
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "I, Soumen Ray, Chief Financial Officer (India & South Asia), of Bharti Airtel Limited, having its registered office at Airtel Center, Plot No. 16, Udyog Vihar, Phase-IV, Gurugram - 122015, India, hereby declare that Deloitte Haskins & Sells LLP (Firm registration no. 117366WW-100018), Statutory Auditors of the Company, have issued Audit Reports with Unmodified opinion on Audited Financial Results (Standalone and Consolidated) of the Company for the fourth quarter and year ended March 31, 2025."
+  },
+  {
+   "bbox": [
+    92.4,
+    229.44,
+    522.48,
+    271.2
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "This declaration is given pursuant to Regulation 33(3)(d) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended read with applicable SEBI circular(s)."
+  },
+  {
+   "bbox": [
+    92.4,
+    281.76,
+    286.08,
+    296.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Kindly take this declaration on record."
+  },
+  {
+   "bbox": [
+    92.64,
+    308.64,
+    175.92,
+    335.76
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Thanking you,\nSincerely yours"
+  },
+  {
+   "bbox": [
+    92.64,
+    346.32,
+    226.32,
+    360.72
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "For Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    93.36,
+    399.84,
+    167.28,
+    412.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Soumen Ray\nChief Financial Officer (India & South Asia)"
+  },
+  {
+   "bbox": [
+    92.88,
+    410.88,
+    328.32,
+    426.0
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": ""
+  },
+  {
+   "bbox": [
+    93.12,
+    437.04,
+    198.48,
+    450.72
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Date: May 13, 2025"
+  },
+  {
+   "bbox": [
+    92.88,
+    450.96,
+    186.48,
+    464.16
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Place: New Delhi"
+  },
+  {
+   "bbox": [
+    257.76,
+    23.76,
+    360.48,
+    71.28
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "bhartí"
+  },
+  {
+   "bbox": [
+    102.72,
+    361.2,
+    153.6,
+    400.08
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    267.36,
+    683.76,
+    350.64,
+    737.28
+   ],
+   "id": "p013",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    158.88,
+    732.48,
+    463.92,
+    770.4
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase-IV, Gurugram - 122015, India\nCorporate Office: Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj, Phase II, New Delhi - 110070, India\nT.: +91-124-4222222, F.: +91-124-4248063, Email: compliance.officer@bharti.in, Website: www.airtel.in\nCIN: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "a57277766c3aa4907191c92b68cb17404309840ab994ed6b8d763d07f38f8fde",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    257.76,
+    23.76,
+    360.48,
+    71.28
+   ],
+   "label": "header",
+   "score": 0.626
+  },
+  {
+   "bbox": [
+    91.92,
+    86.64,
+    522.96,
+    128.16
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    92.4,
+    138.48,
+    522.72,
+    219.12
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    92.4,
+    229.44,
+    522.48,
+    271.2
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    92.4,
+    281.76,
+    286.08,
+    296.64
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    92.64,
+    308.64,
+    175.92,
+    335.76
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    92.64,
+    346.32,
+    226.32,
+    360.72
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    102.72,
+    361.2,
+    153.6,
+    400.08
+   ],
+   "label": "image",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    93.36,
+    399.84,
+    167.28,
+    412.56
+   ],
+   "label": "text",
+   "score": 0.861
+  },
+  {
+   "bbox": [
+    92.88,
+    410.88,
+    328.32,
+    426.0
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    93.12,
+    437.04,
+    198.48,
+    450.72
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    92.88,
+    450.96,
+    186.48,
+    464.16
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    267.36,
+    683.76,
+    350.64,
+    737.28
+   ],
+   "label": "footer_image",
+   "score": 0.615
+  },
+  {
+   "bbox": [
+    185.28,
+    734.88,
+    440.4,
+    744.72
+   ],
+   "label": "footer",
+   "score": 0.743
+  },
+  {
+   "bbox": [
+    157.2,
+    743.52,
+    465.84,
+    754.08
+   ],
+   "label": "footer",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    158.88,
+    732.48,
+    463.92,
+    770.4
+   ],
+   "label": "footer",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    166.32,
+    752.64,
+    457.68,
+    762.72
+   ],
+   "label": "footer",
+   "score": 0.572
+  },
+  {
+   "bbox": [
+    265.2,
+    761.04,
+    358.8,
+    770.88
+   ],
+   "label": "footer",
+   "score": 0.526
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 106,
+ "page_id": "c5fbca510b61714a-p0106",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Declaration in respect of Audit Reports with unmodified opinion on Audited Financial Results (Standalone and Consolidated) of the Company for the fourth quarter and year ended March 31, 2025\nI, Soumen Ray, Chief Financial Officer (India & South Asia), of Bharti Airtel Limited, having its registered office at Airtel Center, Plot No. 16, Udyog Vihar, Phase-IV, Gurugram - 122015, India, hereby declare that Deloitte Haskins & Sells LLP (Firm registration no. 117366WW-100018), Statutory Auditors of the Company, have issued Audit Reports with Unmodified opinion on Audited Financial Results (Standalone and Consolidated) of the Company for the fourth quarter and year ended March 31, 2025.\nThis declaration is given pursuant to Regulation 33(3)(d) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended read with applicable SEBI circular(s).\nKindly take this declaration on record.\nThanking you,\nSincerely yours\nFor Bharti Airtel Limited\nSoumen Ray\nChief Financial Officer (India & South Asia)\n\nDate: May 13, 2025\nPlace: New Delhi\nbhartí\n\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase-IV, Gurugram - 122015, India\nCorporate Office: Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj, Phase II, New Delhi - 110070, India\nT.: +91-124-4222222, F.: +91-124-4248063, Email: compliance.officer@bharti.in, Website: www.airtel.in\nCIN: L74899HR1995PLC095967"
+}

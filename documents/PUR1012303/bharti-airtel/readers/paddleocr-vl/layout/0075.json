@@ -1,0 +1,400 @@
+{
+ "answer_key": "79bf18e5ede0f91a21dcc3a6a5631980acfe2e8a8d3c5cf87a9e13fd84942e27",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    33.6,
+    416.16,
+    418.32,
+    432.96
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Service Level Agreement – Internet Lease Line Services"
+  },
+  {
+   "bbox": [
+    33.36,
+    446.16,
+    180.0,
+    460.8
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Average Round Trip Delay:"
+  },
+  {
+   "bbox": [
+    32.88,
+    468.72,
+    577.68,
+    513.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Average time (in milliseconds) for a 32 byte diagnostic packet to transit from Bharti's Gateway Router to Peering Router at the Foreign end and return within the Backbone Network. Under normal conditions, Airtel will ensure that following latencies are delivered to Customer."
+  },
+  {
+   "bbox": [
+    33.84,
+    636.0,
+    118.08,
+    650.4
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Packet Delivery"
+  },
+  {
+   "bbox": [
+    33.36,
+    658.56,
+    510.96,
+    673.92
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Airtel guarantees average packet delivery in accordance with the parameters identified in the table."
+  },
+  {
+   "bbox": [
+    480.24,
+    54.72,
+    558.96,
+    90.24
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    39.6,
+    124.8,
+    480.48,
+    372.96
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    33.36,
+    519.84,
+    578.4,
+    615.84
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Description | Average Round Trip Delay Time\nAverage Round Trip Delay (Latency) to U.S.A. | <=300 msec\nAverage Round Trip Delay Chennai to London | <=200 msec\nAverage Round Trip Delay (Latency) to Singapore | <=80 msec"
+  },
+  {
+   "bbox": [
+    33.36,
+    615.84,
+    457.44,
+    628.08
+   ],
+   "id": "p009",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Note: These are the Round Trip Delay between Airtel Gateway Router and Airtel upstream peering point"
+  },
+  {
+   "bbox": [
+    45.36,
+    679.92,
+    572.4,
+    731.04
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Description | Guaranteed Packet Delivery\nBackbone Network Packet Delivery | >=99%"
+  },
+  {
+   "bbox": [
+    409.2,
+    731.28,
+    454.56,
+    762.48
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    34.08,
+    731.76,
+    375.84,
+    744.24
+   ],
+   "id": "p012",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "*The packet loss would be calculated by taking an average over a period of 1 month."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "17f2e2583412179b557e292bb2b54804aa1daf14dfc43b29c2e2c96c4ff3738d",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    480.24,
+    54.72,
+    558.96,
+    90.24
+   ],
+   "label": "header_image",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    39.6,
+    124.8,
+    480.48,
+    372.96
+   ],
+   "label": "image",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    33.6,
+    416.16,
+    418.32,
+    432.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    33.36,
+    446.16,
+    180.0,
+    460.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    32.88,
+    468.72,
+    577.68,
+    513.84
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    33.36,
+    519.84,
+    578.4,
+    615.84
+   ],
+   "label": "table",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    33.36,
+    615.84,
+    457.44,
+    628.08
+   ],
+   "label": "vision_footnote",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    33.84,
+    636.0,
+    118.08,
+    650.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    33.36,
+    658.56,
+    510.96,
+    673.92
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    45.36,
+    679.92,
+    572.4,
+    731.04
+   ],
+   "label": "table",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    34.08,
+    731.76,
+    375.84,
+    744.24
+   ],
+   "label": "vision_footnote",
+   "score": 0.613
+  },
+  {
+   "bbox": [
+    409.2,
+    731.28,
+    454.56,
+    762.48
+   ],
+   "label": "footer_image",
+   "score": 0.834
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 75,
+ "page_id": "c5fbca510b61714a-p0075",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    33.36,
+    519.84,
+    578.4,
+    615.84
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>Description</td><td>Average Round Trip Delay Time</td></tr><tr><td>Average Round Trip Delay (Latency) to U.S.A.</td><td>&lt;=300 msec</td></tr><tr><td>Average Round Trip Delay Chennai to London</td><td>&lt;=200 msec</td></tr><tr><td>Average Round Trip Delay (Latency) to Singapore</td><td>&lt;=80 msec</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Average Round Trip Delay Time"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Average Round Trip Delay (Latency) to U.S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<=300 msec"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Average Round Trip Delay Chennai to London"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<=200 msec"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Average Round Trip Delay (Latency) to Singapore"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "<=80 msec"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    45.36,
+    679.92,
+    572.4,
+    731.04
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Description</td><td>Guaranteed Packet Delivery</td></tr><tr><td>Backbone Network Packet Delivery</td><td>&gt;=99%</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guaranteed Packet Delivery"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Backbone Network Packet Delivery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ">=99%"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Service Level Agreement – Internet Lease Line Services\nAverage Round Trip Delay:\nAverage time (in milliseconds) for a 32 byte diagnostic packet to transit from Bharti's Gateway Router to Peering Router at the Foreign end and return within the Backbone Network. Under normal conditions, Airtel will ensure that following latencies are delivered to Customer.\nPacket Delivery\nAirtel guarantees average packet delivery in accordance with the parameters identified in the table.\n\n\nDescription | Average Round Trip Delay Time\nAverage Round Trip Delay (Latency) to U.S.A. | <=300 msec\nAverage Round Trip Delay Chennai to London | <=200 msec\nAverage Round Trip Delay (Latency) to Singapore | <=80 msec\nNote: These are the Round Trip Delay between Airtel Gateway Router and Airtel upstream peering point\nDescription | Guaranteed Packet Delivery\nBackbone Network Packet Delivery | >=99%\n\n*The packet loss would be calculated by taking an average over a period of 1 month."
+}

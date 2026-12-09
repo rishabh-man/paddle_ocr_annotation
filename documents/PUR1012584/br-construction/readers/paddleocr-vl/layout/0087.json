@@ -1,0 +1,540 @@
+{
+ "answer_key": "9ba4cc9cdf6c123b48110113de9f67331a3f44653fca20a9038b01c588250e10",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    467.52,
+    365.76,
+    490.56,
+    507.84
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    67.92,
+    45.6,
+    465.6,
+    738.24
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "SL NO | NAME OF CLIENT | JOB NAME | ORDER NO./DATE | ORDER VALUE (Rs.) | EXECUTED /VALUE (Rs.) | DATE OF COMMENCEMENT | ACTUAL DATE OF COMPLETION | REMARKS\n10 | Assam State Electricity Board | Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV 63 & 25 KVA pole Mountaning Distribution Sub-station under RE Schemes. | CE(RE)/TECH-885(Pt)/2002/WO/51/08.08.03 | 12296000.00 | 12296000.00 | 08.08.03 |  | Job has been completed within the Schedule Time.\n11 | Assam State Electricity Board | Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV pole Mountaning Sub-station of capacities 25 & 63 KVA & 100KVA under RE Schemes including Supply, erection,Testing & Comme. | CE(RE)/TECH-898(Pt)/2003-04/WO/38/30.04.04 | 11024000.00 | 11024000.00 | 30.04.04 |  | Job has been completed within the Schedule Time.\n12 | Assam Government Construction Corporation Ltd. Consultant : EIL | Construction of Adm.Bldg. for NRL-Civil work such as Bricks work Plastering,Steel fabrication work,False ceiling, Panel board foundation, Flooring & Glass fixing etc. | AGCC/PE/NRL-AB/5/97/Pt-1/65/07.04.01 | 2285970.00 | 2122300.00 | 07.04.01 |  | Job has been completed within the Schedule Time.\n13 | Numaligarh Refinery Ltd | Illumination and Miscellaneous works at NRP site | NRL/NG/897/CON.699/20.11.2000 | 1458642.00 | 1497383.00 | 01.12.2000 | 31.01.03 | Job Value & Time has been extended by the requirement of Client.\n14 | Assam Government Construction Corporation Ltd. Consultant : EIL | Construction of Adm.Bldg. of NRL-(Electrical works such as supply,Installation testing & commissioning of LT Transformer, Main distribution Panel,LT line, Cabling, building lighting and area lighting etc. | AGCC/T/CS/1/98/30.06.099/11/12.05.19998 | 13142997.00 | 13152447.00 | 29.05.06 | 10.08.2002 | Job has been Extended."
+  },
+  {
+   "bbox": [
+    23.52,
+    340.08,
+    37.92,
+    428.64
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "PAST EXPERIENCE"
+  },
+  {
+   "bbox": [
+    487.68,
+    407.52,
+    525.6,
+    518.16
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "RAJ PRAKASH JAUBIYAL\nNOTARY PUBLIC, DAKAKH\nRegd. No: SKF-01"
+  },
+  {
+   "bbox": [
+    522.72,
+    435.12,
+    529.68,
+    528.72
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": " $ a_{n+1}=a_{n+1} $"
+  },
+  {
+   "bbox": [
+    29.28,
+    542.64,
+    45.12,
+    737.52
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF CONTRACTOR : M/S B.R.CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    489.12,
+    631.44,
+    530.64,
+    728.4
+   ],
+   "id": "p007",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    7.2,
+    672.96,
+    33.84,
+    757.68
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "76e93102d4ab66e303ced9edc8f03330b1d979864e907f6f187c6ad8defc4b98",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    7.2,
+    672.96,
+    33.84,
+    757.68
+   ],
+   "label": "header_image",
+   "score": 0.501
+  },
+  {
+   "bbox": [
+    29.28,
+    542.64,
+    45.12,
+    737.52
+   ],
+   "label": "header",
+   "score": 0.474
+  },
+  {
+   "bbox": [
+    23.52,
+    340.08,
+    37.92,
+    428.64
+   ],
+   "label": "header",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    67.92,
+    45.6,
+    465.6,
+    738.24
+   ],
+   "label": "table",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    489.36,
+    634.08,
+    504.24,
+    727.68
+   ],
+   "label": "footer",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    489.12,
+    631.44,
+    530.64,
+    728.4
+   ],
+   "label": "footer_image",
+   "score": 0.741
+  },
+  {
+   "bbox": [
+    467.52,
+    365.76,
+    490.56,
+    507.84
+   ],
+   "label": "text",
+   "score": 0.406
+  },
+  {
+   "bbox": [
+    487.92,
+    414.0,
+    501.6,
+    513.12
+   ],
+   "label": "footer",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    487.68,
+    407.52,
+    525.6,
+    518.16
+   ],
+   "label": "footer",
+   "score": 0.536
+  },
+  {
+   "bbox": [
+    511.68,
+    426.24,
+    524.16,
+    497.52
+   ],
+   "label": "text",
+   "score": 0.386
+  },
+  {
+   "bbox": [
+    522.72,
+    435.12,
+    529.68,
+    528.72
+   ],
+   "label": "footer",
+   "score": 0.391
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 87,
+ "page_id": "8da967d430e3c03d-p0087",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    67.92,
+    45.6,
+    465.6,
+    738.24
+   ],
+   "block": "p002",
+   "html": "<table><tr><td>SL NO</td><td>NAME OF CLIENT</td><td>JOB NAME</td><td>ORDER NO./DATE</td><td>ORDER VALUE (Rs.)</td><td>EXECUTED /VALUE (Rs.)</td><td>DATE OF COMMENCEMENT</td><td>ACTUAL DATE OF COMPLETION</td><td>REMARKS</td></tr><tr><td>10</td><td>Assam State Electricity Board</td><td>Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV 63 &amp; 25 KVA pole Mountaning Distribution Sub-station under RE Schemes.</td><td>CE(RE)/TECH-885(Pt)/2002/WO/51/08.08.03</td><td>12296000.00</td><td>12296000.00</td><td>08.08.03</td><td></td><td>Job has been completed within the Schedule Time.</td></tr><tr><td>11</td><td>Assam State Electricity Board</td><td>Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV pole Mountaning Sub-station of capacities 25 &amp; 63 KVA &amp; 100KVA under RE Schemes including Supply, erection,Testing &amp; Comme.</td><td>CE(RE)/TECH-898(Pt)/2003-04/WO/38/30.04.04</td><td>11024000.00</td><td>11024000.00</td><td>30.04.04</td><td></td><td>Job has been completed within the Schedule Time.</td></tr><tr><td>12</td><td>Assam Government Construction Corporation Ltd. Consultant : EIL</td><td>Construction of Adm.Bldg. for NRL-Civil work such as Bricks work Plastering,Steel fabrication work,False ceiling, Panel board foundation, Flooring &amp; Glass fixing etc.</td><td>AGCC/PE/NRL-AB/5/97/Pt-1/65/07.04.01</td><td>2285970.00</td><td>2122300.00</td><td>07.04.01</td><td></td><td>Job has been completed within the Schedule Time.</td></tr><tr><td>13</td><td>Numaligarh Refinery Ltd</td><td>Illumination and Miscellaneous works at NRP site</td><td>NRL/NG/897/CON.699/20.11.2000</td><td>1458642.00</td><td>1497383.00</td><td>01.12.2000</td><td>31.01.03</td><td>Job Value &amp; Time has been extended by the requirement of Client.</td></tr><tr><td>14</td><td>Assam Government Construction Corporation Ltd. Consultant : EIL</td><td>Construction of Adm.Bldg. of NRL-(Electrical works such as supply,Installation testing &amp; commissioning of LT Transformer, Main distribution Panel,LT line, Cabling, building lighting and area lighting etc.</td><td>AGCC/T/CS/1/98/30.06.099/11/12.05.19998</td><td>13142997.00</td><td>13152447.00</td><td>29.05.06</td><td>10.08.2002</td><td>Job has been Extended.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SL NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF CLIENT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "JOB NAME"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ORDER NO./DATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ORDER VALUE (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EXECUTED /VALUE (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DATE OF COMMENCEMENT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ACTUAL DATE OF COMPLETION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "REMARKS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV 63 & 25 KVA pole Mountaning Distribution Sub-station under RE Schemes."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CE(RE)/TECH-885(Pt)/2002/WO/51/08.08.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12296000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12296000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08.08.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been completed within the Schedule Time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV pole Mountaning Sub-station of capacities 25 & 63 KVA & 100KVA under RE Schemes including Supply, erection,Testing & Comme."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CE(RE)/TECH-898(Pt)/2003-04/WO/38/30.04.04"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11024000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11024000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30.04.04"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been completed within the Schedule Time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam Government Construction Corporation Ltd. Consultant : EIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of Adm.Bldg. for NRL-Civil work such as Bricks work Plastering,Steel fabrication work,False ceiling, Panel board foundation, Flooring & Glass fixing etc."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AGCC/PE/NRL-AB/5/97/Pt-1/65/07.04.01"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2285970.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2122300.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "07.04.01"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been completed within the Schedule Time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Illumination and Miscellaneous works at NRP site"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL/NG/897/CON.699/20.11.2000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1458642.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1497383.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01.12.2000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.01.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job Value & Time has been extended by the requirement of Client."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam Government Construction Corporation Ltd. Consultant : EIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of Adm.Bldg. of NRL-(Electrical works such as supply,Installation testing & commissioning of LT Transformer, Main distribution Panel,LT line, Cabling, building lighting and area lighting etc."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AGCC/T/CS/1/98/30.06.099/11/12.05.19998"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13142997.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13152447.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29.05.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.08.2002"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been Extended."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "ATTESTED\nSL NO | NAME OF CLIENT | JOB NAME | ORDER NO./DATE | ORDER VALUE (Rs.) | EXECUTED /VALUE (Rs.) | DATE OF COMMENCEMENT | ACTUAL DATE OF COMPLETION | REMARKS\n10 | Assam State Electricity Board | Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV 63 & 25 KVA pole Mountaning Distribution Sub-station under RE Schemes. | CE(RE)/TECH-885(Pt)/2002/WO/51/08.08.03 | 12296000.00 | 12296000.00 | 08.08.03 |  | Job has been completed within the Schedule Time.\n11 | Assam State Electricity Board | Construction of 11KV lines, LT lines (3PH-4W and 1 Ph-2 W and 11/0.4 KV pole Mountaning Sub-station of capacities 25 & 63 KVA & 100KVA under RE Schemes including Supply, erection,Testing & Comme. | CE(RE)/TECH-898(Pt)/2003-04/WO/38/30.04.04 | 11024000.00 | 11024000.00 | 30.04.04 |  | Job has been completed within the Schedule Time.\n12 | Assam Government Construction Corporation Ltd. Consultant : EIL | Construction of Adm.Bldg. for NRL-Civil work such as Bricks work Plastering,Steel fabrication work,False ceiling, Panel board foundation, Flooring & Glass fixing etc. | AGCC/PE/NRL-AB/5/97/Pt-1/65/07.04.01 | 2285970.00 | 2122300.00 | 07.04.01 |  | Job has been completed within the Schedule Time.\n13 | Numaligarh Refinery Ltd | Illumination and Miscellaneous works at NRP site | NRL/NG/897/CON.699/20.11.2000 | 1458642.00 | 1497383.00 | 01.12.2000 | 31.01.03 | Job Value & Time has been extended by the requirement of Client.\n14 | Assam Government Construction Corporation Ltd. Consultant : EIL | Construction of Adm.Bldg. of NRL-(Electrical works such as supply,Installation testing & commissioning of LT Transformer, Main distribution Panel,LT line, Cabling, building lighting and area lighting etc. | AGCC/T/CS/1/98/30.06.099/11/12.05.19998 | 13142997.00 | 13152447.00 | 29.05.06 | 10.08.2002 | Job has been Extended.\nPAST EXPERIENCE\nRAJ PRAKASH JAUBIYAL\nNOTARY PUBLIC, DAKAKH\nRegd. No: SKF-01\n $ a_{n+1}=a_{n+1} $\nNAME OF CONTRACTOR : M/S B.R.CONSTRUCTION\n\n"
+}

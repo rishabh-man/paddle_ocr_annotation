@@ -1,0 +1,520 @@
+{
+ "answer_key": "036d94e5a08ef35d45d648b1a14141636a0a3496f8002d68df7355512166fa89",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    596.0,
+    300.0,
+    1908.0,
+    475.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "ADDITIONAL AUTHORISATION\nUNDER EXISTING UNIFIED LICENSE\nAGREEMENT NO. 20-430/2014-AS-I/39 DATED 16.10.2014."
+  },
+  {
+   "bbox": [
+    359.0,
+    522.0,
+    2151.0,
+    800.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "This Additional authorisation under Unified License is made on 08th February, 2024 between the President of India acting through Mr. Dileep Singh Sengar, Under Secretary (AS), Department of Telecommunications (DoT), Sanchar Bhawan, 20, Ashoka Road, New Delhi-110001 (hereinafter called the Licensor) of the FIRST PARTY."
+  },
+  {
+   "bbox": [
+    1202.0,
+    795.0,
+    1318.0,
+    844.0
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "AND"
+  },
+  {
+   "bbox": [
+    364.0,
+    855.0,
+    2156.0,
+    1292.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "M/s Bharti Airtel Limited, a company registered under the Companies Act, 1956, having its registered office at Airtel Center, Plot No.16, Udyog Vihar, Phase – IV, Gurugram, Haryana-122015, acting through Mr Rahul Vatts, Chief Regulatory Officer, the authorised signatory (hereinafter called the Licensee which expression shall, unless repugnant to the context, include its successor in business, administrators, liquidators and assigns or legal representatives) of the SECOND PARTY."
+  },
+  {
+   "bbox": [
+    367.0,
+    1352.0,
+    2162.0,
+    1916.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "WHEREAS by virtue of the provisions of Section 4 of the Indian Telegraph Act, 1885, the Licensor enjoys exclusive privilege to grant License for telecom services and the Licensee has requested the Licensor for grant of Unified License with authorization for providing services under Chapter VIII, IX, X, XI and XIV. Part-II of the Schedule of the Unified License in the service areas as mentioned in the Table below. Whereupon and in pursuance to the said request, the Licensor has agreed to grant Unified License with authorization for provision of services as per terms and conditions described in the Schedule to the Unified License Agreement, Part-I and Chapter VIII, IX, X, XI and XIV of Part II for services and service areas as detailed below:"
+  },
+  {
+   "bbox": [
+    183.0,
+    3000.0,
+    454.0,
+    3230.0
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "obelion\nobelion"
+  },
+  {
+   "bbox": [
+    360.0,
+    1927.0,
+    2181.0,
+    2954.0
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Service | Service Area | Chapter of the PART-II of Schedule | Date of authorisation\n1 | Access Services | Delhi | Chapter-VIII | 29.11.2014\n2 | Access Services | Kolkata | Chapter-VIII | 30.11.2014\n3 | ISP Category ‘A’ | National | Chapter IX | 03.03.2014\n4. | VSAT-CUG | National | Chapter-XIV | 15.09.2014\n5 | Access Services | Andhra Pradesh | Chapter-VIII | 12.12.2015\n6. | Access Services | Himachal Pradesh | Chapter-VIII | 12.12.2015\n7 | Access Services | Punjab | Chapter-VIII | 12.12.2015\n8 | Access Services | Karnataka | Chapter-VIII | 15.02.2016\n9 | Access Services | Tamil Nadu | Chapter-VIII | 28.09.2021"
+  },
+  {
+   "bbox": [
+    1991.0,
+    2988.0,
+    2331.0,
+    3405.0
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    1058.0,
+    2998.0,
+    1339.0,
+    3200.0
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (2480 x 3507)",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "fbc1bc3ef2b918c45150e4caf1cd78ea70e1f373617151df7d453913b4a2c4d0",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    596.0,
+    300.0,
+    1908.0,
+    475.0
+   ],
+   "label": "doc_title",
+   "score": 0.726
+  },
+  {
+   "bbox": [
+    359.0,
+    522.0,
+    2151.0,
+    800.0
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    1202.0,
+    795.0,
+    1318.0,
+    844.0
+   ],
+   "label": "paragraph_title",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    364.0,
+    855.0,
+    2156.0,
+    1292.0
+   ],
+   "label": "text",
+   "score": 0.997
+  },
+  {
+   "bbox": [
+    367.0,
+    1352.0,
+    2162.0,
+    1916.0
+   ],
+   "label": "text",
+   "score": 0.996
+  },
+  {
+   "bbox": [
+    360.0,
+    1927.0,
+    2181.0,
+    2954.0
+   ],
+   "label": "table",
+   "score": 0.996
+  },
+  {
+   "bbox": [
+    183.0,
+    3000.0,
+    454.0,
+    3230.0
+   ],
+   "label": "text",
+   "score": 0.459
+  },
+  {
+   "bbox": [
+    1058.0,
+    2998.0,
+    1339.0,
+    3200.0
+   ],
+   "label": "image",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    1991.0,
+    2988.0,
+    2331.0,
+    3405.0
+   ],
+   "label": "image",
+   "score": 0.479
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 246,
+ "page_id": "c5fbca510b61714a-p0246",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    360.0,
+    1927.0,
+    2181.0,
+    2954.0
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Sl. No.</td><td>Service</td><td>Service Area</td><td>Chapter of the PART-II of Schedule</td><td>Date of authorisation</td></tr><tr><td>1</td><td>Access Services</td><td>Delhi</td><td>Chapter-VIII</td><td>29.11.2014</td></tr><tr><td>2</td><td>Access Services</td><td>Kolkata</td><td>Chapter-VIII</td><td>30.11.2014</td></tr><tr><td>3</td><td>ISP Category ‘A’</td><td>National</td><td>Chapter IX</td><td>03.03.2014</td></tr><tr><td>4.</td><td>VSAT-CUG</td><td>National</td><td>Chapter-XIV</td><td>15.09.2014</td></tr><tr><td>5</td><td>Access Services</td><td>Andhra Pradesh</td><td>Chapter-VIII</td><td>12.12.2015</td></tr><tr><td>6.</td><td>Access Services</td><td>Himachal Pradesh</td><td>Chapter-VIII</td><td>12.12.2015</td></tr><tr><td>7</td><td>Access Services</td><td>Punjab</td><td>Chapter-VIII</td><td>12.12.2015</td></tr><tr><td>8</td><td>Access Services</td><td>Karnataka</td><td>Chapter-VIII</td><td>15.02.2016</td></tr><tr><td>9</td><td>Access Services</td><td>Tamil Nadu</td><td>Chapter-VIII</td><td>28.09.2021</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter of the PART-II of Schedule"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of authorisation"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Delhi"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29.11.2014"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kolkata"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30.11.2014"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP Category ‘A’"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "National"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter IX"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "03.03.2014"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "VSAT-CUG"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "National"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-XIV"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15.09.2014"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Andhra Pradesh"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.12.2015"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Himachal Pradesh"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.12.2015"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Punjab"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.12.2015"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Karnataka"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15.02.2016"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tamil Nadu"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "ADDITIONAL AUTHORISATION\nUNDER EXISTING UNIFIED LICENSE\nAGREEMENT NO. 20-430/2014-AS-I/39 DATED 16.10.2014.\nThis Additional authorisation under Unified License is made on 08th February, 2024 between the President of India acting through Mr. Dileep Singh Sengar, Under Secretary (AS), Department of Telecommunications (DoT), Sanchar Bhawan, 20, Ashoka Road, New Delhi-110001 (hereinafter called the Licensor) of the FIRST PARTY.\nAND\nM/s Bharti Airtel Limited, a company registered under the Companies Act, 1956, having its registered office at Airtel Center, Plot No.16, Udyog Vihar, Phase – IV, Gurugram, Haryana-122015, acting through Mr Rahul Vatts, Chief Regulatory Officer, the authorised signatory (hereinafter called the Licensee which expression shall, unless repugnant to the context, include its successor in business, administrators, liquidators and assigns or legal representatives) of the SECOND PARTY.\nWHEREAS by virtue of the provisions of Section 4 of the Indian Telegraph Act, 1885, the Licensor enjoys exclusive privilege to grant License for telecom services and the Licensee has requested the Licensor for grant of Unified License with authorization for providing services under Chapter VIII, IX, X, XI and XIV. Part-II of the Schedule of the Unified License in the service areas as mentioned in the Table below. Whereupon and in pursuance to the said request, the Licensor has agreed to grant Unified License with authorization for provision of services as per terms and conditions described in the Schedule to the Unified License Agreement, Part-I and Chapter VIII, IX, X, XI and XIV of Part II for services and service areas as detailed below:\nobelion\nobelion\nSl. No. | Service | Service Area | Chapter of the PART-II of Schedule | Date of authorisation\n1 | Access Services | Delhi | Chapter-VIII | 29.11.2014\n2 | Access Services | Kolkata | Chapter-VIII | 30.11.2014\n3 | ISP Category ‘A’ | National | Chapter IX | 03.03.2014\n4. | VSAT-CUG | National | Chapter-XIV | 15.09.2014\n5 | Access Services | Andhra Pradesh | Chapter-VIII | 12.12.2015\n6. | Access Services | Himachal Pradesh | Chapter-VIII | 12.12.2015\n7 | Access Services | Punjab | Chapter-VIII | 12.12.2015\n8 | Access Services | Karnataka | Chapter-VIII | 15.02.2016\n9 | Access Services | Tamil Nadu | Chapter-VIII | 28.09.2021\n\n"
+}

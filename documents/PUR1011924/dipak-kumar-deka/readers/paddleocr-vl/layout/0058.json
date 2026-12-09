@@ -1,0 +1,177 @@
+{
+ "answer_key": "7f2e595e8e6ee917d5bb48d185bc744174d1c1f38e09650197c20cbc804e6d4b",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    0.0,
+    25.44,
+    29.27,
+    122.62
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "nt of repay\nor deposit or advance"
+  },
+  {
+   "bbox": [
+    271.83,
+    742.9,
+    356.04,
+    820.64
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "HAYAN OMAH CO\nPHCO\nDCRCAE\n(ASSAM)\nCHARTERED ACCOUNT"
+  },
+  {
+   "bbox": [
+    1.2,
+    21.84,
+    562.61,
+    778.17
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "35 | a) | in the case of a trading concern, give quantitative details of principal items of goods traded :"
+  },
+  {
+   "bbox": [
+    470.72,
+    796.65,
+    557.81,
+    826.16
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "Propnetor\nMia Dipak Kumar Daka\nPurabangla, Lembulan\nSolaghat Jatam - 7004"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c00e77ce9d46582f7207ab81a554c9953e545a2f48c39c238559f4e43c2ebf41",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    0.0,
+    25.44,
+    29.27,
+    122.62
+   ],
+   "label": "seal",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    1.2,
+    21.84,
+    562.61,
+    778.17
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    301.34,
+    548.3,
+    366.36,
+    638.04
+   ],
+   "label": "seal",
+   "score": 0.66
+  },
+  {
+   "bbox": [
+    4.8,
+    665.63,
+    559.49,
+    777.21
+   ],
+   "label": "table",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    271.83,
+    742.9,
+    356.04,
+    820.64
+   ],
+   "label": "seal",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    470.72,
+    796.65,
+    557.81,
+    826.16
+   ],
+   "label": "footer",
+   "score": 0.884
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 58,
+ "page_id": "85999b0380b67fee-p0058",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    1.2,
+    21.84,
+    562.61,
+    778.17
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>35</td><td>a)</td><td colspan=\"2\">in the case of a trading concern, give quantitative details of principal items of goods traded :</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "in the case of a trading concern, give quantitative details of principal items of goods traded :"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "nt of repay\nor deposit or advance\nHAYAN OMAH CO\nPHCO\nDCRCAE\n(ASSAM)\nCHARTERED ACCOUNT\n35 | a) | in the case of a trading concern, give quantitative details of principal items of goods traded :\nPropnetor\nMia Dipak Kumar Daka\nPurabangla, Lembulan\nSolaghat Jatam - 7004"
+}

@@ -1,0 +1,255 @@
+{
+ "answer_key": "0b569e491685ffefbc483b16c17081f56ac9304a2df6f3e7a28e8ed542101d20",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    66.94,
+    277.39,
+    528.3,
+    336.9
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "It may please be noted that the Terms and Conditions mentioned above are only a partial extract of some of the important Terms and Conditions of the RFP/Corrigendum's. In case of any ambiguity, the terms and conditions of the RFP/Corrigendum's will take precedence"
+  },
+  {
+   "bbox": [
+    67.42,
+    352.49,
+    450.33,
+    367.13
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "3. Please acknowledge receipt and confirm having accepted the order."
+  },
+  {
+   "bbox": [
+    67.66,
+    405.04,
+    186.42,
+    470.55
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Yours faithfully,\n(as Canda)"
+  },
+  {
+   "bbox": [
+    68.14,
+    472.47,
+    207.05,
+    486.15
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Depütý General Manager"
+  },
+  {
+   "bbox": [
+    67.42,
+    485.91,
+    269.19,
+    501.02
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "(IT-Networking and Communication)"
+  },
+  {
+   "bbox": [
+    67.9,
+    501.98,
+    111.56,
+    514.94
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Encl:aa"
+  },
+  {
+   "bbox": [
+    63.1,
+    110.62,
+    535.98,
+    263.95
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "14 | DDoS attack detection and protection (scrubbing) facility | The ISP shall provide DDoS attack detection and protection (scrubbing) facility to the bank and filter the traffic as per banks requirement, which is as under: a. For bandwidth below 2 Gbps, 10 times of the bandwidth procured b. For bandwidth from 2 Gbps-Upto 6 Gbps: 60 Gbps c. For bandwidth above 6 Gbps: 10 times of the bandwidth procured"
+  },
+  {
+   "bbox": [
+    265.59,
+    713.86,
+    332.05,
+    766.65
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "d06088a875169bfaa4932b7f4cac586975abd08c22265f632d78993ca784af1c",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    63.1,
+    110.62,
+    535.98,
+    263.95
+   ],
+   "label": "table",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    66.94,
+    277.39,
+    528.3,
+    336.9
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    67.42,
+    352.49,
+    450.33,
+    367.13
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    67.18,
+    409.12,
+    147.31,
+    425.68
+   ],
+   "label": "text",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    67.66,
+    405.04,
+    186.42,
+    470.55
+   ],
+   "label": "text",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    68.14,
+    472.47,
+    207.05,
+    486.15
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    67.42,
+    485.91,
+    269.19,
+    501.02
+   ],
+   "label": "text",
+   "score": 0.676
+  },
+  {
+   "bbox": [
+    67.9,
+    501.98,
+    111.56,
+    514.94
+   ],
+   "label": "text",
+   "score": 0.806
+  },
+  {
+   "bbox": [
+    265.59,
+    713.86,
+    332.05,
+    766.65
+   ],
+   "label": "image",
+   "score": 0.675
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 44,
+ "page_id": "c5fbca510b61714a-p0044",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    63.1,
+    110.62,
+    535.98,
+    263.95
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>14</td><td>DDoS attack detection and protection (scrubbing) facility</td><td>The ISP shall provide DDoS attack detection and protection (scrubbing) facility to the bank and filter the traffic as per banks requirement, which is as under: a. For bandwidth below 2 Gbps, 10 times of the bandwidth procured b. For bandwidth from 2 Gbps-Upto 6 Gbps: 60 Gbps c. For bandwidth above 6 Gbps: 10 times of the bandwidth procured</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DDoS attack detection and protection (scrubbing) facility"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The ISP shall provide DDoS attack detection and protection (scrubbing) facility to the bank and filter the traffic as per banks requirement, which is as under: a. For bandwidth below 2 Gbps, 10 times of the bandwidth procured b. For bandwidth from 2 Gbps-Upto 6 Gbps: 60 Gbps c. For bandwidth above 6 Gbps: 10 times of the bandwidth procured"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "It may please be noted that the Terms and Conditions mentioned above are only a partial extract of some of the important Terms and Conditions of the RFP/Corrigendum's. In case of any ambiguity, the terms and conditions of the RFP/Corrigendum's will take precedence\n3. Please acknowledge receipt and confirm having accepted the order.\nYours faithfully,\n(as Canda)\nDepütý General Manager\n(IT-Networking and Communication)\nEncl:aa\n14 | DDoS attack detection and protection (scrubbing) facility | The ISP shall provide DDoS attack detection and protection (scrubbing) facility to the bank and filter the traffic as per banks requirement, which is as under: a. For bandwidth below 2 Gbps, 10 times of the bandwidth procured b. For bandwidth from 2 Gbps-Upto 6 Gbps: 60 Gbps c. For bandwidth above 6 Gbps: 10 times of the bandwidth procured\n"
+}

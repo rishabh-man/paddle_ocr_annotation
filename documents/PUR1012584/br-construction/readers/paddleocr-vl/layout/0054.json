@@ -1,0 +1,1135 @@
+{
+ "answer_key": "526f8b94e2d251a71cc847b488fcf4c17ea3eeaaed88e839d8e9ce77506de777",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    64.08,
+    177.36,
+    257.76,
+    210.96
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "spreading of approved fine river sand\nin cable trench as per the direction of\nEngineer-in-charge."
+  },
+  {
+   "bbox": [
+    63.12,
+    513.6,
+    263.52,
+    643.68
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "00660 CEL1002600 60.000\nHORIZONTAL DRILLINGMaking horizontal\nbore/ drill for roads at different\nlocation. Jobincludes pipe coupling &\ncutting, insert the pipe through both\nside of the road and make it as original\n(GI pipe, MS pipe from 2 to 8\nmeterlong) (horizontal drilling). GI /\nMS pipe supply shall be in thescope of\nIOCL transportation of the pipe from\nstores/ site to worksite shall be in\nthe scope of the contractor."
+  },
+  {
+   "bbox": [
+    340.8,
+    702.72,
+    473.28,
+    747.6
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "M.S.B.R. CONSTRUCTION\nPARTIVER\n18\n18/30"
+  },
+  {
+   "bbox": [
+    61.68,
+    67.44,
+    442.08,
+    94.08
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Vendor No. 11106446 | W. M. Ma, 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017"
+  },
+  {
+   "bbox": [
+    63.84,
+    130.08,
+    463.68,
+    160.08
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    283.92,
+    174.48,
+    460.08,
+    223.2
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "SIXTEEN | \nPAISE FORTY-ONE | THOUSAND ONE\nONLY | HUNDRED TWO &\n | PAISE FIFTY ONLY"
+  },
+  {
+   "bbox": [
+    63.12,
+    227.52,
+    472.56,
+    352.8
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "00640 CEL0600200 | 50.000 | M3 | 147.15 | 7,357.50\nREMOVAL OF SAND FROM CABLE | Rs.ONE HUNDRED | Rs.SEVEN\nIRENCHRemoval of sand from cable trench | FORTY-SEVEN & | THOUSAND THREE\nwithout any damage to the cable and | PAISE FIFTEEN | HUNDRED\ndisposing it within a lead of 50 | ONLY | FIFTY-SEVEN &\nmeteres or putting it backinto the same |  | PAISE FIFTY ONLY\ntrench or in a new cable trench as per |  | \ndrawing withina lead of 50 meteres all |  | \ncomplete with labour and materials as |  | \nper thedirection of the |  | \nEngineer-in-Charge. |  | "
+  },
+  {
+   "bbox": [
+    61.92,
+    358.8,
+    472.08,
+    505.68
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "00650 CEL0600300 | 100.000 | M2 | 50.77 | 5,077.00\nREMOVAL OF RCC SLAB UPTO 150 MM | Rs.FIFTY & | Rs.FIVE\nTHICKREMOVAL OF RCC slab upto 150 mm | PAISE | THOUSAND\nthick and of any size placedabove the cable trench, handling carefully without any damage ofthe slab and cable beneath it and keeping it back in position afterlaying / removing the cable and sealing the same between RCCovers with cement & sand. job complete in all respect with laboursand materials and as per direction of engineer-in-charge. | SEVENTY-SEVEN ONLY | SEVENTY-SEVEN ONLY"
+  },
+  {
+   "bbox": [
+    277.2,
+    511.92,
+    469.44,
+    578.64
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "M | 779.76 | 46,785.60\n | Rs.SEVEN | Rs.FORTY-SIX\n | HUNDRED | THOUSAND SEVEN\n | SEVENTY-NINE & | HUNDRED\n | PAISE | EIGHTY-FIVE &\n | SEVENTY-SIX ONLY | PAISE SIXTY ONLY"
+  },
+  {
+   "bbox": [
+    62.64,
+    648.96,
+    472.32,
+    700.32
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "00670 CEL0101500 | 150.000 | EA | 343.10 | 51,465.00\nSUPPLYING AND FIXING OF GI ROUTE | Rs.THREE | Rs.FIFTY-ONE\nMARKERSupplying cable route marker | HUNDRED | THOUSAND FOUR\nwith 10 cm x 10 cm x 5 mm thick Giplate | FORTY-THREE & | HUNDRED"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "5fb7a1d393f73003a5a5abbb7ecc42a315440cf920a2267e03767aad94191a52",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    63.36,
+    70.8,
+    135.12,
+    80.4
+   ],
+   "label": "header",
+   "score": 0.44
+  },
+  {
+   "bbox": [
+    62.88,
+    68.88,
+    186.0,
+    91.44
+   ],
+   "label": "header",
+   "score": 0.638
+  },
+  {
+   "bbox": [
+    64.56,
+    81.12,
+    185.28,
+    90.48
+   ],
+   "label": "header",
+   "score": 0.366
+  },
+  {
+   "bbox": [
+    61.68,
+    67.44,
+    442.08,
+    94.08
+   ],
+   "label": "table",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    331.92,
+    66.72,
+    443.76,
+    95.52
+   ],
+   "label": "table",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    334.08,
+    69.36,
+    406.56,
+    92.16
+   ],
+   "label": "header",
+   "score": 0.488
+  },
+  {
+   "bbox": [
+    63.84,
+    130.08,
+    463.68,
+    160.08
+   ],
+   "label": "table",
+   "score": 0.739
+  },
+  {
+   "bbox": [
+    427.68,
+    134.64,
+    462.72,
+    145.68
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    64.08,
+    177.36,
+    257.76,
+    210.96
+   ],
+   "label": "text",
+   "score": 0.481
+  },
+  {
+   "bbox": [
+    286.32,
+    176.64,
+    367.2,
+    214.32
+   ],
+   "label": "text",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    283.92,
+    174.48,
+    460.08,
+    223.2
+   ],
+   "label": "table",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    371.76,
+    176.64,
+    458.64,
+    222.72
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    63.36,
+    230.16,
+    265.2,
+    350.4
+   ],
+   "label": "text",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    63.12,
+    227.52,
+    472.56,
+    352.8
+   ],
+   "label": "table",
+   "score": 0.437
+  },
+  {
+   "bbox": [
+    285.12,
+    229.44,
+    472.32,
+    297.6
+   ],
+   "label": "table",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    62.88,
+    361.68,
+    265.44,
+    502.8
+   ],
+   "label": "text",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    61.92,
+    358.8,
+    472.08,
+    505.68
+   ],
+   "label": "table",
+   "score": 0.428
+  },
+  {
+   "bbox": [
+    277.44,
+    359.76,
+    471.6,
+    417.84
+   ],
+   "label": "table",
+   "score": 0.653
+  },
+  {
+   "bbox": [
+    63.6,
+    513.84,
+    264.0,
+    584.88
+   ],
+   "label": "text",
+   "score": 0.376
+  },
+  {
+   "bbox": [
+    63.12,
+    513.6,
+    263.52,
+    643.68
+   ],
+   "label": "text",
+   "score": 0.447
+  },
+  {
+   "bbox": [
+    63.6,
+    586.8,
+    258.96,
+    643.92
+   ],
+   "label": "text",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    277.68,
+    514.08,
+    287.28,
+    523.2
+   ],
+   "label": "figure_title",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    277.2,
+    511.92,
+    469.44,
+    578.64
+   ],
+   "label": "table",
+   "score": 0.764
+  },
+  {
+   "bbox": [
+    63.12,
+    651.6,
+    263.52,
+    699.12
+   ],
+   "label": "text",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    62.64,
+    648.96,
+    472.32,
+    700.32
+   ],
+   "label": "table",
+   "score": 0.613
+  },
+  {
+   "bbox": [
+    277.44,
+    653.52,
+    291.6,
+    663.36
+   ],
+   "label": "figure_title",
+   "score": 0.437
+  },
+  {
+   "bbox": [
+    277.68,
+    649.92,
+    473.04,
+    699.36
+   ],
+   "label": "table",
+   "score": 0.626
+  },
+  {
+   "bbox": [
+    344.16,
+    702.24,
+    421.68,
+    714.72
+   ],
+   "label": "text",
+   "score": 0.386
+  },
+  {
+   "bbox": [
+    340.8,
+    702.72,
+    473.28,
+    747.6
+   ],
+   "label": "text",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    441.6,
+    708.24,
+    474.0,
+    719.76
+   ],
+   "label": "text",
+   "score": 0.301
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 54,
+ "page_id": "8da967d430e3c03d-p0054",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    61.68,
+    67.44,
+    442.08,
+    94.08
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Vendor No. 11106446</td><td>W. M. Ma, 24976719</td></tr><tr><td>Contractor Name: B.R. CONSTRUCTION</td><td>Date: 12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vendor No. 11106446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "W. M. Ma, 24976719"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contractor Name: B.R. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date: 12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    63.84,
+    130.08,
+    463.68,
+    160.08
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    283.92,
+    174.48,
+    460.08,
+    223.2
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>SIXTEEN</td><td></td></tr><tr><td>PAISE FORTY-ONE</td><td>THOUSAND ONE</td></tr><tr><td>ONLY</td><td>HUNDRED TWO &amp;</td></tr><tr><td></td><td>PAISE FIFTY ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SIXTEEN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE FORTY-ONE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND ONE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED TWO &"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE FIFTY ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    63.12,
+    227.52,
+    472.56,
+    352.8
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>00640 CEL0600200</td><td>50.000</td><td>M3</td><td>147.15</td><td>7,357.50</td></tr><tr><td colspan=\"3\">REMOVAL OF SAND FROM CABLE</td><td>Rs.ONE HUNDRED</td><td>Rs.SEVEN</td></tr><tr><td colspan=\"3\">IRENCHRemoval of sand from cable trench</td><td>FORTY-SEVEN &amp;</td><td>THOUSAND THREE</td></tr><tr><td colspan=\"3\">without any damage to the cable and</td><td>PAISE FIFTEEN</td><td>HUNDRED</td></tr><tr><td colspan=\"3\">disposing it within a lead of 50</td><td>ONLY</td><td>FIFTY-SEVEN &amp;</td></tr><tr><td colspan=\"3\">meteres or putting it backinto the same</td><td></td><td>PAISE FIFTY ONLY</td></tr><tr><td colspan=\"3\">trench or in a new cable trench as per</td><td></td><td></td></tr><tr><td colspan=\"3\">drawing withina lead of 50 meteres all</td><td></td><td></td></tr><tr><td colspan=\"3\">complete with labour and materials as</td><td></td><td></td></tr><tr><td colspan=\"3\">per thedirection of the</td><td></td><td></td></tr><tr><td colspan=\"3\">Engineer-in-Charge.</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00640 CEL0600200"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "147.15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,357.50"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "REMOVAL OF SAND FROM CABLE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVEN"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "IRENCHRemoval of sand from cable trench"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FORTY-SEVEN &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND THREE"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "without any damage to the cable and"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE FIFTEEN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "disposing it within a lead of 50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIFTY-SEVEN &"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "meteres or putting it backinto the same"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE FIFTY ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "trench or in a new cable trench as per"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "drawing withina lead of 50 meteres all"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "complete with labour and materials as"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "per thedirection of the"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Engineer-in-Charge."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    61.92,
+    358.8,
+    472.08,
+    505.68
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>00650 CEL0600300</td><td>100.000</td><td>M2</td><td>50.77</td><td>5,077.00</td></tr><tr><td colspan=\"3\">REMOVAL OF RCC SLAB UPTO 150 MM</td><td>Rs.FIFTY &amp;</td><td>Rs.FIVE</td></tr><tr><td colspan=\"3\">THICKREMOVAL OF RCC slab upto 150 mm</td><td>PAISE</td><td>THOUSAND</td></tr><tr><td colspan=\"3\">thick and of any size placedabove the cable trench, handling carefully without any damage ofthe slab and cable beneath it and keeping it back in position afterlaying / removing the cable and sealing the same between RCCovers with cement &amp; sand. job complete in all respect with laboursand materials and as per direction of engineer-in-charge.</td><td>SEVENTY-SEVEN ONLY</td><td>SEVENTY-SEVEN ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00650 CEL0600300"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.77"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,077.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "REMOVAL OF RCC SLAB UPTO 150 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTY &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIVE"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "THICKREMOVAL OF RCC slab upto 150 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "thick and of any size placedabove the cable trench, handling carefully without any damage ofthe slab and cable beneath it and keeping it back in position afterlaying / removing the cable and sealing the same between RCCovers with cement & sand. job complete in all respect with laboursand materials and as per direction of engineer-in-charge."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SEVENTY-SEVEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SEVENTY-SEVEN ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    277.2,
+    511.92,
+    469.44,
+    578.64
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>M</td><td>779.76</td><td>46,785.60</td></tr><tr><td></td><td>Rs.SEVEN</td><td>Rs.FORTY-SIX</td></tr><tr><td></td><td>HUNDRED</td><td>THOUSAND SEVEN</td></tr><tr><td></td><td>SEVENTY-NINE &amp;</td><td>HUNDRED</td></tr><tr><td></td><td>PAISE</td><td>EIGHTY-FIVE &amp;</td></tr><tr><td></td><td>SEVENTY-SIX ONLY</td><td>PAISE SIXTY ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "779.76"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46,785.60"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVEN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FORTY-SIX"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND SEVEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SEVENTY-NINE &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EIGHTY-FIVE &"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SEVENTY-SIX ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE SIXTY ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    62.64,
+    648.96,
+    472.32,
+    700.32
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>00670 CEL0101500</td><td>150.000</td><td>EA</td><td>343.10</td><td>51,465.00</td></tr><tr><td colspan=\"3\">SUPPLYING AND FIXING OF GI ROUTE</td><td>Rs.THREE</td><td>Rs.FIFTY-ONE</td></tr><tr><td colspan=\"3\">MARKERSupplying cable route marker</td><td>HUNDRED</td><td>THOUSAND FOUR</td></tr><tr><td colspan=\"3\">with 10 cm x 10 cm x 5 mm thick Giplate</td><td>FORTY-THREE &amp;</td><td>HUNDRED</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00670 CEL0101500"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "343.10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51,465.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "SUPPLYING AND FIXING OF GI ROUTE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THREE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTY-ONE"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "MARKERSupplying cable route marker"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND FOUR"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "with 10 cm x 10 cm x 5 mm thick Giplate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FORTY-THREE &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "spreading of approved fine river sand\nin cable trench as per the direction of\nEngineer-in-charge.\n00660 CEL1002600 60.000\nHORIZONTAL DRILLINGMaking horizontal\nbore/ drill for roads at different\nlocation. Jobincludes pipe coupling &\ncutting, insert the pipe through both\nside of the road and make it as original\n(GI pipe, MS pipe from 2 to 8\nmeterlong) (horizontal drilling). GI /\nMS pipe supply shall be in thescope of\nIOCL transportation of the pipe from\nstores/ site to worksite shall be in\nthe scope of the contractor.\nM.S.B.R. CONSTRUCTION\nPARTIVER\n18\n18/30\nVendor No. 11106446 | W. M. Ma, 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \nSIXTEEN | \nPAISE FORTY-ONE | THOUSAND ONE\nONLY | HUNDRED TWO &\n | PAISE FIFTY ONLY\n00640 CEL0600200 | 50.000 | M3 | 147.15 | 7,357.50\nREMOVAL OF SAND FROM CABLE | Rs.ONE HUNDRED | Rs.SEVEN\nIRENCHRemoval of sand from cable trench | FORTY-SEVEN & | THOUSAND THREE\nwithout any damage to the cable and | PAISE FIFTEEN | HUNDRED\ndisposing it within a lead of 50 | ONLY | FIFTY-SEVEN &\nmeteres or putting it backinto the same |  | PAISE FIFTY ONLY\ntrench or in a new cable trench as per |  | \ndrawing withina lead of 50 meteres all |  | \ncomplete with labour and materials as |  | \nper thedirection of the |  | \nEngineer-in-Charge. |  | \n00650 CEL0600300 | 100.000 | M2 | 50.77 | 5,077.00\nREMOVAL OF RCC SLAB UPTO 150 MM | Rs.FIFTY & | Rs.FIVE\nTHICKREMOVAL OF RCC slab upto 150 mm | PAISE | THOUSAND\nthick and of any size placedabove the cable trench, handling carefully without any damage ofthe slab and cable beneath it and keeping it back in position afterlaying / removing the cable and sealing the same between RCCovers with cement & sand. job complete in all respect with laboursand materials and as per direction of engineer-in-charge. | SEVENTY-SEVEN ONLY | SEVENTY-SEVEN ONLY\nM | 779.76 | 46,785.60\n | Rs.SEVEN | Rs.FORTY-SIX\n | HUNDRED | THOUSAND SEVEN\n | SEVENTY-NINE & | HUNDRED\n | PAISE | EIGHTY-FIVE &\n | SEVENTY-SIX ONLY | PAISE SIXTY ONLY\n00670 CEL0101500 | 150.000 | EA | 343.10 | 51,465.00\nSUPPLYING AND FIXING OF GI ROUTE | Rs.THREE | Rs.FIFTY-ONE\nMARKERSupplying cable route marker | HUNDRED | THOUSAND FOUR\nwith 10 cm x 10 cm x 5 mm thick Giplate | FORTY-THREE & | HUNDRED"
+}

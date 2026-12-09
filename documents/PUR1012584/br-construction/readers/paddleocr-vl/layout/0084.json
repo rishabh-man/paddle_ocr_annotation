@@ -1,0 +1,828 @@
+{
+ "answer_key": "e63e10ccace3a22c3d91f134365f2435f4febbe4c9197c121d54665c38024894",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    67.44,
+    342.96,
+    78.0,
+    426.24
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "PAST EXPERIENCE"
+  },
+  {
+   "bbox": [
+    50.88,
+    64.32,
+    156.24,
+    175.68
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "OTARY\nRemarks\nRAJ PRAKSH\nJABRAL\nM.Com. LLB\nArea Bokkhal\nRegd. No.BKT-01\nGONT. OF R.TCSAM"
+  },
+  {
+   "bbox": [
+    491.52,
+    621.12,
+    530.4,
+    717.36
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "MIS B.R. CONSTRUCTION\nPARTNER"
+  },
+  {
+   "bbox": [
+    474.48,
+    425.04,
+    491.04,
+    496.32
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    478.56,
+    293.52,
+    523.68,
+    405.6
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "RAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokhakhat\nRegd. No: BKT-01\nDakhat Diet, Golaghat (Aecon)"
+  },
+  {
+   "bbox": [
+    73.68,
+    62.64,
+    475.2,
+    717.6
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "SL NO. | NAME OF WORK | POSTAL ADDRESS OF CLIENT & NAME OF OFFICER IN CHARGE | CONTRACT VALUE | ACTUAL START DATE | SCHEDE. COMPLY DATE | ACTUAL COMPLY DATE | REASON FOR DELAY, IF ANY | REMARKS, JUDICIAL AREAS (Bakshhat Regd, No. EKT-01)\n1 | Supply, construction of 11KV&LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries. | Assam State Electricity Board | 8,47,50,782.00 | 08.01.2009 | 19.10.2012 | 19.10.2012 | N/A | M Com, LLB Area Bakshhat Regd, No. EKT-01\n2 | Construction of 11KV Line, 11/0.4KV 25&63 KVA SS and LT Line for Electrification | Assam State Electricity Board | 29,69,926.00 | 30.05.2013 | 15.10.2013 | 15.10.2013 | N/A | OF\n3 | Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection | Assam State Electricity Board | 8,41,072.00 | 20.05.2014 | 20.08.2014 | 20.08.2014 |  | \n4 | Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection | Assam State Electricity Board | 29,15,877.00 | 20.05.2014 | 20.08.2014 | 20.08.2014 |  | \n5 | Supply, Construction of 11KV Line, LT line and inst. Of distribution transformer with service connection BPL beneficiaries. | Assam State Electricity Board | 1,57,22,528.00 | 16.11.2011 | 31.10.2013 | 31.10.2013 |  | \n6 | Supply, construction of 11KV&LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries. | Assam State Electricity Board | 15722528 | 16.12.2011 | 16.12.2012 | 13.09.2014 | Quantity Exceed | \n7 | Rural Electrification infrastructure and house hold electrification under RGGVY | Deomali Electrical Division, Annachal Pradesh | 3,20,57,600.00 | 19.04.2008 | 22.06.2013 | 22.06.2013 | N/A | \n8 | Repairing of earth pit at IOCL BGR | IOCL, Bongsigan | 34,79,933.18 | 11.08.2015 | 21.01.2016 | 21.01.2016 | N/A | \n9 | Electrical Enabling Work for INDMAX project W.O No.24976712/19 | IOCL, Bongaigaon Refinery Senior Electrical Engineer, Mr.Manish Chandel | 2,03,03,396.65 | 01.02.2017 | 12.07.2017 | 13.03.2018 | Modification in Work | \n10 | Electrical Work NRL Township (Revamp PH-1) | NRL, DGM Project, K.Sakla | 1,64,04,200.00 | 21.09.2018 | 21.03.2019 | 30.06.2019 | Front Not Available | Final Bill Is In Process\n11 | Electrical works for commissioning of Wax Pastillation Unit | NRL, Engineer In Charge (Electrical) Mr.Hari Bahadur Chetri | 4,32,42,913.80 | 04.05.2022 | 03.05.2023 | 15.09.2022 | 98% Work completed as per the instruction of EIC | "
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "1f08600624879856ffc31ce56cb0405f5b88e089c1c6e87c3c51695ff54e27b9",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    67.44,
+    342.96,
+    78.0,
+    426.24
+   ],
+   "label": "text",
+   "score": 0.522
+  },
+  {
+   "bbox": [
+    73.68,
+    62.64,
+    475.2,
+    717.6
+   ],
+   "label": "table",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    50.88,
+    64.32,
+    156.24,
+    175.68
+   ],
+   "label": "seal",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    489.36,
+    624.0,
+    504.0,
+    716.16
+   ],
+   "label": "text",
+   "score": 0.6
+  },
+  {
+   "bbox": [
+    491.52,
+    621.12,
+    530.4,
+    717.36
+   ],
+   "label": "text",
+   "score": 0.434
+  },
+  {
+   "bbox": [
+    474.48,
+    425.04,
+    491.04,
+    496.32
+   ],
+   "label": "text",
+   "score": 0.634
+  },
+  {
+   "bbox": [
+    481.92,
+    301.44,
+    494.64,
+    396.24
+   ],
+   "label": "text",
+   "score": 0.479
+  },
+  {
+   "bbox": [
+    502.56,
+    632.4,
+    515.76,
+    678.0
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    504.0,
+    626.16,
+    518.64,
+    713.52
+   ],
+   "label": "text",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    515.04,
+    620.64,
+    528.48,
+    710.64
+   ],
+   "label": "text",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    478.56,
+    293.52,
+    523.68,
+    405.6
+   ],
+   "label": "text",
+   "score": 0.394
+  },
+  {
+   "bbox": [
+    493.68,
+    296.4,
+    505.68,
+    398.64
+   ],
+   "label": "text",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    505.2,
+    314.64,
+    515.76,
+    381.12
+   ],
+   "label": "text",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    515.28,
+    291.6,
+    524.64,
+    409.44
+   ],
+   "label": "text",
+   "score": 0.464
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 84,
+ "page_id": "8da967d430e3c03d-p0084",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    73.68,
+    62.64,
+    475.2,
+    717.6
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>SL NO.</td><td>NAME OF WORK</td><td>POSTAL ADDRESS OF CLIENT &amp; NAME OF OFFICER IN CHARGE</td><td>CONTRACT VALUE</td><td>ACTUAL START DATE</td><td>SCHEDE. COMPLY DATE</td><td>ACTUAL COMPLY DATE</td><td>REASON FOR DELAY, IF ANY</td><td>REMARKS, JUDICIAL AREAS (Bakshhat Regd, No. EKT-01)</td></tr><tr><td>1</td><td>Supply, construction of 11KV&amp;LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries.</td><td>Assam State Electricity Board</td><td>8,47,50,782.00</td><td>08.01.2009</td><td>19.10.2012</td><td>19.10.2012</td><td>N/A</td><td>M Com, LLB Area Bakshhat Regd, No. EKT-01</td></tr><tr><td>2</td><td>Construction of 11KV Line, 11/0.4KV 25&amp;63 KVA SS and LT Line for Electrification</td><td>Assam State Electricity Board</td><td>29,69,926.00</td><td>30.05.2013</td><td>15.10.2013</td><td>15.10.2013</td><td>N/A</td><td>OF</td></tr><tr><td>3</td><td>Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection</td><td>Assam State Electricity Board</td><td>8,41,072.00</td><td>20.05.2014</td><td>20.08.2014</td><td>20.08.2014</td><td></td><td></td></tr><tr><td>4</td><td>Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection</td><td>Assam State Electricity Board</td><td>29,15,877.00</td><td>20.05.2014</td><td>20.08.2014</td><td>20.08.2014</td><td></td><td></td></tr><tr><td>5</td><td>Supply, Construction of 11KV Line, LT line and inst. Of distribution transformer with service connection BPL beneficiaries.</td><td>Assam State Electricity Board</td><td>1,57,22,528.00</td><td>16.11.2011</td><td>31.10.2013</td><td>31.10.2013</td><td></td><td></td></tr><tr><td>6</td><td>Supply, construction of 11KV&amp;LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries.</td><td>Assam State Electricity Board</td><td>15722528</td><td>16.12.2011</td><td>16.12.2012</td><td>13.09.2014</td><td>Quantity Exceed</td><td></td></tr><tr><td>7</td><td>Rural Electrification infrastructure and house hold electrification under RGGVY</td><td>Deomali Electrical Division, Annachal Pradesh</td><td>3,20,57,600.00</td><td>19.04.2008</td><td>22.06.2013</td><td>22.06.2013</td><td>N/A</td><td></td></tr><tr><td>8</td><td>Repairing of earth pit at IOCL BGR</td><td>IOCL, Bongsigan</td><td>34,79,933.18</td><td>11.08.2015</td><td>21.01.2016</td><td>21.01.2016</td><td>N/A</td><td></td></tr><tr><td>9</td><td>Electrical Enabling Work for INDMAX project W.O No.24976712/19</td><td>IOCL, Bongaigaon Refinery Senior Electrical Engineer, Mr.Manish Chandel</td><td>2,03,03,396.65</td><td>01.02.2017</td><td>12.07.2017</td><td>13.03.2018</td><td>Modification in Work</td><td></td></tr><tr><td>10</td><td>Electrical Work NRL Township (Revamp PH-1)</td><td>NRL, DGM Project, K.Sakla</td><td>1,64,04,200.00</td><td>21.09.2018</td><td>21.03.2019</td><td>30.06.2019</td><td>Front Not Available</td><td>Final Bill Is In Process</td></tr><tr><td>11</td><td>Electrical works for commissioning of Wax Pastillation Unit</td><td>NRL, Engineer In Charge (Electrical) Mr.Hari Bahadur Chetri</td><td>4,32,42,913.80</td><td>04.05.2022</td><td>03.05.2023</td><td>15.09.2022</td><td>98% Work completed as per the instruction of EIC</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SL NO."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF WORK"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "POSTAL ADDRESS OF CLIENT & NAME OF OFFICER IN CHARGE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CONTRACT VALUE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ACTUAL START DATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SCHEDE. COMPLY DATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ACTUAL COMPLY DATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "REASON FOR DELAY, IF ANY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "REMARKS, JUDICIAL AREAS (Bakshhat Regd, No. EKT-01)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply, construction of 11KV&LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,47,50,782.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08.01.2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19.10.2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19.10.2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N/A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M Com, LLB Area Bakshhat Regd, No. EKT-01"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of 11KV Line, 11/0.4KV 25&63 KVA SS and LT Line for Electrification"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,69,926.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30.05.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15.10.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15.10.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N/A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "OF"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,41,072.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.05.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.08.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.08.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,15,877.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.05.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.08.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.08.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply, Construction of 11KV Line, LT line and inst. Of distribution transformer with service connection BPL beneficiaries."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,57,22,528.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16.11.2011"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.10.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.10.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply, construction of 11KV&LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam State Electricity Board"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15722528"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16.12.2011"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16.12.2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13.09.2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity Exceed"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rural Electrification infrastructure and house hold electrification under RGGVY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deomali Electrical Division, Annachal Pradesh"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,20,57,600.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19.04.2008"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22.06.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22.06.2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N/A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Repairing of earth pit at IOCL BGR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IOCL, Bongsigan"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34,79,933.18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11.08.2015"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21.01.2016"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21.01.2016"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N/A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical Enabling Work for INDMAX project W.O No.24976712/19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IOCL, Bongaigaon Refinery Senior Electrical Engineer, Mr.Manish Chandel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,03,03,396.65"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01.02.2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.07.2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13.03.2018"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Modification in Work"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical Work NRL Township (Revamp PH-1)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL, DGM Project, K.Sakla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,64,04,200.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21.09.2018"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21.03.2019"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30.06.2019"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Front Not Available"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Final Bill Is In Process"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical works for commissioning of Wax Pastillation Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL, Engineer In Charge (Electrical) Mr.Hari Bahadur Chetri"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,32,42,913.80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "04.05.2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "03.05.2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15.09.2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "98% Work completed as per the instruction of EIC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "PAST EXPERIENCE\nOTARY\nRemarks\nRAJ PRAKSH\nJABRAL\nM.Com. LLB\nArea Bokkhal\nRegd. No.BKT-01\nGONT. OF R.TCSAM\nMIS B.R. CONSTRUCTION\nPARTNER\nATTESTED\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokhakhat\nRegd. No: BKT-01\nDakhat Diet, Golaghat (Aecon)\nSL NO. | NAME OF WORK | POSTAL ADDRESS OF CLIENT & NAME OF OFFICER IN CHARGE | CONTRACT VALUE | ACTUAL START DATE | SCHEDE. COMPLY DATE | ACTUAL COMPLY DATE | REASON FOR DELAY, IF ANY | REMARKS, JUDICIAL AREAS (Bakshhat Regd, No. EKT-01)\n1 | Supply, construction of 11KV&LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries. | Assam State Electricity Board | 8,47,50,782.00 | 08.01.2009 | 19.10.2012 | 19.10.2012 | N/A | M Com, LLB Area Bakshhat Regd, No. EKT-01\n2 | Construction of 11KV Line, 11/0.4KV 25&63 KVA SS and LT Line for Electrification | Assam State Electricity Board | 29,69,926.00 | 30.05.2013 | 15.10.2013 | 15.10.2013 | N/A | OF\n3 | Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection | Assam State Electricity Board | 8,41,072.00 | 20.05.2014 | 20.08.2014 | 20.08.2014 |  | \n4 | Construction of 11KV Line, LT3 ph-4 wire line and inst. Of new distribution transformer with service connection | Assam State Electricity Board | 29,15,877.00 | 20.05.2014 | 20.08.2014 | 20.08.2014 |  | \n5 | Supply, Construction of 11KV Line, LT line and inst. Of distribution transformer with service connection BPL beneficiaries. | Assam State Electricity Board | 1,57,22,528.00 | 16.11.2011 | 31.10.2013 | 31.10.2013 |  | \n6 | Supply, construction of 11KV&LT Line installation of Distribution Transformer and providing service connections to BPL beneficiaries. | Assam State Electricity Board | 15722528 | 16.12.2011 | 16.12.2012 | 13.09.2014 | Quantity Exceed | \n7 | Rural Electrification infrastructure and house hold electrification under RGGVY | Deomali Electrical Division, Annachal Pradesh | 3,20,57,600.00 | 19.04.2008 | 22.06.2013 | 22.06.2013 | N/A | \n8 | Repairing of earth pit at IOCL BGR | IOCL, Bongsigan | 34,79,933.18 | 11.08.2015 | 21.01.2016 | 21.01.2016 | N/A | \n9 | Electrical Enabling Work for INDMAX project W.O No.24976712/19 | IOCL, Bongaigaon Refinery Senior Electrical Engineer, Mr.Manish Chandel | 2,03,03,396.65 | 01.02.2017 | 12.07.2017 | 13.03.2018 | Modification in Work | \n10 | Electrical Work NRL Township (Revamp PH-1) | NRL, DGM Project, K.Sakla | 1,64,04,200.00 | 21.09.2018 | 21.03.2019 | 30.06.2019 | Front Not Available | Final Bill Is In Process\n11 | Electrical works for commissioning of Wax Pastillation Unit | NRL, Engineer In Charge (Electrical) Mr.Hari Bahadur Chetri | 4,32,42,913.80 | 04.05.2022 | 03.05.2023 | 15.09.2022 | 98% Work completed as per the instruction of EIC | "
+}

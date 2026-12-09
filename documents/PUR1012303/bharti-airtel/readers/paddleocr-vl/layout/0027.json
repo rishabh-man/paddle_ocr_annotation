@@ -1,0 +1,303 @@
+{
+ "answer_key": "1ff88da2d8e53689a2ed381291b4c8cca62f1d54556e8aae780df592355bf6f7",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    193.85,
+    114.22,
+    392.75,
+    130.3
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "To Whomsoever It May Concern"
+  },
+  {
+   "bbox": [
+    417.22,
+    130.78,
+    519.19,
+    145.65
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date: 08.06.2026"
+  },
+  {
+   "bbox": [
+    65.26,
+    193.88,
+    519.43,
+    226.52
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Subject: Completion Certificate for Purchase Order\nCO/ITD/CNW/PO/1883/PO/PO1/2022-23 dated 03.03.2023"
+  },
+  {
+   "bbox": [
+    63.58,
+    258.19,
+    519.19,
+    324.42
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "This is to certify that M/s Bharti Airtel Limited has successfully completed the project \"Providing Internet Connectivity with DDOS Services\" in bank DC and DR in accordance with the scope of work defined under the above-mentioned purchase order."
+  },
+  {
+   "bbox": [
+    63.82,
+    354.65,
+    518.47,
+    405.04
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "The services were provided for the period from 29th Aug 2023 to 31st Dec 2025 and the performance of M/s Bharti Airtel Limited was found satisfactory throughout the contract period."
+  },
+  {
+   "bbox": [
+    63.34,
+    435.52,
+    518.23,
+    469.83
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "This certificate is being issued at the request of M/s Bharti Airtel Limited for submission as part of their bid documentation to Numaligarh Refinery Limited."
+  },
+  {
+   "bbox": [
+    64.06,
+    499.83,
+    160.99,
+    515.66
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Yours Faithfully,"
+  },
+  {
+   "bbox": [
+    86.13,
+    496.95,
+    180.9,
+    561.25
+   ],
+   "id": "p008",
+   "label": "seal",
+   "order": 8,
+   "text": "KONMA BANK\nकोंक/C.O.\nआई  डी/ITD\n000 001"
+  },
+  {
+   "bbox": [
+    63.34,
+    547.82,
+    203.93,
+    561.49
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Name: Ravinder Kumar"
+  },
+  {
+   "bbox": [
+    63.34,
+    562.93,
+    227.44,
+    579.25
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Designation: Chief Manager"
+  },
+  {
+   "bbox": [
+    244.24,
+    68.87,
+    343.32,
+    99.82
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    263.67,
+    711.46,
+    335.17,
+    768.81
+   ],
+   "id": "p012",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c5e7d83ef6f75741c3ffbc683e124595fc095e7013793083226a14abcbf5df42",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    244.24,
+    68.87,
+    343.32,
+    99.82
+   ],
+   "label": "header_image",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    193.85,
+    114.22,
+    392.75,
+    130.3
+   ],
+   "label": "doc_title",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    417.22,
+    130.78,
+    519.19,
+    145.65
+   ],
+   "label": "text",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    65.26,
+    193.88,
+    519.43,
+    226.52
+   ],
+   "label": "text",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    63.58,
+    258.19,
+    519.19,
+    324.42
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    63.82,
+    354.65,
+    518.47,
+    405.04
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    63.34,
+    435.52,
+    518.23,
+    469.83
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    64.06,
+    499.83,
+    160.99,
+    515.66
+   ],
+   "label": "text",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    86.13,
+    496.95,
+    180.9,
+    561.25
+   ],
+   "label": "seal",
+   "score": 0.855
+  },
+  {
+   "bbox": [
+    63.34,
+    547.82,
+    203.93,
+    561.49
+   ],
+   "label": "text",
+   "score": 0.802
+  },
+  {
+   "bbox": [
+    63.34,
+    562.93,
+    227.44,
+    579.25
+   ],
+   "label": "text",
+   "score": 0.871
+  },
+  {
+   "bbox": [
+    263.67,
+    711.46,
+    335.17,
+    768.81
+   ],
+   "label": "footer_image",
+   "score": 0.564
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 27,
+ "page_id": "c5fbca510b61714a-p0027",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "To Whomsoever It May Concern\nDate: 08.06.2026\nSubject: Completion Certificate for Purchase Order\nCO/ITD/CNW/PO/1883/PO/PO1/2022-23 dated 03.03.2023\nThis is to certify that M/s Bharti Airtel Limited has successfully completed the project \"Providing Internet Connectivity with DDOS Services\" in bank DC and DR in accordance with the scope of work defined under the above-mentioned purchase order.\nThe services were provided for the period from 29th Aug 2023 to 31st Dec 2025 and the performance of M/s Bharti Airtel Limited was found satisfactory throughout the contract period.\nThis certificate is being issued at the request of M/s Bharti Airtel Limited for submission as part of their bid documentation to Numaligarh Refinery Limited.\nYours Faithfully,\nKONMA BANK\nकोंक/C.O.\nआई  डी/ITD\n000 001\nName: Ravinder Kumar\nDesignation: Chief Manager\n\n"
+}

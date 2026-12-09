@@ -1,0 +1,583 @@
+{
+ "answer_key": "38e27a3fc96110de8a2ed6486bb740edb5d97e36eb3be9bd2d45a696adb16063",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    23.28,
+    290.6,
+    537.12,
+    315.56
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "* UDIN: Unique Document Identification Number for verification of authenticity of the CA certified Details at https://udin.icai.org/search-udin."
+  },
+  {
+   "bbox": [
+    22.56,
+    329.95,
+    540.0,
+    398.34
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Bidders to submit copies of audited profit & loss account for the last three financial years in support of annual turnovers \"or\" certification of annual turnovers for the last three financial years from a registered chartered accountant firm. The last three financial years mentioned above refers to immediate three preceding financial years wherever the original last bid submission date is after 31st December. In case of tenders having original last bid submission date up to 31st December and audited / CA certified turnover documents of the preceding financial year is not available, the audited / CA certified turnover documents of the three years prior to preceding financial year will be considered."
+  },
+  {
+   "bbox": [
+    23.04,
+    412.5,
+    540.48,
+    459.77
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Note: - The average annual turnover is calculated by adding the turnovers of 03 the specified years, divided by 03. If a Bidder does not submit the aforementioned financial statements for three specified years, then Average Annual Turnover will be calculated based on financial figures of only those specified years for which requisite financial statements are submitted. Turnover will be considered ‘0’ (Zero) for the year(s) for which requisite financial statements are not submitted."
+  },
+  {
+   "bbox": [
+    23.28,
+    474.17,
+    539.04,
+    499.13
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Audited Annual Report / financial statements needs to be accompanied with UDIN number, which is mandatory from July 2019 onwards. Any Financial Report which is issued after July 2019 onwards without UDIN shall not be considered for evaluation."
+  },
+  {
+   "bbox": [
+    24.0,
+    514.25,
+    140.88,
+    526.25
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "ILLUSTRATIVE EXAMPLE:-"
+  },
+  {
+   "bbox": [
+    40.56,
+    525.05,
+    546.24,
+    549.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "• If the due date for submission of bid is up to 31.12.2022; Say 31.12.2022 or before you may submit turnover documents for 19-20, 20-21, 21-22 \"OR\" 18-19, 19-20, 20-21 if 21-22 is not yet finalized."
+  },
+  {
+   "bbox": [
+    40.56,
+    558.16,
+    539.76,
+    581.92
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "• But, if the due date for submission of bid is after 31.12.2022; say 01.01.2023 or after you have to submit turnover documents for 19-20, 20-21, 21-22 only."
+  },
+  {
+   "bbox": [
+    19.44,
+    596.56,
+    406.8,
+    609.75
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "[The above is an example only and actual FYs shall depend on the actual due date for submission.]"
+  },
+  {
+   "bbox": [
+    32.4,
+    696.62,
+    121.92,
+    730.22
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "A.K. Damon\nName of Bidder"
+  },
+  {
+   "bbox": [
+    377.76,
+    658.23,
+    455.52,
+    734.78
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "KOLKATA\nMACHINEBRY MARTMODERN"
+  },
+  {
+   "bbox": [
+    294.96,
+    711.74,
+    538.56,
+    736.22
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "(Signature of the authorized signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    34.08,
+    66.47,
+    355.68,
+    80.63
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department"
+  },
+  {
+   "bbox": [
+    34.08,
+    81.59,
+    174.48,
+    94.07
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender No.: PUR1011604"
+  },
+  {
+   "bbox": [
+    472.08,
+    96.71,
+    540.96,
+    108.46
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 2.2"
+  },
+  {
+   "bbox": [
+    138.72,
+    122.38,
+    425.28,
+    138.22
+   ],
+   "id": "p015",
+   "label": "figure_title",
+   "order": null,
+   "text": "Average Annual Turnover Of Last Three Financial Years"
+  },
+  {
+   "bbox": [
+    30.0,
+    156.22,
+    545.52,
+    278.84
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No | Financial Year | Turnover | UDIN $^{*}$\n1 | 2024-25 | 1,72,30238.27 | 25053416BPTYBE653\n2 | 2023-24 | 17081209.15 | 24053416BKWDT3684\n3 | 2022-23 | 19942754.92 | 23053416BHBAHA8019\nAverage Annual Turnover: |  | "
+  },
+  {
+   "bbox": [
+    415.2,
+    801.01,
+    556.8,
+    812.76
+   ],
+   "id": "p017",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 20 of 76"
+  },
+  {
+   "bbox": [
+    8.16,
+    801.73,
+    47.04,
+    813.0
+   ],
+   "id": "p018",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "1aef5d191300cc6743e55d7584c7b8b21f0d8b8c0c9ac82f4d7754a1122ff51e",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    34.56,
+    67.43,
+    78.0,
+    79.19
+   ],
+   "label": "header",
+   "score": 0.509
+  },
+  {
+   "bbox": [
+    34.08,
+    66.47,
+    355.68,
+    80.63
+   ],
+   "label": "header",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    34.08,
+    81.59,
+    174.48,
+    94.07
+   ],
+   "label": "header",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    472.08,
+    96.71,
+    540.96,
+    108.46
+   ],
+   "label": "header",
+   "score": 0.776
+  },
+  {
+   "bbox": [
+    138.72,
+    122.38,
+    425.28,
+    138.22
+   ],
+   "label": "figure_title",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    30.0,
+    156.22,
+    545.52,
+    278.84
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    23.28,
+    290.6,
+    537.12,
+    315.56
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    22.56,
+    329.95,
+    540.0,
+    398.34
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    23.04,
+    412.5,
+    540.48,
+    459.77
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    23.28,
+    474.17,
+    539.04,
+    499.13
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    24.0,
+    514.25,
+    140.88,
+    526.25
+   ],
+   "label": "text",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    40.56,
+    525.05,
+    546.24,
+    549.52
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    40.56,
+    558.16,
+    539.76,
+    581.92
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    19.44,
+    596.56,
+    406.8,
+    609.75
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    33.12,
+    697.1,
+    121.44,
+    712.7
+   ],
+   "label": "text",
+   "score": 0.654
+  },
+  {
+   "bbox": [
+    32.4,
+    696.62,
+    121.92,
+    730.22
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    33.36,
+    717.74,
+    104.4,
+    729.98
+   ],
+   "label": "text",
+   "score": 0.65
+  },
+  {
+   "bbox": [
+    377.76,
+    658.23,
+    455.52,
+    734.78
+   ],
+   "label": "seal",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    294.96,
+    711.74,
+    538.56,
+    736.22
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    8.16,
+    801.73,
+    47.04,
+    813.0
+   ],
+   "label": "footer",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    415.2,
+    801.01,
+    556.8,
+    812.76
+   ],
+   "label": "footer",
+   "score": 0.967
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 36,
+ "page_id": "7605d34cd44d7082-p0036",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    30.0,
+    156.22,
+    545.52,
+    278.84
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Sl. No</td><td>Financial Year</td><td>Turnover</td><td>UDIN $^{*}$</td></tr><tr><td>1</td><td>2024-25</td><td>1,72,30238.27</td><td>25053416BPTYBE653</td></tr><tr><td>2</td><td>2023-24</td><td>17081209.15</td><td>24053416BKWDT3684</td></tr><tr><td>3</td><td>2022-23</td><td>19942754.92</td><td>23053416BHBAHA8019</td></tr><tr><td colspan=\"2\">Average Annual Turnover:</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDIN $^{*}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2024-25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,72,30238.27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25053416BPTYBE653"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17081209.15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24053416BKWDT3684"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19942754.92"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23053416BHBAHA8019"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Average Annual Turnover:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "* UDIN: Unique Document Identification Number for verification of authenticity of the CA certified Details at https://udin.icai.org/search-udin.\nBidders to submit copies of audited profit & loss account for the last three financial years in support of annual turnovers \"or\" certification of annual turnovers for the last three financial years from a registered chartered accountant firm. The last three financial years mentioned above refers to immediate three preceding financial years wherever the original last bid submission date is after 31st December. In case of tenders having original last bid submission date up to 31st December and audited / CA certified turnover documents of the preceding financial year is not available, the audited / CA certified turnover documents of the three years prior to preceding financial year will be considered.\nNote: - The average annual turnover is calculated by adding the turnovers of 03 the specified years, divided by 03. If a Bidder does not submit the aforementioned financial statements for three specified years, then Average Annual Turnover will be calculated based on financial figures of only those specified years for which requisite financial statements are submitted. Turnover will be considered ‘0’ (Zero) for the year(s) for which requisite financial statements are not submitted.\nAudited Annual Report / financial statements needs to be accompanied with UDIN number, which is mandatory from July 2019 onwards. Any Financial Report which is issued after July 2019 onwards without UDIN shall not be considered for evaluation.\nILLUSTRATIVE EXAMPLE:-\n• If the due date for submission of bid is up to 31.12.2022; Say 31.12.2022 or before you may submit turnover documents for 19-20, 20-21, 21-22 \"OR\" 18-19, 19-20, 20-21 if 21-22 is not yet finalized.\n• But, if the due date for submission of bid is after 31.12.2022; say 01.01.2023 or after you have to submit turnover documents for 19-20, 20-21, 21-22 only.\n[The above is an example only and actual FYs shall depend on the actual due date for submission.]\nA.K. Damon\nName of Bidder\nKOLKATA\nMACHINEBRY MARTMODERN\n(Signature of the authorized signatory of bidder with stamp, date & place)\nJob Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604\nAnnexure 2.2\nAverage Annual Turnover Of Last Three Financial Years\nSl. No | Financial Year | Turnover | UDIN $^{*}$\n1 | 2024-25 | 1,72,30238.27 | 25053416BPTYBE653\n2 | 2023-24 | 17081209.15 | 24053416BKWDT3684\n3 | 2022-23 | 19942754.92 | 23053416BHBAHA8019\nAverage Annual Turnover: |  | \nTender: PUR1011604 Page 20 of 76\nSys. Gen."
+}

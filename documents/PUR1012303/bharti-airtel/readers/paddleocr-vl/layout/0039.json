@@ -1,0 +1,476 @@
+{
+ "answer_key": "48199199b8a72f9c7c88810311eaa35b667a75a83ac2c7033368d15f853d6fcb",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    233.92,
+    100.55,
+    388.67,
+    114.46
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "To Whomsoever It May Concern"
+  },
+  {
+   "bbox": [
+    114.2,
+    134.38,
+    506.95,
+    222.45
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "This is to certify that Uttar Pradesh Development Systems Corporation Limited, Lucknow had awarded the project of \"Implementation of Uttar Pradesh State Wide Area Network (UPSWAN) 2.0 on Managed MPLS Technology\" to M/s Bharti Airtel Ltd, through an open tender process. An agreement dated 04th April 2019 was signed between the above parties for providing Managed Network Services under the Project as per details given below:"
+  },
+  {
+   "bbox": [
+    116.84,
+    325.63,
+    505.03,
+    355.15
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "The performance of M/S Bharti Airtel Ltd. has been found satisfactory throughout the project duration."
+  },
+  {
+   "bbox": [
+    416.02,
+    397.38,
+    501.19,
+    424.5
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Manager (Systems)"
+  },
+  {
+   "bbox": [
+    408.82,
+    397.86,
+    512.23,
+    510.65
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "Uptron Bib\nIl Floor\nGamti Nagar\nLko"
+  },
+  {
+   "bbox": [
+    163.39,
+    670.94,
+    454.41,
+    691.58
+   ],
+   "id": "p006",
+   "label": "doc_title",
+   "order": 6,
+   "text": "उत्तर प्रदेश डेवलपमेंट सिस्टम कारपोरेशन लिमिटेड"
+  },
+  {
+   "bbox": [
+    270.87,
+    693.26,
+    348.84,
+    704.78
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "(उ.प्र. सरकार का उपक्रम)"
+  },
+  {
+   "bbox": [
+    200.81,
+    700.7,
+    424.18,
+    734.54
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "(0.30) सरकार के उपयोग)\nद्वितीय तल, अपद्रान बिल्डिंग, गोमती बैराज के निकट, ग्रेमती नगर, लखनऊ - २२६०१० ,\nदरमण: 0122-222203\nemail: mdup.desco.upto.com/Website : upite.gov.in/UPDESCO"
+  },
+  {
+   "bbox": [
+    265.35,
+    710.78,
+    322.45,
+    768.85
+   ],
+   "id": "p009",
+   "label": "seal",
+   "order": 9,
+   "text": "Bari\nGu"
+  },
+  {
+   "bbox": [
+    118.04,
+    10.32,
+    198.17,
+    49.43
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "updesco"
+  },
+  {
+   "bbox": [
+    250.0,
+    24.0,
+    277.83,
+    41.03
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    391.79,
+    42.95,
+    553.97,
+    85.91
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "Ref. No.: D124-2511373(1)\nDate :- 15/07/2024"
+  },
+  {
+   "bbox": [
+    118.28,
+    226.29,
+    505.27,
+    322.03
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Work Order Details | Contract Date | Contract Period | Bandwidth | Project Value (In INR)\n1 | Ref. No. 7965, Dated: 07.03.2019 | 04 April 2019 | 05 Years | 1. 884 PoPs - 10 Mbps2. SHQ PoPs -• 05 Gbps MPLS• 05 Gbps Internet (HUB) | 279.00 Crores (including taxes)"
+  },
+  {
+   "bbox": [
+    442.65,
+    365.95,
+    466.16,
+    392.1
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    393.23,
+    816.12,
+    579.89,
+    833.4
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with OKEN Scanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "e57156c384dcdb928fe860ca7e109505e7d079ac0e3cfe734110cfd6084b74ed",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    118.04,
+    10.32,
+    198.17,
+    49.43
+   ],
+   "label": "header",
+   "score": 0.703
+  },
+  {
+   "bbox": [
+    250.0,
+    24.0,
+    277.83,
+    41.03
+   ],
+   "label": "header_image",
+   "score": 0.616
+  },
+  {
+   "bbox": [
+    391.79,
+    42.95,
+    553.97,
+    85.91
+   ],
+   "label": "header",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    233.92,
+    100.55,
+    388.67,
+    114.46
+   ],
+   "label": "doc_title",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    114.2,
+    134.38,
+    506.95,
+    222.45
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    118.28,
+    226.29,
+    505.27,
+    322.03
+   ],
+   "label": "table",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    116.84,
+    325.63,
+    505.03,
+    355.15
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    442.65,
+    365.95,
+    466.16,
+    392.1
+   ],
+   "label": "image",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    427.78,
+    397.86,
+    493.03,
+    410.34
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    416.02,
+    397.38,
+    501.19,
+    424.5
+   ],
+   "label": "text",
+   "score": 0.537
+  },
+  {
+   "bbox": [
+    416.02,
+    411.3,
+    502.87,
+    424.5
+   ],
+   "label": "text",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    408.82,
+    397.86,
+    512.23,
+    510.65
+   ],
+   "label": "seal",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    163.39,
+    670.94,
+    454.41,
+    691.58
+   ],
+   "label": "doc_title",
+   "score": 0.638
+  },
+  {
+   "bbox": [
+    270.87,
+    693.26,
+    348.84,
+    704.78
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    200.81,
+    700.7,
+    424.18,
+    734.54
+   ],
+   "label": "text",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    265.35,
+    710.78,
+    322.45,
+    768.85
+   ],
+   "label": "seal",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    393.23,
+    815.64,
+    415.54,
+    832.68
+   ],
+   "label": "footer_image",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    393.23,
+    816.12,
+    579.89,
+    833.4
+   ],
+   "label": "footer",
+   "score": 0.942
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 39,
+ "page_id": "c5fbca510b61714a-p0039",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    118.28,
+    226.29,
+    505.27,
+    322.03
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>Sl. No.</td><td>Work Order Details</td><td>Contract Date</td><td>Contract Period</td><td>Bandwidth</td><td>Project Value (In INR)</td></tr><tr><td>1</td><td>Ref. No. 7965, Dated: 07.03.2019</td><td>04 April 2019</td><td>05 Years</td><td>1. 884 PoPs - 10 Mbps2. SHQ PoPs -• 05 Gbps MPLS• 05 Gbps Internet (HUB)</td><td>279.00 Crores (including taxes)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Work Order Details"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract Period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Project Value (In INR)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ref. No. 7965, Dated: 07.03.2019"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "04 April 2019"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "05 Years"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. 884 PoPs - 10 Mbps2. SHQ PoPs -• 05 Gbps MPLS• 05 Gbps Internet (HUB)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "279.00 Crores (including taxes)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "To Whomsoever It May Concern\nThis is to certify that Uttar Pradesh Development Systems Corporation Limited, Lucknow had awarded the project of \"Implementation of Uttar Pradesh State Wide Area Network (UPSWAN) 2.0 on Managed MPLS Technology\" to M/s Bharti Airtel Ltd, through an open tender process. An agreement dated 04th April 2019 was signed between the above parties for providing Managed Network Services under the Project as per details given below:\nThe performance of M/S Bharti Airtel Ltd. has been found satisfactory throughout the project duration.\nManager (Systems)\nUptron Bib\nIl Floor\nGamti Nagar\nLko\nउत्तर प्रदेश डेवलपमेंट सिस्टम कारपोरेशन लिमिटेड\n(उ.प्र. सरकार का उपक्रम)\n(0.30) सरकार के उपयोग)\nद्वितीय तल, अपद्रान बिल्डिंग, गोमती बैराज के निकट, ग्रेमती नगर, लखनऊ - २२६०१० ,\nदरमण: 0122-222203\nemail: mdup.desco.upto.com/Website : upite.gov.in/UPDESCO\nBari\nGu\nupdesco\n\nRef. No.: D124-2511373(1)\nDate :- 15/07/2024\nSl. No. | Work Order Details | Contract Date | Contract Period | Bandwidth | Project Value (In INR)\n1 | Ref. No. 7965, Dated: 07.03.2019 | 04 April 2019 | 05 Years | 1. 884 PoPs - 10 Mbps2. SHQ PoPs -• 05 Gbps MPLS• 05 Gbps Internet (HUB) | 279.00 Crores (including taxes)\n\nScanned with OKEN Scanner"
+}

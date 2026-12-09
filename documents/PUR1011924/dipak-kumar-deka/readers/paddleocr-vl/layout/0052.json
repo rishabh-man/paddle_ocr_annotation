@@ -1,0 +1,152 @@
+{
+ "answer_key": "a5cc40355c2801cbefff61b4f54c97e0dcd66479daf0514239b44975d160a991",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    297.26,
+    756.34,
+    392.27,
+    837.2
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "CHARTERED ACCOUNT\nPAH"
+  },
+  {
+   "bbox": [
+    37.67,
+    22.08,
+    565.97,
+    808.41
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "B | Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1)"
+  },
+  {
+   "bbox": [
+    471.44,
+    797.85,
+    557.33,
+    826.16
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "Propener\nMia Dipak Kumar Daka Purabangla, Lekbulan Solaghat Asam,"
+  },
+  {
+   "bbox": [
+    297.26,
+    815.84,
+    303.74,
+    837.2
+   ],
+   "id": "p004",
+   "label": "number",
+   "order": null,
+   "text": "i"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "09b326a304394e11f12fe3225a8276147930c961d5cc29c0e63d12c29949e73f",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    37.67,
+    22.08,
+    565.97,
+    808.41
+   ],
+   "label": "table",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    297.26,
+    756.34,
+    392.27,
+    837.2
+   ],
+   "label": "seal",
+   "score": 0.643
+  },
+  {
+   "bbox": [
+    471.44,
+    797.85,
+    557.33,
+    826.16
+   ],
+   "label": "footer",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    297.26,
+    815.84,
+    303.74,
+    837.2
+   ],
+   "label": "number",
+   "score": 0.948
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 52,
+ "page_id": "85999b0380b67fee-p0052",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    37.67,
+    22.08,
+    565.97,
+    808.41
+   ],
+   "block": "p002",
+   "html": "<table><tr><td>B</td><td colspan=\"4\">Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "CHARTERED ACCOUNT\nPAH\nB | Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1)\nPropener\nMia Dipak Kumar Daka Purabangla, Lekbulan Solaghat Asam,\ni"
+}

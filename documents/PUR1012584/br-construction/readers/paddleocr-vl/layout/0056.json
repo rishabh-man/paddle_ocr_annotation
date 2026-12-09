@@ -1,0 +1,605 @@
+{
+ "answer_key": "c921ece58212841f513618530bcc405cf3593e472fcc7fe5861d36f199216d2b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    70.08,
+    614.4,
+    157.68,
+    625.68
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "00760 CEL01012XX"
+  },
+  {
+   "bbox": [
+    68.88,
+    624.24,
+    269.04,
+    715.2
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "GI PIPE LAYING (INCLUDING COST OF\nPIPE)Providing and laying medium\nquality. Class-B galvanised steel\npipes of Tata / Jindal or approved\nequivalent make conforming toIS-1239\n[Part-I] in underground trenches, on\nsteel, concrete or similar structures\nincluding cutting, threading, bending,"
+  },
+  {
+   "bbox": [
+    166.56,
+    730.32,
+    254.4,
+    773.04
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "MERR CORNSTONE\nGourmet Argand\nPARTNER"
+  },
+  {
+   "bbox": [
+    320.88,
+    686.16,
+    496.08,
+    745.2
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER"
+  },
+  {
+   "bbox": [
+    379.68,
+    742.32,
+    492.48,
+    756.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M-143077-1    page 18"
+  },
+  {
+   "bbox": [
+    344.4,
+    79.44,
+    417.12,
+    100.8
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "0.6.5m=24976719\nlim:12.01.2017"
+  },
+  {
+   "bbox": [
+    69.36,
+    79.68,
+    192.96,
+    101.04
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "Vender No. 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    65.76,
+    139.44,
+    486.24,
+    612.0
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. Sr.No. | Item No Item Description | Quantity | Unit | Rate | Amount\ninstrument/ CCTV/computer and other cables of following sizes in pre-excavated cable trench or existing trench / RCC or Hume or Stoneware or Metal pipe/ masonry duct, fixing of number tags ( if required), testing plustransportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable,if any, to stores etc. all complete with labour and materials as perthe drawings, specifications and directions of the Engineer-in-charge.NOTE:Cables will be supplied by the Owner free of cost.\n00720 | CEL0100101 | 4,000.000 | M | 27.63 | 110,520.00\nOverall diameter upto 35 MM | Rs.TWENTY-SEVEN & PAISE SIXTY-THREE ONLY | Rs.ONE LAC TEN THOUSAND FIVE HUNDRED TWENTY ONLY | 77,900.00\n00730 | CEL0100102 | 2,000.000 | M | 38.95 | 77,900.00\nOverall diameter > 35 MM but upto 55 MM | Rs.THIRTY-EIGHT & PAISE NINETY-FIVE ONLY | Rs.SEVENTY-SEVEN THOUSAND NINE HUNDRED ONLY | 5,027.00\n00740 | CEL0100103 | 100.000 | M | 50.27 | 5,027.00\nOverall diameter >55 MM but upto 75 MM | Rs.FIFTY & PAISE TWENTY-SEVEN ONLY | Rs.FIVE THOUSAND TWENTY-SEVEN ONLY | 7,291.00\n00750 | CEL0100104 | 100.000 | M | 72.91 | 7,291.00\nOverall diameter > 75 MM | Rs.SEVENTY-TWO & PAISE NINETY-ONE ONLY | Rs.SEVEN THOUSAND TWO HUNDRED NINETY-ONE ONLY | 7,291.00"
+  },
+  {
+   "bbox": [
+    370.56,
+    653.28,
+    435.12,
+    681.12
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "fb465075d338328518dda8f51f61b17f26c104ae935fd8ca3cc408c617b7aedb",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    284.64,
+    360.96,
+    479.76,
+    416.4
+   ],
+   "label": "table",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    291.36,
+    480.96,
+    480.24,
+    541.2
+   ],
+   "label": "table",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    70.08,
+    79.92,
+    143.04,
+    90.24
+   ],
+   "label": "header",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    69.36,
+    79.68,
+    192.96,
+    101.04
+   ],
+   "label": "header",
+   "score": 0.873
+  },
+  {
+   "bbox": [
+    344.4,
+    79.44,
+    417.12,
+    100.8
+   ],
+   "label": "header",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    69.6,
+    142.08,
+    474.48,
+    171.6
+   ],
+   "label": "table",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    65.76,
+    139.44,
+    486.24,
+    612.0
+   ],
+   "label": "table",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    70.08,
+    614.4,
+    157.68,
+    625.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    68.88,
+    624.24,
+    269.04,
+    715.2
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    170.4,
+    731.52,
+    252.24,
+    742.56
+   ],
+   "label": "text",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    166.56,
+    730.32,
+    254.4,
+    773.04
+   ],
+   "label": "text",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    370.56,
+    653.28,
+    435.12,
+    681.12
+   ],
+   "label": "image",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    321.6,
+    685.2,
+    496.32,
+    703.92
+   ],
+   "label": "paragraph_title",
+   "score": 0.683
+  },
+  {
+   "bbox": [
+    320.88,
+    686.16,
+    496.08,
+    745.2
+   ],
+   "label": "text",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    381.84,
+    705.36,
+    435.36,
+    720.96
+   ],
+   "label": "text",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    335.76,
+    722.4,
+    483.12,
+    738.72
+   ],
+   "label": "text",
+   "score": 0.576
+  },
+  {
+   "bbox": [
+    380.4,
+    742.32,
+    438.0,
+    756.0
+   ],
+   "label": "text",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    379.68,
+    742.32,
+    492.48,
+    756.96
+   ],
+   "label": "text",
+   "score": 0.483
+  },
+  {
+   "bbox": [
+    454.08,
+    744.72,
+    492.24,
+    757.2
+   ],
+   "label": "text",
+   "score": 0.473
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 56,
+ "page_id": "8da967d430e3c03d-p0056",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    65.76,
+    139.44,
+    486.24,
+    612.0
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>O.Lev. Sr.No.</td><td>Item No Item Description</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td colspan=\"6\">instrument/ CCTV/computer and other cables of following sizes in pre-excavated cable trench or existing trench / RCC or Hume or Stoneware or Metal pipe/ masonry duct, fixing of number tags ( if required), testing plustransportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable,if any, to stores etc. all complete with labour and materials as perthe drawings, specifications and directions of the Engineer-in-charge.NOTE:Cables will be supplied by the Owner free of cost.</td></tr><tr><td>00720</td><td>CEL0100101</td><td>4,000.000</td><td>M</td><td>27.63</td><td>110,520.00</td></tr><tr><td colspan=\"3\">Overall diameter upto 35 MM</td><td>Rs.TWENTY-SEVEN &amp; PAISE SIXTY-THREE ONLY</td><td>Rs.ONE LAC TEN THOUSAND FIVE HUNDRED TWENTY ONLY</td><td>77,900.00</td></tr><tr><td>00730</td><td>CEL0100102</td><td>2,000.000</td><td>M</td><td>38.95</td><td>77,900.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt; 35 MM but upto 55 MM</td><td>Rs.THIRTY-EIGHT &amp; PAISE NINETY-FIVE ONLY</td><td>Rs.SEVENTY-SEVEN THOUSAND NINE HUNDRED ONLY</td><td>5,027.00</td></tr><tr><td>00740</td><td>CEL0100103</td><td>100.000</td><td>M</td><td>50.27</td><td>5,027.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt;55 MM but upto 75 MM</td><td>Rs.FIFTY &amp; PAISE TWENTY-SEVEN ONLY</td><td>Rs.FIVE THOUSAND TWENTY-SEVEN ONLY</td><td>7,291.00</td></tr><tr><td>00750</td><td>CEL0100104</td><td>100.000</td><td>M</td><td>72.91</td><td>7,291.00</td></tr><tr><td colspan=\"3\">Overall diameter &gt; 75 MM</td><td>Rs.SEVENTY-TWO &amp; PAISE NINETY-ONE ONLY</td><td>Rs.SEVEN THOUSAND TWO HUNDRED NINETY-ONE ONLY</td><td>7,291.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev. Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "instrument/ CCTV/computer and other cables of following sizes in pre-excavated cable trench or existing trench / RCC or Hume or Stoneware or Metal pipe/ masonry duct, fixing of number tags ( if required), testing plustransportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable,if any, to stores etc. all complete with labour and materials as perthe drawings, specifications and directions of the Engineer-in-charge.NOTE:Cables will be supplied by the Owner free of cost."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00720"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CEL0100101"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,000.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27.63"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "110,520.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter upto 35 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWENTY-SEVEN & PAISE SIXTY-THREE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE LAC TEN THOUSAND FIVE HUNDRED TWENTY ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77,900.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00730"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CEL0100102"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,000.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38.95"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77,900.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter > 35 MM but upto 55 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THIRTY-EIGHT & PAISE NINETY-FIVE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVENTY-SEVEN THOUSAND NINE HUNDRED ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,027.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00740"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CEL0100103"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,027.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter >55 MM but upto 75 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTY & PAISE TWENTY-SEVEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIVE THOUSAND TWENTY-SEVEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,291.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00750"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CEL0100104"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "72.91"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,291.00"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Overall diameter > 75 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVENTY-TWO & PAISE NINETY-ONE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVEN THOUSAND TWO HUNDRED NINETY-ONE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,291.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "00760 CEL01012XX\nGI PIPE LAYING (INCLUDING COST OF\nPIPE)Providing and laying medium\nquality. Class-B galvanised steel\npipes of Tata / Jindal or approved\nequivalent make conforming toIS-1239\n[Part-I] in underground trenches, on\nsteel, concrete or similar structures\nincluding cutting, threading, bending,\nMERR CORNSTONE\nGourmet Argand\nPARTNER\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1    page 18\n0.6.5m=24976719\nlim:12.01.2017\nVender No. 11106446\nContractor Name: B.R. CONSTRUCTION\nO.Lev. Sr.No. | Item No Item Description | Quantity | Unit | Rate | Amount\ninstrument/ CCTV/computer and other cables of following sizes in pre-excavated cable trench or existing trench / RCC or Hume or Stoneware or Metal pipe/ masonry duct, fixing of number tags ( if required), testing plustransportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable,if any, to stores etc. all complete with labour and materials as perthe drawings, specifications and directions of the Engineer-in-charge.NOTE:Cables will be supplied by the Owner free of cost.\n00720 | CEL0100101 | 4,000.000 | M | 27.63 | 110,520.00\nOverall diameter upto 35 MM | Rs.TWENTY-SEVEN & PAISE SIXTY-THREE ONLY | Rs.ONE LAC TEN THOUSAND FIVE HUNDRED TWENTY ONLY | 77,900.00\n00730 | CEL0100102 | 2,000.000 | M | 38.95 | 77,900.00\nOverall diameter > 35 MM but upto 55 MM | Rs.THIRTY-EIGHT & PAISE NINETY-FIVE ONLY | Rs.SEVENTY-SEVEN THOUSAND NINE HUNDRED ONLY | 5,027.00\n00740 | CEL0100103 | 100.000 | M | 50.27 | 5,027.00\nOverall diameter >55 MM but upto 75 MM | Rs.FIFTY & PAISE TWENTY-SEVEN ONLY | Rs.FIVE THOUSAND TWENTY-SEVEN ONLY | 7,291.00\n00750 | CEL0100104 | 100.000 | M | 72.91 | 7,291.00\nOverall diameter > 75 MM | Rs.SEVENTY-TWO & PAISE NINETY-ONE ONLY | Rs.SEVEN THOUSAND TWO HUNDRED NINETY-ONE ONLY | 7,291.00\n"
+}

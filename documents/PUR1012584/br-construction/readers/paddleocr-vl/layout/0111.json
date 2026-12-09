@@ -1,0 +1,583 @@
+{
+ "answer_key": "e466f4f0630dc7548637e93d77fa01604e7335ea6896cb41e543e510b7a4c865",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    69.84,
+    130.08,
+    125.52,
+    142.8
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "ANNEXURE-C"
+  },
+  {
+   "bbox": [
+    169.2,
+    129.36,
+    330.24,
+    140.4
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "INDEPENDENT AUDITOR'S REPORT"
+  },
+  {
+   "bbox": [
+    69.6,
+    147.12,
+    88.8,
+    157.2
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "TO."
+  },
+  {
+   "bbox": [
+    69.84,
+    152.64,
+    184.56,
+    177.36
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "TO.\nTHE PARTNERS\nM/s B.R. CONSTRUCTIONS"
+  },
+  {
+   "bbox": [
+    69.6,
+    186.96,
+    105.84,
+    197.28
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "Opinion"
+  },
+  {
+   "bbox": [
+    69.12,
+    196.8,
+    451.44,
+    227.76
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "We have audited the financial statements of M/s B. R. CONSTRUCTIONS, which comprise the balance sheet as at March 31, 2024, and the profit and loss account, for the year then ended, and notes to the financial statements, including a summary of significant accounting policies."
+  },
+  {
+   "bbox": [
+    68.88,
+    234.24,
+    448.8,
+    265.68
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "In our opinion, the accompanying financial statements gives a true and fair view of the financial position of the entity as at March 31, 2024, and of its financial performance for the year then ended in accordance with the Accounting Standards issued by the Institute of Chartered Accountants of India (ICAI)."
+  },
+  {
+   "bbox": [
+    69.84,
+    271.68,
+    140.64,
+    281.52
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "Basis for Opinion"
+  },
+  {
+   "bbox": [
+    68.88,
+    280.8,
+    448.8,
+    343.2
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "We conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are independent of the entity in accordance with the Code of Ethics issued by ICAI and we have fulfilled our other ethical responsibilities in accordance with the Code of Ethics. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion."
+  },
+  {
+   "bbox": [
+    69.6,
+    348.72,
+    405.12,
+    367.68
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "Responsibilities of Management and Those Charged with Governance for the Financial Statements"
+  },
+  {
+   "bbox": [
+    68.88,
+    369.12,
+    447.84,
+    419.52
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Management is responsible for the preparation of these financial statements that gives a true and fair view of the state of affairs, results of operations of the entity in accordance with the accounting principles generally accepted in India. This responsibility includes the design, implementation and maintenance of internal control relevant to the preparation and presentation of the financial statements that gives a true and fair view and is free from material misstatement, whether due to fraud or error."
+  },
+  {
+   "bbox": [
+    69.12,
+    425.28,
+    448.8,
+    476.64
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "In preparing the financial statements, management is responsible for assessing the entity's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so. These charged with governance are responsible for overseeing the entity's financial reporting process."
+  },
+  {
+   "bbox": [
+    69.84,
+    482.4,
+    330.0,
+    492.48
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "Auditor's Responsibilities for the Audit of the Financial Statements"
+  },
+  {
+   "bbox": [
+    68.88,
+    492.72,
+    448.8,
+    553.2
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements."
+  },
+  {
+   "bbox": [
+    289.92,
+    558.96,
+    452.16,
+    570.24
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "For ACHIC AGARWAL AND ASSOCIATES"
+  },
+  {
+   "bbox": [
+    361.68,
+    570.48,
+    452.16,
+    588.96
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Chartered Accountants (Firm Reg. No.:329255E)"
+  },
+  {
+   "bbox": [
+    69.36,
+    587.04,
+    190.32,
+    614.64
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "PLACE : JORHAT\nDATE : 19.09.2024\nUDIN : 24538404BKEFZC1845"
+  },
+  {
+   "bbox": [
+    405.12,
+    595.68,
+    423.6,
+    605.28
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "5d/-"
+  },
+  {
+   "bbox": [
+    376.32,
+    611.76,
+    452.16,
+    641.52
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "PROPRIETOR\nMem. No.538404"
+  },
+  {
+   "bbox": [
+    242.64,
+    64.8,
+    294.96,
+    110.16
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    300.48,
+    71.52,
+    460.08,
+    107.28
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "1\" FLOOR ANSARI PLAZA, BABU PATTY ROAD, JORHAT, ASSAM 785001\nPh. 9706710975\ne-mail: caakhilaganwal@hotmail.com"
+  },
+  {
+   "bbox": [
+    60.96,
+    72.24,
+    236.88,
+    103.2
+   ],
+   "id": "p022",
+   "label": "header",
+   "order": null,
+   "text": "AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "66440e141ea2400926dd0f9364d37848907b9405b229f62f8ce5f450e0a61f27",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    60.96,
+    72.24,
+    236.88,
+    103.2
+   ],
+   "label": "header",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    61.92,
+    90.0,
+    159.84,
+    103.44
+   ],
+   "label": "header",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    242.64,
+    64.8,
+    294.96,
+    110.16
+   ],
+   "label": "header_image",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    300.48,
+    71.52,
+    460.08,
+    107.28
+   ],
+   "label": "header",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    69.84,
+    130.08,
+    125.52,
+    142.8
+   ],
+   "label": "text",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    169.2,
+    129.36,
+    330.24,
+    140.4
+   ],
+   "label": "doc_title",
+   "score": 0.739
+  },
+  {
+   "bbox": [
+    69.6,
+    147.12,
+    88.8,
+    157.2
+   ],
+   "label": "text",
+   "score": 0.575
+  },
+  {
+   "bbox": [
+    70.32,
+    157.44,
+    140.88,
+    167.04
+   ],
+   "label": "text",
+   "score": 0.567
+  },
+  {
+   "bbox": [
+    69.84,
+    152.64,
+    184.56,
+    177.36
+   ],
+   "label": "text",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    70.08,
+    167.28,
+    184.32,
+    177.84
+   ],
+   "label": "text",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    69.6,
+    186.96,
+    105.84,
+    197.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    69.12,
+    196.8,
+    451.44,
+    227.76
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    68.88,
+    234.24,
+    448.8,
+    265.68
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    69.84,
+    271.68,
+    140.64,
+    281.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    68.88,
+    280.8,
+    448.8,
+    343.2
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    69.6,
+    348.72,
+    405.12,
+    367.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    68.88,
+    369.12,
+    447.84,
+    419.52
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    69.12,
+    425.28,
+    448.8,
+    476.64
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    69.84,
+    482.4,
+    330.0,
+    492.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    68.88,
+    492.72,
+    448.8,
+    553.2
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    289.92,
+    558.96,
+    452.16,
+    570.24
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    361.68,
+    570.48,
+    452.16,
+    588.96
+   ],
+   "label": "text",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    69.6,
+    586.56,
+    138.96,
+    595.92
+   ],
+   "label": "text",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    69.84,
+    596.16,
+    146.64,
+    605.04
+   ],
+   "label": "text",
+   "score": 0.584
+  },
+  {
+   "bbox": [
+    69.36,
+    587.04,
+    190.32,
+    614.64
+   ],
+   "label": "text",
+   "score": 0.718
+  },
+  {
+   "bbox": [
+    70.08,
+    604.8,
+    189.6,
+    614.88
+   ],
+   "label": "text",
+   "score": 0.556
+  },
+  {
+   "bbox": [
+    405.12,
+    595.68,
+    423.6,
+    605.28
+   ],
+   "label": "text",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    376.32,
+    611.76,
+    452.16,
+    641.52
+   ],
+   "label": "text",
+   "score": 0.931
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 111,
+ "page_id": "8da967d430e3c03d-p0111",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "ANNEXURE-C\nINDEPENDENT AUDITOR'S REPORT\nTO.\nTO.\nTHE PARTNERS\nM/s B.R. CONSTRUCTIONS\nOpinion\nWe have audited the financial statements of M/s B. R. CONSTRUCTIONS, which comprise the balance sheet as at March 31, 2024, and the profit and loss account, for the year then ended, and notes to the financial statements, including a summary of significant accounting policies.\nIn our opinion, the accompanying financial statements gives a true and fair view of the financial position of the entity as at March 31, 2024, and of its financial performance for the year then ended in accordance with the Accounting Standards issued by the Institute of Chartered Accountants of India (ICAI).\nBasis for Opinion\nWe conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are independent of the entity in accordance with the Code of Ethics issued by ICAI and we have fulfilled our other ethical responsibilities in accordance with the Code of Ethics. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion.\nResponsibilities of Management and Those Charged with Governance for the Financial Statements\nManagement is responsible for the preparation of these financial statements that gives a true and fair view of the state of affairs, results of operations of the entity in accordance with the accounting principles generally accepted in India. This responsibility includes the design, implementation and maintenance of internal control relevant to the preparation and presentation of the financial statements that gives a true and fair view and is free from material misstatement, whether due to fraud or error.\nIn preparing the financial statements, management is responsible for assessing the entity's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so. These charged with governance are responsible for overseeing the entity's financial reporting process.\nAuditor's Responsibilities for the Audit of the Financial Statements\nOur objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements.\nFor ACHIC AGARWAL AND ASSOCIATES\nChartered Accountants (Firm Reg. No.:329255E)\nPLACE : JORHAT\nDATE : 19.09.2024\nUDIN : 24538404BKEFZC1845\n5d/-\nPROPRIETOR\nMem. No.538404\n\n1\" FLOOR ANSARI PLAZA, BABU PATTY ROAD, JORHAT, ASSAM 785001\nPh. 9706710975\ne-mail: caakhilaganwal@hotmail.com\nAKHIL AGARWAL AND ASSOCIATES\nChartered Accountants"
+}

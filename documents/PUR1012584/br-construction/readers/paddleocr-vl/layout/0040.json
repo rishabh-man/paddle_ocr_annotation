@@ -1,0 +1,540 @@
+{
+ "answer_key": "cee96e5083a467767d9c4ed24332637b9eb474e3a11c587767a80c1df6b053e4",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    198.96,
+    107.04,
+    342.96,
+    122.16
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "LETTER OF ACCEPTANCE"
+  },
+  {
+   "bbox": [
+    78.96,
+    342.24,
+    122.4,
+    352.56
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Subject:"
+  },
+  {
+   "bbox": [
+    78.48,
+    352.8,
+    303.36,
+    365.04
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "ELECTRICAL ENABLING WORKS FOR INDEMAX PROJECT"
+  },
+  {
+   "bbox": [
+    77.52,
+    382.8,
+    375.6,
+    396.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "REF: i) Your e-tender dated 14/12/2016 for the above work."
+  },
+  {
+   "bbox": [
+    77.52,
+    414.24,
+    126.24,
+    425.52
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Dear Sir,"
+  },
+  {
+   "bbox": [
+    75.6,
+    434.64,
+    493.68,
+    498.96
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "We are pleased to accept your tender and issue this Work Order at an estimated\nbasic contract value of Rs. 62,50,709.37 (Rupees sixty two lakh fifty thousand\nseven hundred nine and paise thirty seven only), excluding of Service Tax, based\non your quoted rates and quantities indicated in the Schedule of Rates forming part\nof the Work Order and subject to the following terms and conditions and\nall other conditions of the Original Tender Document."
+  },
+  {
+   "bbox": [
+    75.36,
+    506.88,
+    482.16,
+    529.44
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "1. COMPLETION TIME : The time period of completion of the contract shall be 6 (six) months to be reckoned from the date of handing over the site for work."
+  },
+  {
+   "bbox": [
+    75.36,
+    537.36,
+    487.44,
+    580.8
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "2. PERFORMANCE: A separate Work Order - 24976712 dated 12.01.2017 is being issued to you towards supply part of the work - \"ELECTRICAL ENABLING WORKS FOR INDEMNITY PROJECT\". Both these contracts are interrelated for the purpose of liabilities and performance of the contractor."
+  },
+  {
+   "bbox": [
+    105.6,
+    646.8,
+    216.96,
+    681.36
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "M/s B.R. Construction\nBokakhal Dist. Golaghat\nAssam"
+  },
+  {
+   "bbox": [
+    328.08,
+    625.44,
+    447.36,
+    653.76
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "ATTESTED\n6619122"
+  },
+  {
+   "bbox": [
+    319.44,
+    651.6,
+    423.84,
+    687.12
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "RAJ PRAKASH JAISYAL\nNOTARY PUBLIC, Bokhath\nRegd. No: BKT-01"
+  },
+  {
+   "bbox": [
+    82.32,
+    144.96,
+    455.04,
+    299.52
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Vendor No.: 11106446 | Tender No. BN16AD170\nB.R. CONSTRUCTIONA/C NO 342-0-503907-3 SCB GUNAHATIGOLAGHAT | Work Order No.: 24976719Work Order Dt.: 12.01.2017\nHOSPITAL ROAD P.P. BOKAGHAT ,GOGOLAGHAT-785612IndiaTel No. 1 919864918012 | Work Order Value: INR 7,188,316.37Rs.SEVENTY-ONE LAC EIGHTY-EIGHTTHOUSAND THREE HUNDRED SIXTEEN &PAISE THIRTY-SEVEN ONLY"
+  },
+  {
+   "bbox": [
+    450.96,
+    610.08,
+    477.84,
+    619.44
+   ],
+   "id": "p013",
+   "label": "number",
+   "order": null,
+   "text": "page 1"
+  },
+  {
+   "bbox": [
+    129.36,
+    615.84,
+    214.8,
+    651.84
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    234.72,
+    646.56,
+    241.92,
+    653.52
+   ],
+   "id": "p015",
+   "label": "number",
+   "order": null,
+   "text": "4"
+  },
+  {
+   "bbox": [
+    359.76,
+    695.52,
+    518.16,
+    710.88
+   ],
+   "id": "p016",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with OKEN Scanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "3cd36bda597f7fb5d7fd5aff9d411135029ec7f70f0b6dad8d18bcd1d9d716da",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    198.96,
+    107.04,
+    342.96,
+    122.16
+   ],
+   "label": "doc_title",
+   "score": 0.542
+  },
+  {
+   "bbox": [
+    85.2,
+    146.4,
+    192.0,
+    159.6
+   ],
+   "label": "text",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    82.32,
+    144.96,
+    455.04,
+    299.52
+   ],
+   "label": "table",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    84.72,
+    167.76,
+    261.84,
+    200.64
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    84.72,
+    208.8,
+    242.16,
+    241.92
+   ],
+   "label": "text",
+   "score": 0.693
+  },
+  {
+   "bbox": [
+    85.44,
+    229.92,
+    114.48,
+    239.76
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    84.96,
+    239.28,
+    201.12,
+    252.48
+   ],
+   "label": "text",
+   "score": 0.545
+  },
+  {
+   "bbox": [
+    273.12,
+    150.48,
+    427.2,
+    163.68
+   ],
+   "label": "text",
+   "score": 0.476
+  },
+  {
+   "bbox": [
+    272.4,
+    170.16,
+    432.96,
+    193.44
+   ],
+   "label": "text",
+   "score": 0.692
+  },
+  {
+   "bbox": [
+    271.2,
+    202.32,
+    450.24,
+    244.32
+   ],
+   "label": "text",
+   "score": 0.826
+  },
+  {
+   "bbox": [
+    78.96,
+    342.24,
+    122.4,
+    352.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.767
+  },
+  {
+   "bbox": [
+    78.48,
+    352.8,
+    303.36,
+    365.04
+   ],
+   "label": "text",
+   "score": 0.88
+  },
+  {
+   "bbox": [
+    77.52,
+    382.8,
+    375.6,
+    396.0
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    77.52,
+    414.24,
+    126.24,
+    425.52
+   ],
+   "label": "text",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    75.6,
+    434.64,
+    493.68,
+    498.96
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    75.36,
+    506.88,
+    482.16,
+    529.44
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    75.36,
+    537.36,
+    487.44,
+    580.8
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    129.36,
+    615.84,
+    214.8,
+    651.84
+   ],
+   "label": "image",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    105.6,
+    646.8,
+    216.96,
+    681.36
+   ],
+   "label": "text",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    234.72,
+    646.56,
+    241.92,
+    653.52
+   ],
+   "label": "number",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    450.96,
+    610.08,
+    477.84,
+    619.44
+   ],
+   "label": "number",
+   "score": 0.673
+  },
+  {
+   "bbox": [
+    328.08,
+    625.44,
+    447.36,
+    653.76
+   ],
+   "label": "text",
+   "score": 0.855
+  },
+  {
+   "bbox": [
+    319.44,
+    651.6,
+    423.84,
+    687.12
+   ],
+   "label": "text",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    337.44,
+    674.64,
+    404.64,
+    686.64
+   ],
+   "label": "text",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    358.32,
+    695.28,
+    377.76,
+    711.36
+   ],
+   "label": "footer_image",
+   "score": 0.327
+  },
+  {
+   "bbox": [
+    359.76,
+    695.52,
+    518.16,
+    710.88
+   ],
+   "label": "footer",
+   "score": 0.679
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 40,
+ "page_id": "8da967d430e3c03d-p0040",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    82.32,
+    144.96,
+    455.04,
+    299.52
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Vendor No.: 11106446</td><td>Tender No. BN16AD170</td></tr><tr><td>B.R. CONSTRUCTIONA/C NO 342-0-503907-3 SCB GUNAHATIGOLAGHAT</td><td>Work Order No.: 24976719Work Order Dt.: 12.01.2017</td></tr><tr><td>HOSPITAL ROAD P.P. BOKAGHAT ,GOGOLAGHAT-785612IndiaTel No. 1 919864918012</td><td>Work Order Value: INR 7,188,316.37Rs.SEVENTY-ONE LAC EIGHTY-EIGHTTHOUSAND THREE HUNDRED SIXTEEN &amp;PAISE THIRTY-SEVEN ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vendor No.: 11106446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tender No. BN16AD170"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B.R. CONSTRUCTIONA/C NO 342-0-503907-3 SCB GUNAHATIGOLAGHAT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Work Order No.: 24976719Work Order Dt.: 12.01.2017"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HOSPITAL ROAD P.P. BOKAGHAT ,GOGOLAGHAT-785612IndiaTel No. 1 919864918012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Work Order Value: INR 7,188,316.37Rs.SEVENTY-ONE LAC EIGHTY-EIGHTTHOUSAND THREE HUNDRED SIXTEEN &PAISE THIRTY-SEVEN ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "LETTER OF ACCEPTANCE\nSubject:\nELECTRICAL ENABLING WORKS FOR INDEMAX PROJECT\nREF: i) Your e-tender dated 14/12/2016 for the above work.\nDear Sir,\nWe are pleased to accept your tender and issue this Work Order at an estimated\nbasic contract value of Rs. 62,50,709.37 (Rupees sixty two lakh fifty thousand\nseven hundred nine and paise thirty seven only), excluding of Service Tax, based\non your quoted rates and quantities indicated in the Schedule of Rates forming part\nof the Work Order and subject to the following terms and conditions and\nall other conditions of the Original Tender Document.\n1. COMPLETION TIME : The time period of completion of the contract shall be 6 (six) months to be reckoned from the date of handing over the site for work.\n2. PERFORMANCE: A separate Work Order - 24976712 dated 12.01.2017 is being issued to you towards supply part of the work - \"ELECTRICAL ENABLING WORKS FOR INDEMNITY PROJECT\". Both these contracts are interrelated for the purpose of liabilities and performance of the contractor.\nM/s B.R. Construction\nBokakhal Dist. Golaghat\nAssam\nATTESTED\n6619122\nRAJ PRAKASH JAISYAL\nNOTARY PUBLIC, Bokhath\nRegd. No: BKT-01\nVendor No.: 11106446 | Tender No. BN16AD170\nB.R. CONSTRUCTIONA/C NO 342-0-503907-3 SCB GUNAHATIGOLAGHAT | Work Order No.: 24976719Work Order Dt.: 12.01.2017\nHOSPITAL ROAD P.P. BOKAGHAT ,GOGOLAGHAT-785612IndiaTel No. 1 919864918012 | Work Order Value: INR 7,188,316.37Rs.SEVENTY-ONE LAC EIGHTY-EIGHTTHOUSAND THREE HUNDRED SIXTEEN &PAISE THIRTY-SEVEN ONLY\npage 1\n\n4\nScanned with OKEN Scanner"
+}

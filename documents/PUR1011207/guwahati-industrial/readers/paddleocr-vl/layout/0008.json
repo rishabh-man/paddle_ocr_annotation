@@ -1,0 +1,635 @@
+{
+ "answer_key": "42d51b948e20253970187f0f8bcdb7e719118963acb6fafdc7eb0245d0bea339",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    22.32,
+    224.62,
+    600.72,
+    239.02
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "* UDIN: Unique Document Identification Number for verification of authenticity of the CA certified Details at https://udin.icai.org/search-udin."
+  },
+  {
+   "bbox": [
+    19.44,
+    248.38,
+    725.76,
+    297.57
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Bidders to submit copies of audited profit & loss account for the last three financial years in support of annual turnovers \"or\" certification of annual turnovers for the last three financial years from a registered chartered accountant firm. The last three financial years mentioned above refers to immediate three preceding financial years wherever the original last bid submission date is after 31st December. In case of tenders having original last bid submission date up to 31st December and audited / CA certified turnover documents of the preceding financial year is not available, the audited / CA certified turnover documents of the three years prior to preceding financial year will be considered."
+  },
+  {
+   "bbox": [
+    19.68,
+    306.45,
+    725.76,
+    343.17
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Note: - The average annual turnover is calculated by adding the turnovers of 03 the specified years, divided by 03. If a Bidder does not submit the aforementioned financial statements for three specified years, then Average Annual Turnover will be calculated based on financial figures of only those specified years for which requisite financial statements are submitted. Turnover will be considered ‘0’ (Zero) for the year(s) for which requisite financial statements are not submitted."
+  },
+  {
+   "bbox": [
+    20.4,
+    352.28,
+    724.08,
+    377.24
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Audited Annual Report / financial statements needs to be accompanied with UDIN number, which is mandatory from July 2019 onwards. Any Financial Report which is issued after July 2019 onwards without UDIN shall not be considered for evaluation."
+  },
+  {
+   "bbox": [
+    21.6,
+    386.12,
+    139.68,
+    397.88
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "ILLUSTRATIVE EXAMPLE:-"
+  },
+  {
+   "bbox": [
+    38.16,
+    399.32,
+    711.36,
+    422.6
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "• If the due date for submission of bid is up to 31.12.2022; Say 31.12.2022 or before you may submit turnover documents for 19-20, 20-21, 21-22 \"OR\" 18-19, 19-20, 20-21 if 21-22 is not yet finalized."
+  },
+  {
+   "bbox": [
+    21.36,
+    422.12,
+    665.76,
+    446.84
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "• But, if the due date for submission of bid is after 31.12.2022; say 01.01.2023 or after you have to submit turnover documents for 19-20, 20-21, 21-22 only. [The above is an example only and actual FYs shall depend on the actual due date for submission.]"
+  },
+  {
+   "bbox": [
+    38.4,
+    469.15,
+    203.52,
+    481.63
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "SURAJIT MAHANTA,PROPREITOR"
+  },
+  {
+   "bbox": [
+    38.88,
+    491.95,
+    205.92,
+    504.91
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    38.4,
+    514.99,
+    111.84,
+    527.95
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Name of Bidder"
+  },
+  {
+   "bbox": [
+    417.36,
+    481.15,
+    542.4,
+    499.39
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Guwahati Industrial Art\nG N B Road"
+  },
+  {
+   "bbox": [
+    439.2,
+    491.23,
+    518.16,
+    504.91
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "G. N. B. Road"
+  },
+  {
+   "bbox": [
+    297.36,
+    502.75,
+    607.44,
+    531.55
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Near Guwahati Club\n781003\n(Signature of the authorised signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    22.08,
+    43.2,
+    442.08,
+    79.19
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "Job Name :     Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. :PUR1011207"
+  },
+  {
+   "bbox": [
+    685.68,
+    81.35,
+    757.92,
+    94.55
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "Annexure-2.2"
+  },
+  {
+   "bbox": [
+    207.12,
+    103.67,
+    557.28,
+    120.71
+   ],
+   "id": "p016",
+   "label": "figure_title",
+   "order": null,
+   "text": "Average Annual Turnover Of Last Three Financial Years"
+  },
+  {
+   "bbox": [
+    25.2,
+    123.83,
+    692.88,
+    214.54
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No | Financial Year | Turnover | UDIN*\n1 | 2024-25 | 7052180.00 | \n2 | 2023-24 | 8052100.00 | UDIN-25311804BMICWV9839\n3 | 2022-23 | 7674853.00 | UDIN-25311804BMICWW9880\nAverage Annual Turnover: |  | "
+  },
+  {
+   "bbox": [
+    415.92,
+    447.07,
+    540.96,
+    507.79
+   ],
+   "id": "p018",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    773.76,
+    536.83,
+    815.52,
+    568.26
+   ],
+   "id": "p019",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2484,
+  "sha256": "891beaa720c2647c456437301c386442b03265f92884fc6087b4ff89d5910142",
+  "variant": "original",
+  "width_px": 3475
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    22.8,
+    43.68,
+    70.08,
+    55.67
+   ],
+   "label": "header",
+   "score": 0.387
+  },
+  {
+   "bbox": [
+    21.84,
+    43.2,
+    442.08,
+    57.59
+   ],
+   "label": "header",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    22.08,
+    43.2,
+    442.08,
+    79.19
+   ],
+   "label": "header",
+   "score": 0.661
+  },
+  {
+   "bbox": [
+    22.08,
+    67.43,
+    154.32,
+    79.91
+   ],
+   "label": "header",
+   "score": 0.583
+  },
+  {
+   "bbox": [
+    685.68,
+    81.35,
+    757.92,
+    94.55
+   ],
+   "label": "header",
+   "score": 0.733
+  },
+  {
+   "bbox": [
+    207.12,
+    103.67,
+    557.28,
+    120.71
+   ],
+   "label": "figure_title",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    25.2,
+    123.83,
+    692.88,
+    214.54
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    22.32,
+    224.62,
+    600.72,
+    239.02
+   ],
+   "label": "text",
+   "score": 0.824
+  },
+  {
+   "bbox": [
+    19.44,
+    248.38,
+    725.76,
+    297.57
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    19.68,
+    306.45,
+    725.76,
+    343.17
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    20.4,
+    352.28,
+    724.08,
+    377.24
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    21.6,
+    386.12,
+    139.68,
+    397.88
+   ],
+   "label": "text",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    38.16,
+    399.32,
+    711.36,
+    422.6
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    21.36,
+    422.12,
+    665.76,
+    446.84
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    38.4,
+    469.15,
+    203.52,
+    481.63
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    38.88,
+    491.95,
+    205.92,
+    504.91
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    38.4,
+    514.99,
+    111.84,
+    527.95
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    451.2,
+    447.79,
+    536.16,
+    487.15
+   ],
+   "label": "image",
+   "score": 0.785
+  },
+  {
+   "bbox": [
+    415.92,
+    447.07,
+    540.96,
+    507.79
+   ],
+   "label": "image",
+   "score": 0.348
+  },
+  {
+   "bbox": [
+    417.36,
+    481.15,
+    542.4,
+    499.39
+   ],
+   "label": "text",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    439.2,
+    491.23,
+    518.16,
+    504.91
+   ],
+   "label": "text",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    427.2,
+    501.31,
+    534.96,
+    516.43
+   ],
+   "label": "text",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    297.36,
+    502.75,
+    607.44,
+    531.55
+   ],
+   "label": "text",
+   "score": 0.686
+  },
+  {
+   "bbox": [
+    297.12,
+    514.75,
+    606.72,
+    530.59
+   ],
+   "label": "text",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    773.76,
+    536.83,
+    815.52,
+    568.26
+   ],
+   "label": "footer_image",
+   "score": 0.735
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 8,
+ "page_id": "54a05e0e1699993a-p0008",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    25.2,
+    123.83,
+    692.88,
+    214.54
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>Sl. No</td><td>Financial Year</td><td>Turnover</td><td>UDIN*</td></tr><tr><td>1</td><td>2024-25</td><td>7052180.00</td><td></td></tr><tr><td>2</td><td>2023-24</td><td>8052100.00</td><td>UDIN-25311804BMICWV9839</td></tr><tr><td>3</td><td>2022-23</td><td>7674853.00</td><td>UDIN-25311804BMICWW9880</td></tr><tr><td colspan=\"2\">Average Annual Turnover:</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDIN*"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2024-25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7052180.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8052100.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDIN-25311804BMICWV9839"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7674853.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDIN-25311804BMICWW9880"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Average Annual Turnover:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "* UDIN: Unique Document Identification Number for verification of authenticity of the CA certified Details at https://udin.icai.org/search-udin.\nBidders to submit copies of audited profit & loss account for the last three financial years in support of annual turnovers \"or\" certification of annual turnovers for the last three financial years from a registered chartered accountant firm. The last three financial years mentioned above refers to immediate three preceding financial years wherever the original last bid submission date is after 31st December. In case of tenders having original last bid submission date up to 31st December and audited / CA certified turnover documents of the preceding financial year is not available, the audited / CA certified turnover documents of the three years prior to preceding financial year will be considered.\nNote: - The average annual turnover is calculated by adding the turnovers of 03 the specified years, divided by 03. If a Bidder does not submit the aforementioned financial statements for three specified years, then Average Annual Turnover will be calculated based on financial figures of only those specified years for which requisite financial statements are submitted. Turnover will be considered ‘0’ (Zero) for the year(s) for which requisite financial statements are not submitted.\nAudited Annual Report / financial statements needs to be accompanied with UDIN number, which is mandatory from July 2019 onwards. Any Financial Report which is issued after July 2019 onwards without UDIN shall not be considered for evaluation.\nILLUSTRATIVE EXAMPLE:-\n• If the due date for submission of bid is up to 31.12.2022; Say 31.12.2022 or before you may submit turnover documents for 19-20, 20-21, 21-22 \"OR\" 18-19, 19-20, 20-21 if 21-22 is not yet finalized.\n• But, if the due date for submission of bid is after 31.12.2022; say 01.01.2023 or after you have to submit turnover documents for 19-20, 20-21, 21-22 only. [The above is an example only and actual FYs shall depend on the actual due date for submission.]\nSURAJIT MAHANTA,PROPREITOR\nM/S- GUWAHATI INDUSTRIAL ART\nName of Bidder\nGuwahati Industrial Art\nG N B Road\nG. N. B. Road\nNear Guwahati Club\n781003\n(Signature of the authorised signatory of bidder with stamp, date & place)\nJob Name :     Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. :PUR1011207\nAnnexure-2.2\nAverage Annual Turnover Of Last Three Financial Years\nSl. No | Financial Year | Turnover | UDIN*\n1 | 2024-25 | 7052180.00 | \n2 | 2023-24 | 8052100.00 | UDIN-25311804BMICWV9839\n3 | 2022-23 | 7674853.00 | UDIN-25311804BMICWW9880\nAverage Annual Turnover: |  | \n\n"
+}

@@ -1,0 +1,1062 @@
+{
+ "answer_key": "91ba3ee6cb1e344bce089bba675c42dbbf9a13170eafc378fe8d1804db7c0a91",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    32.16,
+    209.04,
+    242.64,
+    233.52
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "00170    1,200.000\n3.5 C x 70 sq.mm, Al. Stranded"
+  },
+  {
+   "bbox": [
+    34.56,
+    263.76,
+    242.64,
+    288.48
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "00180    2,000.000\n3.5 C x 95 sq.mm, Al. Stranded"
+  },
+  {
+   "bbox": [
+    35.52,
+    307.92,
+    242.88,
+    333.6
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "00190    100.000\n3.5 C x 300 sq.mm, Al. Stranded"
+  },
+  {
+   "bbox": [
+    38.16,
+    373.68,
+    243.6,
+    418.8
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "00200    30.000\nEquipment LED fixture for 120W, street\nLighting fixture InstallationType:UIL\nSP1\nM    175.00    210,000.00\nRs.ONE HUNDRED    Rs.TWO LAC TEN\nSEVENTY-FIVE    THOUSAND ONLY\nONLY"
+  },
+  {
+   "bbox": [
+    263.28,
+    204.96,
+    469.92,
+    253.2
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": ""
+  },
+  {
+   "bbox": [
+    263.04,
+    259.68,
+    470.16,
+    297.6
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "M 200.00 400,000.00\nRs.TWO HUNDRED Rs.FOUR LAC ONLY\nONLY"
+  },
+  {
+   "bbox": [
+    262.8,
+    303.84,
+    469.92,
+    363.6
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "M          622.91      62,291.00\n    Rs.SIX HUNDRED    Rs.SIXTY-TWO\n        TWENTY-TWO &     THOUSAND TWO\n            PAISE         HUNDRED\nNINETY-ONE ONLY    NINETY-ONE ONLY"
+  },
+  {
+   "bbox": [
+    264.48,
+    370.32,
+    469.44,
+    435.36
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "EA 10,294.05 308,821.50\nRs.TEN THOUSAND Rs.THREE LAC\nTWO HUNDRED EIGHT THOUSAND\nNINETY-FOUR & EIGHT HUNDRED\nPAISE FIVE ONLY TWENTY-ONE &\nPAISE FIFTY ONLY"
+  },
+  {
+   "bbox": [
+    41.28,
+    448.56,
+    218.64,
+    472.8
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "00210\nHIGH MAST TOWERS & LED LUMINARIES"
+  },
+  {
+   "bbox": [
+    44.4,
+    576.0,
+    228.48,
+    586.56
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "WORK ORDER Item 00010 TOTAL VALUE:"
+  },
+  {
+   "bbox": [
+    44.88,
+    586.32,
+    224.88,
+    596.88
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Indian Rupee: 14,776,747.92"
+  },
+  {
+   "bbox": [
+    44.16,
+    596.64,
+    456.48,
+    611.52
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Rs. ONE CRORE FORTY-SEVEN LAC SEVENTY-SIX THOUSAND SEVEN HUNDRED FORTY-SEVEN &"
+  },
+  {
+   "bbox": [
+    44.88,
+    607.44,
+    158.4,
+    618.0
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "PAISE NINETY-TWO ONLY"
+  },
+  {
+   "bbox": [
+    45.6,
+    616.56,
+    329.04,
+    627.36
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "IN: Central GST 9.00 %"
+  },
+  {
+   "bbox": [
+    45.6,
+    628.56,
+    328.32,
+    640.08
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "IN: State GST 9.00 %"
+  },
+  {
+   "bbox": [
+    45.12,
+    638.4,
+    188.88,
+    649.44
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Discount % on Net = 4.90- %"
+  },
+  {
+   "bbox": [
+    45.36,
+    658.8,
+    313.68,
+    669.84
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "WORK ORDER Item 00010 NET VALUE(Rs.): 14,052,687.27"
+  },
+  {
+   "bbox": [
+    45.6,
+    668.64,
+    440.16,
+    691.2
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Rs. ONE CRORE FORTY LAC FIFTY-TWO THOUSAND SIX HUNDRED EIGHTY-SEVEN & POINT\nTWENTY-SEVEN (excluding taxes) ONLY"
+  },
+  {
+   "bbox": [
+    59.52,
+    709.2,
+    157.2,
+    751.68
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "MS B.R. CONSTRUCTION\nPARTNER\nCouncil Agent"
+  },
+  {
+   "bbox": [
+    302.4,
+    691.92,
+    419.52,
+    724.08
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "ATTESTED\n08/9/22"
+  },
+  {
+   "bbox": [
+    296.64,
+    721.44,
+    392.88,
+    732.24
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "RAJ PRAKASH JAISAYA"
+  },
+  {
+   "bbox": [
+    290.88,
+    731.52,
+    401.52,
+    742.8
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "NOTARY PUBLIC, Egkgkha"
+  },
+  {
+   "bbox": [
+    310.32,
+    743.52,
+    380.4,
+    754.56
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "Regd. No: BKT-01"
+  },
+  {
+   "bbox": [
+    279.84,
+    753.84,
+    401.76,
+    767.28
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "Rekaikhat. Dist. Golaghat (Assa"
+  },
+  {
+   "bbox": [
+    27.36,
+    82.8,
+    161.28,
+    109.2
+   ],
+   "id": "p025",
+   "label": "header",
+   "order": null,
+   "text": "Vendor No. 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    324.72,
+    84.72,
+    400.32,
+    108.0
+   ],
+   "id": "p026",
+   "label": "header",
+   "order": null,
+   "text": "W.O. No.: 24976712\nDate:12.01.2017"
+  },
+  {
+   "bbox": [
+    30.96,
+    149.04,
+    466.32,
+    182.88
+   ],
+   "id": "p027",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    40.8,
+    477.84,
+    468.24,
+    564.96
+   ],
+   "id": "p028",
+   "label": "table",
+   "order": null,
+   "text": "00220 | 11.000 | EA | 500,129.30 | 5,501,422.30\nSupply of HIGH MAST TOWER (30MTR) | Rs.FIVE LAC ONE | Rs.FIFTY-FIVE\nalongwith LED flood lights (200W) | HUNDRED | LAC ONE\nasper technical specification complete | TWENTY-NINE & | THOUSAND FOUR\nwith all accessories, packing | PAISE THIRTY | HUNDRED\n,transportation, loading and supply at Site. | ONLY | TWENTY-TWO &\n | PAISE THIRTY\n | ONLY"
+  },
+  {
+   "bbox": [
+    443.76,
+    724.56,
+    472.32,
+    734.16
+   ],
+   "id": "p029",
+   "label": "number",
+   "order": null,
+   "text": "page 8"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "c24a3b3185428bf1083c40892d64a0bd0d2632155556f7d42adcb22f468aeadd",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    27.84,
+    84.0,
+    104.16,
+    94.32
+   ],
+   "label": "header",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    27.36,
+    82.8,
+    161.28,
+    109.2
+   ],
+   "label": "header",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    324.72,
+    84.72,
+    400.32,
+    108.0
+   ],
+   "label": "header",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    30.96,
+    149.04,
+    466.32,
+    182.88
+   ],
+   "label": "table",
+   "score": 0.828
+  },
+  {
+   "bbox": [
+    32.16,
+    209.04,
+    242.64,
+    233.52
+   ],
+   "label": "text",
+   "score": 0.526
+  },
+  {
+   "bbox": [
+    32.16,
+    220.56,
+    201.12,
+    233.52
+   ],
+   "label": "text",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    34.56,
+    263.76,
+    242.64,
+    288.48
+   ],
+   "label": "text",
+   "score": 0.626
+  },
+  {
+   "bbox": [
+    35.52,
+    307.92,
+    242.88,
+    333.6
+   ],
+   "label": "text",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    38.16,
+    373.68,
+    243.6,
+    418.8
+   ],
+   "label": "text",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    263.28,
+    204.96,
+    469.92,
+    253.2
+   ],
+   "label": "text",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    263.04,
+    259.68,
+    470.16,
+    297.6
+   ],
+   "label": "text",
+   "score": 0.764
+  },
+  {
+   "bbox": [
+    262.8,
+    303.84,
+    469.92,
+    363.6
+   ],
+   "label": "text",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    264.48,
+    370.32,
+    469.44,
+    435.36
+   ],
+   "label": "text",
+   "score": 0.791
+  },
+  {
+   "bbox": [
+    41.28,
+    450.48,
+    71.52,
+    461.04
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    41.28,
+    448.56,
+    218.64,
+    472.8
+   ],
+   "label": "text",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    41.28,
+    479.52,
+    248.16,
+    557.04
+   ],
+   "label": "text",
+   "score": 0.648
+  },
+  {
+   "bbox": [
+    40.8,
+    477.84,
+    468.24,
+    564.96
+   ],
+   "label": "table",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    264.48,
+    478.32,
+    468.24,
+    563.76
+   ],
+   "label": "text",
+   "score": 0.473
+  },
+  {
+   "bbox": [
+    44.4,
+    576.0,
+    228.48,
+    586.56
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    44.88,
+    586.32,
+    224.88,
+    596.88
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    44.16,
+    596.64,
+    456.48,
+    611.52
+   ],
+   "label": "text",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    44.88,
+    607.44,
+    158.4,
+    618.0
+   ],
+   "label": "text",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    45.6,
+    616.56,
+    329.04,
+    627.36
+   ],
+   "label": "text",
+   "score": 0.516
+  },
+  {
+   "bbox": [
+    45.6,
+    618.48,
+    127.68,
+    628.32
+   ],
+   "label": "text",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    294.24,
+    617.52,
+    328.8,
+    627.36
+   ],
+   "label": "text",
+   "score": 0.388
+  },
+  {
+   "bbox": [
+    45.36,
+    628.8,
+    117.12,
+    638.64
+   ],
+   "label": "text",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    45.6,
+    628.56,
+    328.32,
+    640.08
+   ],
+   "label": "text",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    294.0,
+    628.08,
+    328.56,
+    637.92
+   ],
+   "label": "text",
+   "score": 0.435
+  },
+  {
+   "bbox": [
+    45.12,
+    638.4,
+    188.88,
+    649.44
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    45.36,
+    658.8,
+    313.68,
+    669.84
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    45.6,
+    668.64,
+    440.16,
+    691.2
+   ],
+   "label": "text",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    45.6,
+    680.16,
+    230.4,
+    690.96
+   ],
+   "label": "text",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    62.4,
+    705.84,
+    153.84,
+    718.8
+   ],
+   "label": "text",
+   "score": 0.627
+  },
+  {
+   "bbox": [
+    63.84,
+    716.88,
+    142.56,
+    729.6
+   ],
+   "label": "text",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    59.52,
+    709.2,
+    157.2,
+    751.68
+   ],
+   "label": "text",
+   "score": 0.608
+  },
+  {
+   "bbox": [
+    60.48,
+    723.84,
+    157.44,
+    747.84
+   ],
+   "label": "text",
+   "score": 0.561
+  },
+  {
+   "bbox": [
+    120.96,
+    732.24,
+    157.44,
+    742.08
+   ],
+   "label": "text",
+   "score": 0.42
+  },
+  {
+   "bbox": [
+    303.6,
+    692.64,
+    377.76,
+    707.28
+   ],
+   "label": "text",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    302.4,
+    691.92,
+    419.52,
+    724.08
+   ],
+   "label": "text",
+   "score": 0.604
+  },
+  {
+   "bbox": [
+    351.6,
+    708.0,
+    419.28,
+    723.84
+   ],
+   "label": "text",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    296.64,
+    721.44,
+    392.88,
+    732.24
+   ],
+   "label": "text",
+   "score": 0.832
+  },
+  {
+   "bbox": [
+    290.88,
+    731.52,
+    401.52,
+    742.8
+   ],
+   "label": "text",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    310.32,
+    743.52,
+    380.4,
+    754.56
+   ],
+   "label": "text",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    443.76,
+    724.56,
+    472.32,
+    734.16
+   ],
+   "label": "number",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    279.84,
+    753.84,
+    401.76,
+    767.28
+   ],
+   "label": "text",
+   "score": 0.667
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 38,
+ "page_id": "8da967d430e3c03d-p0038",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    30.96,
+    149.04,
+    466.32,
+    182.88
+   ],
+   "block": "p027",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    40.8,
+    477.84,
+    468.24,
+    564.96
+   ],
+   "block": "p028",
+   "html": "<table><tr><td>00220</td><td>11.000</td><td>EA</td><td>500,129.30</td><td>5,501,422.30</td></tr><tr><td colspan=\"3\">Supply of HIGH MAST TOWER (30MTR)</td><td>Rs.FIVE LAC ONE</td><td>Rs.FIFTY-FIVE</td></tr><tr><td colspan=\"3\">alongwith LED flood lights (200W)</td><td>HUNDRED</td><td>LAC ONE</td></tr><tr><td colspan=\"3\">asper technical specification complete</td><td>TWENTY-NINE &amp;</td><td>THOUSAND FOUR</td></tr><tr><td colspan=\"3\">with all accessories, packing</td><td>PAISE THIRTY</td><td>HUNDRED</td></tr><tr><td rowspan=\"3\" colspan=\"3\">,transportation, loading and supply at Site.</td><td>ONLY</td><td>TWENTY-TWO &amp;</td></tr><tr><td></td><td>PAISE THIRTY</td></tr><tr><td></td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00220"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "500,129.30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,501,422.30"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Supply of HIGH MAST TOWER (30MTR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIVE LAC ONE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTY-FIVE"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "alongwith LED flood lights (200W)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LAC ONE"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "asper technical specification complete"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-NINE &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND FOUR"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "with all accessories, packing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE THIRTY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 3,
+      "text": ",transportation, loading and supply at Site."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-TWO &"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE THIRTY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "00170    1,200.000\n3.5 C x 70 sq.mm, Al. Stranded\n00180    2,000.000\n3.5 C x 95 sq.mm, Al. Stranded\n00190    100.000\n3.5 C x 300 sq.mm, Al. Stranded\n00200    30.000\nEquipment LED fixture for 120W, street\nLighting fixture InstallationType:UIL\nSP1\nM    175.00    210,000.00\nRs.ONE HUNDRED    Rs.TWO LAC TEN\nSEVENTY-FIVE    THOUSAND ONLY\nONLY\n\nM 200.00 400,000.00\nRs.TWO HUNDRED Rs.FOUR LAC ONLY\nONLY\nM          622.91      62,291.00\n    Rs.SIX HUNDRED    Rs.SIXTY-TWO\n        TWENTY-TWO &     THOUSAND TWO\n            PAISE         HUNDRED\nNINETY-ONE ONLY    NINETY-ONE ONLY\nEA 10,294.05 308,821.50\nRs.TEN THOUSAND Rs.THREE LAC\nTWO HUNDRED EIGHT THOUSAND\nNINETY-FOUR & EIGHT HUNDRED\nPAISE FIVE ONLY TWENTY-ONE &\nPAISE FIFTY ONLY\n00210\nHIGH MAST TOWERS & LED LUMINARIES\nWORK ORDER Item 00010 TOTAL VALUE:\nIndian Rupee: 14,776,747.92\nRs. ONE CRORE FORTY-SEVEN LAC SEVENTY-SIX THOUSAND SEVEN HUNDRED FORTY-SEVEN &\nPAISE NINETY-TWO ONLY\nIN: Central GST 9.00 %\nIN: State GST 9.00 %\nDiscount % on Net = 4.90- %\nWORK ORDER Item 00010 NET VALUE(Rs.): 14,052,687.27\nRs. ONE CRORE FORTY LAC FIFTY-TWO THOUSAND SIX HUNDRED EIGHTY-SEVEN & POINT\nTWENTY-SEVEN (excluding taxes) ONLY\nMS B.R. CONSTRUCTION\nPARTNER\nCouncil Agent\nATTESTED\n08/9/22\nRAJ PRAKASH JAISAYA\nNOTARY PUBLIC, Egkgkha\nRegd. No: BKT-01\nRekaikhat. Dist. Golaghat (Assa\nVendor No. 11106446\nContractor Name: B.R. CONSTRUCTION\nW.O. No.: 24976712\nDate:12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n00220 | 11.000 | EA | 500,129.30 | 5,501,422.30\nSupply of HIGH MAST TOWER (30MTR) | Rs.FIVE LAC ONE | Rs.FIFTY-FIVE\nalongwith LED flood lights (200W) | HUNDRED | LAC ONE\nasper technical specification complete | TWENTY-NINE & | THOUSAND FOUR\nwith all accessories, packing | PAISE THIRTY | HUNDRED\n,transportation, loading and supply at Site. | ONLY | TWENTY-TWO &\n | PAISE THIRTY\n | ONLY\npage 8"
+}

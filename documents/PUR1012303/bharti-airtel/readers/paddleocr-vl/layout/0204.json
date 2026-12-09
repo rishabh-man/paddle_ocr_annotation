@@ -1,0 +1,364 @@
+{
+ "answer_key": "ca15ec905067e2fc5c70dbc4009e6a3e1fb548f1b357692f30e872228480b049",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    139.68,
+    113.52,
+    457.44,
+    156.96
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "EMD PAYMENT RECEIPT\nTender Ref No. GEM/2026/B/7541016 dated 14.05.2026"
+  },
+  {
+   "bbox": [
+    19.68,
+    323.52,
+    140.88,
+    350.4
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    19.92,
+    375.84,
+    249.6,
+    441.36
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    494.4,
+    3.6,
+    578.64,
+    69.6
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.24,
+    26.4,
+    130.08,
+    78.0
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.52,
+    53.76,
+    242.16,
+    78.72
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    27.36,
+    183.36,
+    568.56,
+    267.12
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Customer Name | UTR No. | Currency | EMD Amount\nNumaligarh Refinery Limited | HDFCH01047988316 | INR | 1,72,000"
+  },
+  {
+   "bbox": [
+    167.76,
+    331.44,
+    235.92,
+    383.04
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.6,
+    755.52,
+    506.88,
+    777.84
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "1e938c61bf83e14206932fdd0af65f27705c16f75ae333df9bb4a90c8644486b",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.24,
+    26.4,
+    130.08,
+    78.0
+   ],
+   "label": "header",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    155.52,
+    53.76,
+    242.16,
+    78.72
+   ],
+   "label": "header",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    494.4,
+    3.6,
+    578.64,
+    69.6
+   ],
+   "label": "header_image",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    139.68,
+    113.52,
+    457.44,
+    156.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    27.36,
+    183.36,
+    568.56,
+    267.12
+   ],
+   "label": "table",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    20.64,
+    324.0,
+    99.6,
+    336.24
+   ],
+   "label": "text",
+   "score": 0.394
+  },
+  {
+   "bbox": [
+    19.68,
+    323.52,
+    140.88,
+    350.4
+   ],
+   "label": "text",
+   "score": 0.808
+  },
+  {
+   "bbox": [
+    167.76,
+    331.44,
+    235.92,
+    383.04
+   ],
+   "label": "image",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    20.88,
+    375.36,
+    120.96,
+    388.8
+   ],
+   "label": "text",
+   "score": 0.34
+  },
+  {
+   "bbox": [
+    19.92,
+    375.84,
+    249.6,
+    441.36
+   ],
+   "label": "text",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    20.88,
+    401.04,
+    162.24,
+    414.24
+   ],
+   "label": "text",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    20.88,
+    414.0,
+    174.48,
+    426.48
+   ],
+   "label": "text",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    20.88,
+    427.2,
+    109.2,
+    440.4
+   ],
+   "label": "text",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    46.08,
+    756.24,
+    394.08,
+    765.6
+   ],
+   "label": "footer",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    45.6,
+    755.52,
+    506.88,
+    777.84
+   ],
+   "label": "footer",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    46.56,
+    766.56,
+    507.36,
+    776.88
+   ],
+   "label": "footer",
+   "score": 0.69
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 204,
+ "page_id": "c5fbca510b61714a-p0204",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    27.36,
+    183.36,
+    568.56,
+    267.12
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Customer Name</td><td>UTR No.</td><td>Currency</td><td>EMD Amount</td></tr><tr><td>Numaligarh Refinery Limited</td><td>HDFCH01047988316</td><td>INR</td><td>1,72,000</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Customer Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UTR No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Currency"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMD Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFCH01047988316"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,72,000"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "EMD PAYMENT RECEIPT\nTender Ref No. GEM/2026/B/7541016 dated 14.05.2026\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nCustomer Name | UTR No. | Currency | EMD Amount\nNumaligarh Refinery Limited | HDFCH01047988316 | INR | 1,72,000\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+}

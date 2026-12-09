@@ -1,0 +1,887 @@
+{
+ "answer_key": "3504acf6f22b0a261dc68d8b56bfc7268012ecba04fbca6f4bed906f468a36a2",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    88.05,
+    28.55,
+    149.47,
+    37.91
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "ody of Invoice"
+  },
+  {
+   "bbox": [
+    45.34,
+    53.51,
+    211.37,
+    63.59
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "3. Price Reduction on account of Delay"
+  },
+  {
+   "bbox": [
+    73.42,
+    71.27,
+    498.79,
+    82.06
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Raise invoice after effecting Price Reduction on account of Delay in Invoice, wherever applicable."
+  },
+  {
+   "bbox": [
+    75.09,
+    88.3,
+    549.42,
+    108.22
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "In case where request for time extension has been submitted but not approved by EIC, invoice still should be raised by reduced amount."
+  },
+  {
+   "bbox": [
+    74.85,
+    113.98,
+    507.91,
+    125.02
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "•    Subsequently, Vendor can issue Debit Note when time extension is granted after raising of invoice."
+  },
+  {
+   "bbox": [
+    75.33,
+    131.02,
+    548.94,
+    150.45
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "This process will eliminate the requirement of credit note for GST accounting and consequential delay in processing payment of the entire amount due to complication of GST input credit."
+  },
+  {
+   "bbox": [
+    45.82,
+    158.37,
+    146.83,
+    168.69
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "4. Other Requirements"
+  },
+  {
+   "bbox": [
+    74.38,
+    178.29,
+    548.46,
+    198.92
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "• Ensure that Bank Guarantee, wherever applicable, has been submitted at IOCL, Guwahati refinery as per req uired format"
+  },
+  {
+   "bbox": [
+    74.14,
+    198.68,
+    530.94,
+    209.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "• Ensure submission of all the documents at IOCL, Guwahati refinery in line with conditions of the contract"
+  },
+  {
+   "bbox": [
+    59.26,
+    224.84,
+    193.61,
+    234.68
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "B. Query Management System"
+  },
+  {
+   "bbox": [
+    45.1,
+    256.27,
+    547.98,
+    277.63
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "For expeditious resolution of queries from the vendors, Round the clock Self-help tool (BOT), Webform, Dedicated Email and 9 to 5 Helpdesk have been introduced, details of which are as under: -"
+  },
+  {
+   "bbox": [
+    44.86,
+    365.69,
+    547.98,
+    376.97
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Note: Digitally signed Invoice is to be uploaded through E-Vidit Portal. Vendor is requested to not send hard copy of invo"
+  },
+  {
+   "bbox": [
+    45.1,
+    382.97,
+    517.99,
+    393.77
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "ce when Digital invoice is already submitted successfully on E-Vidit portal, as this may delay the payment process."
+  },
+  {
+   "bbox": [
+    46.06,
+    411.76,
+    238.96,
+    423.04
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "32) Documents Required for Vehicle Entry:"
+  },
+  {
+   "bbox": [
+    45.58,
+    436.24,
+    531.9,
+    448.23
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Please note, a vehicle carrying the material to IOCL Guwahati Refinery must have the following documents in Original:"
+  },
+  {
+   "bbox": [
+    47.5,
+    460.95,
+    219.05,
+    470.79
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "1. VALID DRIVING LICENSE IN ORIGINAL"
+  },
+  {
+   "bbox": [
+    47.5,
+    472.23,
+    205.85,
+    481.35
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "2. VALID ROAD PERMIT IN ORIGINAL"
+  },
+  {
+   "bbox": [
+    47.02,
+    482.55,
+    159.79,
+    491.43
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "3. VALID RC IN ORIGINAL"
+  },
+  {
+   "bbox": [
+    47.5,
+    492.39,
+    209.93,
+    501.5
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "4. FITNESS CERTIFICATE IN ORIGINAL"
+  },
+  {
+   "bbox": [
+    47.26,
+    502.46,
+    196.49,
+    511.82
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "5. VALID INSURANCE IN ORIGINAL"
+  },
+  {
+   "bbox": [
+    47.5,
+    512.06,
+    262.47,
+    521.9
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "6. FIRE EXTINGUISHER AVAILABLE IN THE VEHICLE"
+  },
+  {
+   "bbox": [
+    47.5,
+    522.62,
+    249.52,
+    532.22
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "7. VALID POLLUTION CERTIFICATE IN ORIGINAL"
+  },
+  {
+   "bbox": [
+    47.74,
+    533.18,
+    311.66,
+    542.54
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "8. DRIVER WITH PPE COMPLIANCE (Should wear Safety Shoes)"
+  },
+  {
+   "bbox": [
+    47.74,
+    543.74,
+    262.95,
+    552.61
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "9. BATTERY OF VEHICLE IS COVERED AND LOCKED"
+  },
+  {
+   "bbox": [
+    48.22,
+    553.09,
+    312.38,
+    561.97
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "10. ADDITIONAL TYRE/SPARE TYRE IS AVAILABLE IN THE VEHICLE"
+  },
+  {
+   "bbox": [
+    47.98,
+    561.73,
+    329.65,
+    570.61
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "11.DOCUMENTS OF THE MATERIAL LOADED ON THE VEHICLE / TRUCK"
+  },
+  {
+   "bbox": [
+    47.74,
+    571.09,
+    422.74,
+    580.93
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "12.PLEASE ENSURE MOBILE, MATCH BOX OR OTHER FLAMMABLE ITEMS ARE NOT ALLOWED."
+  },
+  {
+   "bbox": [
+    46.06,
+    590.53,
+    190.74,
+    601.09
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": "33) Dealing officers from IOCL:"
+  },
+  {
+   "bbox": [
+    45.34,
+    621.24,
+    346.44,
+    631.8
+   ],
+   "id": "p029",
+   "label": "text",
+   "order": 29,
+   "text": "i\nMs. Roma Dash, MTM (Purchase) - roma@indianoil.in, PH- 0361-259-7262"
+  },
+  {
+   "bbox": [
+    45.34,
+    651.24,
+    90.45,
+    661.07
+   ],
+   "id": "p030",
+   "label": "text",
+   "order": 30,
+   "text": "i\nAlternate:Alternate:"
+  },
+  {
+   "bbox": [
+    45.58,
+    665.39,
+    345.0,
+    676.19
+   ],
+   "id": "p031",
+   "label": "text",
+   "order": 31,
+   "text": "Mr. A Gogoi, SMTM (purchase) - GogoiA@indianoil.in, PH- 0361-259-7267"
+  },
+  {
+   "bbox": [
+    45.58,
+    680.99,
+    339.97,
+    691.55
+   ],
+   "id": "p032",
+   "label": "text",
+   "order": 32,
+   "text": "Mr. N K Thoumoung, DGM (Mat) - kent@indianoil.in, PH- 0361-259-7251"
+  },
+  {
+   "bbox": [
+    45.58,
+    710.98,
+    157.39,
+    721.3
+   ],
+   "id": "p033",
+   "label": "text",
+   "order": 33,
+   "text": "For Material receipt/ GRN :"
+  },
+  {
+   "bbox": [
+    45.58,
+    726.34,
+    349.56,
+    736.9
+   ],
+   "id": "p034",
+   "label": "text",
+   "order": 34,
+   "text": "i\nMr. J Kalita, MTM (Stores) - kalitajayanta@indianoil.in, PH- 0361-259-7259"
+  },
+  {
+   "bbox": [
+    45.34,
+    756.34,
+    103.89,
+    766.65
+   ],
+   "id": "p035",
+   "label": "text",
+   "order": 35,
+   "text": "For Payment:"
+  },
+  {
+   "bbox": [
+    45.1,
+    770.73,
+    308.78,
+    781.77
+   ],
+   "id": "p036",
+   "label": "text",
+   "order": 36,
+   "text": "VIM helpdesk- VIMHelpdesk@indianoil.in, PH- +91 120 6730555"
+  },
+  {
+   "bbox": [
+    45.58,
+    786.09,
+    320.77,
+    796.89
+   ],
+   "id": "p037",
+   "label": "text",
+   "order": 37,
+   "text": "Mr. Vimal Anand, AACO - anandrv@indianoil.in, PH- 0361-259-7219"
+  },
+  {
+   "bbox": [
+    47.02,
+    292.26,
+    426.34,
+    341.46
+   ],
+   "id": "p038",
+   "label": "table",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "b6ab563495e317f02333350cd10764f76feaf4e799f449f182692ef44ed4a541",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    88.05,
+    28.55,
+    149.47,
+    37.91
+   ],
+   "label": "text",
+   "score": 0.502
+  },
+  {
+   "bbox": [
+    45.34,
+    53.51,
+    211.37,
+    63.59
+   ],
+   "label": "text",
+   "score": 0.794
+  },
+  {
+   "bbox": [
+    73.42,
+    71.27,
+    498.79,
+    82.06
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    75.09,
+    88.3,
+    549.42,
+    108.22
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    74.85,
+    113.98,
+    507.91,
+    125.02
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    75.33,
+    131.02,
+    548.94,
+    150.45
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    45.82,
+    158.37,
+    146.83,
+    168.69
+   ],
+   "label": "text",
+   "score": 0.664
+  },
+  {
+   "bbox": [
+    74.38,
+    178.29,
+    548.46,
+    198.92
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    74.14,
+    198.68,
+    530.94,
+    209.0
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    59.26,
+    224.84,
+    193.61,
+    234.68
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    45.1,
+    256.27,
+    547.98,
+    277.63
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    47.02,
+    292.26,
+    426.34,
+    341.46
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    44.86,
+    365.69,
+    547.98,
+    376.97
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    45.1,
+    382.97,
+    517.99,
+    393.77
+   ],
+   "label": "text",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    46.06,
+    411.76,
+    238.96,
+    423.04
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    45.58,
+    436.24,
+    531.9,
+    448.23
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    47.5,
+    460.95,
+    219.05,
+    470.79
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    47.5,
+    472.23,
+    205.85,
+    481.35
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    47.02,
+    482.55,
+    159.79,
+    491.43
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    47.5,
+    492.39,
+    209.93,
+    501.5
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    47.26,
+    502.46,
+    196.49,
+    511.82
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    47.5,
+    512.06,
+    262.47,
+    521.9
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    47.5,
+    522.62,
+    249.52,
+    532.22
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    47.74,
+    533.18,
+    311.66,
+    542.54
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    47.74,
+    543.74,
+    262.95,
+    552.61
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    48.22,
+    553.09,
+    312.38,
+    561.97
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    47.98,
+    561.73,
+    329.65,
+    570.61
+   ],
+   "label": "text",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    47.74,
+    571.09,
+    422.74,
+    580.93
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    46.06,
+    590.53,
+    190.74,
+    601.09
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    45.34,
+    621.24,
+    346.44,
+    631.8
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    45.34,
+    651.24,
+    90.45,
+    661.07
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    45.58,
+    665.39,
+    345.0,
+    676.19
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    45.58,
+    680.99,
+    339.97,
+    691.55
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    45.58,
+    710.98,
+    157.39,
+    721.3
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    45.58,
+    726.34,
+    349.56,
+    736.9
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    45.34,
+    756.34,
+    103.89,
+    766.65
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    45.1,
+    770.73,
+    308.78,
+    781.77
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    45.58,
+    786.09,
+    320.77,
+    796.89
+   ],
+   "label": "text",
+   "score": 0.948
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 6,
+ "page_id": "7605d34cd44d7082-p0006",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    47.02,
+    292.26,
+    426.34,
+    341.46
+   ],
+   "block": "p038",
+   "html": "Email\nVIMHelpdesk@indianoil.in\nChatbot\nwww.gs.im/in/62ab1e374af1d\nHelpdesk Phone\n+91 120 6730555<nl>",
+   "rows": []
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "ody of Invoice\n3. Price Reduction on account of Delay\nRaise invoice after effecting Price Reduction on account of Delay in Invoice, wherever applicable.\nIn case where request for time extension has been submitted but not approved by EIC, invoice still should be raised by reduced amount.\n•    Subsequently, Vendor can issue Debit Note when time extension is granted after raising of invoice.\nThis process will eliminate the requirement of credit note for GST accounting and consequential delay in processing payment of the entire amount due to complication of GST input credit.\n4. Other Requirements\n• Ensure that Bank Guarantee, wherever applicable, has been submitted at IOCL, Guwahati refinery as per req uired format\n• Ensure submission of all the documents at IOCL, Guwahati refinery in line with conditions of the contract\nB. Query Management System\nFor expeditious resolution of queries from the vendors, Round the clock Self-help tool (BOT), Webform, Dedicated Email and 9 to 5 Helpdesk have been introduced, details of which are as under: -\nNote: Digitally signed Invoice is to be uploaded through E-Vidit Portal. Vendor is requested to not send hard copy of invo\nce when Digital invoice is already submitted successfully on E-Vidit portal, as this may delay the payment process.\n32) Documents Required for Vehicle Entry:\nPlease note, a vehicle carrying the material to IOCL Guwahati Refinery must have the following documents in Original:\n1. VALID DRIVING LICENSE IN ORIGINAL\n2. VALID ROAD PERMIT IN ORIGINAL\n3. VALID RC IN ORIGINAL\n4. FITNESS CERTIFICATE IN ORIGINAL\n5. VALID INSURANCE IN ORIGINAL\n6. FIRE EXTINGUISHER AVAILABLE IN THE VEHICLE\n7. VALID POLLUTION CERTIFICATE IN ORIGINAL\n8. DRIVER WITH PPE COMPLIANCE (Should wear Safety Shoes)\n9. BATTERY OF VEHICLE IS COVERED AND LOCKED\n10. ADDITIONAL TYRE/SPARE TYRE IS AVAILABLE IN THE VEHICLE\n11.DOCUMENTS OF THE MATERIAL LOADED ON THE VEHICLE / TRUCK\n12.PLEASE ENSURE MOBILE, MATCH BOX OR OTHER FLAMMABLE ITEMS ARE NOT ALLOWED.\n33) Dealing officers from IOCL:\ni\nMs. Roma Dash, MTM (Purchase) - roma@indianoil.in, PH- 0361-259-7262\ni\nAlternate:Alternate:\nMr. A Gogoi, SMTM (purchase) - GogoiA@indianoil.in, PH- 0361-259-7267\nMr. N K Thoumoung, DGM (Mat) - kent@indianoil.in, PH- 0361-259-7251\nFor Material receipt/ GRN :\ni\nMr. J Kalita, MTM (Stores) - kalitajayanta@indianoil.in, PH- 0361-259-7259\nFor Payment:\nVIM helpdesk- VIMHelpdesk@indianoil.in, PH- +91 120 6730555\nMr. Vimal Anand, AACO - anandrv@indianoil.in, PH- 0361-259-7219\n"
+}

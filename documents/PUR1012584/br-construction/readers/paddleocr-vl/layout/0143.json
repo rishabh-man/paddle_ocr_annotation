@@ -1,0 +1,1032 @@
+{
+ "answer_key": "2de85886b4c4010b6bfd3a4aaf042923b0b9afa27d91b6045dec6e577b95088c",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    35.28,
+    107.52,
+    319.2,
+    118.56
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Statement of Profit and loss for the year ended 31st March 2025"
+  },
+  {
+   "bbox": [
+    447.36,
+    108.96,
+    503.04,
+    118.08
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "₹ in rupees"
+  },
+  {
+   "bbox": [
+    35.52,
+    458.16,
+    138.96,
+    466.8
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "As per our report of even date"
+  },
+  {
+   "bbox": [
+    35.76,
+    467.28,
+    175.92,
+    476.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "For AKHIL AGARWAL AND ASSOCIATES"
+  },
+  {
+   "bbox": [
+    36.0,
+    476.4,
+    116.16,
+    484.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "i\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    36.0,
+    483.36,
+    95.76,
+    492.96
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "(FRN: 0329255E)"
+  },
+  {
+   "bbox": [
+    399.36,
+    474.96,
+    502.56,
+    484.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "For M/s B. R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    34.56,
+    515.28,
+    137.76,
+    571.68
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Sd/-\nAKHIL AGARWAL\nPartner\nMembership No.: 538404\nUDIN : 25538404BMLEVV1000\nPlace: JORHAT\nDate: 20/10/2025"
+  },
+  {
+   "bbox": [
+    404.88,
+    524.16,
+    487.68,
+    548.16
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Sd/-\nGAURAV KR AGARWAL\nPartner"
+  },
+  {
+   "bbox": [
+    34.32,
+    60.96,
+    348.24,
+    97.68
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "B R CONSTRUCTION\nN.A., HOSPITAL ROAD, BOKAKHAT, BOKAKHAT, GOLAGHAT-785612"
+  },
+  {
+   "bbox": [
+    429.84,
+    73.68,
+    502.56,
+    84.96
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "(F.Y. 2024-2025)"
+  },
+  {
+   "bbox": [
+    33.6,
+    114.96,
+    504.0,
+    438.48
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Note No. | 31st March 2025 | 31st March 2024\nRevenue |  |  | \nRevenue from operations | 15 | 2,31,87,961.00 | 2,03,78,693.00\nOther income | 16 | 2,69,359.00 | 8,97,313.00\nTotal Income |  | 2,34,57,320.00 | 2,12,76,006.00\nExpenses |  |  | \nCost of material Consumed | 17 | 28,09,725.00 | 31,11,015.00\nSub Contract Expenses |  | 98,66,122.00 | -\nChanges in inventories | 18 | 39,54,800.00 | (8,14,900.00)\nEmployee benefit expenses | 19 | 55,85,398.00 | 1,76,55,915.00\nFinance costs |  | - | -\nDepreciation and amortization expenses | 20 | 80,794.00 | 79,389.00\nOther expenses | 21 | 3,64,840.00 | 4,57,164.00\nTotal expenses |  | 2,26,61,679.00 | 2,04,88,583.00\nProfit before exceptional extraordinary items and partners remuneration and tax |  | 7,95,641.00 | 7,87,423.00\nExceptional items |  | - | -\nProfit before extraordinary items and partners remuneration and tax |  | 7,95,641.00 | 7,87,423.00\nExtraordinary items |  | - | -\nPrior period item |  | - | -\nProfit before partners remuneration and tax |  | 7,95,641.00 | 7,87,423.00\nPartners remuneration |  | - | -\nProfit before tax |  | 7,95,641.00 | 7,87,423.00\nTax expenses |  |  | \nCurrent tax | 22 | 2,48,240.00 | 2,45,680.00\nDeferred tax |  | - | -\nExcess/short provision relating earlier year tax |  | - | -\nProfit(Loss) for the period |  | 5,47,401.00 | 5,41,743.00"
+  },
+  {
+   "bbox": [
+    35.28,
+    447.36,
+    277.68,
+    457.44
+   ],
+   "id": "p013",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "The accompanying notes are an integral part of the financial statements."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "9fc23b6d30fdfd86d132e3791118be6bc879b4d5b6eed4d65a046644beb4b979",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    35.52,
+    62.4,
+    97.2,
+    72.72
+   ],
+   "label": "header",
+   "score": 0.534
+  },
+  {
+   "bbox": [
+    34.32,
+    60.96,
+    348.24,
+    97.68
+   ],
+   "label": "header",
+   "score": 0.621
+  },
+  {
+   "bbox": [
+    35.28,
+    74.16,
+    131.52,
+    84.48
+   ],
+   "label": "header",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    35.76,
+    84.24,
+    347.52,
+    97.68
+   ],
+   "label": "header",
+   "score": 0.402
+  },
+  {
+   "bbox": [
+    429.84,
+    73.68,
+    502.56,
+    84.96
+   ],
+   "label": "header",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    35.28,
+    107.52,
+    319.2,
+    118.56
+   ],
+   "label": "text",
+   "score": 0.567
+  },
+  {
+   "bbox": [
+    447.36,
+    108.96,
+    503.04,
+    118.08
+   ],
+   "label": "text",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    33.6,
+    114.96,
+    504.0,
+    438.48
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    35.28,
+    447.36,
+    277.68,
+    457.44
+   ],
+   "label": "vision_footnote",
+   "score": 0.723
+  },
+  {
+   "bbox": [
+    35.52,
+    458.16,
+    138.96,
+    466.8
+   ],
+   "label": "text",
+   "score": 0.745
+  },
+  {
+   "bbox": [
+    35.76,
+    467.28,
+    175.92,
+    476.64
+   ],
+   "label": "text",
+   "score": 0.709
+  },
+  {
+   "bbox": [
+    36.0,
+    476.4,
+    116.16,
+    484.32
+   ],
+   "label": "text",
+   "score": 0.633
+  },
+  {
+   "bbox": [
+    36.0,
+    483.36,
+    95.76,
+    492.96
+   ],
+   "label": "text",
+   "score": 0.66
+  },
+  {
+   "bbox": [
+    399.36,
+    474.96,
+    502.56,
+    484.56
+   ],
+   "label": "text",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    35.52,
+    515.76,
+    52.32,
+    523.68
+   ],
+   "label": "text",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    36.24,
+    522.96,
+    98.4,
+    531.84
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    35.52,
+    532.56,
+    64.56,
+    540.48
+   ],
+   "label": "text",
+   "score": 0.575
+  },
+  {
+   "bbox": [
+    36.0,
+    539.76,
+    120.96,
+    547.92
+   ],
+   "label": "text",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    35.76,
+    547.44,
+    137.28,
+    556.08
+   ],
+   "label": "text",
+   "score": 0.617
+  },
+  {
+   "bbox": [
+    34.56,
+    515.28,
+    137.76,
+    571.68
+   ],
+   "label": "text",
+   "score": 0.455
+  },
+  {
+   "bbox": [
+    35.76,
+    555.36,
+    90.72,
+    563.52
+   ],
+   "label": "text",
+   "score": 0.618
+  },
+  {
+   "bbox": [
+    36.0,
+    563.52,
+    93.6,
+    572.64
+   ],
+   "label": "text",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    404.88,
+    524.16,
+    487.68,
+    548.16
+   ],
+   "label": "text",
+   "score": 0.842
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 143,
+ "page_id": "8da967d430e3c03d-p0143",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    33.6,
+    114.96,
+    504.0,
+    438.48
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Particulars</td><td>Note No.</td><td>31st March 2025</td><td>31st March 2024</td></tr><tr><td>Revenue</td><td></td><td></td><td></td></tr><tr><td>Revenue from operations</td><td>15</td><td>2,31,87,961.00</td><td>2,03,78,693.00</td></tr><tr><td>Other income</td><td>16</td><td>2,69,359.00</td><td>8,97,313.00</td></tr><tr><td>Total Income</td><td></td><td>2,34,57,320.00</td><td>2,12,76,006.00</td></tr><tr><td>Expenses</td><td></td><td></td><td></td></tr><tr><td>Cost of material Consumed</td><td>17</td><td>28,09,725.00</td><td>31,11,015.00</td></tr><tr><td>Sub Contract Expenses</td><td></td><td>98,66,122.00</td><td>-</td></tr><tr><td>Changes in inventories</td><td>18</td><td>39,54,800.00</td><td>(8,14,900.00)</td></tr><tr><td>Employee benefit expenses</td><td>19</td><td>55,85,398.00</td><td>1,76,55,915.00</td></tr><tr><td>Finance costs</td><td></td><td>-</td><td>-</td></tr><tr><td>Depreciation and amortization expenses</td><td>20</td><td>80,794.00</td><td>79,389.00</td></tr><tr><td>Other expenses</td><td>21</td><td>3,64,840.00</td><td>4,57,164.00</td></tr><tr><td>Total expenses</td><td></td><td>2,26,61,679.00</td><td>2,04,88,583.00</td></tr><tr><td>Profit before exceptional extraordinary items and partners remuneration and tax</td><td></td><td>7,95,641.00</td><td>7,87,423.00</td></tr><tr><td>Exceptional items</td><td></td><td>-</td><td>-</td></tr><tr><td>Profit before extraordinary items and partners remuneration and tax</td><td></td><td>7,95,641.00</td><td>7,87,423.00</td></tr><tr><td>Extraordinary items</td><td></td><td>-</td><td>-</td></tr><tr><td>Prior period item</td><td></td><td>-</td><td>-</td></tr><tr><td>Profit before partners remuneration and tax</td><td></td><td>7,95,641.00</td><td>7,87,423.00</td></tr><tr><td>Partners remuneration</td><td></td><td>-</td><td>-</td></tr><tr><td>Profit before tax</td><td></td><td>7,95,641.00</td><td>7,87,423.00</td></tr><tr><td>Tax expenses</td><td></td><td></td><td></td></tr><tr><td>Current tax</td><td>22</td><td>2,48,240.00</td><td>2,45,680.00</td></tr><tr><td>Deferred tax</td><td></td><td>-</td><td>-</td></tr><tr><td>Excess/short provision relating earlier year tax</td><td></td><td>-</td><td>-</td></tr><tr><td>Profit(Loss) for the period</td><td></td><td>5,47,401.00</td><td>5,41,743.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Note No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31st March 2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31st March 2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Revenue"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Revenue from operations"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,31,87,961.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,03,78,693.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,69,359.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,97,313.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,34,57,320.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,12,76,006.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cost of material Consumed"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28,09,725.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,11,015.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sub Contract Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "98,66,122.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Changes in inventories"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39,54,800.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(8,14,900.00)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Employee benefit expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "55,85,398.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,76,55,915.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Finance costs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation and amortization expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80,794.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79,389.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,64,840.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,57,164.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,26,61,679.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,04,88,583.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before exceptional extraordinary items and partners remuneration and tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,95,641.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,87,423.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Exceptional items"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before extraordinary items and partners remuneration and tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,95,641.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,87,423.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Extraordinary items"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Prior period item"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before partners remuneration and tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,95,641.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,87,423.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Partners remuneration"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,95,641.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,87,423.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,48,240.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,45,680.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deferred tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Excess/short provision relating earlier year tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit(Loss) for the period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,47,401.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,41,743.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Statement of Profit and loss for the year ended 31st March 2025\n₹ in rupees\nAs per our report of even date\nFor AKHIL AGARWAL AND ASSOCIATES\ni\nChartered Accountants\n(FRN: 0329255E)\nFor M/s B. R. CONSTRUCTION\nSd/-\nAKHIL AGARWAL\nPartner\nMembership No.: 538404\nUDIN : 25538404BMLEVV1000\nPlace: JORHAT\nDate: 20/10/2025\nSd/-\nGAURAV KR AGARWAL\nPartner\nB R CONSTRUCTION\nN.A., HOSPITAL ROAD, BOKAKHAT, BOKAKHAT, GOLAGHAT-785612\n(F.Y. 2024-2025)\nParticulars | Note No. | 31st March 2025 | 31st March 2024\nRevenue |  |  | \nRevenue from operations | 15 | 2,31,87,961.00 | 2,03,78,693.00\nOther income | 16 | 2,69,359.00 | 8,97,313.00\nTotal Income |  | 2,34,57,320.00 | 2,12,76,006.00\nExpenses |  |  | \nCost of material Consumed | 17 | 28,09,725.00 | 31,11,015.00\nSub Contract Expenses |  | 98,66,122.00 | -\nChanges in inventories | 18 | 39,54,800.00 | (8,14,900.00)\nEmployee benefit expenses | 19 | 55,85,398.00 | 1,76,55,915.00\nFinance costs |  | - | -\nDepreciation and amortization expenses | 20 | 80,794.00 | 79,389.00\nOther expenses | 21 | 3,64,840.00 | 4,57,164.00\nTotal expenses |  | 2,26,61,679.00 | 2,04,88,583.00\nProfit before exceptional extraordinary items and partners remuneration and tax |  | 7,95,641.00 | 7,87,423.00\nExceptional items |  | - | -\nProfit before extraordinary items and partners remuneration and tax |  | 7,95,641.00 | 7,87,423.00\nExtraordinary items |  | - | -\nPrior period item |  | - | -\nProfit before partners remuneration and tax |  | 7,95,641.00 | 7,87,423.00\nPartners remuneration |  | - | -\nProfit before tax |  | 7,95,641.00 | 7,87,423.00\nTax expenses |  |  | \nCurrent tax | 22 | 2,48,240.00 | 2,45,680.00\nDeferred tax |  | - | -\nExcess/short provision relating earlier year tax |  | - | -\nProfit(Loss) for the period |  | 5,47,401.00 | 5,41,743.00\nThe accompanying notes are an integral part of the financial statements."
+}

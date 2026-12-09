@@ -1,0 +1,722 @@
+{
+ "answer_key": "080319b7bd49b16f6740b2736535c4c16c1092ce960843fca4139da2298a8bf1",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    388.43,
+    424.24,
+    507.43,
+    468.39
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Signature\n(DIPAK KUMAR DEKA)\nDate-25.09.2023"
+  },
+  {
+   "bbox": [
+    34.31,
+    17.04,
+    532.62,
+    47.03
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G Code : DIPAKDE"
+  },
+  {
+   "bbox": [
+    31.91,
+    47.75,
+    562.13,
+    199.64
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Business | 194C | 28967976 | 32623688 (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other Income ) in profit & Loss A/c :32623688 |  | 289676\nNA | 194NF | 200000 |  |  | 4000\nOther Sources | 194A | 545746 | 637467 | Interest Income:637467 | 54577\nTotal |  | 29713722 | 33261155 |  | 348253"
+  },
+  {
+   "bbox": [
+    35.75,
+    205.88,
+    254.31,
+    220.28
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of T.C.S.(26 AS Import Date:30 Jun 2023)"
+  },
+  {
+   "bbox": [
+    36.71,
+    219.32,
+    565.49,
+    389.21
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "S.No | Name of the Collector | Tax Deduction and Tax Collection Account Number of the Collector | Total tax collected | Amount out of (4) claimed during the year\n1 | GULF ASHLEY MOTOR LIMITED RANCHI | RCHG01262C | 24000 | 24000\n2 | MANISH KUMAR PODDAR | SHLM00561B | 1821 | 1821\n3 | MANISH KUMAR PODDAR | SHLM00561B | 2358 | 2358\n4 | MANISH KUMAR PODDAR | SHLM00561B | 911 | 911\n5 | MANISH KUMAR PODDAR | SHLM00561B | 235 | 235\n6 | MANISH KUMAR PODDAR | SHLM00561B | 351 | 351\n7 | MANISH KUMAR PODDAR | SHLM00561B | 1014 | 1014\n8 | MANISH KUMAR PODDAR | SHLM00561B | 766 | 766\n9 | MANISH KUMAR PODDAR | SHLM00561B | 47 | 47\n10 | OJA AUTOMOBILES PRIVATE LIMITED | SHLO00555C | 34620 | 34620\n | TOTAL |  |  | 66123"
+  },
+  {
+   "bbox": [
+    247.36,
+    745.78,
+    343.56,
+    779.37
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nMs. Diary, Kuma Dada\nForcedly, the\nGalgal, A. A. A."
+  },
+  {
+   "bbox": [
+    508.63,
+    790.17,
+    540.06,
+    801.21
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "Page 5"
+  },
+  {
+   "bbox": [
+    383.15,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "1405550a47964ebe096b5ebd05188e40b02c8abfe1f639fee59d795e14c11c52",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    34.31,
+    17.04,
+    532.62,
+    47.03
+   ],
+   "label": "header",
+   "score": 0.744
+  },
+  {
+   "bbox": [
+    31.91,
+    47.75,
+    562.13,
+    199.64
+   ],
+   "label": "table",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    35.75,
+    205.88,
+    254.31,
+    220.28
+   ],
+   "label": "figure_title",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    36.71,
+    219.32,
+    565.49,
+    389.21
+   ],
+   "label": "table",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    535.5,
+    381.29,
+    561.17,
+    390.89
+   ],
+   "label": "vision_footnote",
+   "score": 0.42
+  },
+  {
+   "bbox": [
+    423.7,
+    424.24,
+    474.8,
+    436.72
+   ],
+   "label": "text",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    388.43,
+    424.24,
+    507.43,
+    468.39
+   ],
+   "label": "text",
+   "score": 0.831
+  },
+  {
+   "bbox": [
+    405.22,
+    454.71,
+    490.88,
+    467.91
+   ],
+   "label": "text",
+   "score": 0.433
+  },
+  {
+   "bbox": [
+    247.36,
+    745.78,
+    343.56,
+    779.37
+   ],
+   "label": "footer",
+   "score": 0.326
+  },
+  {
+   "bbox": [
+    508.63,
+    790.17,
+    540.06,
+    801.21
+   ],
+   "label": "number",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    383.15,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.925
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 12,
+ "page_id": "85999b0380b67fee-p0012",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    31.91,
+    47.75,
+    562.13,
+    199.64
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Business</td><td>194C</td><td>28967976</td><td>32623688 (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other Income ) in profit &amp; Loss A/c :32623688</td><td></td><td>289676</td></tr><tr><td>NA</td><td>194NF</td><td>200000</td><td></td><td></td><td>4000</td></tr><tr><td>Other Sources</td><td>194A</td><td>545746</td><td>637467</td><td>Interest Income:637467</td><td>54577</td></tr><tr><td>Total</td><td></td><td>29713722</td><td>33261155</td><td></td><td>348253</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28967976"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32623688 (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other Income ) in profit & Loss A/c :32623688"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "289676"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194NF"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Sources"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "545746"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "637467"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest Income:637467"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54577"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29713722"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33261155"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "348253"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    36.71,
+    219.32,
+    565.49,
+    389.21
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>S.No</td><td>Name of the Collector</td><td>Tax Deduction and Tax Collection Account Number of the Collector</td><td>Total tax collected</td><td>Amount out of (4) claimed during the year</td></tr><tr><td>1</td><td>GULF ASHLEY MOTOR LIMITED RANCHI</td><td>RCHG01262C</td><td>24000</td><td>24000</td></tr><tr><td>2</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>1821</td><td>1821</td></tr><tr><td>3</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>2358</td><td>2358</td></tr><tr><td>4</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>911</td><td>911</td></tr><tr><td>5</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>235</td><td>235</td></tr><tr><td>6</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>351</td><td>351</td></tr><tr><td>7</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>1014</td><td>1014</td></tr><tr><td>8</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>766</td><td>766</td></tr><tr><td>9</td><td>MANISH KUMAR PODDAR</td><td>SHLM00561B</td><td>47</td><td>47</td></tr><tr><td>10</td><td>OJA AUTOMOBILES PRIVATE LIMITED</td><td>SHLO00555C</td><td>34620</td><td>34620</td></tr><tr><td></td><td>TOTAL</td><td></td><td></td><td>66123</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Collector"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Deduction and Tax Collection Account Number of the Collector"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total tax collected"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount out of (4) claimed during the year"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GULF ASHLEY MOTOR LIMITED RANCHI"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RCHG01262C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1821"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1821"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2358"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2358"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "911"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "911"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "351"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "351"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1014"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "766"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "766"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MANISH KUMAR PODDAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLM00561B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "OJA AUTOMOBILES PRIVATE LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLO00555C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34620"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34620"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66123"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Signature\n(DIPAK KUMAR DEKA)\nDate-25.09.2023\nNAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G Code : DIPAKDE\nBusiness | 194C | 28967976 | 32623688 (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other Income ) in profit & Loss A/c :32623688 |  | 289676\nNA | 194NF | 200000 |  |  | 4000\nOther Sources | 194A | 545746 | 637467 | Interest Income:637467 | 54577\nTotal |  | 29713722 | 33261155 |  | 348253\nDetails of T.C.S.(26 AS Import Date:30 Jun 2023)\nS.No | Name of the Collector | Tax Deduction and Tax Collection Account Number of the Collector | Total tax collected | Amount out of (4) claimed during the year\n1 | GULF ASHLEY MOTOR LIMITED RANCHI | RCHG01262C | 24000 | 24000\n2 | MANISH KUMAR PODDAR | SHLM00561B | 1821 | 1821\n3 | MANISH KUMAR PODDAR | SHLM00561B | 2358 | 2358\n4 | MANISH KUMAR PODDAR | SHLM00561B | 911 | 911\n5 | MANISH KUMAR PODDAR | SHLM00561B | 235 | 235\n6 | MANISH KUMAR PODDAR | SHLM00561B | 351 | 351\n7 | MANISH KUMAR PODDAR | SHLM00561B | 1014 | 1014\n8 | MANISH KUMAR PODDAR | SHLM00561B | 766 | 766\n9 | MANISH KUMAR PODDAR | SHLM00561B | 47 | 47\n10 | OJA AUTOMOBILES PRIVATE LIMITED | SHLO00555C | 34620 | 34620\n | TOTAL |  |  | 66123\nProprietor\nMs. Diary, Kuma Dada\nForcedly, the\nGalgal, A. A. A.\nPage 5\nScanned with CamScanner"
+}

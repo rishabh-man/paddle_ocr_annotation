@@ -1,0 +1,225 @@
+{
+ "answer_key": "f0859ca3d89f971a3b93e2e7fe40a87593fe7578eb4495511023acd69b8fb879",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    78.22,
+    78.24,
+    179.0,
+    124.32
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "सोयकर विभाग\nINCOME TAX DEPARTMENT\nB R CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    87.1,
+    160.56,
+    133.17,
+    171.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "01/01/2012"
+  },
+  {
+   "bbox": [
+    87.82,
+    174.0,
+    176.12,
+    183.36
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Permanent Account Number"
+  },
+  {
+   "bbox": [
+    87.58,
+    188.64,
+    144.69,
+    199.68
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "AALFB4612N"
+  },
+  {
+   "bbox": [
+    227.71,
+    78.24,
+    311.7,
+    107.28
+   ],
+   "id": "p005",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "भारत सरकार\nGOVT. OF INDIA"
+  },
+  {
+   "bbox": [
+    193.88,
+    79.68,
+    212.84,
+    110.16
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    252.19,
+    109.68,
+    304.5,
+    159.12
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    302.58,
+    182.16,
+    311.46,
+    210.48
+   ],
+   "id": "p008",
+   "label": "aside_text",
+   "order": null,
+   "text": "01022012"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "d59ed7103baa23d5769f8362fb6d544711c6a83ffca52986c507881cd65a6953",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    78.22,
+    78.24,
+    179.0,
+    124.32
+   ],
+   "label": "text",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    87.34,
+    113.04,
+    175.88,
+    123.84
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    193.88,
+    79.68,
+    212.84,
+    110.16
+   ],
+   "label": "image",
+   "score": 0.775
+  },
+  {
+   "bbox": [
+    227.71,
+    78.24,
+    311.7,
+    107.28
+   ],
+   "label": "vision_footnote",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    252.19,
+    109.68,
+    304.5,
+    159.12
+   ],
+   "label": "image",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    87.1,
+    160.56,
+    133.17,
+    171.36
+   ],
+   "label": "text",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    87.82,
+    174.0,
+    176.12,
+    183.36
+   ],
+   "label": "text",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    87.58,
+    188.64,
+    144.69,
+    199.68
+   ],
+   "label": "text",
+   "score": 0.695
+  },
+  {
+   "bbox": [
+    302.58,
+    182.16,
+    311.46,
+    210.48
+   ],
+   "label": "aside_text",
+   "score": 0.579
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 1,
+ "page_id": "8da967d430e3c03d-p0001",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "सोयकर विभाग\nINCOME TAX DEPARTMENT\nB R CONSTRUCTION\n01/01/2012\nPermanent Account Number\nAALFB4612N\nभारत सरकार\nGOVT. OF INDIA\n\n\n01022012"
+}

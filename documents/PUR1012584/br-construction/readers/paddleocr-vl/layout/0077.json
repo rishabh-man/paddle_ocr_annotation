@@ -1,0 +1,627 @@
+{
+ "answer_key": "5748c2348ea5ed4e1f0a99a646f3a1d9eee37c3b34ee2e69023d1a2c8a8645d4",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    324.0,
+    685.92,
+    421.92,
+    739.2
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "MUS B.R. CONSTRUCTION\nGOUTTAV AUGUST\nPARTNER"
+  },
+  {
+   "bbox": [
+    412.08,
+    67.44,
+    453.6,
+    86.64
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "Page\n11 OF 23"
+  },
+  {
+   "bbox": [
+    81.12,
+    113.76,
+    475.44,
+    618.48
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Service Code Description | Order qty. | Unit | Price per unit | Total value\nselected Mode or as per last time brightness settings. Once desired setting is done during installation No need to switch on/off manually and no requirement to operate through remote control. Setting can be changed anytime through remote only if required. Easy & wire free installation. equivalent to Havells-LHKTBVU7FA8J020 and direction of Engineer-in-Charge\nSITC of Earthing pit | 20 | NOS | 8,000.00 | 160,000.00\nEarthing with G.I. earth pipe 4.5 metre long, 40 mm dia including accessories, and providing masonry enclosure with cover plate having locking arrangement and watering pipe etc. with charcoal/ coke and salt as required and direction of Engineer-in-Charge.\nSITC of spike earth of 1 Mtr. Length | 500 | NOS | 150.00 | 75,000.00\nSITC of spike earth of 1 Mtr. Length\nSITC of spike earth of 1 Mtr. length 20mm dia. GI spike. including making connection to the poles with bolts, nuts, washers, etc. as required and direction of Engineer-in-Charge and mending good damages, if any.\nSITC of GI strip 25X5 mm | 1,500.000 | M | 200.00 | 300,000.00\nSITC of GI strip 25X5 mm\nSupplying and laying 25 mm X 5 mm G.I strip at 0.50 metre below ground as strip earth electrode for including connection/ terminating with G.I. nut, bolt, spring, washer etc. as required (Jointing shall be done by overlapping and with 2 sets of G.I. nut bolt & spring washer spaced at 50mm) and direction of Engineer-in-Charge/Representative.\nSITC of GI 6 SWG wire | 100.000 | M | 50.00 | 5,000.00\nSITC of GI 6 SWG wire\nSupplying and laying 6 SWG G.I. wire at 0.50 metre below ground level for conductor"
+  },
+  {
+   "bbox": [
+    66.48,
+    228.0,
+    83.76,
+    242.4
+   ],
+   "id": "p004",
+   "label": "aside_text",
+   "order": null,
+   "text": "190"
+  },
+  {
+   "bbox": [
+    66.96,
+    333.84,
+    83.76,
+    346.32
+   ],
+   "id": "p005",
+   "label": "aside_text",
+   "order": null,
+   "text": "200"
+  },
+  {
+   "bbox": [
+    66.96,
+    436.8,
+    83.76,
+    450.24
+   ],
+   "id": "p006",
+   "label": "aside_text",
+   "order": null,
+   "text": "210"
+  },
+  {
+   "bbox": [
+    66.96,
+    551.76,
+    83.76,
+    563.28
+   ],
+   "id": "p007",
+   "label": "aside_text",
+   "order": null,
+   "text": "220"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "4225d462291030eba37e3fc4bf6acc416e955ee02d501f8fd53a3c41e710e5df",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    412.08,
+    67.44,
+    453.6,
+    86.64
+   ],
+   "label": "header",
+   "score": 0.616
+  },
+  {
+   "bbox": [
+    66.48,
+    126.72,
+    472.8,
+    154.56
+   ],
+   "label": "table",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    66.96,
+    125.28,
+    474.0,
+    216.72
+   ],
+   "label": "table",
+   "score": 0.498
+  },
+  {
+   "bbox": [
+    66.48,
+    228.0,
+    83.76,
+    242.4
+   ],
+   "label": "aside_text",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    100.8,
+    229.68,
+    177.6,
+    241.68
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    236.4,
+    229.2,
+    282.0,
+    241.2
+   ],
+   "label": "text",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    81.12,
+    113.76,
+    475.44,
+    618.48
+   ],
+   "label": "table",
+   "score": 0.401
+  },
+  {
+   "bbox": [
+    347.28,
+    229.92,
+    385.2,
+    241.2
+   ],
+   "label": "text",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    425.76,
+    229.92,
+    467.52,
+    240.72
+   ],
+   "label": "text",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    100.08,
+    258.72,
+    185.52,
+    270.72
+   ],
+   "label": "text",
+   "score": 0.473
+  },
+  {
+   "bbox": [
+    99.12,
+    277.68,
+    407.04,
+    317.76
+   ],
+   "label": "text",
+   "score": 0.629
+  },
+  {
+   "bbox": [
+    66.96,
+    333.84,
+    83.76,
+    346.32
+   ],
+   "label": "aside_text",
+   "score": 0.67
+  },
+  {
+   "bbox": [
+    98.64,
+    333.84,
+    281.28,
+    346.32
+   ],
+   "label": "text",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    354.48,
+    334.32,
+    384.72,
+    345.36
+   ],
+   "label": "text",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    427.92,
+    334.56,
+    468.0,
+    345.84
+   ],
+   "label": "text",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    100.32,
+    361.92,
+    231.84,
+    374.4
+   ],
+   "label": "text",
+   "score": 0.529
+  },
+  {
+   "bbox": [
+    99.6,
+    381.84,
+    407.04,
+    414.0
+   ],
+   "label": "text",
+   "score": 0.57
+  },
+  {
+   "bbox": [
+    66.96,
+    436.8,
+    83.76,
+    450.24
+   ],
+   "label": "aside_text",
+   "score": 0.709
+  },
+  {
+   "bbox": [
+    99.6,
+    437.28,
+    271.92,
+    450.24
+   ],
+   "label": "text",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    78.0,
+    434.88,
+    468.72,
+    451.44
+   ],
+   "label": "table",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    354.96,
+    438.24,
+    383.52,
+    449.52
+   ],
+   "label": "text",
+   "score": 0.514
+  },
+  {
+   "bbox": [
+    425.52,
+    438.0,
+    468.0,
+    449.52
+   ],
+   "label": "text",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    99.84,
+    466.32,
+    196.08,
+    478.08
+   ],
+   "label": "text",
+   "score": 0.553
+  },
+  {
+   "bbox": [
+    100.32,
+    485.76,
+    406.8,
+    535.2
+   ],
+   "label": "text",
+   "score": 0.598
+  },
+  {
+   "bbox": [
+    94.32,
+    549.84,
+    468.24,
+    565.2
+   ],
+   "label": "table",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    356.88,
+    552.48,
+    385.44,
+    562.56
+   ],
+   "label": "text",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    100.32,
+    580.08,
+    187.2,
+    591.36
+   ],
+   "label": "text",
+   "score": 0.53
+  },
+  {
+   "bbox": [
+    99.36,
+    599.28,
+    406.32,
+    612.24
+   ],
+   "label": "text",
+   "score": 0.71
+  },
+  {
+   "bbox": [
+    324.0,
+    685.92,
+    421.92,
+    739.2
+   ],
+   "label": "text",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    66.96,
+    551.76,
+    83.76,
+    563.28
+   ],
+   "label": "aside_text",
+   "score": 0.718
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 77,
+ "page_id": "8da967d430e3c03d-p0077",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    81.12,
+    113.76,
+    475.44,
+    618.48
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr><tr><td colspan=\"5\">selected Mode or as per last time brightness settings. Once desired setting is done during installation No need to switch on/off manually and no requirement to operate through remote control. Setting can be changed anytime through remote only if required. Easy &amp; wire free installation. equivalent to Havells-LHKTBVU7FA8J020 and direction of Engineer-in-Charge</td></tr><tr><td>SITC of Earthing pit</td><td>20</td><td>NOS</td><td>8,000.00</td><td>160,000.00</td></tr><tr><td colspan=\"5\">Earthing with G.I. earth pipe 4.5 metre long, 40 mm dia including accessories, and providing masonry enclosure with cover plate having locking arrangement and watering pipe etc. with charcoal/ coke and salt as required and direction of Engineer-in-Charge.</td></tr><tr><td>SITC of spike earth of 1 Mtr. Length</td><td>500</td><td>NOS</td><td>150.00</td><td>75,000.00</td></tr><tr><td colspan=\"5\">SITC of spike earth of 1 Mtr. Length</td></tr><tr><td colspan=\"5\">SITC of spike earth of 1 Mtr. length 20mm dia. GI spike. including making connection to the poles with bolts, nuts, washers, etc. as required and direction of Engineer-in-Charge and mending good damages, if any.</td></tr><tr><td>SITC of GI strip 25X5 mm</td><td>1,500.000</td><td>M</td><td>200.00</td><td>300,000.00</td></tr><tr><td colspan=\"5\">SITC of GI strip 25X5 mm</td></tr><tr><td colspan=\"5\">Supplying and laying 25 mm X 5 mm G.I strip at 0.50 metre below ground as strip earth electrode for including connection/ terminating with G.I. nut, bolt, spring, washer etc. as required (Jointing shall be done by overlapping and with 2 sets of G.I. nut bolt &amp; spring washer spaced at 50mm) and direction of Engineer-in-Charge/Representative.</td></tr><tr><td>SITC of GI 6 SWG wire</td><td>100.000</td><td>M</td><td>50.00</td><td>5,000.00</td></tr><tr><td colspan=\"5\">SITC of GI 6 SWG wire</td></tr><tr><td colspan=\"5\">Supplying and laying 6 SWG G.I. wire at 0.50 metre below ground level for conductor</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "selected Mode or as per last time brightness settings. Once desired setting is done during installation No need to switch on/off manually and no requirement to operate through remote control. Setting can be changed anytime through remote only if required. Easy & wire free installation. equivalent to Havells-LHKTBVU7FA8J020 and direction of Engineer-in-Charge"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of Earthing pit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "160,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Earthing with G.I. earth pipe 4.5 metre long, 40 mm dia including accessories, and providing masonry enclosure with cover plate having locking arrangement and watering pipe etc. with charcoal/ coke and salt as required and direction of Engineer-in-Charge."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of spike earth of 1 Mtr. Length"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "500"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "SITC of spike earth of 1 Mtr. Length"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "SITC of spike earth of 1 Mtr. length 20mm dia. GI spike. including making connection to the poles with bolts, nuts, washers, etc. as required and direction of Engineer-in-Charge and mending good damages, if any."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of GI strip 25X5 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,500.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "300,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "SITC of GI strip 25X5 mm"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Supplying and laying 25 mm X 5 mm G.I strip at 0.50 metre below ground as strip earth electrode for including connection/ terminating with G.I. nut, bolt, spring, washer etc. as required (Jointing shall be done by overlapping and with 2 sets of G.I. nut bolt & spring washer spaced at 50mm) and direction of Engineer-in-Charge/Representative."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of GI 6 SWG wire"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "SITC of GI 6 SWG wire"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Supplying and laying 6 SWG G.I. wire at 0.50 metre below ground level for conductor"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "MUS B.R. CONSTRUCTION\nGOUTTAV AUGUST\nPARTNER\nPage\n11 OF 23\nService Code Description | Order qty. | Unit | Price per unit | Total value\nselected Mode or as per last time brightness settings. Once desired setting is done during installation No need to switch on/off manually and no requirement to operate through remote control. Setting can be changed anytime through remote only if required. Easy & wire free installation. equivalent to Havells-LHKTBVU7FA8J020 and direction of Engineer-in-Charge\nSITC of Earthing pit | 20 | NOS | 8,000.00 | 160,000.00\nEarthing with G.I. earth pipe 4.5 metre long, 40 mm dia including accessories, and providing masonry enclosure with cover plate having locking arrangement and watering pipe etc. with charcoal/ coke and salt as required and direction of Engineer-in-Charge.\nSITC of spike earth of 1 Mtr. Length | 500 | NOS | 150.00 | 75,000.00\nSITC of spike earth of 1 Mtr. Length\nSITC of spike earth of 1 Mtr. length 20mm dia. GI spike. including making connection to the poles with bolts, nuts, washers, etc. as required and direction of Engineer-in-Charge and mending good damages, if any.\nSITC of GI strip 25X5 mm | 1,500.000 | M | 200.00 | 300,000.00\nSITC of GI strip 25X5 mm\nSupplying and laying 25 mm X 5 mm G.I strip at 0.50 metre below ground as strip earth electrode for including connection/ terminating with G.I. nut, bolt, spring, washer etc. as required (Jointing shall be done by overlapping and with 2 sets of G.I. nut bolt & spring washer spaced at 50mm) and direction of Engineer-in-Charge/Representative.\nSITC of GI 6 SWG wire | 100.000 | M | 50.00 | 5,000.00\nSITC of GI 6 SWG wire\nSupplying and laying 6 SWG G.I. wire at 0.50 metre below ground level for conductor\n190\n200\n210\n220"
+}

@@ -1,0 +1,529 @@
+{
+ "answer_key": "4bef19b57976ca8239313127f3540cb390ae31b7d210c8f39938a5a329e1744f",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    312.38,
+    708.35,
+    393.71,
+    818.72
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "Addre\nAddre\nAddre\nAddre\nCHARTERED ACCOUNTANTS\n1\nHANKS"
+  },
+  {
+   "bbox": [
+    523.26,
+    0.0,
+    595.0,
+    60.71
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "Details of\nhas not be\nsubsequent\nunder section\nDate of\npayment\n1"
+  },
+  {
+   "bbox": [
+    25.43,
+    13.44,
+    576.53,
+    149.97
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "PROVIDENT FUND | 76120 | 14/08/2023 | 15/08/2023 | 76120 |  | \nPROVIDENT FUND | 157700 | 15/09/2023 | 15/09/2023 | 157700 |  | \nPROVIDENT FUND | 149441 | 15/10/2023 | 15/10/2023 | 149441 |  | \nPROVIDENT FUND | 135449 | 15/11/2023 | 15/11/2023 | 135449 |  | \nPROVIDENT FUND | 132028 | 15/12/2023 | 15/12/2023 | 132208 |  | \nPROVIDENT FUND | 129133 | 15/01/2024 | 15/01/2024 | 129133 |  | \nPROVIDENT FUND | 119101 | 15/02/2024 | 15/02/2024 | 119101 |  | \nPROVIDENT FUND | 115923 | 15/03/2024 | 15/03/2024 | 115923 |  | \nPROVIDENT FUND | 125237 | 15/04/2024 | 15/04/2024 | 125237 |  | "
+  },
+  {
+   "bbox": [
+    30.23,
+    149.49,
+    568.37,
+    791.13
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "a) | Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc"
+  },
+  {
+   "bbox": [
+    471.2,
+    796.89,
+    558.53,
+    826.4
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nMrs Dipak Kumar Daka\nPurabangla, Lekubulan\nSolaghat Asam, 7244"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "d8551e4af0cfef404d4d2de934bd48ecd696fd0f464c88006f54379a4d0db4fd",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    25.43,
+    13.44,
+    576.53,
+    149.97
+   ],
+   "label": "table",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    30.23,
+    149.49,
+    568.37,
+    791.13
+   ],
+   "label": "table",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    312.38,
+    708.35,
+    393.71,
+    818.72
+   ],
+   "label": "seal",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    523.26,
+    0.0,
+    595.0,
+    60.71
+   ],
+   "label": "seal",
+   "score": 0.482
+  },
+  {
+   "bbox": [
+    498.31,
+    796.17,
+    533.82,
+    804.81
+   ],
+   "label": "footer",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    471.2,
+    796.89,
+    558.53,
+    826.4
+   ],
+   "label": "footer",
+   "score": 0.818
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 51,
+ "page_id": "85999b0380b67fee-p0051",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    25.43,
+    13.44,
+    576.53,
+    149.97
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>PROVIDENT FUND</td><td>76120</td><td>14/08/2023</td><td>15/08/2023</td><td>76120</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>157700</td><td>15/09/2023</td><td>15/09/2023</td><td>157700</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>149441</td><td>15/10/2023</td><td>15/10/2023</td><td>149441</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>135449</td><td>15/11/2023</td><td>15/11/2023</td><td>135449</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>132028</td><td>15/12/2023</td><td>15/12/2023</td><td>132208</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>129133</td><td>15/01/2024</td><td>15/01/2024</td><td>129133</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>119101</td><td>15/02/2024</td><td>15/02/2024</td><td>119101</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>115923</td><td>15/03/2024</td><td>15/03/2024</td><td>115923</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>125237</td><td>15/04/2024</td><td>15/04/2024</td><td>125237</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "76120"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/08/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/08/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "76120"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "157700"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/09/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/09/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "157700"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "149441"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/10/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/10/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "149441"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "135449"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/11/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/11/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "135449"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "132028"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/12/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/12/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "132208"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129133"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/01/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/01/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129133"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "119101"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/02/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/02/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "119101"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "115923"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/03/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/03/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "115923"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "125237"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/04/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/04/2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "125237"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    30.23,
+    149.49,
+    568.37,
+    791.13
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>a)</td><td>Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Addre\nAddre\nAddre\nAddre\nCHARTERED ACCOUNTANTS\n1\nHANKS\nDetails of\nhas not be\nsubsequent\nunder section\nDate of\npayment\n1\nPROVIDENT FUND | 76120 | 14/08/2023 | 15/08/2023 | 76120 |  | \nPROVIDENT FUND | 157700 | 15/09/2023 | 15/09/2023 | 157700 |  | \nPROVIDENT FUND | 149441 | 15/10/2023 | 15/10/2023 | 149441 |  | \nPROVIDENT FUND | 135449 | 15/11/2023 | 15/11/2023 | 135449 |  | \nPROVIDENT FUND | 132028 | 15/12/2023 | 15/12/2023 | 132208 |  | \nPROVIDENT FUND | 129133 | 15/01/2024 | 15/01/2024 | 129133 |  | \nPROVIDENT FUND | 119101 | 15/02/2024 | 15/02/2024 | 119101 |  | \nPROVIDENT FUND | 115923 | 15/03/2024 | 15/03/2024 | 115923 |  | \nPROVIDENT FUND | 125237 | 15/04/2024 | 15/04/2024 | 125237 |  | \na) | Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc\nProprietor\nMrs Dipak Kumar Daka\nPurabangla, Lekubulan\nSolaghat Asam, 7244"
+}

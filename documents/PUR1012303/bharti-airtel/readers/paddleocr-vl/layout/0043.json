@@ -1,0 +1,338 @@
+{
+ "answer_key": "c7945ca3872995b675e97e58c342bd28b344fb5dcbae0a20f1d018249cb91e6f",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    266.07,
+    714.58,
+    322.21,
+    765.45
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    494.47,
+    748.42,
+    578.69,
+    827.36
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "STATE BANK OF IN"
+  },
+  {
+   "bbox": [
+    60.94,
+    106.06,
+    536.46,
+    764.73
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " |  |  | Airtel has to provide two Handoff for Networking Devices installed at Data Centers. The primary and the secondary links should be configured in such a way that in case the primary link goes down, the secondary link should automatically get activated.\n5 | Delivery |  | The Bharti Airtel should undertake to commission the link within period of 4 weeks for vendor's own last mile and 6 weeks for 2nd last mile from other SP from the date of Purchase Order.\n6 | Liquidated Damages & Penalty |  | As per Annexure II.\n7 | SLA |  | Terms are as per Annexure II. In case of any conflict, the terms and conditions enumerated in the RFP under reference and the corrigendum's thereto will take precedence.\n8 | Billing /Payment |  | The invoice amounts (in Indian Rupees only) raised every quarter should have provision for deduction of penalties as calculated by Bharti Airtel, and only net amounts should be claimed for payment.\n9 | Cross Connect Charges etc. |  | Cross connect charges, if any, will be paid by the Bank separately to Data Centres. But, all charges related to space for MUX and power therefor should be borne by Bharti Airtel. At Bank owned Data Centres, the cabling and MUX installation has to be arranged by Bharti Airtel.\n10 | Performance Bank Guarantee (PBG) |  | Bharti Airtel shall provide a PBG within 15 days of from the date of this PO, for Rs.2,35,28,000 (Rupees Two Crore Thirty Five Lakhs Twenty Eight Thousand Only) against this PO valid for 60 months, from a Scheduled Commercial Bank other than SBI and its Associate Banks, in the format at Annexure-H stipulated in the RFP.\n11 | Termination of the contract |  | Bank reserves the right to reject the contract or cancel the entire process, with 30 days' notice, without assigning reasons thereto.\n12 | SLA Agreement |  | The SLA Agreement and NDA (annex 'E' of RFP) shall be executed by Bharti Airtel and SBI within 15 days and the requisite stamp duty shall be bo ti Airtel.\n13 | Allocation of IPs |  | The provide /25 Public IP addresses at ea re location."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "0116efbd49d3cfaa63462ffd65c7622e344c9e001ecfd25f7542344dd9560623",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    60.94,
+    106.06,
+    536.46,
+    764.73
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    266.07,
+    714.58,
+    322.21,
+    765.45
+   ],
+   "label": "seal",
+   "score": 0.648
+  },
+  {
+   "bbox": [
+    494.47,
+    748.42,
+    578.69,
+    827.36
+   ],
+   "label": "seal",
+   "score": 0.946
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 43,
+ "page_id": "c5fbca510b61714a-p0043",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    60.94,
+    106.06,
+    536.46,
+    764.73
+   ],
+   "block": "p003",
+   "html": "<table><tr><td></td><td></td><td></td><td>Airtel has to provide two Handoff for Networking Devices installed at Data Centers. The primary and the secondary links should be configured in such a way that in case the primary link goes down, the secondary link should automatically get activated.</td></tr><tr><td>5</td><td>Delivery</td><td></td><td>The Bharti Airtel should undertake to commission the link within period of 4 weeks for vendor&#x27;s own last mile and 6 weeks for 2nd last mile from other SP from the date of Purchase Order.</td></tr><tr><td>6</td><td>Liquidated Damages &amp; Penalty</td><td></td><td>As per Annexure II.</td></tr><tr><td>7</td><td>SLA</td><td></td><td>Terms are as per Annexure II. In case of any conflict, the terms and conditions enumerated in the RFP under reference and the corrigendum&#x27;s thereto will take precedence.</td></tr><tr><td>8</td><td>Billing /Payment</td><td></td><td>The invoice amounts (in Indian Rupees only) raised every quarter should have provision for deduction of penalties as calculated by Bharti Airtel, and only net amounts should be claimed for payment.</td></tr><tr><td>9</td><td>Cross Connect Charges etc.</td><td></td><td>Cross connect charges, if any, will be paid by the Bank separately to Data Centres. But, all charges related to space for MUX and power therefor should be borne by Bharti Airtel. At Bank owned Data Centres, the cabling and MUX installation has to be arranged by Bharti Airtel.</td></tr><tr><td>10</td><td>Performance Bank Guarantee (PBG)</td><td></td><td>Bharti Airtel shall provide a PBG within 15 days of from the date of this PO, for Rs.2,35,28,000 (Rupees Two Crore Thirty Five Lakhs Twenty Eight Thousand Only) against this PO valid for 60 months, from a Scheduled Commercial Bank other than SBI and its Associate Banks, in the format at Annexure-H stipulated in the RFP.</td></tr><tr><td>11</td><td>Termination of the contract</td><td></td><td>Bank reserves the right to reject the contract or cancel the entire process, with 30 days&#x27; notice, without assigning reasons thereto.</td></tr><tr><td>12</td><td>SLA Agreement</td><td></td><td>The SLA Agreement and NDA (annex &#x27;E&#x27; of RFP) shall be executed by Bharti Airtel and SBI within 15 days and the requisite stamp duty shall be bo ti Airtel.</td></tr><tr><td>13</td><td>Allocation of IPs</td><td></td><td>The provide /25 Public IP addresses at ea re location.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel has to provide two Handoff for Networking Devices installed at Data Centers. The primary and the secondary links should be configured in such a way that in case the primary link goes down, the secondary link should automatically get activated."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Delivery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The Bharti Airtel should undertake to commission the link within period of 4 weeks for vendor's own last mile and 6 weeks for 2nd last mile from other SP from the date of Purchase Order."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Liquidated Damages & Penalty"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per Annexure II."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SLA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Terms are as per Annexure II. In case of any conflict, the terms and conditions enumerated in the RFP under reference and the corrigendum's thereto will take precedence."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Billing /Payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The invoice amounts (in Indian Rupees only) raised every quarter should have provision for deduction of penalties as calculated by Bharti Airtel, and only net amounts should be claimed for payment."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cross Connect Charges etc."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cross connect charges, if any, will be paid by the Bank separately to Data Centres. But, all charges related to space for MUX and power therefor should be borne by Bharti Airtel. At Bank owned Data Centres, the cabling and MUX installation has to be arranged by Bharti Airtel."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Performance Bank Guarantee (PBG)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel shall provide a PBG within 15 days of from the date of this PO, for Rs.2,35,28,000 (Rupees Two Crore Thirty Five Lakhs Twenty Eight Thousand Only) against this PO valid for 60 months, from a Scheduled Commercial Bank other than SBI and its Associate Banks, in the format at Annexure-H stipulated in the RFP."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Termination of the contract"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank reserves the right to reject the contract or cancel the entire process, with 30 days' notice, without assigning reasons thereto."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SLA Agreement"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The SLA Agreement and NDA (annex 'E' of RFP) shall be executed by Bharti Airtel and SBI within 15 days and the requisite stamp duty shall be bo ti Airtel."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Allocation of IPs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The provide /25 Public IP addresses at ea re location."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Bharti Airtel Limited\nSTATE BANK OF IN\n |  |  | Airtel has to provide two Handoff for Networking Devices installed at Data Centers. The primary and the secondary links should be configured in such a way that in case the primary link goes down, the secondary link should automatically get activated.\n5 | Delivery |  | The Bharti Airtel should undertake to commission the link within period of 4 weeks for vendor's own last mile and 6 weeks for 2nd last mile from other SP from the date of Purchase Order.\n6 | Liquidated Damages & Penalty |  | As per Annexure II.\n7 | SLA |  | Terms are as per Annexure II. In case of any conflict, the terms and conditions enumerated in the RFP under reference and the corrigendum's thereto will take precedence.\n8 | Billing /Payment |  | The invoice amounts (in Indian Rupees only) raised every quarter should have provision for deduction of penalties as calculated by Bharti Airtel, and only net amounts should be claimed for payment.\n9 | Cross Connect Charges etc. |  | Cross connect charges, if any, will be paid by the Bank separately to Data Centres. But, all charges related to space for MUX and power therefor should be borne by Bharti Airtel. At Bank owned Data Centres, the cabling and MUX installation has to be arranged by Bharti Airtel.\n10 | Performance Bank Guarantee (PBG) |  | Bharti Airtel shall provide a PBG within 15 days of from the date of this PO, for Rs.2,35,28,000 (Rupees Two Crore Thirty Five Lakhs Twenty Eight Thousand Only) against this PO valid for 60 months, from a Scheduled Commercial Bank other than SBI and its Associate Banks, in the format at Annexure-H stipulated in the RFP.\n11 | Termination of the contract |  | Bank reserves the right to reject the contract or cancel the entire process, with 30 days' notice, without assigning reasons thereto.\n12 | SLA Agreement |  | The SLA Agreement and NDA (annex 'E' of RFP) shall be executed by Bharti Airtel and SBI within 15 days and the requisite stamp duty shall be bo ti Airtel.\n13 | Allocation of IPs |  | The provide /25 Public IP addresses at ea re location."
+}

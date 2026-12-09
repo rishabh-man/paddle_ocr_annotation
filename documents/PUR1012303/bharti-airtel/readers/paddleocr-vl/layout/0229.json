@@ -1,0 +1,346 @@
+{
+ "answer_key": "27ee78b7466d91a1dbe5527dad283537eb4ccfad74d7990cfedb3f278ff1e722",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    492.48,
+    98.64,
+    572.88,
+    112.08
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure 2.6.1"
+  },
+  {
+   "bbox": [
+    234.72,
+    111.12,
+    372.0,
+    138.48
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Deviation Statement\nExceptions and Deviations"
+  },
+  {
+   "bbox": [
+    65.04,
+    312.0,
+    185.52,
+    338.16
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    65.04,
+    376.32,
+    294.24,
+    441.36
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Name: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    496.08,
+    3.6,
+    578.88,
+    69.36
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    35.04,
+    25.68,
+    243.84,
+    79.68
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    71.04,
+    161.28,
+    602.16,
+    221.04
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Page no. of Bid Document | Clause No. | Subject | Deviations\nNO DEVIATION"
+  },
+  {
+   "bbox": [
+    64.32,
+    233.52,
+    559.44,
+    261.84
+   ],
+   "id": "p008",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "NOTE: All exceptions / deviations taken by the BIDDER to the stipulations of the Bidding Document shall be brought out on this page only. Refer to the instructions and conditions stated above"
+  },
+  {
+   "bbox": [
+    206.64,
+    327.36,
+    274.8,
+    376.8
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.84,
+    755.52,
+    507.12,
+    778.08
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "9682df0d35c6d69d2cc2ae6f5fecd846041a38686c91504c827a4fbf077287b8",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.24,
+    26.64,
+    129.84,
+    77.52
+   ],
+   "label": "header",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    35.04,
+    25.68,
+    243.84,
+    79.68
+   ],
+   "label": "header",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    155.52,
+    53.52,
+    242.16,
+    78.0
+   ],
+   "label": "header",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    496.08,
+    3.6,
+    578.88,
+    69.36
+   ],
+   "label": "header_image",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    492.48,
+    98.64,
+    572.88,
+    112.08
+   ],
+   "label": "text",
+   "score": 0.844
+  },
+  {
+   "bbox": [
+    234.72,
+    111.12,
+    372.0,
+    138.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    71.04,
+    161.28,
+    602.16,
+    221.04
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    64.32,
+    233.52,
+    559.44,
+    261.84
+   ],
+   "label": "vision_footnote",
+   "score": 0.747
+  },
+  {
+   "bbox": [
+    65.04,
+    312.0,
+    185.52,
+    338.16
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    206.64,
+    327.36,
+    274.8,
+    376.8
+   ],
+   "label": "image",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    65.04,
+    376.32,
+    294.24,
+    441.36
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    45.84,
+    756.24,
+    394.08,
+    765.6
+   ],
+   "label": "footer",
+   "score": 0.773
+  },
+  {
+   "bbox": [
+    45.84,
+    755.52,
+    507.12,
+    778.08
+   ],
+   "label": "footer",
+   "score": 0.693
+  },
+  {
+   "bbox": [
+    46.56,
+    766.56,
+    507.36,
+    776.88
+   ],
+   "label": "footer",
+   "score": 0.707
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 229,
+ "page_id": "c5fbca510b61714a-p0229",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    71.04,
+    161.28,
+    602.16,
+    221.04
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Sl. No.</td><td>Page no. of Bid Document</td><td>Clause No.</td><td>Subject</td><td>Deviations</td></tr><tr><td colspan=\"5\">NO DEVIATION</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Page no. of Bid Document"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Clause No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Subject"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deviations"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "NO DEVIATION"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure 2.6.1\nDeviation Statement\nExceptions and Deviations\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nSl. No. | Page no. of Bid Document | Clause No. | Subject | Deviations\nNO DEVIATION\nNOTE: All exceptions / deviations taken by the BIDDER to the stipulations of the Bidding Document shall be brought out on this page only. Refer to the instructions and conditions stated above\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com  Corporate Identity Number: L74899HR1995PLC095967"
+}

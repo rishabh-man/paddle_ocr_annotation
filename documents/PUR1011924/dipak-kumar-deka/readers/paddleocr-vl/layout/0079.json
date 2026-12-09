@@ -1,0 +1,353 @@
+{
+ "answer_key": "a3aa697b60727d0a5791065a4c50605345f1cff85aa1df9a07d79b17f8b38b92",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    33.83,
+    47.99,
+    106.52,
+    60.47
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "6 GST turnover"
+  },
+  {
+   "bbox": [
+    34.31,
+    61.19,
+    114.68,
+    72.95
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "7 GST purchases"
+  },
+  {
+   "bbox": [
+    34.55,
+    74.15,
+    145.15,
+    86.38
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "8 Miscellaneous payment"
+  },
+  {
+   "bbox": [
+    34.79,
+    85.18,
+    130.52,
+    97.18
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "9 Purchase of vehicle"
+  },
+  {
+   "bbox": [
+    33.59,
+    97.18,
+    154.03,
+    110.62
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "10 Purchase of time deposits"
+  },
+  {
+   "bbox": [
+    282.86,
+    53.03,
+    381.47,
+    112.54
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "40847064 GST turnover\n23353560\n1093394\n5762278\n5000000"
+  },
+  {
+   "bbox": [
+    463.76,
+    50.15,
+    568.13,
+    63.11
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "40847064 NIL"
+  },
+  {
+   "bbox": [
+    428.98,
+    156.45,
+    482.96,
+    170.37
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Signature"
+  },
+  {
+   "bbox": [
+    395.15,
+    171.33,
+    516.31,
+    185.72
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "(DIPAK KUMAR DEKA)"
+  },
+  {
+   "bbox": [
+    411.22,
+    187.64,
+    499.51,
+    201.08
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Date-26.10.2025"
+  },
+  {
+   "bbox": [
+    27.35,
+    22.56,
+    535.5,
+    38.63
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2025-2026 PAN : AGFPD5109G Code :DIPAKDE"
+  },
+  {
+   "bbox": [
+    544.62,
+    779.13,
+    579.41,
+    792.57
+   ],
+   "id": "p012",
+   "label": "number",
+   "order": null,
+   "text": "Page 7"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "634f77e0ece69c5daa9af338ed2fca082194dc4b8d7ac1e07ce0da93b6c8cf7d",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    27.35,
+    22.56,
+    535.5,
+    38.63
+   ],
+   "label": "header",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    33.83,
+    47.99,
+    106.52,
+    60.47
+   ],
+   "label": "text",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    34.31,
+    61.19,
+    114.68,
+    72.95
+   ],
+   "label": "text",
+   "score": 0.831
+  },
+  {
+   "bbox": [
+    34.55,
+    74.15,
+    145.15,
+    86.38
+   ],
+   "label": "text",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    34.79,
+    85.18,
+    130.52,
+    97.18
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    33.59,
+    97.18,
+    154.03,
+    110.62
+   ],
+   "label": "text",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    283.1,
+    54.47,
+    379.31,
+    65.75
+   ],
+   "label": "text",
+   "score": 0.579
+  },
+  {
+   "bbox": [
+    282.86,
+    53.03,
+    381.47,
+    112.54
+   ],
+   "label": "text",
+   "score": 0.457
+  },
+  {
+   "bbox": [
+    284.06,
+    67.43,
+    324.61,
+    77.75
+   ],
+   "label": "text",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    463.76,
+    50.15,
+    568.13,
+    63.11
+   ],
+   "label": "text",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    289.34,
+    78.94,
+    324.61,
+    88.54
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    288.86,
+    90.94,
+    325.09,
+    100.78
+   ],
+   "label": "text",
+   "score": 0.483
+  },
+  {
+   "bbox": [
+    289.1,
+    103.18,
+    325.09,
+    113.26
+   ],
+   "label": "text",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    428.98,
+    156.45,
+    482.96,
+    170.37
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    395.15,
+    171.33,
+    516.31,
+    185.72
+   ],
+   "label": "text",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    411.22,
+    187.64,
+    499.51,
+    201.08
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    544.62,
+    779.13,
+    579.41,
+    792.57
+   ],
+   "label": "number",
+   "score": 0.972
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 79,
+ "page_id": "85999b0380b67fee-p0079",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011924",
+ "text": "6 GST turnover\n7 GST purchases\n8 Miscellaneous payment\n9 Purchase of vehicle\n10 Purchase of time deposits\n40847064 GST turnover\n23353560\n1093394\n5762278\n5000000\n40847064 NIL\nSignature\n(DIPAK KUMAR DEKA)\nDate-26.10.2025\nNAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2025-2026 PAN : AGFPD5109G Code :DIPAKDE\nPage 7"
+}

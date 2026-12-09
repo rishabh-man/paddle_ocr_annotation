@@ -1,0 +1,810 @@
+{
+ "answer_key": "d64ec2263b3f92fcb1cbfc81eb81ed5baa95b095b7d891ff6e0ee810b94a96cd",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    73.42,
+    92.62,
+    243.04,
+    106.06
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "CO/ITD/CNW/PO/1883/PO1/2022-23"
+  },
+  {
+   "bbox": [
+    452.25,
+    93.34,
+    530.7,
+    105.34
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date: 03.03.2023"
+  },
+  {
+   "bbox": [
+    73.18,
+    134.61,
+    87.57,
+    145.65
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "To"
+  },
+  {
+   "bbox": [
+    73.42,
+    146.85,
+    187.14,
+    159.81
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "M/s Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    73.18,
+    160.29,
+    175.14,
+    172.77
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "No - 42/147 & 44/146"
+  },
+  {
+   "bbox": [
+    73.18,
+    173.97,
+    271.83,
+    186.92
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Santhome High Road & Rosary Church Road"
+  },
+  {
+   "bbox": [
+    72.94,
+    187.64,
+    205.61,
+    200.84
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Mylapore, Chennai - 600 004"
+  },
+  {
+   "bbox": [
+    72.7,
+    201.8,
+    98.37,
+    213.08
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "India"
+  },
+  {
+   "bbox": [
+    260.55,
+    241.39,
+    347.88,
+    254.11
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "PURCHASE ORDER"
+  },
+  {
+   "bbox": [
+    72.22,
+    255.07,
+    238.24,
+    267.55
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Kind Attention: - Shri Praveen Giriya"
+  },
+  {
+   "bbox": [
+    72.22,
+    280.51,
+    112.76,
+    292.26
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Dear Sir,"
+  },
+  {
+   "bbox": [
+    71.5,
+    306.9,
+    328.69,
+    319.38
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Sub: Providing Internet Connectivity with DDOS Services."
+  },
+  {
+   "bbox": [
+    71.74,
+    320.82,
+    93.81,
+    332.1
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Ref:"
+  },
+  {
+   "bbox": [
+    71.02,
+    333.54,
+    525.18,
+    357.53
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "(1) Our RFP ref: CO/ITD/CNW/1883/R1/2022-23 dated 01.11.2022 and subsequent amendments and clarification thereon."
+  },
+  {
+   "bbox": [
+    71.26,
+    360.65,
+    253.35,
+    373.37
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "(2) Your Technical Bid dated 23.12.2022"
+  },
+  {
+   "bbox": [
+    71.5,
+    374.57,
+    387.95,
+    387.77
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "(3) Online reverse auction and Your Commercial bid dated 25.01.2023"
+  },
+  {
+   "bbox": [
+    70.54,
+    414.4,
+    534.78,
+    454.71
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "With reference to the above, we are pleased to place order on you (hereafter referred as 'Service Provider') for Providing Internet Connectivity with DDOS Services, subject to the following terms and conditions: -"
+  },
+  {
+   "bbox": [
+    70.3,
+    468.39,
+    276.39,
+    480.87
+   ],
+   "id": "p018",
+   "label": "paragraph_title",
+   "order": 18,
+   "text": "1. Deliverables & Specifications of Services"
+  },
+  {
+   "bbox": [
+    88.05,
+    482.55,
+    534.3,
+    507.02
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "Deliverables and Specifications of Services as per RFP terms & Condition and amendments & Clarification thereon."
+  },
+  {
+   "bbox": [
+    88.05,
+    509.42,
+    206.81,
+    521.18
+   ],
+   "id": "p020",
+   "label": "paragraph_title",
+   "order": 20,
+   "text": "Specifications of Services"
+  },
+  {
+   "bbox": [
+    88.53,
+    523.1,
+    196.73,
+    534.62
+   ],
+   "id": "p021",
+   "label": "paragraph_title",
+   "order": 21,
+   "text": "A) Link Requirements"
+  },
+  {
+   "bbox": [
+    107.24,
+    536.3,
+    485.36,
+    548.06
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "1) Bandwidth: Dedicated wired Internet Leased Line uncompressed and unshared."
+  },
+  {
+   "bbox": [
+    122.84,
+    659.63,
+    534.3,
+    754.9
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "* - Based on the utilization of links, service providers identified through open tender will be intimated to upgrade the links to next bandwidth based on the bank's requirement. Upgradation of links to be completed within 1 week from the date of receiving request from bank. Contract Period mentioned above for each bandwidth is only to arrive uniqueness in the reverse auction price amongst the bidders. Bank reserves the right to avail internet links of any of the storeparationed bandwidth without having any limitations on time period subject to the contract period of 3 years."
+  },
+  {
+   "bbox": [
+    262.71,
+    715.3,
+    321.49,
+    769.53
+   ],
+   "id": "p024",
+   "label": "seal",
+   "order": 24,
+   "text": "Bari\nArtel Lin"
+  },
+  {
+   "bbox": [
+    110.12,
+    750.58,
+    186.42,
+    816.08
+   ],
+   "id": "p025",
+   "label": "seal",
+   "order": 25,
+   "text": "/INDIAN BANK\nको.का/C.O.\n/ITD\n/CHENNAI-600014"
+  },
+  {
+   "bbox": [
+    75.57,
+    25.68,
+    212.57,
+    68.15
+   ],
+   "id": "p026",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    344.28,
+    25.92,
+    533.1,
+    79.18
+   ],
+   "id": "p027",
+   "label": "header",
+   "order": null,
+   "text": "HO: Information Technology Department\n66, Rajaji Salai, Chennai 600 001\nEmail: Network-Team@indianbank.co.in\nPh:044-25278765/67"
+  },
+  {
+   "bbox": [
+    127.88,
+    548.06,
+    541.26,
+    658.91
+   ],
+   "id": "p028",
+   "label": "table",
+   "order": null,
+   "text": "S.No | Bandwidth | Duration $^{*}$\n1 | 700 Mbps | 6 Months - 6 Months from date of link commissioning or as directed by the bank\n2 | 800 Mbps | 6 Months - After 6 Months from date of link commissioning or as directed by the bank\n3 | 1 Gbps | 2 Years - After 1 year from date of link commissioning or as directed by the bank"
+  },
+  {
+   "bbox": [
+    64.78,
+    788.73,
+    104.6,
+    810.33
+   ],
+   "id": "p029",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    272.55,
+    797.13,
+    329.89,
+    810.57
+   ],
+   "id": "p030",
+   "label": "number",
+   "order": null,
+   "text": "Page 1 of 9"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "5e0c0a7d2a3bb16626fa0090b951cab1fd09654fb4f991848274fb07a65827d3",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    75.57,
+    25.68,
+    212.57,
+    68.15
+   ],
+   "label": "header_image",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    344.76,
+    40.31,
+    493.99,
+    51.83
+   ],
+   "label": "header",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    344.28,
+    25.92,
+    533.1,
+    79.18
+   ],
+   "label": "header",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    344.76,
+    53.75,
+    531.66,
+    79.42
+   ],
+   "label": "header",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    73.42,
+    92.62,
+    243.04,
+    106.06
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    452.25,
+    93.34,
+    530.7,
+    105.34
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    73.18,
+    134.61,
+    87.57,
+    145.65
+   ],
+   "label": "text",
+   "score": 0.807
+  },
+  {
+   "bbox": [
+    73.42,
+    146.85,
+    187.14,
+    159.81
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    73.18,
+    160.29,
+    175.14,
+    172.77
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    73.18,
+    173.97,
+    271.83,
+    186.92
+   ],
+   "label": "text",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    72.94,
+    187.64,
+    205.61,
+    200.84
+   ],
+   "label": "text",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    72.7,
+    201.8,
+    98.37,
+    213.08
+   ],
+   "label": "text",
+   "score": 0.808
+  },
+  {
+   "bbox": [
+    260.55,
+    241.39,
+    347.88,
+    254.11
+   ],
+   "label": "paragraph_title",
+   "score": 0.766
+  },
+  {
+   "bbox": [
+    72.22,
+    255.07,
+    238.24,
+    267.55
+   ],
+   "label": "text",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    72.22,
+    280.51,
+    112.76,
+    292.26
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    71.5,
+    306.9,
+    328.69,
+    319.38
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    71.74,
+    320.82,
+    93.81,
+    332.1
+   ],
+   "label": "text",
+   "score": 0.822
+  },
+  {
+   "bbox": [
+    71.02,
+    333.54,
+    525.18,
+    357.53
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    71.5,
+    348.65,
+    168.9,
+    360.17
+   ],
+   "label": "text",
+   "score": 0.571
+  },
+  {
+   "bbox": [
+    71.26,
+    360.65,
+    253.35,
+    373.37
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    71.5,
+    374.57,
+    387.95,
+    387.77
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    70.54,
+    414.4,
+    534.78,
+    454.71
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    70.3,
+    468.39,
+    276.39,
+    480.87
+   ],
+   "label": "paragraph_title",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    88.05,
+    482.55,
+    534.3,
+    507.02
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    88.05,
+    509.42,
+    206.81,
+    521.18
+   ],
+   "label": "paragraph_title",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    88.53,
+    523.1,
+    196.73,
+    534.62
+   ],
+   "label": "paragraph_title",
+   "score": 0.668
+  },
+  {
+   "bbox": [
+    107.24,
+    536.3,
+    485.36,
+    548.06
+   ],
+   "label": "text",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    127.88,
+    548.06,
+    541.26,
+    658.91
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    122.84,
+    659.63,
+    534.3,
+    754.9
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    262.71,
+    715.3,
+    321.49,
+    769.53
+   ],
+   "label": "seal",
+   "score": 0.372
+  },
+  {
+   "bbox": [
+    110.12,
+    750.58,
+    186.42,
+    816.08
+   ],
+   "label": "seal",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    64.78,
+    788.73,
+    104.6,
+    810.33
+   ],
+   "label": "footer_image",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    272.55,
+    797.13,
+    329.89,
+    810.57
+   ],
+   "label": "number",
+   "score": 0.97
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 28,
+ "page_id": "c5fbca510b61714a-p0028",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    127.88,
+    548.06,
+    541.26,
+    658.91
+   ],
+   "block": "p028",
+   "html": "<table><tr><td>S.No</td><td>Bandwidth</td><td>Duration  $^{*}$</td></tr><tr><td>1</td><td>700 Mbps</td><td>6 Months - 6 Months from date of link commissioning or as directed by the bank</td></tr><tr><td>2</td><td>800 Mbps</td><td>6 Months - After 6 Months from date of link commissioning or as directed by the bank</td></tr><tr><td>3</td><td>1 Gbps</td><td>2 Years - After 1 year from date of link commissioning or as directed by the bank</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Duration $^{*}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "700 Mbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6 Months - 6 Months from date of link commissioning or as directed by the bank"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "800 Mbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6 Months - After 6 Months from date of link commissioning or as directed by the bank"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Gbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Years - After 1 year from date of link commissioning or as directed by the bank"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "CO/ITD/CNW/PO/1883/PO1/2022-23\nDate: 03.03.2023\nTo\nM/s Bharti Airtel Limited\nNo - 42/147 & 44/146\nSanthome High Road & Rosary Church Road\nMylapore, Chennai - 600 004\nIndia\nPURCHASE ORDER\nKind Attention: - Shri Praveen Giriya\nDear Sir,\nSub: Providing Internet Connectivity with DDOS Services.\nRef:\n(1) Our RFP ref: CO/ITD/CNW/1883/R1/2022-23 dated 01.11.2022 and subsequent amendments and clarification thereon.\n(2) Your Technical Bid dated 23.12.2022\n(3) Online reverse auction and Your Commercial bid dated 25.01.2023\nWith reference to the above, we are pleased to place order on you (hereafter referred as 'Service Provider') for Providing Internet Connectivity with DDOS Services, subject to the following terms and conditions: -\n1. Deliverables & Specifications of Services\nDeliverables and Specifications of Services as per RFP terms & Condition and amendments & Clarification thereon.\nSpecifications of Services\nA) Link Requirements\n1) Bandwidth: Dedicated wired Internet Leased Line uncompressed and unshared.\n* - Based on the utilization of links, service providers identified through open tender will be intimated to upgrade the links to next bandwidth based on the bank's requirement. Upgradation of links to be completed within 1 week from the date of receiving request from bank. Contract Period mentioned above for each bandwidth is only to arrive uniqueness in the reverse auction price amongst the bidders. Bank reserves the right to avail internet links of any of the storeparationed bandwidth without having any limitations on time period subject to the contract period of 3 years.\nBari\nArtel Lin\n/INDIAN BANK\nको.का/C.O.\n/ITD\n/CHENNAI-600014\n\nHO: Information Technology Department\n66, Rajaji Salai, Chennai 600 001\nEmail: Network-Team@indianbank.co.in\nPh:044-25278765/67\nS.No | Bandwidth | Duration $^{*}$\n1 | 700 Mbps | 6 Months - 6 Months from date of link commissioning or as directed by the bank\n2 | 800 Mbps | 6 Months - After 6 Months from date of link commissioning or as directed by the bank\n3 | 1 Gbps | 2 Years - After 1 year from date of link commissioning or as directed by the bank\n\nPage 1 of 9"
+}

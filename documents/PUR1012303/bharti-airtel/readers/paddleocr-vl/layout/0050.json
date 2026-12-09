@@ -1,0 +1,377 @@
+{
+ "answer_key": "e0476e3ee39e9b2c7fae91356a7f7c54107e2a15f790c42058016b8a0763c729",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    217.66,
+    181.67,
+    378.68,
+    223.19
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "GOVERNMENT OF INDIA\nMINISTRY OF COMPANY AFFAIRS\nDOIN (CGO)"
+  },
+  {
+   "bbox": [
+    170.38,
+    232.31,
+    426.92,
+    255.35
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "B-block Paryavaran Shewan, CGO Complex, Lodhi Road,\nNew Delhi 110009, Delhi, INDIA"
+  },
+  {
+   "bbox": [
+    124.55,
+    274.31,
+    361.16,
+    287.51
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Corporate Identity Number : L74899DL1995PLC070509"
+  },
+  {
+   "bbox": [
+    199.9,
+    301.67,
+    398.6,
+    325.43
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "FRESH CERTIFICATE OF INCORPORATION\nCONSEQUENT UPON CHANGE OF NAME"
+  },
+  {
+   "bbox": [
+    123.83,
+    340.31,
+    371.72,
+    353.75
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "IN THE MATTER OF THE BHART TELEVENTURES LTD"
+  },
+  {
+   "bbox": [
+    123.11,
+    359.99,
+    475.39,
+    505.66
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "I hereby certify that BHARTI TELE-VENTURES LTD which was originally\nincorporated on SEVENTH day of JULY NINETEENT NINETY FIVE under the\nCommandant A.O.I. 1956 (No. 1 of 1956) as BHARTI TELE-VENTURES LTD (hunting\nduly proposed the necessary requisition in terms of Section 21 of the Companies Act,\n1956 and the approval of the Annual Government signified in writing having been\naccorded therefrom under Section 21 of the Companies Act, 1956, 1960 with Government\nof India, Department of Company Affairs, New Delhi, Nationalization No. G.S.R. 807 (E)\ndrawn 24/06/1985 video SRN A00144337 called 24/06/0000 the name of the said\ncompany is that it may be changed to BHARTI AIRTEA LIMITED and this Certificate is\nissued pursuant to Section 29(1) of the said Act."
+  },
+  {
+   "bbox": [
+    123.11,
+    511.18,
+    473.23,
+    539.26
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Given under my hand at Dairy (CGG) (No. TWENTY FOURTH day of APRIL TWO THOUSAND SIX"
+  },
+  {
+   "bbox": [
+    125.51,
+    551.02,
+    220.78,
+    643.42
+   ],
+   "id": "p008",
+   "label": "seal",
+   "order": 8,
+   "text": "000\n000\n000\n000"
+  },
+  {
+   "bbox": [
+    408.68,
+    580.54,
+    428.84,
+    590.62
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Sor"
+  },
+  {
+   "bbox": [
+    361.16,
+    590.38,
+    473.47,
+    622.78
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "(OR NAVRANG SAINI)\nRangate of Companies\n(ON CGO)"
+  },
+  {
+   "bbox": [
+    91.67,
+    656.14,
+    509.47,
+    677.02
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "G"
+  },
+  {
+   "bbox": [
+    86.87,
+    155.99,
+    112.79,
+    664.78
+   ],
+   "id": "p012",
+   "label": "aside_text",
+   "order": null,
+   "text": "5"
+  },
+  {
+   "bbox": [
+    367.4,
+    701.26,
+    521.95,
+    786.21
+   ],
+   "id": "p013",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    247.42,
+    726.93,
+    314.61,
+    775.17
+   ],
+   "id": "p014",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "6071b7a926168a49f378b1a14a2d80a2c801e71eacd0c7294b2edfc36803848b",
+  "variant": "original",
+  "width_px": 2490
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    86.87,
+    155.99,
+    112.79,
+    664.78
+   ],
+   "label": "aside_text",
+   "score": 0.465
+  },
+  {
+   "bbox": [
+    217.66,
+    181.67,
+    378.68,
+    223.19
+   ],
+   "label": "text",
+   "score": 0.78
+  },
+  {
+   "bbox": [
+    170.38,
+    232.31,
+    426.92,
+    255.35
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    124.55,
+    274.31,
+    361.16,
+    287.51
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    199.9,
+    301.67,
+    398.6,
+    325.43
+   ],
+   "label": "text",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    123.83,
+    340.31,
+    371.72,
+    353.75
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    123.11,
+    359.99,
+    475.39,
+    505.66
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    123.11,
+    511.18,
+    473.23,
+    539.26
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    125.51,
+    551.02,
+    220.78,
+    643.42
+   ],
+   "label": "seal",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    408.68,
+    580.54,
+    428.84,
+    590.62
+   ],
+   "label": "text",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    361.16,
+    590.38,
+    473.47,
+    622.78
+   ],
+   "label": "text",
+   "score": 0.348
+  },
+  {
+   "bbox": [
+    361.4,
+    591.34,
+    473.95,
+    602.62
+   ],
+   "label": "text",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    367.64,
+    602.14,
+    469.87,
+    613.18
+   ],
+   "label": "text",
+   "score": 0.67
+  },
+  {
+   "bbox": [
+    391.64,
+    613.18,
+    446.84,
+    624.7
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    91.67,
+    656.14,
+    509.47,
+    677.02
+   ],
+   "label": "text",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    247.42,
+    726.93,
+    314.61,
+    775.17
+   ],
+   "label": "footer_image",
+   "score": 0.51
+  },
+  {
+   "bbox": [
+    367.4,
+    701.26,
+    521.95,
+    786.21
+   ],
+   "label": "footer_image",
+   "score": 0.545
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 50,
+ "page_id": "c5fbca510b61714a-p0050",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "GOVERNMENT OF INDIA\nMINISTRY OF COMPANY AFFAIRS\nDOIN (CGO)\nB-block Paryavaran Shewan, CGO Complex, Lodhi Road,\nNew Delhi 110009, Delhi, INDIA\nCorporate Identity Number : L74899DL1995PLC070509\nFRESH CERTIFICATE OF INCORPORATION\nCONSEQUENT UPON CHANGE OF NAME\nIN THE MATTER OF THE BHART TELEVENTURES LTD\nI hereby certify that BHARTI TELE-VENTURES LTD which was originally\nincorporated on SEVENTH day of JULY NINETEENT NINETY FIVE under the\nCommandant A.O.I. 1956 (No. 1 of 1956) as BHARTI TELE-VENTURES LTD (hunting\nduly proposed the necessary requisition in terms of Section 21 of the Companies Act,\n1956 and the approval of the Annual Government signified in writing having been\naccorded therefrom under Section 21 of the Companies Act, 1956, 1960 with Government\nof India, Department of Company Affairs, New Delhi, Nationalization No. G.S.R. 807 (E)\ndrawn 24/06/1985 video SRN A00144337 called 24/06/0000 the name of the said\ncompany is that it may be changed to BHARTI AIRTEA LIMITED and this Certificate is\nissued pursuant to Section 29(1) of the said Act.\nGiven under my hand at Dairy (CGG) (No. TWENTY FOURTH day of APRIL TWO THOUSAND SIX\n000\n000\n000\n000\nSor\n(OR NAVRANG SAINI)\nRangate of Companies\n(ON CGO)\nG\n5\n\n"
+}

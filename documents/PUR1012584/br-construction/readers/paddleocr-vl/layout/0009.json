@@ -1,0 +1,419 @@
+{
+ "answer_key": "506a84e2113dd4685fcccfc5f4b2ede5e67b62e1e474089bcef2c31f3be35bbd",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    156.72,
+    67.44,
+    380.88,
+    96.72
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "भारतीय गेर न्यायिक"
+  },
+  {
+   "bbox": [
+    96.0,
+    109.92,
+    187.92,
+    232.32
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "पचास\nरुपये\nरु.50"
+  },
+  {
+   "bbox": [
+    347.52,
+    110.88,
+    446.64,
+    228.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "FIFTY RUPEES\nRs.50"
+  },
+  {
+   "bbox": [
+    135.12,
+    265.92,
+    402.24,
+    292.32
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "INDIA NON JUDICIAL"
+  },
+  {
+   "bbox": [
+    191.52,
+    400.08,
+    331.2,
+    441.36
+   ],
+   "id": "p005",
+   "label": "doc_title",
+   "order": 5,
+   "text": "DEED OF PARTNERSHIP OF\nM/s B. R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    110.4,
+    447.84,
+    439.2,
+    473.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "THIS INDENTURE OF PARTNERSHIP is made on this 05th DAY OF JANUARY, 2012 BETWEEN:\n1. SRI GAURAV AGARWAL son of Late Debi Prasad Agarwal, by cast Hindu, a resident of Hospital Road, Bokahat Town, in the District of Golaghal, partner under these presents for self hereinafter called the FIRST party of the FIRST PART"
+  },
+  {
+   "bbox": [
+    95.04,
+    479.28,
+    439.92,
+    515.04
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": ""
+  },
+  {
+   "bbox": [
+    94.32,
+    520.8,
+    430.08,
+    557.76
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "2. SMT SARITA DEVI AGARWAL, W/o Late Debi Prasad Agarwal, by cast Hindu,\nresident of Hospital Road, Bokakhat Town, in the District of Golaghat, partner under\nthese presents for self hereinafter called the SECOND party of the SECOND PART"
+  },
+  {
+   "bbox": [
+    97.2,
+    572.4,
+    439.68,
+    609.84
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "WHEREAS the expressions parties hereto of the First, Second parts unless contrary or repugnant to the subject or context shall include their respective heirs, assigns, legal representatives, successors, administrator's etc."
+  },
+  {
+   "bbox": [
+    88.56,
+    616.8,
+    441.12,
+    665.28
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "WHEREAS, the parties hereto of the First, Second parts were carrying business in partnership with Sri Debi Prasad Agarwal (now deceased) upon covenant written in a Deed of partnership dated 2nd day of December 2011, in the name and style of \"M/S B . R. CONSTRUCTION\"."
+  },
+  {
+   "bbox": [
+    440.64,
+    388.08,
+    494.64,
+    558.24
+   ],
+   "id": "p011",
+   "label": "vertical_text",
+   "order": 11,
+   "text": "Sst Gawen Agwensal\nSst Sewita Agwensal"
+  },
+  {
+   "bbox": [
+    12.96,
+    8.64,
+    42.0,
+    40.32
+   ],
+   "id": "p012",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    18.0,
+    14.4,
+    264.48,
+    40.08
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "FirmPartnership Deed"
+  },
+  {
+   "bbox": [
+    31.2,
+    57.84,
+    493.44,
+    458.88
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    88.32,
+    684.96,
+    201.36,
+    733.68
+   ],
+   "id": "p015",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "c2805039e17af4b37217d88d0ec7ad4445c06b30b7eef40fb8a64481091823d4",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    12.96,
+    8.64,
+    42.0,
+    40.32
+   ],
+   "label": "header_image",
+   "score": 0.549
+  },
+  {
+   "bbox": [
+    18.0,
+    14.4,
+    264.48,
+    40.08
+   ],
+   "label": "header",
+   "score": 0.746
+  },
+  {
+   "bbox": [
+    156.72,
+    67.44,
+    380.88,
+    96.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    96.0,
+    109.92,
+    187.92,
+    232.32
+   ],
+   "label": "doc_title",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    45.84,
+    63.36,
+    493.68,
+    302.88
+   ],
+   "label": "image",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    31.2,
+    57.84,
+    493.44,
+    458.88
+   ],
+   "label": "image",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    356.88,
+    112.32,
+    444.24,
+    170.16
+   ],
+   "label": "text",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    347.52,
+    110.88,
+    446.64,
+    228.72
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    135.12,
+    265.92,
+    402.24,
+    292.32
+   ],
+   "label": "text",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    15.12,
+    296.16,
+    180.72,
+    436.08
+   ],
+   "label": "image",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    191.52,
+    400.08,
+    331.2,
+    441.36
+   ],
+   "label": "doc_title",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    110.4,
+    447.84,
+    439.2,
+    473.52
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    95.04,
+    479.28,
+    439.92,
+    515.04
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    94.32,
+    520.8,
+    430.08,
+    557.76
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    97.2,
+    572.4,
+    439.68,
+    609.84
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    88.56,
+    616.8,
+    441.12,
+    665.28
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    442.32,
+    389.76,
+    465.6,
+    540.72
+   ],
+   "label": "vertical_text",
+   "score": 0.596
+  },
+  {
+   "bbox": [
+    440.64,
+    388.08,
+    494.64,
+    558.24
+   ],
+   "label": "vertical_text",
+   "score": 0.597
+  },
+  {
+   "bbox": [
+    463.68,
+    408.48,
+    492.24,
+    555.36
+   ],
+   "label": "vertical_text",
+   "score": 0.536
+  },
+  {
+   "bbox": [
+    88.32,
+    684.96,
+    201.36,
+    733.68
+   ],
+   "label": "footer_image",
+   "score": 0.563
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 9,
+ "page_id": "8da967d430e3c03d-p0009",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "भारतीय गेर न्यायिक\nपचास\nरुपये\nरु.50\nFIFTY RUPEES\nRs.50\nINDIA NON JUDICIAL\nDEED OF PARTNERSHIP OF\nM/s B. R. CONSTRUCTION\nTHIS INDENTURE OF PARTNERSHIP is made on this 05th DAY OF JANUARY, 2012 BETWEEN:\n1. SRI GAURAV AGARWAL son of Late Debi Prasad Agarwal, by cast Hindu, a resident of Hospital Road, Bokahat Town, in the District of Golaghal, partner under these presents for self hereinafter called the FIRST party of the FIRST PART\n\n2. SMT SARITA DEVI AGARWAL, W/o Late Debi Prasad Agarwal, by cast Hindu,\nresident of Hospital Road, Bokakhat Town, in the District of Golaghat, partner under\nthese presents for self hereinafter called the SECOND party of the SECOND PART\nWHEREAS the expressions parties hereto of the First, Second parts unless contrary or repugnant to the subject or context shall include their respective heirs, assigns, legal representatives, successors, administrator's etc.\nWHEREAS, the parties hereto of the First, Second parts were carrying business in partnership with Sri Debi Prasad Agarwal (now deceased) upon covenant written in a Deed of partnership dated 2nd day of December 2011, in the name and style of \"M/S B . R. CONSTRUCTION\".\nSst Gawen Agwensal\nSst Sewita Agwensal\n\nFirmPartnership Deed\n\n"
+}

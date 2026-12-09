@@ -1,0 +1,477 @@
+{
+ "answer_key": "9b73ec8b7e6de3763c91471930029f4a59a4ccff39ff5e3007c6a3c29288ebd3",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    48.48,
+    160.8,
+    189.36,
+    172.32
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "WORK ORDER NET VALUE :"
+  },
+  {
+   "bbox": [
+    48.72,
+    172.56,
+    208.32,
+    183.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Indian Rupee: 14,052,687.27"
+  },
+  {
+   "bbox": [
+    48.24,
+    181.68,
+    440.4,
+    202.56
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Rs. ONE CRORE FORTY LAC FIFTY-TWO THOUSAND SIX HUNDRED EIGHTY-SEVEN & PAISE\nTWENTY-SEVEN (excluding taxes) ONLY"
+  },
+  {
+   "bbox": [
+    48.96,
+    223.92,
+    360.0,
+    236.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Engg IC: Subrata Kumar Sarkar (Dy General Manager (Project))"
+  },
+  {
+   "bbox": [
+    50.16,
+    245.04,
+    158.64,
+    256.08
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For And On Behalf Of"
+  },
+  {
+   "bbox": [
+    50.64,
+    256.08,
+    210.0,
+    267.84
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "INDIAN OIL CORPORATION LIMITED"
+  },
+  {
+   "bbox": [
+    51.84,
+    298.08,
+    149.04,
+    308.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Indra Mohan Pathak"
+  },
+  {
+   "bbox": [
+    51.84,
+    309.12,
+    208.56,
+    320.4
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Dy General Manager (Contracts)"
+  },
+  {
+   "bbox": [
+    53.52,
+    319.68,
+    168.24,
+    331.44
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "(Authorised Signatory)"
+  },
+  {
+   "bbox": [
+    302.64,
+    310.8,
+    377.28,
+    329.04
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    298.32,
+    355.68,
+    399.36,
+    370.32
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "i-N-RAJPRAKASH JAISWAR"
+  },
+  {
+   "bbox": [
+    294.24,
+    366.72,
+    402.24,
+    381.12
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "NOTARY PUBLIC, BUKAKHGA"
+  },
+  {
+   "bbox": [
+    312.48,
+    377.28,
+    383.52,
+    391.2
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Regd. No: BKT-01"
+  },
+  {
+   "bbox": [
+    286.32,
+    388.32,
+    403.92,
+    404.4
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Bakkhai. Dist. Golaghat (Asse"
+  },
+  {
+   "bbox": [
+    46.56,
+    98.16,
+    173.04,
+    120.96
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "Vendor No. 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    329.76,
+    99.6,
+    399.36,
+    120.0
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "W.O. Ho.: 24976712\nDate:12.01.2017"
+  },
+  {
+   "bbox": [
+    317.52,
+    330.24,
+    395.04,
+    356.4
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    457.68,
+    707.76,
+    465.12,
+    715.2
+   ],
+   "id": "p018",
+   "label": "number",
+   "order": null,
+   "text": "9"
+  },
+  {
+   "bbox": [
+    425.76,
+    708.0,
+    444.48,
+    715.92
+   ],
+   "id": "p019",
+   "label": "footer",
+   "order": null,
+   "text": "page"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "7e4d6ffa7e808fd372a6e1c3c3961d23240f4d858a786d48515013a559251431",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    46.8,
+    98.64,
+    119.04,
+    107.04
+   ],
+   "label": "text",
+   "score": 0.515
+  },
+  {
+   "bbox": [
+    46.56,
+    98.16,
+    173.04,
+    120.96
+   ],
+   "label": "header",
+   "score": 0.472
+  },
+  {
+   "bbox": [
+    329.76,
+    99.6,
+    399.36,
+    120.0
+   ],
+   "label": "header",
+   "score": 0.718
+  },
+  {
+   "bbox": [
+    48.48,
+    160.8,
+    189.36,
+    172.32
+   ],
+   "label": "text",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    48.72,
+    172.56,
+    208.32,
+    183.36
+   ],
+   "label": "text",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    48.24,
+    181.68,
+    440.4,
+    202.56
+   ],
+   "label": "text",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    48.24,
+    193.68,
+    234.96,
+    205.44
+   ],
+   "label": "text",
+   "score": 0.52
+  },
+  {
+   "bbox": [
+    48.96,
+    223.92,
+    360.0,
+    236.88
+   ],
+   "label": "text",
+   "score": 0.863
+  },
+  {
+   "bbox": [
+    50.16,
+    245.04,
+    158.64,
+    256.08
+   ],
+   "label": "text",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    50.64,
+    256.08,
+    210.0,
+    267.84
+   ],
+   "label": "text",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    51.84,
+    298.08,
+    149.04,
+    308.4
+   ],
+   "label": "text",
+   "score": 0.825
+  },
+  {
+   "bbox": [
+    51.84,
+    309.12,
+    208.56,
+    320.4
+   ],
+   "label": "text",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    53.52,
+    319.68,
+    168.24,
+    331.44
+   ],
+   "label": "text",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    302.64,
+    310.8,
+    377.28,
+    329.04
+   ],
+   "label": "text",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    317.52,
+    330.24,
+    395.04,
+    356.4
+   ],
+   "label": "image",
+   "score": 0.751
+  },
+  {
+   "bbox": [
+    298.32,
+    355.68,
+    399.36,
+    370.32
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    294.24,
+    366.72,
+    402.24,
+    381.12
+   ],
+   "label": "text",
+   "score": 0.832
+  },
+  {
+   "bbox": [
+    312.48,
+    377.28,
+    383.52,
+    391.2
+   ],
+   "label": "text",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    286.32,
+    388.32,
+    403.92,
+    404.4
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    425.76,
+    708.0,
+    444.48,
+    715.92
+   ],
+   "label": "footer",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    457.68,
+    707.76,
+    465.12,
+    715.2
+   ],
+   "label": "number",
+   "score": 0.987
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 39,
+ "page_id": "8da967d430e3c03d-p0039",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "WORK ORDER NET VALUE :\nIndian Rupee: 14,052,687.27\nRs. ONE CRORE FORTY LAC FIFTY-TWO THOUSAND SIX HUNDRED EIGHTY-SEVEN & PAISE\nTWENTY-SEVEN (excluding taxes) ONLY\nEngg IC: Subrata Kumar Sarkar (Dy General Manager (Project))\nFor And On Behalf Of\nINDIAN OIL CORPORATION LIMITED\nIndra Mohan Pathak\nDy General Manager (Contracts)\n(Authorised Signatory)\nATTESTED\ni-N-RAJPRAKASH JAISWAR\nNOTARY PUBLIC, BUKAKHGA\nRegd. No: BKT-01\nBakkhai. Dist. Golaghat (Asse\nVendor No. 11106446\nContractor Name: B.R. CONSTRUCTION\nW.O. Ho.: 24976712\nDate:12.01.2017\n\n9\npage"
+}

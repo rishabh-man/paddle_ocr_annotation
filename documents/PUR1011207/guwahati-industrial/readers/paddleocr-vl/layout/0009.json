@@ -1,0 +1,390 @@
+{
+ "answer_key": "15a4460ded711a7d04682c23199d516cac0257d70d614280bd3ce433aa22d91d",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    536.08,
+    107.04,
+    635.43,
+    123.12
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure 2.6.1"
+  },
+  {
+   "bbox": [
+    369.31,
+    128.16,
+    505.61,
+    143.28
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Exceptions and Deviations"
+  },
+  {
+   "bbox": [
+    68.87,
+    409.68,
+    788.77,
+    434.64
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "NOTE: All exceptions / deviations taken by the BIDDER to the stipulations of the Bidding Document shall be brought out on this page only. Refer to the instructions and conditions stated above."
+  },
+  {
+   "bbox": [
+    81.11,
+    491.52,
+    247.64,
+    505.44
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "SURAJIT MAHANTA,PROPREITOR"
+  },
+  {
+   "bbox": [
+    81.35,
+    514.32,
+    250.28,
+    528.24
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    67.67,
+    538.08,
+    141.58,
+    551.28
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Name of Bidder"
+  },
+  {
+   "bbox": [
+    476.33,
+    457.68,
+    604.47,
+    535.92
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    82.31,
+    63.36,
+    619.11,
+    88.32
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. : PUR1011207"
+  },
+  {
+   "bbox": [
+    66.71,
+    151.44,
+    590.31,
+    399.84
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Page no. of Bid Document | Clause No. | Subject | Deviations\n |  |  |  | ALL TERMS & CONDITIONS OF THE CONTRACT ARE AGREED IN TOTO"
+  },
+  {
+   "bbox": [
+    477.29,
+    458.16,
+    603.75,
+    501.12
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    786.13,
+    532.56,
+    830.04,
+    571.92
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    454.49,
+    538.08,
+    763.09,
+    552.96
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "(Signature of the authorised signatory of bidder with stamp, date & place)"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2485,
+  "sha256": "6b415b1be405d3bd3812d0eb7151b9a0fa2592de1db3230448c002a6071efaa2",
+  "variant": "original",
+  "width_px": 3468
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    82.31,
+    64.08,
+    150.94,
+    87.6
+   ],
+   "label": "header",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    82.31,
+    63.36,
+    619.11,
+    88.32
+   ],
+   "label": "header",
+   "score": 0.88
+  },
+  {
+   "bbox": [
+    536.08,
+    107.04,
+    635.43,
+    123.12
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    369.31,
+    128.16,
+    505.61,
+    143.28
+   ],
+   "label": "text",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    66.71,
+    151.44,
+    590.31,
+    399.84
+   ],
+   "label": "table",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    68.87,
+    409.68,
+    788.77,
+    434.64
+   ],
+   "label": "text",
+   "score": 0.778
+  },
+  {
+   "bbox": [
+    81.11,
+    491.52,
+    247.64,
+    505.44
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    81.35,
+    514.32,
+    250.28,
+    528.24
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    67.67,
+    538.08,
+    141.58,
+    551.28
+   ],
+   "label": "text",
+   "score": 0.779
+  },
+  {
+   "bbox": [
+    477.29,
+    458.16,
+    603.75,
+    501.12
+   ],
+   "label": "image",
+   "score": 0.474
+  },
+  {
+   "bbox": [
+    476.33,
+    457.68,
+    604.47,
+    535.92
+   ],
+   "label": "text",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    486.65,
+    497.28,
+    599.67,
+    535.2
+   ],
+   "label": "text",
+   "score": 0.496
+  },
+  {
+   "bbox": [
+    454.49,
+    538.08,
+    763.09,
+    552.96
+   ],
+   "label": "footer",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    786.13,
+    532.56,
+    830.04,
+    571.92
+   ],
+   "label": "footer_image",
+   "score": 0.848
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 9,
+ "page_id": "54a05e0e1699993a-p0009",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    66.71,
+    151.44,
+    590.31,
+    399.84
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>Sl. No.</td><td>Page no. of Bid Document</td><td>Clause No.</td><td>Subject</td><td>Deviations</td></tr><tr><td></td><td></td><td></td><td></td><td>ALL TERMS &amp; CONDITIONS OF THE CONTRACT ARE AGREED IN TOTO</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Page no. of Bid Document"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Clause No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Subject"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deviations"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ALL TERMS & CONDITIONS OF THE CONTRACT ARE AGREED IN TOTO"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Annexure 2.6.1\nExceptions and Deviations\nNOTE: All exceptions / deviations taken by the BIDDER to the stipulations of the Bidding Document shall be brought out on this page only. Refer to the instructions and conditions stated above.\nSURAJIT MAHANTA,PROPREITOR\nM/S- GUWAHATI INDUSTRIAL ART\nName of Bidder\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\nJob Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. : PUR1011207\nSl. No. | Page no. of Bid Document | Clause No. | Subject | Deviations\n |  |  |  | ALL TERMS & CONDITIONS OF THE CONTRACT ARE AGREED IN TOTO\n\n\n(Signature of the authorised signatory of bidder with stamp, date & place)"
+}

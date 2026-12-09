@@ -1,0 +1,467 @@
+{
+ "answer_key": "968fd07da4e4fd9b561ea3f64eca653d59dbd1874a158a224a89f86630aa1779",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    168.72,
+    37.44,
+    434.88,
+    56.16
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INCOME TAX PAN SERVICES UNIT"
+  },
+  {
+   "bbox": [
+    123.84,
+    44.4,
+    480.24,
+    111.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "INCOME TAX PAN SERVICES UNIT\nManaged by UTI Technology Services Ltd.\n(Formerly known as - Unit Trust of India Investor Services Ltd.)\nPlot No. 3, Sector 11, Post Bag No. 20, CBD Belapur,\nNavi Mumbai - 400 614. E-mail : utitsl.gsd@utitsl.co.in"
+  },
+  {
+   "bbox": [
+    75.36,
+    123.36,
+    172.32,
+    138.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Dear Sir / Madam,"
+  },
+  {
+   "bbox": [
+    75.12,
+    146.88,
+    108.48,
+    161.28
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Reg :"
+  },
+  {
+   "bbox": [
+    206.88,
+    162.48,
+    295.92,
+    176.64
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "AAACB2894G"
+  },
+  {
+   "bbox": [
+    74.16,
+    200.4,
+    530.16,
+    238.08
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Your request for correction / change in particulars on PAN Card has been processed and corrected. The inconvenience caused on account of errors is regretted."
+  },
+  {
+   "bbox": [
+    74.4,
+    268.8,
+    531.6,
+    345.6
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "We wish to inform you that quoting of PAN on return of income tax and challans for payment\nof taxes is necessary to ensure accurate credit of taxes paid by you and faster processing\nof return of income. Please quote PAN on all communications with the department as\nit helps to improve taxpayer service."
+  },
+  {
+   "bbox": [
+    74.64,
+    359.76,
+    529.68,
+    396.48
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Income Tax Department maintains a website : www.incometaxindia.gov.in for providing\ninformation and services to citizens. This site also contains detailed information on PAN."
+  },
+  {
+   "bbox": [
+    402.48,
+    428.4,
+    529.92,
+    443.76
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Income Tax Department"
+  },
+  {
+   "bbox": [
+    66.0,
+    587.28,
+    257.04,
+    599.28
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Bundle-ID : DEL- 13451    5/1"
+  },
+  {
+   "bbox": [
+    66.24,
+    599.28,
+    204.72,
+    610.08
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Despatch ID : 26819777"
+  },
+  {
+   "bbox": [
+    66.24,
+    611.04,
+    198.24,
+    621.6
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "BHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    66.48,
+    622.32,
+    107.52,
+    632.88
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "H 5-12"
+  },
+  {
+   "bbox": [
+    66.48,
+    633.36,
+    119.76,
+    643.68
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "MEHRAULI"
+  },
+  {
+   "bbox": [
+    66.48,
+    644.64,
+    179.52,
+    654.48
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "DELHI  Dist. DELHI\nPin 110001  Phone -"
+  },
+  {
+   "bbox": [
+    66.0,
+    655.2,
+    181.2,
+    665.04
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": ""
+  },
+  {
+   "bbox": [
+    260.88,
+    428.64,
+    328.32,
+    476.88
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    95.52,
+    664.08,
+    287.76,
+    694.56
+   ],
+   "id": "p018",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    129.12,
+    772.8,
+    480.0,
+    788.64
+   ],
+   "id": "p019",
+   "label": "footer",
+   "order": null,
+   "text": "(This being a computer-generated letter, no signatures are required)"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3510,
+  "sha256": "1a9c6e4ac854f4125b6c3db8b39fbb42f90cbe56516cb413a9196f4f1a25c719",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    168.72,
+    37.44,
+    434.88,
+    56.16
+   ],
+   "label": "doc_title",
+   "score": 0.676
+  },
+  {
+   "bbox": [
+    123.84,
+    44.4,
+    480.24,
+    111.36
+   ],
+   "label": "text",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    75.36,
+    123.36,
+    172.32,
+    138.48
+   ],
+   "label": "text",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    75.12,
+    146.88,
+    108.48,
+    161.28
+   ],
+   "label": "text",
+   "score": 0.602
+  },
+  {
+   "bbox": [
+    206.88,
+    162.48,
+    295.92,
+    176.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    74.16,
+    200.4,
+    530.16,
+    238.08
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    74.4,
+    268.8,
+    531.6,
+    345.6
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    74.64,
+    359.76,
+    529.68,
+    396.48
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    260.88,
+    428.64,
+    328.32,
+    476.88
+   ],
+   "label": "image",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    402.48,
+    428.4,
+    529.92,
+    443.76
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    66.0,
+    587.28,
+    257.04,
+    599.28
+   ],
+   "label": "text",
+   "score": 0.703
+  },
+  {
+   "bbox": [
+    236.4,
+    588.24,
+    256.8,
+    599.04
+   ],
+   "label": "text",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    66.24,
+    599.28,
+    204.72,
+    610.08
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    66.24,
+    611.04,
+    198.24,
+    621.6
+   ],
+   "label": "text",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    66.48,
+    622.32,
+    107.52,
+    632.88
+   ],
+   "label": "text",
+   "score": 0.842
+  },
+  {
+   "bbox": [
+    66.48,
+    633.36,
+    119.76,
+    643.68
+   ],
+   "label": "text",
+   "score": 0.771
+  },
+  {
+   "bbox": [
+    66.48,
+    644.64,
+    179.52,
+    654.48
+   ],
+   "label": "text",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    66.0,
+    655.2,
+    181.2,
+    665.04
+   ],
+   "label": "text",
+   "score": 0.861
+  },
+  {
+   "bbox": [
+    95.52,
+    664.08,
+    287.76,
+    694.56
+   ],
+   "label": "image",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    129.12,
+    772.8,
+    480.0,
+    788.64
+   ],
+   "label": "footer",
+   "score": 0.771
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 53,
+ "page_id": "c5fbca510b61714a-p0053",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "INCOME TAX PAN SERVICES UNIT\nINCOME TAX PAN SERVICES UNIT\nManaged by UTI Technology Services Ltd.\n(Formerly known as - Unit Trust of India Investor Services Ltd.)\nPlot No. 3, Sector 11, Post Bag No. 20, CBD Belapur,\nNavi Mumbai - 400 614. E-mail : utitsl.gsd@utitsl.co.in\nDear Sir / Madam,\nReg :\nAAACB2894G\nYour request for correction / change in particulars on PAN Card has been processed and corrected. The inconvenience caused on account of errors is regretted.\nWe wish to inform you that quoting of PAN on return of income tax and challans for payment\nof taxes is necessary to ensure accurate credit of taxes paid by you and faster processing\nof return of income. Please quote PAN on all communications with the department as\nit helps to improve taxpayer service.\nIncome Tax Department maintains a website : www.incometaxindia.gov.in for providing\ninformation and services to citizens. This site also contains detailed information on PAN.\nIncome Tax Department\nBundle-ID : DEL- 13451    5/1\nDespatch ID : 26819777\nBHARTI AIRTEL LIMITED\nH 5-12\nMEHRAULI\nDELHI  Dist. DELHI\nPin 110001  Phone -\n\n\n\n(This being a computer-generated letter, no signatures are required)"
+}

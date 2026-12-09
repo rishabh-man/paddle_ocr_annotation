@@ -1,0 +1,410 @@
+{
+ "answer_key": "44d340ea0e1218e434e439d583f1a7eec4724aab25f4293403d3229daa267ffd",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    46.08,
+    81.83,
+    367.44,
+    108.94
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604"
+  },
+  {
+   "bbox": [
+    474.96,
+    116.38,
+    551.52,
+    128.86
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Annexure 2.6.1"
+  },
+  {
+   "bbox": [
+    33.6,
+    393.3,
+    549.36,
+    421.38
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "NOTE: All exceptions / deviations taken by the BIDDER to the stipulations of the Bidding Document shall be brought out on this page only. Refer to the instructions and conditions stated above."
+  },
+  {
+   "bbox": [
+    54.48,
+    449.94,
+    139.68,
+    466.01
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "A.K. Damar"
+  },
+  {
+   "bbox": [
+    38.88,
+    468.41,
+    109.2,
+    479.93
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Name of Bidder"
+  },
+  {
+   "bbox": [
+    122.88,
+    431.22,
+    204.96,
+    503.21
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "2"
+  },
+  {
+   "bbox": [
+    364.56,
+    424.98,
+    444.96,
+    498.89
+   ],
+   "id": "p007",
+   "label": "seal",
+   "order": 7,
+   "text": "RYY MART* M ODE\nKOI KATA"
+  },
+  {
+   "bbox": [
+    331.2,
+    475.13,
+    508.32,
+    499.37
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "(Signature of the authorized signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    225.84,
+    126.7,
+    358.08,
+    140.62
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "Exceptions and Deviations"
+  },
+  {
+   "bbox": [
+    39.84,
+    147.58,
+    546.24,
+    387.06
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Page no. of Bid Document | Clause No. | Subject | Deviations\n |  |  |  | No Deviation"
+  },
+  {
+   "bbox": [
+    14.16,
+    803.65,
+    52.08,
+    814.44
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    420.72,
+    807.73,
+    561.36,
+    819.96
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 23 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "18b85d6f4ae9943c88365e25c68c128810ce7128a76725c538116863800de820",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    46.8,
+    81.59,
+    91.2,
+    94.31
+   ],
+   "label": "text",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    46.08,
+    81.83,
+    367.44,
+    108.94
+   ],
+   "label": "text",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    119.52,
+    83.27,
+    367.68,
+    96.23
+   ],
+   "label": "text",
+   "score": 0.304
+  },
+  {
+   "bbox": [
+    46.8,
+    96.71,
+    186.48,
+    109.42
+   ],
+   "label": "text",
+   "score": 0.488
+  },
+  {
+   "bbox": [
+    474.96,
+    116.38,
+    551.52,
+    128.86
+   ],
+   "label": "text",
+   "score": 0.738
+  },
+  {
+   "bbox": [
+    225.84,
+    126.7,
+    358.08,
+    140.62
+   ],
+   "label": "figure_title",
+   "score": 0.756
+  },
+  {
+   "bbox": [
+    39.84,
+    147.58,
+    546.24,
+    387.06
+   ],
+   "label": "table",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    33.6,
+    393.3,
+    549.36,
+    421.38
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    54.48,
+    449.94,
+    139.68,
+    466.01
+   ],
+   "label": "text",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    38.88,
+    468.41,
+    109.2,
+    479.93
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    122.88,
+    431.22,
+    204.96,
+    503.21
+   ],
+   "label": "seal",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    364.56,
+    424.98,
+    444.96,
+    498.89
+   ],
+   "label": "seal",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    331.2,
+    475.13,
+    508.32,
+    499.37
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    332.16,
+    487.61,
+    475.68,
+    499.13
+   ],
+   "label": "text",
+   "score": 0.434
+  },
+  {
+   "bbox": [
+    14.16,
+    803.65,
+    52.08,
+    814.44
+   ],
+   "label": "footer",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    420.72,
+    807.73,
+    561.36,
+    819.96
+   ],
+   "label": "footer",
+   "score": 0.946
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 38,
+ "page_id": "7605d34cd44d7082-p0038",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    39.84,
+    147.58,
+    546.24,
+    387.06
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Sl. No.</td><td>Page no. of Bid Document</td><td>Clause No.</td><td>Subject</td><td>Deviations</td></tr><tr><td></td><td></td><td></td><td></td><td>No Deviation</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Page no. of Bid Document"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Clause No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Subject"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deviations"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No Deviation"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604\nAnnexure 2.6.1\nNOTE: All exceptions / deviations taken by the BIDDER to the stipulations of the Bidding Document shall be brought out on this page only. Refer to the instructions and conditions stated above.\nA.K. Damar\nName of Bidder\n2\nRYY MART* M ODE\nKOI KATA\n(Signature of the authorized signatory of bidder with stamp, date & place)\nExceptions and Deviations\nSl. No. | Page no. of Bid Document | Clause No. | Subject | Deviations\n |  |  |  | No Deviation\nSys. Gen.\nTender: PUR1011604 Page 23 of 76"
+}

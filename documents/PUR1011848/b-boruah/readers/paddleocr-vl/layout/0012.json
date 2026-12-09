@@ -1,0 +1,422 @@
+{
+ "answer_key": "1be0ae6562122e9d022bfcff8fe0f74a2f1020b90651cb9d467bbe7f2bb12014",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    249.04,
+    95.02,
+    345.24,
+    139.17
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]"
+  },
+  {
+   "bbox": [
+    239.68,
+    160.53,
+    354.36,
+    174.93
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Registration Certificate"
+  },
+  {
+   "bbox": [
+    58.78,
+    193.16,
+    248.8,
+    207.32
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Registration Number : 18ACQPB2050F1ZX"
+  },
+  {
+   "bbox": [
+    33.83,
+    691.55,
+    557.09,
+    718.42
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "This is a system generated digitally signed Registration Certificate issued based on the approval of application granted on 19/03/2021 by the jurisdictional authority."
+  },
+  {
+   "bbox": [
+    318.37,
+    738.34,
+    446.01,
+    785.85
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "B. Boruah Construction\nProprietor"
+  },
+  {
+   "bbox": [
+    277.35,
+    16.56,
+    315.73,
+    79.18
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    59.26,
+    220.04,
+    534.54,
+    652.2
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "1. | Legal Name | BINOD BORUAH\n2. | Trade Name, if any | B. BORUAH CONSTRUCTION\n3. | Constitution of Business | Proprietorship\n4. | Address of Principal Place of Business | PANKA GAON, MARANGI, GOLAGHAT, Golaghat, Assam, 785699\n5. | Date of Liability | \n6. | Period of Validity | From | 19/03/2021 | To | Not Applicable\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority | Assam\nSignature Signature Not Verified Digitally signed by DS GOODS AND SERVICES TAX NETWORK(4) Date: 2021.03.19.16:30:16 IST\nName | BUBUL CHANG KAKOTY\nDesignation | Deputy Commissioner of State Tax\nJurisdictional Office | GOLAGHAT - 1\n9. Date of issue of Certificate | 19/03/2021"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "bd661e55b097209ba5dbf72a1811300ce0f7c76e752ff2c40716958208d6af99",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    277.35,
+    16.56,
+    315.73,
+    79.18
+   ],
+   "label": "header_image",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    249.04,
+    95.02,
+    345.24,
+    139.17
+   ],
+   "label": "doc_title",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    239.68,
+    160.53,
+    354.36,
+    174.93
+   ],
+   "label": "text",
+   "score": 0.6
+  },
+  {
+   "bbox": [
+    58.78,
+    193.16,
+    248.8,
+    207.32
+   ],
+   "label": "text",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    59.26,
+    220.04,
+    534.54,
+    652.2
+   ],
+   "label": "table",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    400.67,
+    405.76,
+    451.05,
+    457.11
+   ],
+   "label": "image",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    33.83,
+    691.55,
+    557.09,
+    718.42
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    318.37,
+    738.34,
+    446.01,
+    785.85
+   ],
+   "label": "text",
+   "score": 0.832
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 12,
+ "page_id": "ce8bcfc7c4a76e97-p0012",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    59.26,
+    220.04,
+    534.54,
+    652.2
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>1.</td><td>Legal Name</td><td colspan=\"4\">BINOD BORUAH</td></tr><tr><td>2.</td><td>Trade Name, if any</td><td colspan=\"4\">B. BORUAH CONSTRUCTION</td></tr><tr><td>3.</td><td>Constitution of Business</td><td colspan=\"4\">Proprietorship</td></tr><tr><td>4.</td><td>Address of Principal Place of Business</td><td colspan=\"4\">PANKA GAON, MARANGI, GOLAGHAT, Golaghat, Assam, 785699</td></tr><tr><td>5.</td><td>Date of Liability</td><td colspan=\"4\"></td></tr><tr><td>6.</td><td>Period of Validity</td><td>From</td><td>19/03/2021</td><td>To</td><td>Not Applicable</td></tr><tr><td>7.</td><td>Type of Registration</td><td colspan=\"4\">Regular <img src=\"imgs/img_in_image_box_1670_1691_1880_1905.jpg\" alt=\"Image\"\" /></td></tr><tr><td>8.</td><td>Particulars of Approving Authority</td><td colspan=\"4\">Assam</td></tr><tr><td colspan=\"6\">Signature Signature Not Verified Digitally signed by DS GOODS AND SERVICES TAX NETWORK(4) Date: 2021.03.19.16:30:16 IST</td></tr><tr><td colspan=\"2\">Name</td><td colspan=\"4\">BUBUL CHANG KAKOTY</td></tr><tr><td colspan=\"2\">Designation</td><td colspan=\"4\">Deputy Commissioner of State Tax</td></tr><tr><td colspan=\"2\">Jurisdictional Office</td><td colspan=\"4\">GOLAGHAT - 1</td></tr><tr><td colspan=\"2\">9. Date of issue of Certificate</td><td colspan=\"4\">19/03/2021</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Legal Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "BINOD BORUAH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade Name, if any"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "B. BORUAH CONSTRUCTION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution of Business"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Proprietorship"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address of Principal Place of Business"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "PANKA GAON, MARANGI, GOLAGHAT, Golaghat, Assam, 785699"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Liability"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Period of Validity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "From"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19/03/2021"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Not Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Registration"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Regular"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars of Approving Authority"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Assam"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Signature Signature Not Verified Digitally signed by DS GOODS AND SERVICES TAX NETWORK(4) Date: 2021.03.19.16:30:16 IST"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "BUBUL CHANG KAKOTY"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Designation"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Deputy Commissioner of State Tax"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Jurisdictional Office"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "GOLAGHAT - 1"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "9. Date of issue of Certificate"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "19/03/2021"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]\nRegistration Certificate\nRegistration Number : 18ACQPB2050F1ZX\nThis is a system generated digitally signed Registration Certificate issued based on the approval of application granted on 19/03/2021 by the jurisdictional authority.\nB. Boruah Construction\nProprietor\n\n1. | Legal Name | BINOD BORUAH\n2. | Trade Name, if any | B. BORUAH CONSTRUCTION\n3. | Constitution of Business | Proprietorship\n4. | Address of Principal Place of Business | PANKA GAON, MARANGI, GOLAGHAT, Golaghat, Assam, 785699\n5. | Date of Liability | \n6. | Period of Validity | From | 19/03/2021 | To | Not Applicable\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority | Assam\nSignature Signature Not Verified Digitally signed by DS GOODS AND SERVICES TAX NETWORK(4) Date: 2021.03.19.16:30:16 IST\nName | BUBUL CHANG KAKOTY\nDesignation | Deputy Commissioner of State Tax\nJurisdictional Office | GOLAGHAT - 1\n9. Date of issue of Certificate | 19/03/2021"
+}

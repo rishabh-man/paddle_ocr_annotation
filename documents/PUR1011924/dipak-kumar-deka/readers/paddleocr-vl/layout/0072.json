@@ -1,0 +1,506 @@
+{
+ "answer_key": "0cd46a49ef340f369c3c2098d617c76d3d5c254220553ae46c89d4ca695c47d2",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    95.49,
+    21.12,
+    354.6,
+    59.99
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INCOME TAX DEPARTMENT"
+  },
+  {
+   "bbox": [
+    99.33,
+    53.03,
+    215.93,
+    82.3
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Challan Receipt"
+  },
+  {
+   "bbox": [
+    45.82,
+    388.25,
+    216.65,
+    405.52
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "Tax Breakup Details (Amount In ₹)"
+  },
+  {
+   "bbox": [
+    180.66,
+    525.26,
+    424.9,
+    542.78
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Thanks for being a committed taxpayer!"
+  },
+  {
+   "bbox": [
+    126.44,
+    543.74,
+    475.52,
+    559.09
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Please print this challan receipt only if absolutely required. Save Paper, Save Environment."
+  },
+  {
+   "bbox": [
+    128.36,
+    565.81,
+    444.09,
+    581.41
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Congrats! Here's what you have just achieved by choosing to pay online:"
+  },
+  {
+   "bbox": [
+    121.88,
+    609.24,
+    182.34,
+    624.6
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Time\nQuick and Seemless"
+  },
+  {
+   "bbox": [
+    255.27,
+    609.72,
+    306.14,
+    624.84
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Paper\nSave Environment"
+  },
+  {
+   "bbox": [
+    393.95,
+    610.2,
+    431.38,
+    626.04
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Receipt\nEasy Access"
+  },
+  {
+   "bbox": [
+    42.95,
+    18.0,
+    93.57,
+    71.03
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    412.9,
+    44.39,
+    554.93,
+    83.02
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    46.3,
+    70.79,
+    95.73,
+    83.5
+   ],
+   "id": "p012",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "ITNS No.: 280"
+  },
+  {
+   "bbox": [
+    45.58,
+    85.66,
+    549.66,
+    395.2
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.82,
+    403.36,
+    551.57,
+    522.38
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "B Surcharge ₹ 0\nC Cesa ₹ 0\nD Interest ₹ 0\nE Penalty ₹ 0\nF Others ₹ 0\nTotal (A+B+C+D+E+F) ₹ 10,50,145\nTotal (In Words) Rupees Ten Lakh Fifty Thousand One Hundred And Forty Five Only"
+  },
+  {
+   "bbox": [
+    266.31,
+    582.37,
+    295.58,
+    608.28
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    137.95,
+    583.33,
+    165.78,
+    607.56
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    395.39,
+    584.29,
+    421.78,
+    607.8
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "f7befe44388554d54c95028dfa2a2c6a62ee52eae622450029651489cebf030f",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    42.95,
+    18.0,
+    93.57,
+    71.03
+   ],
+   "label": "image",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    46.3,
+    70.79,
+    95.73,
+    83.5
+   ],
+   "label": "vision_footnote",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    95.49,
+    21.12,
+    354.6,
+    59.99
+   ],
+   "label": "doc_title",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    99.33,
+    53.03,
+    215.93,
+    82.3
+   ],
+   "label": "paragraph_title",
+   "score": 0.788
+  },
+  {
+   "bbox": [
+    414.1,
+    44.39,
+    453.69,
+    78.71
+   ],
+   "label": "header_image",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    412.9,
+    44.39,
+    554.93,
+    83.02
+   ],
+   "label": "header_image",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    455.37,
+    48.95,
+    554.21,
+    78.71
+   ],
+   "label": "header",
+   "score": 0.582
+  },
+  {
+   "bbox": [
+    45.58,
+    85.66,
+    549.66,
+    395.2
+   ],
+   "label": "table",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    45.82,
+    388.25,
+    216.65,
+    405.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    45.82,
+    403.36,
+    551.57,
+    522.38
+   ],
+   "label": "table",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    180.66,
+    525.26,
+    424.9,
+    542.78
+   ],
+   "label": "text",
+   "score": 0.671
+  },
+  {
+   "bbox": [
+    126.44,
+    543.74,
+    475.52,
+    559.09
+   ],
+   "label": "text",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    128.36,
+    565.81,
+    444.09,
+    581.41
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    137.95,
+    583.33,
+    165.78,
+    607.56
+   ],
+   "label": "image",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    121.88,
+    609.24,
+    182.34,
+    624.6
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    266.31,
+    582.37,
+    295.58,
+    608.28
+   ],
+   "label": "image",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    255.27,
+    609.72,
+    306.14,
+    624.84
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    395.39,
+    584.29,
+    421.78,
+    607.8
+   ],
+   "label": "image",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    393.95,
+    610.2,
+    431.38,
+    626.04
+   ],
+   "label": "text",
+   "score": 0.954
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 72,
+ "page_id": "85999b0380b67fee-p0072",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    45.58,
+    85.66,
+    549.66,
+    395.2
+   ],
+   "block": "p013",
+   "html": "Name\nDIPAK KUMAR DEKA\n2025-26\nFinancial Year\n2024-25\nMajor Head\nIncome Tax (Other than Companies) (0021)\nMinor Head\nSelf-Assessment Tax (300)\nAmount (in Rs.)\n₹ 10,50,145\nAmount (in words)\nRupees Ten Lakh Fifty Thousand One Hundred And Forty Five Only\nCIN\n25102600020604HDFC\nMode of Payment\nNet Banking\nBank Name\nHDFC Bank\nBank Reference Number\nK2529941056047\nDate of Deposit\n26-Oct-2025\nBSR code\n0510002\nChallan No\n04174\nTender Date\n26/10/2025",
+   "rows": []
+  },
+  {
+   "bbox": [
+    45.82,
+    403.36,
+    551.57,
+    522.38
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>B\nSurcharge\n₹ 0</td></tr><tr><td>C\nCesa\n₹ 0</td></tr><tr><td>D\nInterest\n₹ 0</td></tr><tr><td>E\nPenalty\n₹ 0</td></tr><tr><td>F\nOthers\n₹ 0</td></tr><tr><td>Total (A+B+C+D+E+F)\n₹ 10,50,145</td></tr><tr><td>Total (In Words)\nRupees Ten Lakh Fifty Thousand One Hundred And Forty Five Only</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B Surcharge ₹ 0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C Cesa ₹ 0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D Interest ₹ 0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E Penalty ₹ 0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F Others ₹ 0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (A+B+C+D+E+F) ₹ 10,50,145"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (In Words) Rupees Ten Lakh Fifty Thousand One Hundred And Forty Five Only"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "INCOME TAX DEPARTMENT\nChallan Receipt\nTax Breakup Details (Amount In ₹)\nThanks for being a committed taxpayer!\nPlease print this challan receipt only if absolutely required. Save Paper, Save Environment.\nCongrats! Here's what you have just achieved by choosing to pay online:\nTime\nQuick and Seemless\nPaper\nSave Environment\nReceipt\nEasy Access\n\n\nITNS No.: 280\n\nB Surcharge ₹ 0\nC Cesa ₹ 0\nD Interest ₹ 0\nE Penalty ₹ 0\nF Others ₹ 0\nTotal (A+B+C+D+E+F) ₹ 10,50,145\nTotal (In Words) Rupees Ten Lakh Fifty Thousand One Hundred And Forty Five Only\n\n\n"
+}

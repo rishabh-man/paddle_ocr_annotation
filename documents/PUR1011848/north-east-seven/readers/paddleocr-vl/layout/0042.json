@@ -1,0 +1,357 @@
+{
+ "answer_key": "e4c7a2f032d273a54ec54f21086fc16a36560ee3b6eac84eddf3d3bab5bd5c0a",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    246.96,
+    101.76,
+    342.0,
+    160.08
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Government of India\nAnd\nGovernment of Assam\nForm GST REG-25"
+  },
+  {
+   "bbox": [
+    206.88,
+    179.04,
+    383.04,
+    193.68
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Certificate of Provisional Registration"
+  },
+  {
+   "bbox": [
+    95.28,
+    384.0,
+    396.72,
+    399.12
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "This is a Certificate of Provisional Registraion issued under the provisions of the Act."
+  },
+  {
+   "bbox": [
+    315.6,
+    537.6,
+    468.48,
+    580.08
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "North East Seven Sisters Const. Co\nAuthorised Signatory"
+  },
+  {
+   "bbox": [
+    274.32,
+    26.4,
+    311.28,
+    86.16
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    92.64,
+    204.0,
+    500.4,
+    381.36
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "1. | GSTIN | 18AAHFN5480E1Z5\n2. | PAN | AAHFN5480E\n3. | Legal Name | NORTH EAST SEVEN SISTERS CONSTRUCTION CO\n4. | Trade Name | NORTH EAST SEVEN SISTER CONSTRUCTION CO.\n5. | Registration Details under Existing Law\n | Act | Registration Number\n(a) | TIN under Value Added Tax | grn18780133673\n(b) | Service Tax Registration Number | AAHFN5480ESD001\nDate | 25/06/2017"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3483,
+  "sha256": "6e0f090ac1901c37b1513d27f87ff4557da347a3e5f2ea73175bdf1ceb63594b",
+  "variant": "original",
+  "width_px": 2454
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    274.32,
+    26.4,
+    311.28,
+    86.16
+   ],
+   "label": "header_image",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    276.24,
+    79.68,
+    311.04,
+    88.8
+   ],
+   "label": "header",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    246.96,
+    101.76,
+    342.0,
+    160.08
+   ],
+   "label": "doc_title",
+   "score": 0.831
+  },
+  {
+   "bbox": [
+    206.88,
+    179.04,
+    383.04,
+    193.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    92.64,
+    204.0,
+    500.4,
+    381.36
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    95.28,
+    384.0,
+    396.72,
+    399.12
+   ],
+   "label": "text",
+   "score": 0.662
+  },
+  {
+   "bbox": [
+    316.08,
+    537.6,
+    468.48,
+    552.72
+   ],
+   "label": "text",
+   "score": 0.562
+  },
+  {
+   "bbox": [
+    315.6,
+    537.6,
+    468.48,
+    580.08
+   ],
+   "label": "text",
+   "score": 0.406
+  },
+  {
+   "bbox": [
+    345.6,
+    567.12,
+    436.8,
+    580.8
+   ],
+   "label": "text",
+   "score": 0.528
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 42,
+ "page_id": "0c73f69a697c5f2a-p0042",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    92.64,
+    204.0,
+    500.4,
+    381.36
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>1.</td><td>GSTIN</td><td colspan=\"2\">18AAHFN5480E1Z5</td></tr><tr><td>2.</td><td>PAN</td><td colspan=\"2\">AAHFN5480E</td></tr><tr><td>3.</td><td>Legal Name</td><td colspan=\"2\">NORTH EAST SEVEN SISTERS CONSTRUCTION CO</td></tr><tr><td>4.</td><td>Trade Name</td><td colspan=\"2\">NORTH EAST SEVEN SISTER CONSTRUCTION CO.</td></tr><tr><td>5.</td><td colspan=\"3\">Registration Details under Existing Law</td></tr><tr><td></td><td colspan=\"2\">Act</td><td>Registration Number</td></tr><tr><td>(a)</td><td colspan=\"2\">TIN under Value Added Tax</td><td>grn18780133673</td></tr><tr><td>(b)</td><td colspan=\"2\">Service Tax Registration Number</td><td>AAHFN5480ESD001</td></tr><tr><td>Date</td><td colspan=\"3\">25/06/2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTIN"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "18AAHFN5480E1Z5"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "AAHFN5480E"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Legal Name"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "NORTH EAST SEVEN SISTERS CONSTRUCTION CO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade Name"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "NORTH EAST SEVEN SISTER CONSTRUCTION CO."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Registration Details under Existing Law"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Act"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Registration Number"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(a)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "TIN under Value Added Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "grn18780133673"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(b)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Service Tax Registration Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AAHFN5480ESD001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "25/06/2017"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Government of India\nAnd\nGovernment of Assam\nForm GST REG-25\nCertificate of Provisional Registration\nThis is a Certificate of Provisional Registraion issued under the provisions of the Act.\nNorth East Seven Sisters Const. Co\nAuthorised Signatory\n\n1. | GSTIN | 18AAHFN5480E1Z5\n2. | PAN | AAHFN5480E\n3. | Legal Name | NORTH EAST SEVEN SISTERS CONSTRUCTION CO\n4. | Trade Name | NORTH EAST SEVEN SISTER CONSTRUCTION CO.\n5. | Registration Details under Existing Law\n | Act | Registration Number\n(a) | TIN under Value Added Tax | grn18780133673\n(b) | Service Tax Registration Number | AAHFN5480ESD001\nDate | 25/06/2017"
+}

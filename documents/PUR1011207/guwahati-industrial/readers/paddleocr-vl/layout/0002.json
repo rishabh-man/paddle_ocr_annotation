@@ -1,0 +1,532 @@
+{
+ "answer_key": "3b7ea133bfa923c95c764a3fee13ad5295e0f483ca716bc8b0528095c0cd08ef",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    25.2,
+    105.11,
+    267.81,
+    122.39
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "AGREED TERMS & CONDITIONS (ATC)"
+  },
+  {
+   "bbox": [
+    24.24,
+    133.19,
+    551.22,
+    169.67
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "DULY FILLED, SIGNED & STAMPED COPY OF THIS PRE-FILLED \"QUESTIONNAIRE\" SHALL BE ENCLOSED WITH BIDDER'S UNPRICED BID WITHOUT ANY DEVIATIONS. SUBMITTING INCOMPLETE REPLIES MAY LEAD TO REJECTION OF BIDDER'S QUOTATION\"."
+  },
+  {
+   "bbox": [
+    521.95,
+    18.72,
+    556.74,
+    55.92
+   ],
+   "id": "p003",
+   "label": "number",
+   "order": null,
+   "text": "2"
+  },
+  {
+   "bbox": [
+    28.32,
+    44.4,
+    517.15,
+    67.92
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township."
+  },
+  {
+   "bbox": [
+    29.04,
+    69.36,
+    188.62,
+    82.07
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender No. : PUR1011207"
+  },
+  {
+   "bbox": [
+    31.68,
+    179.03,
+    551.94,
+    796.5
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "SN | DESCRIPTION | BIDDER'S CONFIRMATION\nA | SCOPE OF WORK AND SUPPLY: The scope of work & supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge. | Noted & Confirmed\nB | RATES: Rates should be quoted in line with clause 9 above | Noted & Confirmed\nC | EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above | Noted & Confirmed\nD | CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above | Noted & Confirmed\nE | DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above | Noted & Confirmed\nF | SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above | Noted & Confirmed\nG | MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below | Noted & Confirmed\nH | PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below | Noted & Confirmed\nI | PRICE, TAXES, DUTIES: Shall be as per clause 15 above | Noted & Confirmed\nJ | PENALTY CLAUSE: Shall be as per clause 16 above and NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nK | GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job | 18%\nL | SAC CODE: Please mention applicable SAC code for the tendered items | 995427\nM | COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nN | COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation. | Noted & Confirmed\nO | BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening. | Noted & Confirmed\nP | FIRMNESS OF PRICES: Quoted prices shall remain firm and fixed till complete execution of the job, unless any variation/escalation is specifically mentioned in the tender document. | Noted & Confirmed\nQ | NON-DEBARMENT: Bidders who are serving holiday listing/blacklisting/debarment orders by NRL or MoPNG will not be considered for evaluation. Accordingly, the bidder shall submit a self-declaration as per format in Annexure 8 on Bidder Company Letter Head. It may be noted that if this declaration is found to be false, NRL shall have the right to reject the bidder's offer and if the bid has resulted in a contract, the contract is liable to be terminated. | Confirmed & Submitted"
+  },
+  {
+   "bbox": [
+    336.21,
+    796.26,
+    446.6,
+    829.38
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "G. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3469,
+  "sha256": "a70729dc6ad5ccddd883d89d0baf26da300d3bbe92fe2bdaf2ef425563d83b1f",
+  "variant": "original",
+  "width_px": 2484
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    28.32,
+    44.4,
+    517.15,
+    67.92
+   ],
+   "label": "header",
+   "score": 0.728
+  },
+  {
+   "bbox": [
+    532.03,
+    29.76,
+    551.46,
+    45.6
+   ],
+   "label": "number",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    521.95,
+    18.72,
+    556.74,
+    55.92
+   ],
+   "label": "number",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    29.04,
+    69.36,
+    188.62,
+    82.07
+   ],
+   "label": "header",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    25.2,
+    105.11,
+    267.81,
+    122.39
+   ],
+   "label": "paragraph_title",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    24.24,
+    133.19,
+    551.22,
+    169.67
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    31.68,
+    179.03,
+    551.94,
+    796.5
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    355.4,
+    792.66,
+    430.28,
+    804.66
+   ],
+   "label": "footer",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    336.21,
+    796.26,
+    446.6,
+    829.38
+   ],
+   "label": "footer",
+   "score": 0.638
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 2,
+ "page_id": "54a05e0e1699993a-p0002",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    31.68,
+    179.03,
+    551.94,
+    796.5
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>SN</td><td>DESCRIPTION</td><td>BIDDER&#x27;S CONFIRMATION</td></tr><tr><td>A</td><td>SCOPE OF WORK AND SUPPLY: The scope of work &amp; supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge.</td><td>Noted &amp; Confirmed</td></tr><tr><td>B</td><td>RATES: Rates should be quoted in line with clause 9 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>C</td><td>EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>D</td><td>CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>E</td><td>DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>F</td><td>SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above</td><td>Noted &amp; Confirmed</td></tr><tr><td>G</td><td>MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below</td><td>Noted &amp; Confirmed</td></tr><tr><td>H</td><td>PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below</td><td>Noted &amp; Confirmed</td></tr><tr><td>I</td><td>PRICE, TAXES, DUTIES: Shall be as per clause 15 above</td><td>Noted &amp; Confirmed</td></tr><tr><td>J</td><td>PENALTY CLAUSE: Shall be as per clause 16 above and NRL&#x27;s General Conditions of Contract (GCC)</td><td>Noted &amp; Confirmed</td></tr><tr><td>K</td><td>GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job</td><td>18%</td></tr><tr><td>L</td><td>SAC CODE: Please mention applicable SAC code for the tendered items</td><td>995427</td></tr><tr><td>M</td><td>COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL&#x27;s General Conditions of Contract (GCC)</td><td>Noted &amp; Confirmed</td></tr><tr><td>N</td><td>COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation.</td><td>Noted &amp; Confirmed</td></tr><tr><td>O</td><td>BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening.</td><td>Noted &amp; Confirmed</td></tr><tr><td>P</td><td>FIRMNESS OF PRICES: Quoted prices shall remain firm and fixed till complete execution of the job, unless any variation/escalation is specifically mentioned in the tender document.</td><td>Noted &amp; Confirmed</td></tr><tr><td>Q</td><td>NON-DEBARMENT: Bidders who are serving holiday listing/blacklisting/debarment orders by NRL or MoPNG will not be considered for evaluation. Accordingly, the bidder shall submit a self-declaration as per format in Annexure 8 on Bidder Company Letter Head. It may be noted that if this declaration is found to be false, NRL shall have the right to reject the bidder&#x27;s offer and if the bid has resulted in a contract, the contract is liable to be terminated.</td><td>Confirmed &amp; Submitted</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DESCRIPTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BIDDER'S CONFIRMATION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SCOPE OF WORK AND SUPPLY: The scope of work & supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RATES: Rates should be quoted in line with clause 9 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "H"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "I"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PRICE, TAXES, DUTIES: Shall be as per clause 15 above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "J"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PENALTY CLAUSE: Shall be as per clause 16 above and NRL's General Conditions of Contract (GCC)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "K"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "L"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SAC CODE: Please mention applicable SAC code for the tendered items"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "995427"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL's General Conditions of Contract (GCC)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIRMNESS OF PRICES: Quoted prices shall remain firm and fixed till complete execution of the job, unless any variation/escalation is specifically mentioned in the tender document."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Q"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NON-DEBARMENT: Bidders who are serving holiday listing/blacklisting/debarment orders by NRL or MoPNG will not be considered for evaluation. Accordingly, the bidder shall submit a self-declaration as per format in Annexure 8 on Bidder Company Letter Head. It may be noted that if this declaration is found to be false, NRL shall have the right to reject the bidder's offer and if the bid has resulted in a contract, the contract is liable to be terminated."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Confirmed & Submitted"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "AGREED TERMS & CONDITIONS (ATC)\nDULY FILLED, SIGNED & STAMPED COPY OF THIS PRE-FILLED \"QUESTIONNAIRE\" SHALL BE ENCLOSED WITH BIDDER'S UNPRICED BID WITHOUT ANY DEVIATIONS. SUBMITTING INCOMPLETE REPLIES MAY LEAD TO REJECTION OF BIDDER'S QUOTATION\".\n2\nJob Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. : PUR1011207\nSN | DESCRIPTION | BIDDER'S CONFIRMATION\nA | SCOPE OF WORK AND SUPPLY: The scope of work & supply of this work will be in accordance with the Tender document, Special Conditions of Contract, Schedule of Rates, Any other Documents, Drawings, Specifications referred in the tender and as per the direction of Engineer-in-charge. | Noted & Confirmed\nB | RATES: Rates should be quoted in line with clause 9 above | Noted & Confirmed\nC | EVALUATION OF TENDER: Bids shall be evaluated as per clause 10 above | Noted & Confirmed\nD | CONTRACT PERFORMANCE SECURITY (CPS): Successful bidders shall be required to furnish CPS in line with clause 11 above | Noted & Confirmed\nE | DEFECT LIABILITY PERIOD: Bids shall be evaluated as per clause 12 above | Noted & Confirmed\nF | SECURITY DEPOSIT: Successful bidders shall be required to furnish security deposit in line with clause 12(B) above | Noted & Confirmed\nG | MEASUREMENT OF WORK: Measurements shall be as per clause 13 above and as per SCC below | Noted & Confirmed\nH | PAYMENT TERMS: Payments shall be made as per clause 14 above and as per SCC below | Noted & Confirmed\nI | PRICE, TAXES, DUTIES: Shall be as per clause 15 above | Noted & Confirmed\nJ | PENALTY CLAUSE: Shall be as per clause 16 above and NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nK | GST RATE: Please mention applicable GST rate (in terms of %) for the tendered job | 18%\nL | SAC CODE: Please mention applicable SAC code for the tendered items | 995427\nM | COMPENSATION FOR DELAY (LIQUIDATED DAMAGES): The time allowed for carrying out the work as entered into the tender shall be strictly observed by the contractor. The work shall throughout the stipulated period of the contract be proceeded with all diligence. In case of delay, attributable to the contractor, penalty / LD shall be applicable under the provisions of the contract / NRL's General Conditions of Contract (GCC) | Noted & Confirmed\nN | COMPLIANCE TO BID REQUIREMENTS: We confirm that our bid complies to the total techno-commercial requirements of the bidding document without any deviation. | Noted & Confirmed\nO | BID VALIDITY: We hereby undertake that our bid for the above stated work against Tender shall remain valid for a period of 6 (six) months from the date of bid opening. | Noted & Confirmed\nP | FIRMNESS OF PRICES: Quoted prices shall remain firm and fixed till complete execution of the job, unless any variation/escalation is specifically mentioned in the tender document. | Noted & Confirmed\nQ | NON-DEBARMENT: Bidders who are serving holiday listing/blacklisting/debarment orders by NRL or MoPNG will not be considered for evaluation. Accordingly, the bidder shall submit a self-declaration as per format in Annexure 8 on Bidder Company Letter Head. It may be noted that if this declaration is found to be false, NRL shall have the right to reject the bidder's offer and if the bid has resulted in a contract, the contract is liable to be terminated. | Confirmed & Submitted\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+}

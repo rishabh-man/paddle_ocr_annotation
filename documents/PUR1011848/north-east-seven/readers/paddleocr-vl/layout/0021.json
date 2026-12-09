@@ -1,0 +1,433 @@
+{
+ "answer_key": "a468121f02bb42a42e1065e48d2d8bc41057bf5bae06f4256994747e74927b32",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    147.55,
+    234.2,
+    475.52,
+    288.67
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    98.13,
+    293.22,
+    421.06,
+    345.29
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NOTE OF ACCOUNT FOR THE YEAR ENDED 31.03.2011\nSIGNIFICANT ACCOUNTING POLICIES"
+  },
+  {
+   "bbox": [
+    97.65,
+    346.73,
+    519.43,
+    391.85
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "01. Accounting Convention : The financial statements are prepared on the basis of historical cost and on the principal of a going concern."
+  },
+  {
+   "bbox": [
+    96.45,
+    393.29,
+    518.47,
+    438.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "02. Accounting Policy ; Accounting Policies are consistent and in accordance with generally accepted accounting principles."
+  },
+  {
+   "bbox": [
+    94.29,
+    442.24,
+    517.27,
+    503.18
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "03. Revenue Recognition : Expenses and Income are considered as payable and receivable respectively and are accounted on accrual basis. However telephone, Shop Insurance expenses accounted on cash basis."
+  },
+  {
+   "bbox": [
+    92.85,
+    504.86,
+    515.35,
+    563.65
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "05. Fixed Assets : Fixed assets taken at cost less depreciation\nDepreciation provided on fixed assets at the rate allowable under Income\ntax Act 1961"
+  },
+  {
+   "bbox": [
+    91.65,
+    624.12,
+    185.94,
+    641.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Date :26.07.2011"
+  },
+  {
+   "bbox": [
+    91.17,
+    639.0,
+    178.02,
+    655.8
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Place : Golaghat"
+  },
+  {
+   "bbox": [
+    302.06,
+    589.57,
+    511.75,
+    609.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "In term of our attached report of even date."
+  },
+  {
+   "bbox": [
+    358.2,
+    611.64,
+    501.19,
+    654.6
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "For P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd. No.: 005223C"
+  },
+  {
+   "bbox": [
+    407.62,
+    650.76,
+    484.88,
+    673.55
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Brthani"
+  },
+  {
+   "bbox": [
+    396.11,
+    673.07,
+    496.63,
+    700.43
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "O.P.Prithani(Partner)\nM.No.94610"
+  },
+  {
+   "bbox": [
+    241.12,
+    612.6,
+    349.56,
+    719.38
+   ],
+   "id": "p013",
+   "label": "seal",
+   "order": 13,
+   "text": "★PVAR&ASSOCIATES★\nChartered\nAccountants\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    104.6,
+    148.53,
+    256.95,
+    185.48
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    379.79,
+    158.37,
+    523.98,
+    205.88
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "G.F.Road ::Bengenakhowa\nGolaghat :: Assam\nPh. No. 03774-283136"
+  },
+  {
+   "bbox": [
+    106.52,
+    719.62,
+    217.13,
+    826.64
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    188.58,
+    838.4,
+    195.77,
+    841.76
+   ],
+   "id": "p017",
+   "label": "number",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "78aec062828376c36f85a9bcc80aebe90fd96fc7f8f014ada10bbd45f90a05f2",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    104.6,
+    148.53,
+    256.95,
+    185.48
+   ],
+   "label": "header",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    379.79,
+    158.37,
+    523.98,
+    205.88
+   ],
+   "label": "header",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    147.55,
+    234.2,
+    475.52,
+    288.67
+   ],
+   "label": "doc_title",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    100.29,
+    290.34,
+    418.42,
+    314.58
+   ],
+   "label": "text",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    98.13,
+    293.22,
+    421.06,
+    345.29
+   ],
+   "label": "text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    100.05,
+    317.94,
+    332.05,
+    340.26
+   ],
+   "label": "text",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    97.65,
+    346.73,
+    519.43,
+    391.85
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    96.45,
+    393.29,
+    518.47,
+    438.88
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    94.29,
+    442.24,
+    517.27,
+    503.18
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    92.85,
+    504.86,
+    515.35,
+    563.65
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    91.65,
+    624.12,
+    185.94,
+    641.16
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    91.17,
+    639.0,
+    178.02,
+    655.8
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    302.06,
+    589.57,
+    511.75,
+    609.0
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    358.2,
+    611.64,
+    501.19,
+    654.6
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    407.62,
+    650.76,
+    484.88,
+    673.55
+   ],
+   "label": "text",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    396.11,
+    673.07,
+    496.63,
+    700.43
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    106.52,
+    719.62,
+    217.13,
+    826.64
+   ],
+   "label": "image",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    241.12,
+    612.6,
+    349.56,
+    719.38
+   ],
+   "label": "seal",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    188.58,
+    838.4,
+    195.77,
+    841.76
+   ],
+   "label": "number",
+   "score": 0.47
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 21,
+ "page_id": "0c73f69a697c5f2a-p0021",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nNOTE OF ACCOUNT FOR THE YEAR ENDED 31.03.2011\nSIGNIFICANT ACCOUNTING POLICIES\n01. Accounting Convention : The financial statements are prepared on the basis of historical cost and on the principal of a going concern.\n02. Accounting Policy ; Accounting Policies are consistent and in accordance with generally accepted accounting principles.\n03. Revenue Recognition : Expenses and Income are considered as payable and receivable respectively and are accounted on accrual basis. However telephone, Shop Insurance expenses accounted on cash basis.\n05. Fixed Assets : Fixed assets taken at cost less depreciation\nDepreciation provided on fixed assets at the rate allowable under Income\ntax Act 1961\nDate :26.07.2011\nPlace : Golaghat\nIn term of our attached report of even date.\nFor P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd. No.: 005223C\nBrthani\nO.P.Prithani(Partner)\nM.No.94610\n★PVAR&ASSOCIATES★\nChartered\nAccountants\nGOLAGHAT\nP V A R & Associates\nChartered Accountants\nG.F.Road ::Bengenakhowa\nGolaghat :: Assam\nPh. No. 03774-283136\n\n"
+}

@@ -1,0 +1,564 @@
+{
+ "answer_key": "abb1e047442e3245cc1d64b5ad4c761fc7835dd40c229545124f691fb94111d7",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    105.32,
+    74.15,
+    531.66,
+    140.37
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "2) The links are to be commissioned within 8 weeks from the date of issue of purchase order. If the commissioning is delayed beyond the timelines, a penalty of Rs. 10,000/- per week or part thereof will be charged and recovered from subsequent payments. If the link is not commissioned within 10 weeks, it may lead to termination of entire contract under Termination of default."
+  },
+  {
+   "bbox": [
+    105.08,
+    141.57,
+    530.94,
+    167.49
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "3) Uptime: The link uptime requirement in a month is 99.50% (considering 30 days for all months)."
+  },
+  {
+   "bbox": [
+    104.84,
+    168.45,
+    531.18,
+    221.24
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "4) Topology and Media: The service provider should provide the links on fiber between the service provider routers and Bank router on fiber termination. The successful bidders are encouraged to have a standby local cable laid and kept without connections between the terminal equipment and bank router for redundancy."
+  },
+  {
+   "bbox": [
+    104.36,
+    222.2,
+    531.18,
+    274.99
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "5) Successful bidders should provide and install all the equipment needed for the purpose at their expenditure and Bank will not incur expenditure for any equipment. All the equipment to be installed in the bank premises, should have the provision for working with at least two redundant power sources."
+  },
+  {
+   "bbox": [
+    104.12,
+    275.95,
+    531.18,
+    329.7
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "6) Latency: The latency at all times to ping to common websites like google.com and Yahoo.com (servers located in Europe) should not exceed 200 ms. If at any time Latency is observed to be more than 200ms, same may be treated as link outage till the latency is restored to less than 200ms."
+  },
+  {
+   "bbox": [
+    104.6,
+    330.18,
+    316.21,
+    342.17
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "7) Packet Loss/Drop : <0.1% over 60 minutes."
+  },
+  {
+   "bbox": [
+    103.65,
+    343.37,
+    529.5,
+    369.29
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "8) Cross connects: The service provider has to deliver the link up to the Racks of the Bank. Service provider has to arrange cross connects if any required."
+  },
+  {
+   "bbox": [
+    103.89,
+    370.49,
+    530.94,
+    409.12
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "9) Static IP IPV4 & IPV6 Addresses - Static IP addresses are required at every site. The number of static LAN IP addresses should be minimum /25 on IPV4 and /64 on IPV6, at both locations. Apart from LAN IPs for the Link, link IPs are to be provided."
+  },
+  {
+   "bbox": [
+    104.6,
+    410.56,
+    402.58,
+    423.28
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "10) Link should be working on dual stack with both IPv4 and IPv6."
+  },
+  {
+   "bbox": [
+    104.12,
+    424.24,
+    481.76,
+    436.96
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "11) Should route public IP addresses owned by the bank on the link when required."
+  },
+  {
+   "bbox": [
+    84.93,
+    449.67,
+    468.32,
+    461.19
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "B) DDOS mitigation service requirement: 10 Gbps on cloud and 1 Gbps on premise."
+  },
+  {
+   "bbox": [
+    20.15,
+    720.34,
+    102.21,
+    806.97
+   ],
+   "id": "p012",
+   "label": "seal",
+   "order": 12,
+   "text": "INDIAN BANK\nCO.K/C.O.\nAID 1/CHENNAI"
+  },
+  {
+   "bbox": [
+    339.73,
+    27.35,
+    530.7,
+    53.51
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": " $$ \n\\text{Date} \\: -03.03.2023\n $$ \n\nHO: Information Technology Department\nDate: -03.03.2023"
+  },
+  {
+   "bbox": [
+    70.06,
+    29.75,
+    232.72,
+    62.39
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "इंडियन बैंक\nIndian Bank\nअन्य सहस्राव\nALLAHASAD\nCO/ITD/CNW/PO/1883/PO1/2022-23"
+  },
+  {
+   "bbox": [
+    79.17,
+    458.31,
+    537.18,
+    768.81
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "1 | The solution must be able to detect and mitigate all types of Distributed Denial of Service Attacks (DDoS) attacks, other emerging network attacks.\n2 | The solution must be able to protect all internet protocols used including http, https, dns, smtp, ftp, ipsec. Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution.\n3 | The solution must be able to detect and mitigate DDoS attacks against applications, website, web forms, email, file transfer and DNS services and other emerging attacks.\n4 | End user response times must not be adversely impacted during business-as-usual with business-as-usual response times being maintained.\n5 | End user response time shall not be significantly impacted during attack events where the Proposer is mitigating the attack up to the DDOS bandwidth for which Bank has contracted.\n6 | The solution must have a demonstrated ability to protect against potentially large volumes of DDoS data/traffic. Please specify mitigation bandwidth.\n7 | Mitigation of DDoS attacks shall be seamless to the general end-user utilizing internet to/from the Customer.\n8 | In-depth reporting and online user portal including usage, attacks, and protection must be available to customer IT Personnel. Please provide sample reporting.\n9 | Regular testing of service and base lining shall be undertaken in conjunction with the Customer at least annually to validate the operation of DDoS mitigation services.\n10 | (a) Solution should provide protection types of attacks including following:• TCP SYN Flood• Spoofed TCP-SYN flood"
+  },
+  {
+   "bbox": [
+    273.51,
+    800.01,
+    321.01,
+    811.53
+   ],
+   "id": "p016",
+   "label": "number",
+   "order": null,
+   "text": "Page 2 of 9"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "a2a14f674b3b45f3ec1f1db9de6338f6cff52b5165cdf35d526356d17ac85602",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    71.26,
+    29.99,
+    154.51,
+    44.87
+   ],
+   "label": "header_image",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    70.06,
+    29.75,
+    232.72,
+    62.39
+   ],
+   "label": "header",
+   "score": 0.72
+  },
+  {
+   "bbox": [
+    70.3,
+    49.19,
+    232.24,
+    62.15
+   ],
+   "label": "header",
+   "score": 0.46
+  },
+  {
+   "bbox": [
+    339.73,
+    27.35,
+    530.7,
+    53.51
+   ],
+   "label": "header",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    105.32,
+    74.15,
+    531.66,
+    140.37
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    105.08,
+    141.57,
+    530.94,
+    167.49
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    104.84,
+    168.45,
+    531.18,
+    221.24
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    104.36,
+    222.2,
+    531.18,
+    274.99
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    104.12,
+    275.95,
+    531.18,
+    329.7
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    104.6,
+    330.18,
+    316.21,
+    342.17
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    103.65,
+    343.37,
+    529.5,
+    369.29
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    103.89,
+    370.49,
+    530.94,
+    409.12
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    104.6,
+    410.56,
+    402.58,
+    423.28
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    104.12,
+    424.24,
+    481.76,
+    436.96
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    84.93,
+    449.67,
+    468.32,
+    461.19
+   ],
+   "label": "text",
+   "score": 0.516
+  },
+  {
+   "bbox": [
+    79.17,
+    458.31,
+    537.18,
+    768.81
+   ],
+   "label": "table",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    129.32,
+    741.94,
+    217.37,
+    753.46
+   ],
+   "label": "text",
+   "score": 0.763
+  },
+  {
+   "bbox": [
+    129.56,
+    755.62,
+    253.11,
+    768.33
+   ],
+   "label": "text",
+   "score": 0.605
+  },
+  {
+   "bbox": [
+    20.15,
+    720.34,
+    102.21,
+    806.97
+   ],
+   "label": "seal",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    273.51,
+    800.01,
+    321.01,
+    811.53
+   ],
+   "label": "number",
+   "score": 0.958
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 29,
+ "page_id": "c5fbca510b61714a-p0029",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    79.17,
+    458.31,
+    537.18,
+    768.81
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>1</td><td>The solution must be able to detect and mitigate all types of Distributed Denial of Service Attacks (DDoS) attacks, other emerging network attacks.</td></tr><tr><td>2</td><td>The solution must be able to protect all internet protocols used including http, https, dns, smtp, ftp, ipsec. Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution.</td></tr><tr><td>3</td><td>The solution must be able to detect and mitigate DDoS attacks against applications, website, web forms, email, file transfer and DNS services and other emerging attacks.</td></tr><tr><td>4</td><td>End user response times must not be adversely impacted during business-as-usual with business-as-usual response times being maintained.</td></tr><tr><td>5</td><td>End user response time shall not be significantly impacted during attack events where the Proposer is mitigating the attack up to the DDOS bandwidth for which Bank has contracted.</td></tr><tr><td>6</td><td>The solution must have a demonstrated ability to protect against potentially large volumes of DDoS data/traffic. Please specify mitigation bandwidth.</td></tr><tr><td>7</td><td>Mitigation of DDoS attacks shall be seamless to the general end-user utilizing internet to/from the Customer.</td></tr><tr><td>8</td><td>In-depth reporting and online user portal including usage, attacks, and protection must be available to customer IT Personnel. Please provide sample reporting.</td></tr><tr><td>9</td><td>Regular testing of service and base lining shall be undertaken in conjunction with the Customer at least annually to validate the operation of DDoS mitigation services.</td></tr><tr><td>10</td><td>(a) Solution should provide protection types of attacks including following:• TCP SYN Flood• Spoofed TCP-SYN flood</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The solution must be able to detect and mitigate all types of Distributed Denial of Service Attacks (DDoS) attacks, other emerging network attacks."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The solution must be able to protect all internet protocols used including http, https, dns, smtp, ftp, ipsec. Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The solution must be able to detect and mitigate DDoS attacks against applications, website, web forms, email, file transfer and DNS services and other emerging attacks."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "End user response times must not be adversely impacted during business-as-usual with business-as-usual response times being maintained."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "End user response time shall not be significantly impacted during attack events where the Proposer is mitigating the attack up to the DDOS bandwidth for which Bank has contracted."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The solution must have a demonstrated ability to protect against potentially large volumes of DDoS data/traffic. Please specify mitigation bandwidth."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mitigation of DDoS attacks shall be seamless to the general end-user utilizing internet to/from the Customer."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "In-depth reporting and online user portal including usage, attacks, and protection must be available to customer IT Personnel. Please provide sample reporting."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Regular testing of service and base lining shall be undertaken in conjunction with the Customer at least annually to validate the operation of DDoS mitigation services."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(a) Solution should provide protection types of attacks including following:• TCP SYN Flood• Spoofed TCP-SYN flood"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "2) The links are to be commissioned within 8 weeks from the date of issue of purchase order. If the commissioning is delayed beyond the timelines, a penalty of Rs. 10,000/- per week or part thereof will be charged and recovered from subsequent payments. If the link is not commissioned within 10 weeks, it may lead to termination of entire contract under Termination of default.\n3) Uptime: The link uptime requirement in a month is 99.50% (considering 30 days for all months).\n4) Topology and Media: The service provider should provide the links on fiber between the service provider routers and Bank router on fiber termination. The successful bidders are encouraged to have a standby local cable laid and kept without connections between the terminal equipment and bank router for redundancy.\n5) Successful bidders should provide and install all the equipment needed for the purpose at their expenditure and Bank will not incur expenditure for any equipment. All the equipment to be installed in the bank premises, should have the provision for working with at least two redundant power sources.\n6) Latency: The latency at all times to ping to common websites like google.com and Yahoo.com (servers located in Europe) should not exceed 200 ms. If at any time Latency is observed to be more than 200ms, same may be treated as link outage till the latency is restored to less than 200ms.\n7) Packet Loss/Drop : <0.1% over 60 minutes.\n8) Cross connects: The service provider has to deliver the link up to the Racks of the Bank. Service provider has to arrange cross connects if any required.\n9) Static IP IPV4 & IPV6 Addresses - Static IP addresses are required at every site. The number of static LAN IP addresses should be minimum /25 on IPV4 and /64 on IPV6, at both locations. Apart from LAN IPs for the Link, link IPs are to be provided.\n10) Link should be working on dual stack with both IPv4 and IPv6.\n11) Should route public IP addresses owned by the bank on the link when required.\nB) DDOS mitigation service requirement: 10 Gbps on cloud and 1 Gbps on premise.\nINDIAN BANK\nCO.K/C.O.\nAID 1/CHENNAI\n $$ \n\\text{Date} \\: -03.03.2023\n $$ \n\nHO: Information Technology Department\nDate: -03.03.2023\nइंडियन बैंक\nIndian Bank\nअन्य सहस्राव\nALLAHASAD\nCO/ITD/CNW/PO/1883/PO1/2022-23\n1 | The solution must be able to detect and mitigate all types of Distributed Denial of Service Attacks (DDoS) attacks, other emerging network attacks.\n2 | The solution must be able to protect all internet protocols used including http, https, dns, smtp, ftp, ipsec. Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution.\n3 | The solution must be able to detect and mitigate DDoS attacks against applications, website, web forms, email, file transfer and DNS services and other emerging attacks.\n4 | End user response times must not be adversely impacted during business-as-usual with business-as-usual response times being maintained.\n5 | End user response time shall not be significantly impacted during attack events where the Proposer is mitigating the attack up to the DDOS bandwidth for which Bank has contracted.\n6 | The solution must have a demonstrated ability to protect against potentially large volumes of DDoS data/traffic. Please specify mitigation bandwidth.\n7 | Mitigation of DDoS attacks shall be seamless to the general end-user utilizing internet to/from the Customer.\n8 | In-depth reporting and online user portal including usage, attacks, and protection must be available to customer IT Personnel. Please provide sample reporting.\n9 | Regular testing of service and base lining shall be undertaken in conjunction with the Customer at least annually to validate the operation of DDoS mitigation services.\n10 | (a) Solution should provide protection types of attacks including following:• TCP SYN Flood• Spoofed TCP-SYN flood\nPage 2 of 9"
+}

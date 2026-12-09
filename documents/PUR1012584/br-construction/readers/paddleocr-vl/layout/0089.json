@@ -1,0 +1,398 @@
+{
+ "answer_key": "db98cccc9ae2ae4ab8a44eeb54301bde48da84554b2a620d4670ae1b7a07ea5b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    174.48,
+    42.48,
+    359.52,
+    75.12
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "NORTHEAST FRONTIER RAILWAY\n(CONSTRUCTION ORGANISATION)"
+  },
+  {
+   "bbox": [
+    36.0,
+    135.6,
+    144.96,
+    152.88
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "No.EL/CON/CC/Contr."
+  },
+  {
+   "bbox": [
+    309.6,
+    94.08,
+    478.08,
+    138.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Office of the\nDy. Chief Electrical Engineer/CON,\nMaligaon, Guwahati-781011."
+  },
+  {
+   "bbox": [
+    344.88,
+    143.76,
+    438.48,
+    161.04
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Date 23.06.2023"
+  },
+  {
+   "bbox": [
+    184.56,
+    174.96,
+    335.76,
+    194.4
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "TO WHOM I MAY CONCERN"
+  },
+  {
+   "bbox": [
+    34.56,
+    194.88,
+    523.68,
+    235.92
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "This is to certify that M/s. B.R.Construction, Bokakhat is a working Electrical Contractor of Construction Organization of N.F. Railway. They have completed the following works successfully."
+  },
+  {
+   "bbox": [
+    97.68,
+    680.4,
+    197.28,
+    733.44
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "MUS B.R. CONSTRUCTION\nGuaranteed\nPARTNER"
+  },
+  {
+   "bbox": [
+    366.96,
+    622.8,
+    448.08,
+    653.76
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "23106123"
+  },
+  {
+   "bbox": [
+    295.92,
+    632.4,
+    474.48,
+    759.36
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "23106123\n( V.K.K. Besi )\nDy. Chief Electrical Engineer/CON\nN.F.Railway, Maligaon, Guwahati-11.\nउप मुख्य बिजली इजीनियर/निर्माण\nपू० सी० रेल, मालीगाँव\nDy. Chief Electrical Engineer/CON/MLG\nN.F.Railway, Maligaon\n(4~1)"
+  },
+  {
+   "bbox": [
+    45.6,
+    63.36,
+    127.2,
+    136.56
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    25.68,
+    256.56,
+    532.56,
+    601.2
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Contract Agreement No. & Date | Name of works | Payment receipt particulars | Date of completion of work.\n1 | CA No. EL/CON/01/2017-18/HJI-LMG dt.19.02.2018 SCA 1 EL/CON/01/2020 dt.17.09.2020 SCA-2 EL/CON/02/2022 dt. 07.12.2022 | Name of Work :- Electrification of station building, PP shed, platform lighting, FOB lighting, staff qtrs, passenger circulating area, goods circulating area, etc at Hojai, Dhalpukhuri, Lanka, Habaipur, Lamsakhang and Patharkhola Railway station and electrification of 140 Units staff qtrs. and other service buildings etc in between section HJI - LMG under patch doubling project SCA-2 Rs.6,25,31,571/- | CC-I Bill passed on 23.05.2018 Rs.16,62,250/-,CC-II Bill passed on 13.12.2018 Rs.80,33,438/- CC-III bill passed on 27.03.2019 Rs.91,16,743/-CC-IV bill passed on05.11.2019 Rs.39,34,069/-, CC-V Bill passed on06.10.2020 Rs.1,43,57,685/-, CC-VI Bill passed on 26.03.2021 Rs.26,98,019/- & CC-VII passed on 20.06.2022 Rs.55,81,424/- & FCC-VIII bill passed on24.02.2023 for Rs.1,71,47,943/- | 10.02.2023"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "713da7b70d43e257d781563ac51ef9adc7454bcdca72fd8f5a061461d052eb63",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    174.48,
+    42.48,
+    359.52,
+    75.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.806
+  },
+  {
+   "bbox": [
+    45.6,
+    63.36,
+    127.2,
+    136.56
+   ],
+   "label": "header_image",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    36.0,
+    135.6,
+    144.96,
+    152.88
+   ],
+   "label": "text",
+   "score": 0.441
+  },
+  {
+   "bbox": [
+    309.6,
+    94.08,
+    478.08,
+    138.0
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    344.88,
+    143.76,
+    438.48,
+    161.04
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    184.56,
+    174.96,
+    335.76,
+    194.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    34.56,
+    194.88,
+    523.68,
+    235.92
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    25.68,
+    256.56,
+    532.56,
+    601.2
+   ],
+   "label": "table",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    186.48,
+    457.68,
+    304.56,
+    474.72
+   ],
+   "label": "text",
+   "score": 0.466
+  },
+  {
+   "bbox": [
+    97.68,
+    680.4,
+    197.28,
+    733.44
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    366.96,
+    622.8,
+    448.08,
+    653.76
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    353.28,
+    652.32,
+    423.36,
+    666.0
+   ],
+   "label": "text",
+   "score": 0.397
+  },
+  {
+   "bbox": [
+    300.48,
+    651.84,
+    474.0,
+    693.6
+   ],
+   "label": "text",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    295.92,
+    632.4,
+    474.48,
+    759.36
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    297.6,
+    687.84,
+    469.44,
+    757.2
+   ],
+   "label": "text",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    364.8,
+    738.96,
+    425.04,
+    757.68
+   ],
+   "label": "text",
+   "score": 0.358
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 89,
+ "page_id": "8da967d430e3c03d-p0089",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    25.68,
+    256.56,
+    532.56,
+    601.2
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>Sl. No.</td><td>Contract Agreement No. &amp; Date</td><td>Name of works</td><td>Payment receipt particulars</td><td>Date of completion of work.</td></tr><tr><td>1</td><td>CA No. EL/CON/01/2017-18/HJI-LMG dt.19.02.2018 SCA 1 EL/CON/01/2020 dt.17.09.2020 SCA-2 EL/CON/02/2022 dt. 07.12.2022</td><td>Name of Work :- Electrification of station building, PP shed, platform lighting, FOB lighting, staff qtrs, passenger circulating area, goods circulating area, etc at Hojai, Dhalpukhuri, Lanka, Habaipur, Lamsakhang and Patharkhola Railway station and electrification of 140 Units staff qtrs. and other service buildings etc in between section HJI - LMG under patch doubling project SCA-2 Rs.6,25,31,571/-</td><td>CC-I Bill passed on 23.05.2018 Rs.16,62,250/-,CC-II Bill passed on 13.12.2018 Rs.80,33,438/- CC-III bill passed on 27.03.2019 Rs.91,16,743/-CC-IV bill passed on05.11.2019 Rs.39,34,069/-, CC-V Bill passed on06.10.2020 Rs.1,43,57,685/-, CC-VI Bill passed on 26.03.2021 Rs.26,98,019/- &amp; CC-VII passed on 20.06.2022 Rs.55,81,424/- &amp; FCC-VIII bill passed on24.02.2023 for Rs.1,71,47,943/-</td><td>10.02.2023</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract Agreement No. & Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of works"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment receipt particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of completion of work."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CA No. EL/CON/01/2017-18/HJI-LMG dt.19.02.2018 SCA 1 EL/CON/01/2020 dt.17.09.2020 SCA-2 EL/CON/02/2022 dt. 07.12.2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Work :- Electrification of station building, PP shed, platform lighting, FOB lighting, staff qtrs, passenger circulating area, goods circulating area, etc at Hojai, Dhalpukhuri, Lanka, Habaipur, Lamsakhang and Patharkhola Railway station and electrification of 140 Units staff qtrs. and other service buildings etc in between section HJI - LMG under patch doubling project SCA-2 Rs.6,25,31,571/-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CC-I Bill passed on 23.05.2018 Rs.16,62,250/-,CC-II Bill passed on 13.12.2018 Rs.80,33,438/- CC-III bill passed on 27.03.2019 Rs.91,16,743/-CC-IV bill passed on05.11.2019 Rs.39,34,069/-, CC-V Bill passed on06.10.2020 Rs.1,43,57,685/-, CC-VI Bill passed on 26.03.2021 Rs.26,98,019/- & CC-VII passed on 20.06.2022 Rs.55,81,424/- & FCC-VIII bill passed on24.02.2023 for Rs.1,71,47,943/-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.02.2023"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "NORTHEAST FRONTIER RAILWAY\n(CONSTRUCTION ORGANISATION)\nNo.EL/CON/CC/Contr.\nOffice of the\nDy. Chief Electrical Engineer/CON,\nMaligaon, Guwahati-781011.\nDate 23.06.2023\nTO WHOM I MAY CONCERN\nThis is to certify that M/s. B.R.Construction, Bokakhat is a working Electrical Contractor of Construction Organization of N.F. Railway. They have completed the following works successfully.\nMUS B.R. CONSTRUCTION\nGuaranteed\nPARTNER\n23106123\n23106123\n( V.K.K. Besi )\nDy. Chief Electrical Engineer/CON\nN.F.Railway, Maligaon, Guwahati-11.\nउप मुख्य बिजली इजीनियर/निर्माण\nपू० सी० रेल, मालीगाँव\nDy. Chief Electrical Engineer/CON/MLG\nN.F.Railway, Maligaon\n(4~1)\n\nSl. No. | Contract Agreement No. & Date | Name of works | Payment receipt particulars | Date of completion of work.\n1 | CA No. EL/CON/01/2017-18/HJI-LMG dt.19.02.2018 SCA 1 EL/CON/01/2020 dt.17.09.2020 SCA-2 EL/CON/02/2022 dt. 07.12.2022 | Name of Work :- Electrification of station building, PP shed, platform lighting, FOB lighting, staff qtrs, passenger circulating area, goods circulating area, etc at Hojai, Dhalpukhuri, Lanka, Habaipur, Lamsakhang and Patharkhola Railway station and electrification of 140 Units staff qtrs. and other service buildings etc in between section HJI - LMG under patch doubling project SCA-2 Rs.6,25,31,571/- | CC-I Bill passed on 23.05.2018 Rs.16,62,250/-,CC-II Bill passed on 13.12.2018 Rs.80,33,438/- CC-III bill passed on 27.03.2019 Rs.91,16,743/-CC-IV bill passed on05.11.2019 Rs.39,34,069/-, CC-V Bill passed on06.10.2020 Rs.1,43,57,685/-, CC-VI Bill passed on 26.03.2021 Rs.26,98,019/- & CC-VII passed on 20.06.2022 Rs.55,81,424/- & FCC-VIII bill passed on24.02.2023 for Rs.1,71,47,943/- | 10.02.2023"
+}

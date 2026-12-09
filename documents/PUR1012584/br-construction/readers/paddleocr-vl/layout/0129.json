@@ -1,0 +1,468 @@
+{
+ "answer_key": "80c4544c1b600846666198d07aa103b22c419a7262c8a2873162ef5e907a78f2",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    160.32,
+    40.08,
+    509.52,
+    731.76
+   ],
+   "id": "p001",
+   "label": "table",
+   "order": null,
+   "text": " | of rubber and plastics products | of plastics products | bottles etc\n5 | 21-Manufacture of basic metals | 2410-Manufacture of basic iron and steel | 24109-Manufacture of other basic iron and steel n.e.c\n6 | 21-Manufacture of basic metals | 2420-Manufacture of basic process and other non-ferrous metals | 24202-Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys\n7 | 25-Manufacture of fabricated metal products, except machinery and equipment | 2511-Manufacture of structural metal products | 25112-Manufacture of metal frameworks or skeletons for construction and parts thereof (lowers, mass, trusses, bridges etc.)\n8 | 26-Manufacture of computer, electronic and optical products | 2610-Manufacture of electronic components | 26109-Manufacture of other electronic components n.e.c\n9 | 27-Manufacture of electrical equipment | 2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27102-Manufacture of electric power distribution transformers, arc-winding transformers, fluorescent boilers, transmission and distribution voltage regulators\n10 | 27-Manufacture of electrical equipment | 2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27106-Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits (e.g., switches, fuses, voltage limiters, surge-suppressors, junction boxes etc.) for a voltage exceeding 1000 volts similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors.)\n11 | 27-Manufacture of electrical equipment | 2720-Manufacture of batteries and accumulators | 27201-Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide silver oxide or other material\n12 | 27-Manufacture of electrical equipment | 2732-Manufacture of other electrical and electric wires and cables (insulated wire and cable made of steel, copper, aluminium) | \n13 | 27-Manufacture of electrical equipment | 2740-Manufacture of electric lighting equipment | 27400-Manufacture of electric lighting equipment\n14 | 31-Repair and installation of machinery and equipment | 3314-Repair of electrical equipment | 33140-Repair of electrical equipment\n15 | 31-Repair and installation of machinery and equipment | 3319-Repair of other equipment | 33190-Repair of other equipment\n16 | 41-Construction of building | 4100-Construction of buildings | 41001-Construction of buildings carried out on own account basis or on a fee or contract basis\n17 | 42-Civil Engineering | 4210-Construction roads and railways | 42101-Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, canals and subways\n18 | 43-Specialized construction activities | 4321-Electrical installation | 43211-Installation of electrical wiring and fittings\n19 | 43-Specialized | 4321-Electrical installation | 43212-Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes"
+  },
+  {
+   "bbox": [
+    346.32,
+    729.84,
+    442.32,
+    774.72
+   ],
+   "id": "p002",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "8e38e4b7a495c605aa293529990bf29454f5f0396d9341f8372c952d1ecef881",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    160.32,
+    40.08,
+    509.52,
+    731.76
+   ],
+   "label": "table",
+   "score": 0.997
+  },
+  {
+   "bbox": [
+    348.72,
+    729.6,
+    440.4,
+    744.0
+   ],
+   "label": "footer",
+   "score": 0.563
+  },
+  {
+   "bbox": [
+    346.32,
+    729.84,
+    442.32,
+    774.72
+   ],
+   "label": "footer_image",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    407.52,
+    756.96,
+    443.52,
+    766.32
+   ],
+   "label": "footer",
+   "score": 0.636
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 129,
+ "page_id": "8da967d430e3c03d-p0129",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    160.32,
+    40.08,
+    509.52,
+    731.76
+   ],
+   "block": "p001",
+   "html": "<table><tr><td></td><td>of rubber and plastics products</td><td>of plastics products</td><td>bottles etc</td></tr><tr><td>5</td><td>21-Manufacture of basic metals</td><td>2410-Manufacture of basic iron and steel</td><td>24109-Manufacture of other basic iron and steel n.e.c</td></tr><tr><td>6</td><td>21-Manufacture of basic metals</td><td>2420-Manufacture of basic process and other non-ferrous metals</td><td>24202-Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys</td></tr><tr><td>7</td><td>25-Manufacture of fabricated metal products, except machinery and equipment</td><td>2511-Manufacture of structural metal products</td><td>25112-Manufacture of metal frameworks or skeletons for construction and parts thereof (lowers, mass, trusses, bridges etc.)</td></tr><tr><td>8</td><td>26-Manufacture of computer, electronic and optical products</td><td>2610-Manufacture of electronic components</td><td>26109-Manufacture of other electronic components n.e.c</td></tr><tr><td>9</td><td>27-Manufacture of electrical equipment</td><td>2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus</td><td>27102-Manufacture of electric power distribution transformers, arc-winding transformers, fluorescent boilers, transmission and distribution voltage regulators</td></tr><tr><td>10</td><td>27-Manufacture of electrical equipment</td><td>2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus</td><td>27106-Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits (e.g., switches, fuses, voltage limiters, surge-suppressors, junction boxes etc.) for a voltage exceeding 1000 volts similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors.)</td></tr><tr><td>11</td><td>27-Manufacture of electrical equipment</td><td>2720-Manufacture of batteries and accumulators</td><td>27201-Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide silver oxide or other material</td></tr><tr><td>12</td><td>27-Manufacture of electrical equipment</td><td>2732-Manufacture of other electrical and electric wires and cables (insulated wire and cable made of steel, copper, aluminium)</td><td></td></tr><tr><td>13</td><td>27-Manufacture of electrical equipment</td><td>2740-Manufacture of electric lighting equipment</td><td>27400-Manufacture of electric lighting equipment</td></tr><tr><td>14</td><td>31-Repair and installation of machinery and equipment</td><td>3314-Repair of electrical equipment</td><td>33140-Repair of electrical equipment</td></tr><tr><td>15</td><td>31-Repair and installation of machinery and equipment</td><td>3319-Repair of other equipment</td><td>33190-Repair of other equipment</td></tr><tr><td>16</td><td>41-Construction of building</td><td>4100-Construction of buildings</td><td>41001-Construction of buildings carried out on own account basis or on a fee or contract basis</td></tr><tr><td>17</td><td>42-Civil Engineering</td><td>4210-Construction roads and railways</td><td>42101-Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, canals and subways</td></tr><tr><td>18</td><td>43-Specialized construction activities</td><td>4321-Electrical installation</td><td>43211-Installation of electrical wiring and fittings</td></tr><tr><td>19</td><td>43-Specialized</td><td>4321-Electrical installation</td><td>43212-Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "of rubber and plastics products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "of plastics products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "bottles etc"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21-Manufacture of basic metals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2410-Manufacture of basic iron and steel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24109-Manufacture of other basic iron and steel n.e.c"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21-Manufacture of basic metals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2420-Manufacture of basic process and other non-ferrous metals"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24202-Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25-Manufacture of fabricated metal products, except machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2511-Manufacture of structural metal products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25112-Manufacture of metal frameworks or skeletons for construction and parts thereof (lowers, mass, trusses, bridges etc.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26-Manufacture of computer, electronic and optical products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2610-Manufacture of electronic components"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26109-Manufacture of other electronic components n.e.c"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27-Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27102-Manufacture of electric power distribution transformers, arc-winding transformers, fluorescent boilers, transmission and distribution voltage regulators"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27-Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27106-Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits (e.g., switches, fuses, voltage limiters, surge-suppressors, junction boxes etc.) for a voltage exceeding 1000 volts similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27-Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2720-Manufacture of batteries and accumulators"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27201-Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide silver oxide or other material"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27-Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2732-Manufacture of other electrical and electric wires and cables (insulated wire and cable made of steel, copper, aluminium)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27-Manufacture of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2740-Manufacture of electric lighting equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27400-Manufacture of electric lighting equipment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-Repair and installation of machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3314-Repair of electrical equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33140-Repair of electrical equipment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-Repair and installation of machinery and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3319-Repair of other equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33190-Repair of other equipment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41-Construction of building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4100-Construction of buildings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41001-Construction of buildings carried out on own account basis or on a fee or contract basis"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42-Civil Engineering"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4210-Construction roads and railways"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42101-Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, canals and subways"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43-Specialized construction activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4321-Electrical installation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43211-Installation of electrical wiring and fittings"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43-Specialized"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4321-Electrical installation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43212-Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": " | of rubber and plastics products | of plastics products | bottles etc\n5 | 21-Manufacture of basic metals | 2410-Manufacture of basic iron and steel | 24109-Manufacture of other basic iron and steel n.e.c\n6 | 21-Manufacture of basic metals | 2420-Manufacture of basic process and other non-ferrous metals | 24202-Manufacture of Aluminium from alumina and by other methods and products of aluminium and alloys\n7 | 25-Manufacture of fabricated metal products, except machinery and equipment | 2511-Manufacture of structural metal products | 25112-Manufacture of metal frameworks or skeletons for construction and parts thereof (lowers, mass, trusses, bridges etc.)\n8 | 26-Manufacture of computer, electronic and optical products | 2610-Manufacture of electronic components | 26109-Manufacture of other electronic components n.e.c\n9 | 27-Manufacture of electrical equipment | 2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27102-Manufacture of electric power distribution transformers, arc-winding transformers, fluorescent boilers, transmission and distribution voltage regulators\n10 | 27-Manufacture of electrical equipment | 2710-Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus | 27106-Manufacture of electricity distribution and control apparatus (electrical apparatus for switching or protecting electrical circuits (e.g., switches, fuses, voltage limiters, surge-suppressors, junction boxes etc.) for a voltage exceeding 1000 volts similar apparatus (including relays, sockets etc.) for a voltage not exceeding 1000 volts; boards, panels, consoles, cabinets and other bases equipped with two or more of the above apparatus for electricity control or distribution of electricity including power capacitors.)\n11 | 27-Manufacture of electrical equipment | 2720-Manufacture of batteries and accumulators | 27201-Manufacture of primary cells and primary batteries and rechargeable batteries, cells containing manganese oxide, manganic oxide silver oxide or other material\n12 | 27-Manufacture of electrical equipment | 2732-Manufacture of other electrical and electric wires and cables (insulated wire and cable made of steel, copper, aluminium) | \n13 | 27-Manufacture of electrical equipment | 2740-Manufacture of electric lighting equipment | 27400-Manufacture of electric lighting equipment\n14 | 31-Repair and installation of machinery and equipment | 3314-Repair of electrical equipment | 33140-Repair of electrical equipment\n15 | 31-Repair and installation of machinery and equipment | 3319-Repair of other equipment | 33190-Repair of other equipment\n16 | 41-Construction of building | 4100-Construction of buildings | 41001-Construction of buildings carried out on own account basis or on a fee or contract basis\n17 | 42-Civil Engineering | 4210-Construction roads and railways | 42101-Construction and maintenance of motorways, streets, roads, other vehicular and pedestrian ways, highways, bridges, canals and subways\n18 | 43-Specialized construction activities | 4321-Electrical installation | 43211-Installation of electrical wiring and fittings\n19 | 43-Specialized | 4321-Electrical installation | 43212-Installation of telecommunications wiring, computer network and cable television wiring, including fibre optic, satellite dishes\n"
+}

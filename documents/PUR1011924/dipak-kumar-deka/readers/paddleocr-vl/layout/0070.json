@@ -1,0 +1,505 @@
+{
+ "answer_key": "b693e6a58ebc3a1c9441b7bb12984f23d656ce5ad8a12777dc7f0b9eac25b73c",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    35.99,
+    60.23,
+    449.61,
+    82.06
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "SIGNIFICANT ACCOUNTING POLICIES AND NOTES ON ACCOUNTS"
+  },
+  {
+   "bbox": [
+    35.99,
+    94.06,
+    229.12,
+    112.3
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "1. Significant Accounting Policies"
+  },
+  {
+   "bbox": [
+    44.39,
+    118.06,
+    113.96,
+    134.61
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "a) General"
+  },
+  {
+   "bbox": [
+    62.86,
+    131.02,
+    521.58,
+    200.12
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "The financial statements are prepared under historical cost convention in accordance with Generally Accepted Accounting Principles and also with the applicable accounting standards (AS) issued by Institute of Chartered Accountants of India."
+  },
+  {
+   "bbox": [
+    47.02,
+    203.72,
+    520.39,
+    265.39
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "b) Fixed Assets\nFixed Assets are stated at written down value (WDV) after providing depreciation and additions and subtract deletions etc."
+  },
+  {
+   "bbox": [
+    51.1,
+    265.15,
+    511.99,
+    307.86
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "c) Depreciation\nDepreciation on Fixed Assets is provided at the rates prescribed under Income Tax 1961."
+  },
+  {
+   "bbox": [
+    53.02,
+    308.58,
+    365.64,
+    349.13
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "d) Work in Progress\nJobs in progress are valued at cost identifiable to such jobs."
+  },
+  {
+   "bbox": [
+    53.26,
+    347.93,
+    504.55,
+    389.93
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "e) Revenue & Expenditure Recognition\nRevenues & Expenditures are generally recognized on mercantile system of accounting"
+  },
+  {
+   "bbox": [
+    47.02,
+    392.81,
+    169.62,
+    410.8
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "2. Notes on Accounts."
+  },
+  {
+   "bbox": [
+    55.18,
+    405.04,
+    511.27,
+    450.63
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "a) Debtors ,Creditors and Advance to Party\nThe balances of Sundry Creditors are subject to confirmation from the concerned parties."
+  },
+  {
+   "bbox": [
+    57.58,
+    452.31,
+    520.62,
+    509.9
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "b) Cash Balance\nCash balance at the end of the year (31.03.2024) have been verified by the proprietor and certified to have tallied with the balance of cash book as per books of account."
+  },
+  {
+   "bbox": [
+    58.78,
+    513.74,
+    166.98,
+    531.5
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "c) Unsecured Loan"
+  },
+  {
+   "bbox": [
+    67.18,
+    525.74,
+    499.51,
+    550.94
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "The balances of Unsecured Loan are subject to confirmation from the concerned parties."
+  },
+  {
+   "bbox": [
+    77.01,
+    594.61,
+    157.63,
+    610.44
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Place:-Dergaon"
+  },
+  {
+   "bbox": [
+    77.25,
+    613.8,
+    168.18,
+    629.88
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Date:-25-09-2024"
+  },
+  {
+   "bbox": [
+    228.88,
+    587.65,
+    313.33,
+    671.39
+   ],
+   "id": "p016",
+   "label": "seal",
+   "order": 16,
+   "text": "CHARTERED ACOUNTANTS\nMAYANK SOMANI\nPHC ROAD\nDERON 785614\n(ASSAM)"
+  },
+  {
+   "bbox": [
+    362.76,
+    602.29,
+    567.17,
+    691.55
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "MAYANK SOMANI & CO\nCHARTERED ACCOUNTANTS\nFN. 328045E\n20/04/2024\nMAYANK SOMANI\nPROPRIETOR\nMEM NO. 066959"
+  },
+  {
+   "bbox": [
+    462.8,
+    735.94,
+    566.21,
+    829.04
+   ],
+   "id": "p018",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "0b6957a671949edeb30e9bbc4a20f4e0ca522f227fa320ecb68c058bcdc846bc",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    35.99,
+    60.23,
+    449.61,
+    82.06
+   ],
+   "label": "doc_title",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    35.99,
+    94.06,
+    229.12,
+    112.3
+   ],
+   "label": "paragraph_title",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    44.39,
+    118.06,
+    113.96,
+    134.61
+   ],
+   "label": "paragraph_title",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    62.86,
+    131.02,
+    521.58,
+    200.12
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    47.02,
+    205.4,
+    141.31,
+    222.68
+   ],
+   "label": "text",
+   "score": 0.401
+  },
+  {
+   "bbox": [
+    47.02,
+    203.72,
+    520.39,
+    265.39
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    51.1,
+    265.15,
+    511.99,
+    307.86
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    53.02,
+    308.58,
+    365.64,
+    349.13
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    53.26,
+    347.93,
+    504.55,
+    389.93
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    47.02,
+    392.81,
+    169.62,
+    410.8
+   ],
+   "label": "text",
+   "score": 0.746
+  },
+  {
+   "bbox": [
+    55.18,
+    405.04,
+    511.27,
+    450.63
+   ],
+   "label": "text",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    57.34,
+    454.47,
+    152.35,
+    470.55
+   ],
+   "label": "text",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    57.58,
+    452.31,
+    520.62,
+    509.9
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    58.78,
+    513.74,
+    166.98,
+    531.5
+   ],
+   "label": "text",
+   "score": 0.693
+  },
+  {
+   "bbox": [
+    67.18,
+    525.74,
+    499.51,
+    550.94
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    77.01,
+    594.61,
+    157.63,
+    610.44
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    77.25,
+    613.8,
+    168.18,
+    629.88
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    228.88,
+    587.65,
+    313.33,
+    671.39
+   ],
+   "label": "seal",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    373.07,
+    602.05,
+    510.31,
+    633.48
+   ],
+   "label": "text",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    362.76,
+    602.29,
+    567.17,
+    691.55
+   ],
+   "label": "text",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    426.82,
+    630.84,
+    550.38,
+    692.99
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    429.94,
+    663.95,
+    505.51,
+    691.07
+   ],
+   "label": "text",
+   "score": 0.326
+  },
+  {
+   "bbox": [
+    462.8,
+    735.94,
+    566.21,
+    829.04
+   ],
+   "label": "footer_image",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    495.67,
+    768.81,
+    564.05,
+    795.45
+   ],
+   "label": "footer_image",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    468.56,
+    795.21,
+    561.89,
+    828.32
+   ],
+   "label": "footer",
+   "score": 0.899
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 70,
+ "page_id": "85999b0380b67fee-p0070",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011924",
+ "text": "SIGNIFICANT ACCOUNTING POLICIES AND NOTES ON ACCOUNTS\n1. Significant Accounting Policies\na) General\nThe financial statements are prepared under historical cost convention in accordance with Generally Accepted Accounting Principles and also with the applicable accounting standards (AS) issued by Institute of Chartered Accountants of India.\nb) Fixed Assets\nFixed Assets are stated at written down value (WDV) after providing depreciation and additions and subtract deletions etc.\nc) Depreciation\nDepreciation on Fixed Assets is provided at the rates prescribed under Income Tax 1961.\nd) Work in Progress\nJobs in progress are valued at cost identifiable to such jobs.\ne) Revenue & Expenditure Recognition\nRevenues & Expenditures are generally recognized on mercantile system of accounting\n2. Notes on Accounts.\na) Debtors ,Creditors and Advance to Party\nThe balances of Sundry Creditors are subject to confirmation from the concerned parties.\nb) Cash Balance\nCash balance at the end of the year (31.03.2024) have been verified by the proprietor and certified to have tallied with the balance of cash book as per books of account.\nc) Unsecured Loan\nThe balances of Unsecured Loan are subject to confirmation from the concerned parties.\nPlace:-Dergaon\nDate:-25-09-2024\nCHARTERED ACOUNTANTS\nMAYANK SOMANI\nPHC ROAD\nDERON 785614\n(ASSAM)\nMAYANK SOMANI & CO\nCHARTERED ACCOUNTANTS\nFN. 328045E\n20/04/2024\nMAYANK SOMANI\nPROPRIETOR\nMEM NO. 066959\n"
+}

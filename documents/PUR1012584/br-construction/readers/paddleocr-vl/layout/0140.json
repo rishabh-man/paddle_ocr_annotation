@@ -1,0 +1,416 @@
+{
+ "answer_key": "0d2e3627c19c1ea07b92ed140377238abdfd6adc8cd562b4cd5be534cad2bf85",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    189.36,
+    87.84,
+    326.64,
+    108.72
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Balance Sheet"
+  },
+  {
+   "bbox": [
+    192.0,
+    113.76,
+    322.32,
+    126.96
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(This file is Digitally Signed)"
+  },
+  {
+   "bbox": [
+    44.16,
+    369.12,
+    190.08,
+    405.12
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Digitally signed by: AKHIL AGARWAL  \nSigning Date: 20/10/2025 21:47:53  \nSerial No.: -174133524  \nIssued by: PantaSign Sub CA for DSC 2022"
+  },
+  {
+   "bbox": [
+    259.92,
+    369.36,
+    443.76,
+    404.4
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Digitally signed by: GAURAV K R AGARWAL\nSigning Date: 20/10/2025 21:47:53\nSerial No.: -1024295208\nIssued by: SpeedSign DSC Sub CA 2022"
+  },
+  {
+   "bbox": [
+    14.16,
+    602.88,
+    77.76,
+    613.68
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "AALFB4612N"
+  },
+  {
+   "bbox": [
+    14.4,
+    614.4,
+    113.04,
+    625.68
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "B R CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    14.16,
+    626.16,
+    333.6,
+    638.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "N.A., HOSPITAL ROAD, BOKAKHAT, BOKAKHAT, GOLAGHAT-785612\n(F.Y. 2024-2025)"
+  },
+  {
+   "bbox": [
+    417.12,
+    614.4,
+    491.52,
+    626.4
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": ""
+  },
+  {
+   "bbox": [
+    14.16,
+    657.6,
+    162.96,
+    668.88
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Note No. 1 Brief about the Entity"
+  },
+  {
+   "bbox": [
+    12.96,
+    668.88,
+    491.52,
+    735.6
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "M/s B.R. Construction is a Partnership Firm. The Permanent Account Number (PAN) and Goods and Services Tax Identification Number (GSTIN) of the firm are AALFB4612N and 18AALFB4612N1Z6 respectively. The firm has been established with the objective of undertaking construction contracts, infrastructure development works, and other allied civil and engineering activities. It provides services both within and beyond the local market, delivering quality construction solutions to clients across different sectors. The partners of the firm are: Mr. Gaurav Kr Agarwal and Mrs. Sarita Devi Agarwal."
+  },
+  {
+   "bbox": [
+    49.68,
+    138.0,
+    465.6,
+    248.88
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Auditor Detail | Signing Person Detail\nAuditor's Name :- AKHIL AGARWAL | Signing Person Name :- GAURAV AGARWAL\nMembership No. :- 538404 | PAN :- AHUPA1755D\nFirm Name :- AKHIL AGARWAL AND ASSOCIATES | Status :- AUTHORIZED SIGNATORY\nFRN No. :- 0329255E | \nStatus :- Partner | "
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "d5afd6a2f3095c3bd29cbdca0dc25dbf81acfc51d6629b9e190e8ed1b125cdd3",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    189.36,
+    87.84,
+    326.64,
+    108.72
+   ],
+   "label": "doc_title",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    192.0,
+    113.76,
+    322.32,
+    126.96
+   ],
+   "label": "text",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    49.68,
+    138.0,
+    465.6,
+    248.88
+   ],
+   "label": "table",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    44.16,
+    369.36,
+    182.4,
+    380.4
+   ],
+   "label": "text",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    44.16,
+    369.12,
+    190.08,
+    405.12
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    260.4,
+    369.36,
+    443.04,
+    379.44
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    260.64,
+    378.0,
+    392.16,
+    387.12
+   ],
+   "label": "text",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    259.92,
+    369.36,
+    443.76,
+    404.4
+   ],
+   "label": "text",
+   "score": 0.833
+  },
+  {
+   "bbox": [
+    260.88,
+    385.68,
+    354.48,
+    394.56
+   ],
+   "label": "text",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    260.88,
+    394.08,
+    415.92,
+    404.16
+   ],
+   "label": "text",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    14.16,
+    602.88,
+    77.76,
+    613.68
+   ],
+   "label": "text",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    14.4,
+    614.4,
+    113.04,
+    625.68
+   ],
+   "label": "text",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    14.16,
+    626.16,
+    333.6,
+    638.16
+   ],
+   "label": "text",
+   "score": 0.873
+  },
+  {
+   "bbox": [
+    417.12,
+    614.4,
+    491.52,
+    626.4
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    14.16,
+    657.6,
+    162.96,
+    668.88
+   ],
+   "label": "text",
+   "score": 0.863
+  },
+  {
+   "bbox": [
+    12.96,
+    668.88,
+    491.52,
+    735.6
+   ],
+   "label": "text",
+   "score": 0.873
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 140,
+ "page_id": "8da967d430e3c03d-p0140",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    49.68,
+    138.0,
+    465.6,
+    248.88
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>Auditor Detail</td><td>Signing Person Detail</td></tr><tr><td>Auditor&#x27;s Name :- AKHIL AGARWAL</td><td>Signing Person Name :- GAURAV AGARWAL</td></tr><tr><td>Membership No. :- 538404</td><td>PAN :- AHUPA1755D</td></tr><tr><td>Firm Name :- AKHIL AGARWAL AND ASSOCIATES</td><td>Status :- AUTHORIZED SIGNATORY</td></tr><tr><td>FRN No. :- 0329255E</td><td></td></tr><tr><td>Status :- Partner</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Auditor Detail"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Signing Person Detail"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Auditor's Name :- AKHIL AGARWAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Signing Person Name :- GAURAV AGARWAL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Membership No. :- 538404"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN :- AHUPA1755D"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Firm Name :- AKHIL AGARWAL AND ASSOCIATES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status :- AUTHORIZED SIGNATORY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FRN No. :- 0329255E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status :- Partner"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Balance Sheet\n(This file is Digitally Signed)\nDigitally signed by: AKHIL AGARWAL  \nSigning Date: 20/10/2025 21:47:53  \nSerial No.: -174133524  \nIssued by: PantaSign Sub CA for DSC 2022\nDigitally signed by: GAURAV K R AGARWAL\nSigning Date: 20/10/2025 21:47:53\nSerial No.: -1024295208\nIssued by: SpeedSign DSC Sub CA 2022\nAALFB4612N\nB R CONSTRUCTION\nN.A., HOSPITAL ROAD, BOKAKHAT, BOKAKHAT, GOLAGHAT-785612\n(F.Y. 2024-2025)\n\nNote No. 1 Brief about the Entity\nM/s B.R. Construction is a Partnership Firm. The Permanent Account Number (PAN) and Goods and Services Tax Identification Number (GSTIN) of the firm are AALFB4612N and 18AALFB4612N1Z6 respectively. The firm has been established with the objective of undertaking construction contracts, infrastructure development works, and other allied civil and engineering activities. It provides services both within and beyond the local market, delivering quality construction solutions to clients across different sectors. The partners of the firm are: Mr. Gaurav Kr Agarwal and Mrs. Sarita Devi Agarwal.\nAuditor Detail | Signing Person Detail\nAuditor's Name :- AKHIL AGARWAL | Signing Person Name :- GAURAV AGARWAL\nMembership No. :- 538404 | PAN :- AHUPA1755D\nFirm Name :- AKHIL AGARWAL AND ASSOCIATES | Status :- AUTHORIZED SIGNATORY\nFRN No. :- 0329255E | \nStatus :- Partner | "
+}

@@ -1,0 +1,171 @@
+{
+ "answer_key": "dc9d399bfedf78a1c12c6ff1f16a1cbfcef896534eaa530c6f6a442514db4fef",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    339.01,
+    122.86,
+    452.73,
+    296.58
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Hauck. Sir-Bak.\nSir Bimrod Basuh\nSir Nath Bagh"
+  },
+  {
+   "bbox": [
+    279.27,
+    287.71,
+    304.7,
+    303.54
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(P/5)"
+  },
+  {
+   "bbox": [
+    149.71,
+    312.9,
+    453.93,
+    394.49
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "7. The Partnership business shall be continued to be carried on at Telgaram, P.O.- Kanaighat, Dist.- Golaghat, Assam, and may further be carried on at any other place or places as the party/parties hereto may mutually agree upon from time to time."
+  },
+  {
+   "bbox": [
+    150.19,
+    412.72,
+    452.73,
+    552.38
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "8. Capital of the Partnership Business shall consist of such sum or sums as may be contributed by the party/parties hereto from time to time and additional fund required for running the partnership business may be borrowed from banks, financial institutions and/or any other such sources with or without security as the parties hereto may mutually agree upon from time to time."
+  },
+  {
+   "bbox": [
+    146.83,
+    587.65,
+    451.05,
+    705.95
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "9. Account shall be maintained for all the transactions of the Partnership Business and Books of Accounts shall be closed and adjusted for each Financial Year on 31st March and Balance Sheet and profit and loss Account of the Partnership Business shall be drawn for each Financial Year within reasonable time after the end of Financial Year."
+  },
+  {
+   "bbox": [
+    393.47,
+    716.26,
+    448.41,
+    731.86
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Contd...P/6"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "1224f3618e3694c2eae15314df7d1d39eea369cf6a3958aad4a3693989d904d3",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    339.01,
+    122.86,
+    452.73,
+    296.58
+   ],
+   "label": "doc_title",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    279.27,
+    287.71,
+    304.7,
+    303.54
+   ],
+   "label": "text",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    149.71,
+    312.9,
+    453.93,
+    394.49
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    150.19,
+    412.72,
+    452.73,
+    552.38
+   ],
+   "label": "text",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    146.83,
+    587.65,
+    451.05,
+    705.95
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    393.47,
+    716.26,
+    448.41,
+    731.86
+   ],
+   "label": "footer",
+   "score": 0.909
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 53,
+ "page_id": "0c73f69a697c5f2a-p0053",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "Hauck. Sir-Bak.\nSir Bimrod Basuh\nSir Nath Bagh\n(P/5)\n7. The Partnership business shall be continued to be carried on at Telgaram, P.O.- Kanaighat, Dist.- Golaghat, Assam, and may further be carried on at any other place or places as the party/parties hereto may mutually agree upon from time to time.\n8. Capital of the Partnership Business shall consist of such sum or sums as may be contributed by the party/parties hereto from time to time and additional fund required for running the partnership business may be borrowed from banks, financial institutions and/or any other such sources with or without security as the parties hereto may mutually agree upon from time to time.\n9. Account shall be maintained for all the transactions of the Partnership Business and Books of Accounts shall be closed and adjusted for each Financial Year on 31st March and Balance Sheet and profit and loss Account of the Partnership Business shall be drawn for each Financial Year within reasonable time after the end of Financial Year.\nContd...P/6"
+}

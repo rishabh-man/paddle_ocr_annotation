@@ -1,0 +1,394 @@
+{
+ "answer_key": "a7d00f2459eaaba8c5a54ca3f952b08d79ebb39af6635b4f1fee1d19f187f285",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    222.65,
+    133.89,
+    370.44,
+    147.57
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "बिड दस्तावेज / Bid Document"
+  },
+  {
+   "bbox": [
+    47.98,
+    67.43,
+    150.43,
+    114.46
+   ],
+   "id": "p002",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    343.56,
+    67.43,
+    551.57,
+    98.38
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "बिड संख्या/Bid Number: GEM/2026/B/7541016\nदिनांक /Dated: 14-05-2026"
+  },
+  {
+   "bbox": [
+    161.23,
+    73.67,
+    243.76,
+    107.98
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    38.63,
+    167.25,
+    555.17,
+    738.1
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "बिड विवरण/Bid Details | \nबिड बंद होने की तारीख/समय /Bid End Date/Time | 28-05-2026 14:00:00\nबिड खुलने की तारीख/समय /Bid Opening Date/Time | 28-05-2026 14:30:00\nबिड पेशकश वैधता (बंद होने की तारीख से)/Bid Offer Validity (From End Date) | 180 (Days)\nमंत्रालय/राज्य का नाम/Ministry/State Name | Ministry Of Petroleum And Natural Gas\nविभाग का नाम/Department Name | Numaligarh Refinery Limited\nसंगठन का नाम/Organisation Name | Numaligarh Refinery Limited\nकार्यालय का नाम/Office Name | Numaligarh Refinery Limited\nवस्तु श्रेणी /Item Category | Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leas.. , Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL\nअनुबंध अवधि /Contract Period | 5 Year(s)\nबिडर का न्यूनतम औसत वार्षिक टर्नओवर (3 वर्षों का)/Minimum Average Annual Turnover of the bidder (For 3 Years) | 26 Lakh (s)\nएमएसएमई के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है/MSE Relaxation for Years of Experience and Turnover | No\nस्टार्टअप के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है /Startup Relaxation for Years of Experience and Turnover | No\nविक्रेता से मांगे गए दस्तावेज़/Document required from seller | Experience Criteria,Bidder Turnover,Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC),Additional Doc 2 (Requested in ATC),Additional Doc 3 (Requested in ATC),Additional Doc 4 (Requested in ATC)*In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer"
+  },
+  {
+   "bbox": [
+    347.4,
+    774.33,
+    415.06,
+    823.52
+   ],
+   "id": "p006",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    551.57,
+    812.25,
+    566.93,
+    820.64
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "1 / 8"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c3be8796d984a6d01f3b99ebcde115fdaec6c0ff334ede812c1daabad88fc786",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    47.98,
+    67.43,
+    150.43,
+    114.46
+   ],
+   "label": "header_image",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    161.23,
+    73.67,
+    243.76,
+    107.98
+   ],
+   "label": "header_image",
+   "score": 0.838
+  },
+  {
+   "bbox": [
+    343.08,
+    67.91,
+    550.85,
+    81.34
+   ],
+   "label": "header",
+   "score": 0.799
+  },
+  {
+   "bbox": [
+    343.56,
+    67.43,
+    551.57,
+    98.38
+   ],
+   "label": "header",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    431.38,
+    84.46,
+    550.85,
+    97.42
+   ],
+   "label": "header",
+   "score": 0.71
+  },
+  {
+   "bbox": [
+    222.65,
+    133.89,
+    370.44,
+    147.57
+   ],
+   "label": "paragraph_title",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    38.63,
+    167.25,
+    555.17,
+    738.1
+   ],
+   "label": "table",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    347.4,
+    774.33,
+    415.06,
+    823.52
+   ],
+   "label": "footer_image",
+   "score": 0.613
+  },
+  {
+   "bbox": [
+    551.57,
+    812.25,
+    566.93,
+    820.64
+   ],
+   "label": "number",
+   "score": 0.982
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 14,
+ "page_id": "c5fbca510b61714a-p0014",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    38.63,
+    167.25,
+    555.17,
+    738.1
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>बिड विवरण/Bid Details</td><td></td></tr><tr><td>बिड बंद होने की तारीख/समय /Bid End Date/Time</td><td>28-05-2026 14:00:00</td></tr><tr><td>बिड खुलने की तारीख/समय /Bid Opening Date/Time</td><td>28-05-2026 14:30:00</td></tr><tr><td>बिड पेशकश वैधता (बंद होने की तारीख से)/Bid Offer Validity (From End Date)</td><td>180 (Days)</td></tr><tr><td>मंत्रालय/राज्य का नाम/Ministry/State Name</td><td>Ministry Of Petroleum And Natural Gas</td></tr><tr><td>विभाग का नाम/Department Name</td><td>Numaligarh Refinery Limited</td></tr><tr><td>संगठन का नाम/Organisation Name</td><td>Numaligarh Refinery Limited</td></tr><tr><td>कार्यालय का नाम/Office Name</td><td>Numaligarh Refinery Limited</td></tr><tr><td>वस्तु श्रेणी /Item Category</td><td>Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leas.. , Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL</td></tr><tr><td>अनुबंध अवधि /Contract Period</td><td>5 Year(s)</td></tr><tr><td>बिडर का न्यूनतम औसत वार्षिक टर्नओवर (3 वर्षों का)/Minimum Average Annual Turnover of the bidder (For 3 Years)</td><td>26 Lakh (s)</td></tr><tr><td>एमएसएमई के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है/MSE Relaxation for Years of Experience and Turnover</td><td>No</td></tr><tr><td>स्टार्टअप के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है /Startup Relaxation for Years of Experience and Turnover</td><td>No</td></tr><tr><td>विक्रेता से मांगे गए दस्तावेज़/Document required from seller</td><td>Experience Criteria,Bidder Turnover,Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC),Additional Doc 2 (Requested in ATC),Additional Doc 3 (Requested in ATC),Additional Doc 4 (Requested in ATC)*In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिड विवरण/Bid Details"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिड बंद होने की तारीख/समय /Bid End Date/Time"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28-05-2026 14:00:00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिड खुलने की तारीख/समय /Bid Opening Date/Time"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28-05-2026 14:30:00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिड पेशकश वैधता (बंद होने की तारीख से)/Bid Offer Validity (From End Date)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "180 (Days)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मंत्रालय/राज्य का नाम/Ministry/State Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ministry Of Petroleum And Natural Gas"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विभाग का नाम/Department Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संगठन का नाम/Organisation Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "कार्यालय का नाम/Office Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "वस्तु श्रेणी /Item Category"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leas.. , Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "अनुबंध अवधि /Contract Period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 Year(s)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिडर का न्यूनतम औसत वार्षिक टर्नओवर (3 वर्षों का)/Minimum Average Annual Turnover of the bidder (For 3 Years)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26 Lakh (s)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एमएसएमई के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है/MSE Relaxation for Years of Experience and Turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "स्टार्टअप के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है /Startup Relaxation for Years of Experience and Turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विक्रेता से मांगे गए दस्तावेज़/Document required from seller"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Experience Criteria,Bidder Turnover,Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC),Additional Doc 2 (Requested in ATC),Additional Doc 3 (Requested in ATC),Additional Doc 4 (Requested in ATC)*In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "बिड दस्तावेज / Bid Document\n\nबिड संख्या/Bid Number: GEM/2026/B/7541016\nदिनांक /Dated: 14-05-2026\n\nबिड विवरण/Bid Details | \nबिड बंद होने की तारीख/समय /Bid End Date/Time | 28-05-2026 14:00:00\nबिड खुलने की तारीख/समय /Bid Opening Date/Time | 28-05-2026 14:30:00\nबिड पेशकश वैधता (बंद होने की तारीख से)/Bid Offer Validity (From End Date) | 180 (Days)\nमंत्रालय/राज्य का नाम/Ministry/State Name | Ministry Of Petroleum And Natural Gas\nविभाग का नाम/Department Name | Numaligarh Refinery Limited\nसंगठन का नाम/Organisation Name | Numaligarh Refinery Limited\nकार्यालय का नाम/Office Name | Numaligarh Refinery Limited\nवस्तु श्रेणी /Item Category | Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leas.. , Internet Bandwidth and Replication Service - Internet Leased Line; Government Service provider, Private Service provider; Class A; National long Distance (NLD); Item no 20 One Time Cost for installation and commissioning of 1 Gbps ILL\nअनुबंध अवधि /Contract Period | 5 Year(s)\nबिडर का न्यूनतम औसत वार्षिक टर्नओवर (3 वर्षों का)/Minimum Average Annual Turnover of the bidder (For 3 Years) | 26 Lakh (s)\nएमएसएमई के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है/MSE Relaxation for Years of Experience and Turnover | No\nस्टार्टअप के लिए अनुभव के वर्षों और टर्नओवर से छूट प्रदान की गई है /Startup Relaxation for Years of Experience and Turnover | No\nविक्रेता से मांगे गए दस्तावेज़/Document required from seller | Experience Criteria,Bidder Turnover,Certificate (Requested in ATC),Additional Doc 1 (Requested in ATC),Additional Doc 2 (Requested in ATC),Additional Doc 3 (Requested in ATC),Additional Doc 4 (Requested in ATC)*In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his eligibility for exemption must be uploaded for evaluation by the buyer\n\n1 / 8"
+}

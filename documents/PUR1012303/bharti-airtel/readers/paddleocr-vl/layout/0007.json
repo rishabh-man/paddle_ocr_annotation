@@ -1,0 +1,479 @@
+{
+ "answer_key": "142202ff497421700ee146d91e0f4d76a384d99f4a3b41819dc6dbc83ba34aac",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    86.64,
+    67.92,
+    540.48,
+    109.44
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "16. To appoint any officer of the Company as per delegation of powers by the Board of Directors of the Company and to terminate the services of any officer of the Company from time subject to legal formalities that may be necessary in this regard."
+  },
+  {
+   "bbox": [
+    85.2,
+    115.92,
+    539.04,
+    157.2
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "17. To withdraw and receive papers, documents or such other instruments from any office, company, department of the Government or any other person of local or public body and proper receipts and discharge therefore."
+  },
+  {
+   "bbox": [
+    84.48,
+    163.92,
+    539.04,
+    239.76
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "18. For the better and more efficiently doing, effecting, executing and performing the several acts, matters, deeds and things aforesaid, the Attorney may delegate (subject to such limitations or restrictions as the Attorney may deem fit) from time to time any of the above mentioned powers to officer(s) of the Company, to be exercised by them individually or jointly. In such a case, the acts of such sub-delegate shall be subrogatory of acts of the Attorney and shall bind the Company."
+  },
+  {
+   "bbox": [
+    83.04,
+    246.48,
+    536.88,
+    276.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "19. AND, generally to do all acts, deeds and things usual, necessary or desirable in order to perform any of the aforesaid power or duties;"
+  },
+  {
+   "bbox": [
+    80.64,
+    282.0,
+    536.88,
+    323.76
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "AND the Company do hereby agrees and undertakes to ratify and confirm all and whatsoever acts, deeds and things the Attorney shall lawfully do or cause to be done for the Company by virtue of this Power of Attorney."
+  },
+  {
+   "bbox": [
+    79.92,
+    330.0,
+    536.16,
+    382.8
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "IN WITNESS WHEREOF the said persons in terms of the authorisation dated February 01, 2013 has executed these presents and the Common Seal of the Company was affixed in the presence of Mr. Rajan Bharti Mittal, Director and Mr. Mukesh Bhavnani, Group General Counsel & Company Secretary who has set their hands hereto on this March 01, 2013 at New Delhi."
+  },
+  {
+   "bbox": [
+    77.28,
+    566.4,
+    284.4,
+    619.68
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Cope Ulver\n(Gopal Vittal)\nJoint Managing Director and CEO (India)"
+  },
+  {
+   "bbox": [
+    91.2,
+    671.28,
+    215.76,
+    690.72
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "(Rohit Krishan Puri)\n(Rohit Krishan Puri)\nS/O Gopal Krishan Puri\nR/O. 605, Arihant Paradiso\nAthinsa Khand - II\nIndirapuram"
+  },
+  {
+   "bbox": [
+    50.16,
+    683.04,
+    216.48,
+    771.12
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": ""
+  },
+  {
+   "bbox": [
+    62.64,
+    384.72,
+    534.24,
+    775.2
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    207.12,
+    402.24,
+    312.48,
+    428.64
+   ],
+   "id": "p011",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "For and on behalf of\nBharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    78.96,
+    483.6,
+    193.92,
+    509.52
+   ],
+   "id": "p012",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "(Rajan Bharti Mittal)\nDirector &c"
+  },
+  {
+   "bbox": [
+    317.04,
+    485.52,
+    462.24,
+    534.0
+   ],
+   "id": "p013",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "(Mukesh Bhavnani)\nGroup General Counsel and Company Secretary"
+  },
+  {
+   "bbox": [
+    77.52,
+    542.88,
+    221.76,
+    558.48
+   ],
+   "id": "p014",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Power of Attorney is accepted"
+  },
+  {
+   "bbox": [
+    317.04,
+    652.08,
+    330.24,
+    666.0
+   ],
+   "id": "p015",
+   "label": "number",
+   "order": null,
+   "text": "2."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "c2827a90ae7963994d840b9f92f1de1a0c6dd19a78ae7192f600506c8dcdc28d",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    86.64,
+    67.92,
+    540.48,
+    109.44
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    85.2,
+    115.92,
+    539.04,
+    157.2
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    84.48,
+    163.92,
+    539.04,
+    239.76
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    83.04,
+    246.48,
+    536.88,
+    276.0
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    80.64,
+    282.0,
+    536.88,
+    323.76
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    79.92,
+    330.0,
+    536.16,
+    382.8
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    62.64,
+    384.72,
+    534.24,
+    775.2
+   ],
+   "label": "image",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    207.12,
+    402.24,
+    312.48,
+    428.64
+   ],
+   "label": "vision_footnote",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    82.8,
+    437.52,
+    184.56,
+    481.2
+   ],
+   "label": "image",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    77.76,
+    436.56,
+    195.36,
+    512.16
+   ],
+   "label": "image",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    78.96,
+    483.6,
+    193.92,
+    509.52
+   ],
+   "label": "vision_footnote",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    77.52,
+    542.88,
+    221.76,
+    558.48
+   ],
+   "label": "vision_footnote",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    330.96,
+    381.6,
+    402.96,
+    445.44
+   ],
+   "label": "image",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    93.84,
+    566.16,
+    181.44,
+    592.32
+   ],
+   "label": "image",
+   "score": 0.642
+  },
+  {
+   "bbox": [
+    77.28,
+    566.4,
+    284.4,
+    619.68
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    76.56,
+    590.88,
+    283.68,
+    619.68
+   ],
+   "label": "text",
+   "score": 0.462
+  },
+  {
+   "bbox": [
+    84.96,
+    626.4,
+    219.36,
+    672.0
+   ],
+   "label": "image",
+   "score": 0.518
+  },
+  {
+   "bbox": [
+    91.2,
+    671.28,
+    215.76,
+    690.72
+   ],
+   "label": "text",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    50.16,
+    683.04,
+    216.48,
+    771.12
+   ],
+   "label": "text",
+   "score": 0.477
+  },
+  {
+   "bbox": [
+    81.84,
+    750.96,
+    162.96,
+    774.0
+   ],
+   "label": "text",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    317.04,
+    445.92,
+    413.04,
+    488.88
+   ],
+   "label": "image",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    317.04,
+    485.52,
+    462.24,
+    534.0
+   ],
+   "label": "vision_footnote",
+   "score": 0.845
+  },
+  {
+   "bbox": [
+    291.12,
+    531.6,
+    410.88,
+    642.24
+   ],
+   "label": "image",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    282.0,
+    535.44,
+    530.4,
+    698.16
+   ],
+   "label": "image",
+   "score": 0.526
+  },
+  {
+   "bbox": [
+    391.2,
+    561.84,
+    528.48,
+    695.28
+   ],
+   "label": "image",
+   "score": 0.535
+  },
+  {
+   "bbox": [
+    317.04,
+    652.08,
+    330.24,
+    666.0
+   ],
+   "label": "number",
+   "score": 0.4
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 7,
+ "page_id": "c5fbca510b61714a-p0007",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "16. To appoint any officer of the Company as per delegation of powers by the Board of Directors of the Company and to terminate the services of any officer of the Company from time subject to legal formalities that may be necessary in this regard.\n17. To withdraw and receive papers, documents or such other instruments from any office, company, department of the Government or any other person of local or public body and proper receipts and discharge therefore.\n18. For the better and more efficiently doing, effecting, executing and performing the several acts, matters, deeds and things aforesaid, the Attorney may delegate (subject to such limitations or restrictions as the Attorney may deem fit) from time to time any of the above mentioned powers to officer(s) of the Company, to be exercised by them individually or jointly. In such a case, the acts of such sub-delegate shall be subrogatory of acts of the Attorney and shall bind the Company.\n19. AND, generally to do all acts, deeds and things usual, necessary or desirable in order to perform any of the aforesaid power or duties;\nAND the Company do hereby agrees and undertakes to ratify and confirm all and whatsoever acts, deeds and things the Attorney shall lawfully do or cause to be done for the Company by virtue of this Power of Attorney.\nIN WITNESS WHEREOF the said persons in terms of the authorisation dated February 01, 2013 has executed these presents and the Common Seal of the Company was affixed in the presence of Mr. Rajan Bharti Mittal, Director and Mr. Mukesh Bhavnani, Group General Counsel & Company Secretary who has set their hands hereto on this March 01, 2013 at New Delhi.\nCope Ulver\n(Gopal Vittal)\nJoint Managing Director and CEO (India)\n(Rohit Krishan Puri)\n(Rohit Krishan Puri)\nS/O Gopal Krishan Puri\nR/O. 605, Arihant Paradiso\nAthinsa Khand - II\nIndirapuram\n\n\nFor and on behalf of\nBharti Airtel Limited\n(Rajan Bharti Mittal)\nDirector &c\n(Mukesh Bhavnani)\nGroup General Counsel and Company Secretary\nPower of Attorney is accepted\n2."
+}

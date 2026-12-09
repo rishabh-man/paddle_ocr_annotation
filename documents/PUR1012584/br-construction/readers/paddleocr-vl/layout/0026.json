@@ -1,0 +1,313 @@
+{
+ "answer_key": "785e4be626cea9fb4d5be93c0f0a391d41601548177bc01f33ac6d0df6f7fcd1",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    215.52,
+    221.52,
+    310.56,
+    234.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "SOLVENCY CERTIFICATE"
+  },
+  {
+   "bbox": [
+    47.04,
+    264.24,
+    424.8,
+    303.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "This is to certify that M/S B.R.Construction, Hospital Road, Bokakhat, Dist: Golaghat, Assam is a customer of our bank and maintaining a CA No. 507139834 with us. The firm annual turnover in the account is Rs.8,05,72,019.00 (Rupees Eight Crore. Five Lac Seventy Two Thousand Nineteen only)."
+  },
+  {
+   "bbox": [
+    47.04,
+    311.52,
+    345.6,
+    324.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "The above firm is respectable and can be treated as good for any engagement."
+  },
+  {
+   "bbox": [
+    48.48,
+    396.48,
+    118.56,
+    408.72
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "i\nBranch Manager\nIndian Bank"
+  },
+  {
+   "bbox": [
+    48.48,
+    408.96,
+    97.68,
+    419.28
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": ""
+  },
+  {
+   "bbox": [
+    165.6,
+    365.52,
+    209.28,
+    407.04
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "昌"
+  },
+  {
+   "bbox": [
+    368.4,
+    618.0,
+    502.56,
+    700.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "PARTNER\nGarnier Agirrel"
+  },
+  {
+   "bbox": [
+    71.76,
+    97.68,
+    174.0,
+    126.0
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    336.72,
+    100.8,
+    432.96,
+    147.6
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "NAGAON BRANCH\nOld A. T. Road,\nHalbargacon\nNagaon, Assam - 782002\nI. P Address. 10-123-25-101"
+  },
+  {
+   "bbox": [
+    70.8,
+    129.36,
+    195.84,
+    160.32
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Building relationship beyond time\nE-mail id: nagaon@indianbank.in\nPhone : 03672-222701"
+  },
+  {
+   "bbox": [
+    375.36,
+    200.4,
+    444.48,
+    212.4
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "Date: 20.10.2014"
+  },
+  {
+   "bbox": [
+    59.52,
+    366.0,
+    142.56,
+    398.16
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "ed1e3c15593ce6a733fdb353a3aa0f69d0fe75b1b4261e6b36fc7fdc1087075b",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    71.76,
+    97.68,
+    174.0,
+    126.0
+   ],
+   "label": "header_image",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    70.8,
+    129.36,
+    195.84,
+    160.32
+   ],
+   "label": "header",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    336.72,
+    100.8,
+    432.96,
+    147.6
+   ],
+   "label": "header",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    375.36,
+    200.4,
+    444.48,
+    212.4
+   ],
+   "label": "header",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    215.52,
+    221.52,
+    310.56,
+    234.0
+   ],
+   "label": "doc_title",
+   "score": 0.826
+  },
+  {
+   "bbox": [
+    47.04,
+    264.24,
+    424.8,
+    303.84
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    47.04,
+    311.52,
+    345.6,
+    324.48
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    59.52,
+    366.0,
+    142.56,
+    398.16
+   ],
+   "label": "image",
+   "score": 0.579
+  },
+  {
+   "bbox": [
+    48.48,
+    396.48,
+    118.56,
+    408.72
+   ],
+   "label": "text",
+   "score": 0.865
+  },
+  {
+   "bbox": [
+    48.48,
+    408.96,
+    97.68,
+    419.28
+   ],
+   "label": "text",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    165.6,
+    365.52,
+    209.28,
+    407.04
+   ],
+   "label": "seal",
+   "score": 0.689
+  },
+  {
+   "bbox": [
+    368.4,
+    618.0,
+    502.56,
+    700.56
+   ],
+   "label": "text",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    452.16,
+    663.84,
+    502.32,
+    679.68
+   ],
+   "label": "footer",
+   "score": 0.359
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 26,
+ "page_id": "8da967d430e3c03d-p0026",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "SOLVENCY CERTIFICATE\nThis is to certify that M/S B.R.Construction, Hospital Road, Bokakhat, Dist: Golaghat, Assam is a customer of our bank and maintaining a CA No. 507139834 with us. The firm annual turnover in the account is Rs.8,05,72,019.00 (Rupees Eight Crore. Five Lac Seventy Two Thousand Nineteen only).\nThe above firm is respectable and can be treated as good for any engagement.\ni\nBranch Manager\nIndian Bank\n\n昌\nPARTNER\nGarnier Agirrel\n\nNAGAON BRANCH\nOld A. T. Road,\nHalbargacon\nNagaon, Assam - 782002\nI. P Address. 10-123-25-101\nBuilding relationship beyond time\nE-mail id: nagaon@indianbank.in\nPhone : 03672-222701\nDate: 20.10.2014\n"
+}

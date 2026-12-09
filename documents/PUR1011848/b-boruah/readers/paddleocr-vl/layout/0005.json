@@ -1,0 +1,620 @@
+{
+ "answer_key": "235959d4f09eeb0dbc585e8db65ce053e905d0afe19f5d10c924f3c9f40f734e",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    116.88,
+    11.28,
+    490.56,
+    30.24
+   ],
+   "id": "p001",
+   "label": "header",
+   "order": null,
+   "text": "NORTH EAST SEVEN SISTER'S CONST.CO"
+  },
+  {
+   "bbox": [
+    143.28,
+    34.32,
+    463.44,
+    49.44
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "H.O.-TELGARAM, KANAIGHAT, GOLAGHAT, ASSAM (785699)"
+  },
+  {
+   "bbox": [
+    103.68,
+    49.92,
+    502.56,
+    86.64
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Specialist in:Plant Piping, Heavy, Eraction, Heat Exchanger Overloading Structural Steel, Insulation, and Cross-Country Pipe line etc."
+  },
+  {
+   "bbox": [
+    132.96,
+    83.52,
+    510.96,
+    99.12
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Email:-nessco55@yahoo.com/nessco55@gmail.com M.no-7002093396"
+  },
+  {
+   "bbox": [
+    319.92,
+    114.48,
+    537.12,
+    187.92
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Work Order\nWO number/date\nNESSCO/NRL/RTA-23/02/808/22-23\nContact person :Sri Naitik Borgohain\nE-MAIL ID : Nessco55@yahoo.com"
+  },
+  {
+   "bbox": [
+    25.44,
+    129.36,
+    278.4,
+    174.24
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "PAN | : AAHFN5400\nGSTN | \nASSAM | : 18AAHFN5480E1Z5"
+  },
+  {
+   "bbox": [
+    23.76,
+    197.04,
+    540.24,
+    802.56
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "B. BORUAH CONSTRUCTION TELGORAM,KANAIGHAT, GOLAGHAT ASSAM,785699 Tel: 9954382216\nJOB NAME:-Replacement of 28\" Inch column Overhead line in CDU Atmospheric Column during RTA-23\nITEM NO | Service Description | SOR QTY. | UOM | UNIT RATE | AMOUNT INR | \nReplacement of 28\" Inch column Overhead line-RTA-2023\n30 | Providing of steel scaffolding making/Dismantling | 2500.00 | M3 | 317.29 | 793225.00\nwell secured steel scaffolding for any purpose as and when required, at any position adjacent to any equipment as per the requirement and instruction and engineer -in-charge including well secured plate from at any position.\n | 6427225.00\n\nTotal amount Before Tax | 6427225.00\nAdd CGST | 578450.25%\nAdd SGST | 578450.25%\nTotal Amount After Tax | 11,56,900.50\nTotal Tax Amount | 75,84,125.50\nNet Order Value (INR):81,51,373.45 (Eighty one lakh fifty one thousand three hundred seventy nine rupess &\nFourty five poisa) | \nSpecial Terms & Conditions i) 90% Payment shall be released against RA Bill. ii) 10% Amount shall be released after successful comptetion & minimum six months from the date of completion of work, certification from NRL, after adjustment of any liability or deduction. iii) TDS shall be as per prevailing rate. iv) GST shall be extra & actual NOTE: a) All materials including supply of machinerices, tools,tackles,manpower fabrication including cutting,grinding,edge preparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc. transportion of new pipes,flanges,fittings shall be in your scope at your cost. b) All necessary safety PPEs like full body harness,hand gloves,safety goggles,nose mask,fall arrester(if any) shall be arrange by you at your cost. Any penalty imposed by client' safety department, for note using PPEs properly & safety violence shall be debited to your amount and shall be recovered from your bills.\nPlease return duly singned copy of this W.O. within 7 days as token of acceptance of all Terms & Conditions. B. Boruah Construction Bals Proprietor Authorised Signatory of Contractor with seal Authorised Signatory with seal NESCO NRL SITE"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3506,
+  "sha256": "6570be9efb7bbbff57bbea5bd613b25a019c76cf4c4e2dc93ca1ad7aef4d7f55",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    116.88,
+    11.28,
+    490.56,
+    30.24
+   ],
+   "label": "header",
+   "score": 0.548
+  },
+  {
+   "bbox": [
+    143.28,
+    34.32,
+    463.44,
+    49.44
+   ],
+   "label": "header",
+   "score": 0.578
+  },
+  {
+   "bbox": [
+    103.68,
+    49.92,
+    502.56,
+    86.64
+   ],
+   "label": "header",
+   "score": 0.429
+  },
+  {
+   "bbox": [
+    136.32,
+    68.4,
+    359.28,
+    82.08
+   ],
+   "label": "text",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    132.96,
+    83.52,
+    510.96,
+    99.12
+   ],
+   "label": "header",
+   "score": 0.414
+  },
+  {
+   "bbox": [
+    25.44,
+    129.36,
+    278.4,
+    174.24
+   ],
+   "label": "table",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    319.92,
+    114.48,
+    537.12,
+    187.92
+   ],
+   "label": "table",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    23.28,
+    200.88,
+    534.24,
+    494.16
+   ],
+   "label": "table",
+   "score": 0.59
+  },
+  {
+   "bbox": [
+    23.76,
+    197.04,
+    540.24,
+    802.56
+   ],
+   "label": "table",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    124.32,
+    726.0,
+    171.36,
+    769.2
+   ],
+   "label": "image",
+   "score": 0.348
+  },
+  {
+   "bbox": [
+    112.56,
+    727.44,
+    226.32,
+    769.68
+   ],
+   "label": "image",
+   "score": 0.333
+  },
+  {
+   "bbox": [
+    175.68,
+    758.64,
+    225.6,
+    770.16
+   ],
+   "label": "text",
+   "score": 0.41
+  },
+  {
+   "bbox": [
+    77.28,
+    776.16,
+    225.84,
+    799.92
+   ],
+   "label": "text",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    133.68,
+    790.8,
+    173.28,
+    800.4
+   ],
+   "label": "text",
+   "score": 0.456
+  },
+  {
+   "bbox": [
+    236.88,
+    737.52,
+    364.32,
+    782.16
+   ],
+   "label": "text",
+   "score": 0.485
+  },
+  {
+   "bbox": [
+    291.12,
+    738.24,
+    363.6,
+    783.6
+   ],
+   "label": "text",
+   "score": 0.327
+  },
+  {
+   "bbox": [
+    376.08,
+    697.92,
+    459.6,
+    778.08
+   ],
+   "label": "seal",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    371.04,
+    777.84,
+    460.56,
+    800.4
+   ],
+   "label": "text",
+   "score": 0.398
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 5,
+ "page_id": "ce8bcfc7c4a76e97-p0005",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    319.92,
+    114.48,
+    537.12,
+    187.92
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Work Order</td></tr><tr><td>WO number/date</td></tr><tr><td>NESSCO/NRL/RTA-23/02/808/22-23</td></tr><tr><td>Contact person :Sri Naitik Borgohain</td></tr><tr><td>E-MAIL ID : Nessco55@yahoo.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Work Order"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WO number/date"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NESSCO/NRL/RTA-23/02/808/22-23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact person :Sri Naitik Borgohain"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E-MAIL ID : Nessco55@yahoo.com"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    25.44,
+    129.36,
+    278.4,
+    174.24
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>PAN</td><td>: AAHFN5400</td></tr><tr><td>GSTN</td><td></td></tr><tr><td>ASSAM</td><td>: 18AAHFN5480E1Z5</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ": AAHFN5400"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ": 18AAHFN5480E1Z5"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    23.76,
+    197.04,
+    540.24,
+    802.56
+   ],
+   "block": "p007",
+   "html": "<table><tr><td colspan=\"7\">B. BORUAH CONSTRUCTION\nTELGORAM,KANAIGHAT, GOLAGHAT\nASSAM,785699 Tel: 9954382216</td></tr><tr><td colspan=\"7\">JOB NAME:-Replacement of 28&quot; Inch column Overhead line in CDU Atmospheric Column during RTA-23</td></tr><tr><td>ITEM NO</td><td>Service Description</td><td>SOR QTY.</td><td>UOM</td><td>UNIT RATE</td><td>AMOUNT INR</td><td rowspan=\"13\"></td></tr><tr><td colspan=\"6\">Replacement of 28&quot; Inch column Overhead line-RTA-2023</td></tr><tr><td>30</td><td>Providing of steel scaffolding making/Dismantling</td><td>2500.00</td><td>M3</td><td>317.29</td><td>793225.00</td></tr><tr><td colspan=\"6\">well secured steel scaffolding for any purpose as\nand when required, at any position adjacent to any\nequipment as per the requirement and instruction\nand engineer -in-charge including well secured plate\nfrom at any position.</td></tr><tr><td colspan=\"5\"></td><td>6427225.00</td></tr><tr><td colspan=\"6\"></td></tr><tr><td colspan=\"5\">Total amount Before Tax</td><td>6427225.00</td></tr><tr><td colspan=\"5\">Add CGST</td><td>578450.25%</td></tr><tr><td colspan=\"5\">Add SGST</td><td>578450.25%</td></tr><tr><td colspan=\"5\">Total Amount After Tax</td><td>11,56,900.50</td></tr><tr><td colspan=\"5\">Total Tax Amount</td><td>75,84,125.50</td></tr><tr><td colspan=\"6\">Net Order Value (INR):81,51,373.45 (Eighty one lakh fifty one thousand three hundred seventy nine rupess &amp;</td></tr><tr><td colspan=\"3\">Fourty five poisa)</td><td colspan=\"3\"></td></tr><tr><td colspan=\"7\">Special Terms &amp; Conditions\ni) 90% Payment shall be released against RA Bill.\nii) 10% Amount shall be released after successful comptetion &amp; minimum six months from the date of completion of work,\ncertification from NRL, after adjustment of any liability or deduction.\niii) TDS shall be as per prevailing rate.\niv) GST shall be extra &amp; actual\nNOTE:\na) All materials including supply of machinerices, tools,tackles,manpower fabrication including cutting,grinding,edge\npreparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc.\ntransportion of new pipes,flanges,fittings shall be in your scope at your cost.\nb) All necessary safety PPEs like full body harness,hand gloves,safety goggles,nose mask,fall arrester(if any) shall be arrange\nby you at your cost. Any penalty imposed by client&#x27; safety department, for note using PPEs properly &amp; safety violence shall\nbe debited to your amount and shall be recovered from your bills.</td></tr><tr><td colspan=\"7\">Please return duly singned copy of this W.O. within 7 days as token of acceptance of all Terms &amp; Conditions.\n<img src=\"imgs/img_in_image_box_469_3031_943_3207.jpg\" alt=\"Image\"\" />\nB. Boruah Construction\nBals Proprietor\nAuthorised Signatory of Contractor\nwith seal\nAuthorised Signatory\nwith seal\n<img src=\"imgs/img_in_seal_box_1567_2908_1915_3242.jpg\" alt=\"Image\"\" />\n\nNESCO\nNRL\nSITE\n\n</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "B. BORUAH CONSTRUCTION TELGORAM,KANAIGHAT, GOLAGHAT ASSAM,785699 Tel: 9954382216"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "JOB NAME:-Replacement of 28\" Inch column Overhead line in CDU Atmospheric Column during RTA-23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITEM NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SOR QTY."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UOM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UNIT RATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 13,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Replacement of 28\" Inch column Overhead line-RTA-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Providing of steel scaffolding making/Dismantling"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "317.29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "793225.00"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "well secured steel scaffolding for any purpose as and when required, at any position adjacent to any equipment as per the requirement and instruction and engineer -in-charge including well secured plate from at any position."
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6427225.00"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Total amount Before Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6427225.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Add CGST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "578450.25%"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Add SGST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "578450.25%"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Total Amount After Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,56,900.50"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Total Tax Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75,84,125.50"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Net Order Value (INR):81,51,373.45 (Eighty one lakh fifty one thousand three hundred seventy nine rupess &"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Fourty five poisa)"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Special Terms & Conditions i) 90% Payment shall be released against RA Bill. ii) 10% Amount shall be released after successful comptetion & minimum six months from the date of completion of work, certification from NRL, after adjustment of any liability or deduction. iii) TDS shall be as per prevailing rate. iv) GST shall be extra & actual NOTE: a) All materials including supply of machinerices, tools,tackles,manpower fabrication including cutting,grinding,edge preparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc. transportion of new pipes,flanges,fittings shall be in your scope at your cost. b) All necessary safety PPEs like full body harness,hand gloves,safety goggles,nose mask,fall arrester(if any) shall be arrange by you at your cost. Any penalty imposed by client' safety department, for note using PPEs properly & safety violence shall be debited to your amount and shall be recovered from your bills."
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Please return duly singned copy of this W.O. within 7 days as token of acceptance of all Terms & Conditions. B. Boruah Construction Bals Proprietor Authorised Signatory of Contractor with seal Authorised Signatory with seal NESCO NRL SITE"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "NORTH EAST SEVEN SISTER'S CONST.CO\nH.O.-TELGARAM, KANAIGHAT, GOLAGHAT, ASSAM (785699)\nSpecialist in:Plant Piping, Heavy, Eraction, Heat Exchanger Overloading Structural Steel, Insulation, and Cross-Country Pipe line etc.\nEmail:-nessco55@yahoo.com/nessco55@gmail.com M.no-7002093396\nWork Order\nWO number/date\nNESSCO/NRL/RTA-23/02/808/22-23\nContact person :Sri Naitik Borgohain\nE-MAIL ID : Nessco55@yahoo.com\nPAN | : AAHFN5400\nGSTN | \nASSAM | : 18AAHFN5480E1Z5\nB. BORUAH CONSTRUCTION TELGORAM,KANAIGHAT, GOLAGHAT ASSAM,785699 Tel: 9954382216\nJOB NAME:-Replacement of 28\" Inch column Overhead line in CDU Atmospheric Column during RTA-23\nITEM NO | Service Description | SOR QTY. | UOM | UNIT RATE | AMOUNT INR | \nReplacement of 28\" Inch column Overhead line-RTA-2023\n30 | Providing of steel scaffolding making/Dismantling | 2500.00 | M3 | 317.29 | 793225.00\nwell secured steel scaffolding for any purpose as and when required, at any position adjacent to any equipment as per the requirement and instruction and engineer -in-charge including well secured plate from at any position.\n | 6427225.00\n\nTotal amount Before Tax | 6427225.00\nAdd CGST | 578450.25%\nAdd SGST | 578450.25%\nTotal Amount After Tax | 11,56,900.50\nTotal Tax Amount | 75,84,125.50\nNet Order Value (INR):81,51,373.45 (Eighty one lakh fifty one thousand three hundred seventy nine rupess &\nFourty five poisa) | \nSpecial Terms & Conditions i) 90% Payment shall be released against RA Bill. ii) 10% Amount shall be released after successful comptetion & minimum six months from the date of completion of work, certification from NRL, after adjustment of any liability or deduction. iii) TDS shall be as per prevailing rate. iv) GST shall be extra & actual NOTE: a) All materials including supply of machinerices, tools,tackles,manpower fabrication including cutting,grinding,edge preparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc. transportion of new pipes,flanges,fittings shall be in your scope at your cost. b) All necessary safety PPEs like full body harness,hand gloves,safety goggles,nose mask,fall arrester(if any) shall be arrange by you at your cost. Any penalty imposed by client' safety department, for note using PPEs properly & safety violence shall be debited to your amount and shall be recovered from your bills.\nPlease return duly singned copy of this W.O. within 7 days as token of acceptance of all Terms & Conditions. B. Boruah Construction Bals Proprietor Authorised Signatory of Contractor with seal Authorised Signatory with seal NESCO NRL SITE"
+}

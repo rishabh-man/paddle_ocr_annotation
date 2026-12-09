@@ -1,0 +1,675 @@
+{
+ "answer_key": "2454ddd2874836aacc86b9c1589b700a2a562e72b6cc14c264c1942fca19514c",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    104.64,
+    163.44,
+    427.68,
+    175.68
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "MANAGEMENT STRUCTURE AND EMPLOYEE DETAILS"
+  },
+  {
+   "bbox": [
+    152.16,
+    185.04,
+    378.96,
+    196.8
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Mr. Gaurav Agarwal (Partner & Head)"
+  },
+  {
+   "bbox": [
+    176.64,
+    207.36,
+    354.0,
+    260.4
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": " $ \\downarrow $"
+  },
+  {
+   "bbox": [
+    149.76,
+    268.08,
+    384.72,
+    300.72
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Mr. Nabadev Sharma (Project Manager)"
+  },
+  {
+   "bbox": [
+    129.12,
+    352.32,
+    407.04,
+    448.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Mr.KanakChandra Hazarika(B.E Electrical Eng.)\nMr.Akitur Rahman(B.E-Electrical Eng.)\nMr. Jitesh Agarwal(B.E Electronic Eng)\nMr. Ratul Kakoty(B.E Electrical Eng.)\nMr. Ramu Saha(Technical)"
+  },
+  {
+   "bbox": [
+    154.32,
+    456.72,
+    376.8,
+    468.24
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Mr. Satnarayan Agarwal(accountant)"
+  },
+  {
+   "bbox": [
+    168.24,
+    519.36,
+    362.4,
+    530.88
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Mr. Robin Bora(Electrical Supv.)"
+  },
+  {
+   "bbox": [
+    167.28,
+    540.24,
+    364.56,
+    551.76
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Mr. Manas Bora(Electrical Supv.)"
+  },
+  {
+   "bbox": [
+    178.56,
+    561.12,
+    353.52,
+    572.64
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Mr.Imran Ali(ElectricalSupv.)"
+  },
+  {
+   "bbox": [
+    185.52,
+    582.0,
+    346.56,
+    593.76
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Mr. Ajay Mittal(Site Supv.)"
+  },
+  {
+   "bbox": [
+    174.24,
+    602.64,
+    358.08,
+    614.64
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Mr. Priya Moni Das.(Site Supv)"
+  },
+  {
+   "bbox": [
+    174.0,
+    623.76,
+    358.8,
+    635.04
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Mr.Tinku Moni Bora(Site Supv)"
+  },
+  {
+   "bbox": [
+    176.88,
+    644.16,
+    355.44,
+    656.4
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Mr. Asim Kundu (Safety Supv.)\nMSB.R. CONSTRUCTION\nGourmet Agirrel\nPARTNER"
+  },
+  {
+   "bbox": [
+    372.96,
+    652.8,
+    472.8,
+    705.36
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": ""
+  },
+  {
+   "bbox": [
+    412.56,
+    15.6,
+    524.16,
+    54.24
+   ],
+   "id": "p015",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    15.12,
+    22.08,
+    342.96,
+    46.56
+   ],
+   "id": "p016",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    20.4,
+    54.0,
+    168.48,
+    83.76
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "Head Office : Hospital Road | Bokakhat\nDist. Golaghat | Assam - 785612\nPhone : 03776 269302"
+  },
+  {
+   "bbox": [
+    183.6,
+    54.0,
+    341.76,
+    83.28
+   ],
+   "id": "p018",
+   "label": "header",
+   "order": null,
+   "text": "Branch Office : R.R.B. Road | Haibargaon\nNagaon | Assam-785002\nPh. : 0376 225127"
+  },
+  {
+   "bbox": [
+    239.04,
+    219.36,
+    255.36,
+    260.4
+   ],
+   "id": "p019",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    238.56,
+    305.76,
+    253.2,
+    344.64
+   ],
+   "id": "p020",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    238.8,
+    477.6,
+    252.72,
+    517.2
+   ],
+   "id": "p021",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    410.16,
+    757.2,
+    523.92,
+    767.04
+   ],
+   "id": "p022",
+   "label": "footer",
+   "order": null,
+   "text": "br.constructions1@gmail.com"
+  },
+  {
+   "bbox": [
+    9.12,
+    757.44,
+    78.48,
+    767.52
+   ],
+   "id": "p023",
+   "label": "footer",
+   "order": null,
+   "text": "Licence No. 2368"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "788d57ebe00b245a3f647af63a497ace634943b39398b9037f50b8ad8fc3b4d9",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    30.48,
+    24.96,
+    53.52,
+    42.48
+   ],
+   "label": "header_image",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    15.12,
+    22.08,
+    342.96,
+    46.56
+   ],
+   "label": "header_image",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    49.92,
+    27.36,
+    342.48,
+    42.0
+   ],
+   "label": "header",
+   "score": 0.766
+  },
+  {
+   "bbox": [
+    20.4,
+    54.0,
+    168.48,
+    83.76
+   ],
+   "label": "header",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    183.6,
+    54.0,
+    341.76,
+    83.28
+   ],
+   "label": "header",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    452.64,
+    22.56,
+    486.96,
+    36.24
+   ],
+   "label": "header",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    412.56,
+    15.6,
+    524.16,
+    54.24
+   ],
+   "label": "header_image",
+   "score": 0.512
+  },
+  {
+   "bbox": [
+    412.56,
+    39.84,
+    523.92,
+    53.76
+   ],
+   "label": "header",
+   "score": 0.794
+  },
+  {
+   "bbox": [
+    104.64,
+    163.44,
+    427.68,
+    175.68
+   ],
+   "label": "doc_title",
+   "score": 0.846
+  },
+  {
+   "bbox": [
+    152.16,
+    185.04,
+    378.96,
+    196.8
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    179.28,
+    206.16,
+    353.04,
+    216.96
+   ],
+   "label": "text",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    176.64,
+    207.36,
+    354.0,
+    260.4
+   ],
+   "label": "text",
+   "score": 0.494
+  },
+  {
+   "bbox": [
+    239.04,
+    219.36,
+    255.36,
+    260.4
+   ],
+   "label": "image",
+   "score": 0.518
+  },
+  {
+   "bbox": [
+    167.52,
+    268.56,
+    364.08,
+    280.8
+   ],
+   "label": "text",
+   "score": 0.658
+  },
+  {
+   "bbox": [
+    149.76,
+    268.08,
+    384.72,
+    300.72
+   ],
+   "label": "text",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    150.0,
+    288.96,
+    383.28,
+    300.24
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    238.56,
+    305.76,
+    253.2,
+    344.64
+   ],
+   "label": "image",
+   "score": 0.583
+  },
+  {
+   "bbox": [
+    127.44,
+    352.56,
+    404.88,
+    363.84
+   ],
+   "label": "text",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    129.12,
+    352.32,
+    407.04,
+    448.32
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    152.16,
+    372.48,
+    379.68,
+    384.48
+   ],
+   "label": "text",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    152.4,
+    394.08,
+    379.92,
+    405.84
+   ],
+   "label": "text",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    157.92,
+    414.24,
+    374.4,
+    447.84
+   ],
+   "label": "text",
+   "score": 0.326
+  },
+  {
+   "bbox": [
+    186.0,
+    435.84,
+    345.84,
+    447.12
+   ],
+   "label": "text",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    154.32,
+    456.72,
+    376.8,
+    468.24
+   ],
+   "label": "text",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    238.8,
+    477.6,
+    252.72,
+    517.2
+   ],
+   "label": "image",
+   "score": 0.636
+  },
+  {
+   "bbox": [
+    168.24,
+    519.36,
+    362.4,
+    530.88
+   ],
+   "label": "text",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    167.28,
+    540.24,
+    364.56,
+    551.76
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    178.56,
+    561.12,
+    353.52,
+    572.64
+   ],
+   "label": "text",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    185.52,
+    582.0,
+    346.56,
+    593.76
+   ],
+   "label": "text",
+   "score": 0.866
+  },
+  {
+   "bbox": [
+    174.24,
+    602.64,
+    358.08,
+    614.64
+   ],
+   "label": "text",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    174.0,
+    623.76,
+    358.8,
+    635.04
+   ],
+   "label": "text",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    176.88,
+    644.16,
+    355.44,
+    656.4
+   ],
+   "label": "text",
+   "score": 0.845
+  },
+  {
+   "bbox": [
+    375.6,
+    653.76,
+    470.64,
+    669.36
+   ],
+   "label": "text",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    372.96,
+    652.8,
+    472.8,
+    705.36
+   ],
+   "label": "text",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    9.12,
+    757.44,
+    78.48,
+    767.52
+   ],
+   "label": "footer",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    410.16,
+    757.2,
+    523.92,
+    767.04
+   ],
+   "label": "footer",
+   "score": 0.966
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 136,
+ "page_id": "8da967d430e3c03d-p0136",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "MANAGEMENT STRUCTURE AND EMPLOYEE DETAILS\nMr. Gaurav Agarwal (Partner & Head)\n $ \\downarrow $\nMr. Nabadev Sharma (Project Manager)\nMr.KanakChandra Hazarika(B.E Electrical Eng.)\nMr.Akitur Rahman(B.E-Electrical Eng.)\nMr. Jitesh Agarwal(B.E Electronic Eng)\nMr. Ratul Kakoty(B.E Electrical Eng.)\nMr. Ramu Saha(Technical)\nMr. Satnarayan Agarwal(accountant)\nMr. Robin Bora(Electrical Supv.)\nMr. Manas Bora(Electrical Supv.)\nMr.Imran Ali(ElectricalSupv.)\nMr. Ajay Mittal(Site Supv.)\nMr. Priya Moni Das.(Site Supv)\nMr.Tinku Moni Bora(Site Supv)\nMr. Asim Kundu (Safety Supv.)\nMSB.R. CONSTRUCTION\nGourmet Agirrel\nPARTNER\n\n\n\nHead Office : Hospital Road | Bokakhat\nDist. Golaghat | Assam - 785612\nPhone : 03776 269302\nBranch Office : R.R.B. Road | Haibargaon\nNagaon | Assam-785002\nPh. : 0376 225127\n\n\n\nbr.constructions1@gmail.com\nLicence No. 2368"
+}

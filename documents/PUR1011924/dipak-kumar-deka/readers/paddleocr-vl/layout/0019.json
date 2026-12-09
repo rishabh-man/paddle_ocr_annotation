@@ -1,0 +1,1072 @@
+{
+ "answer_key": "bd12a259eb73ba820afe113fd2eff19fce1071bac3a4ef279c2b38a87d2ba66a",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    104.84,
+    729.46,
+    195.77,
+    776.01
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Ding"
+  },
+  {
+   "bbox": [
+    334.69,
+    713.14,
+    414.58,
+    793.05
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "KAYARE SOHANTECO.S.C"
+  },
+  {
+   "bbox": [
+    56.62,
+    25.92,
+    522.3,
+    727.3
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " | Date of payment | Amount of payment | Nature of payment | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\nB | Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1) | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \nii | as payment to resident referred to in sub-clause (ia)\nA | Details of payment on which tax is not deducted: | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\nDetails of payment on which tax has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139 | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \niii | as payment referred to in sub-clause (ib)\nA | Details of payment on which levy is not deducted: | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \nB | Details of payment on which levy has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139 | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \niv | Fringe benefit tax under sub-clause (ic)\nv | Wealth tax under sub-clause (ia)\nvi | Royalty, license fee, service fee etc. under: 2-clause (ib)\nvii | Salary payable outside India/to a non resident without TDS etc. under sub-clause (ii) | Nil"
+  },
+  {
+   "bbox": [
+    383.39,
+    820.88,
+    479.36,
+    830.0
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "5d092fc229e8a616ddcbe1b3e1b0bddd936b78c3f0672ecbb5ad26ff3fa51fda",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    56.62,
+    25.92,
+    522.3,
+    727.3
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    104.84,
+    729.46,
+    195.77,
+    776.01
+   ],
+   "label": "text",
+   "score": 0.807
+  },
+  {
+   "bbox": [
+    334.69,
+    713.14,
+    414.58,
+    793.05
+   ],
+   "label": "seal",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    383.39,
+    820.88,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.957
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 19,
+ "page_id": "85999b0380b67fee-p0019",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    56.62,
+    25.92,
+    522.3,
+    727.3
+   ],
+   "block": "p003",
+   "html": "<table><tr><td></td><td>Date of payment</td><td>Amount of payment</td><td>Nature of payment</td><td>Name of the payee</td><td>PAN of the payee</td><td>Aadha ar no</td><td>Country</td><td>Address Line 1</td><td>Address Line 2</td><td>Pincode</td><td>City or Town or District</td><td>Locality or Area</td><td>Post Office</td><td>State</td><td>Remarks if any:</td></tr><tr><td rowspan=\"3\">B</td><td colspan=\"7\">Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1)</td><td colspan=\"8\">Nil</td></tr><tr><td>Date of payment</td><td>Amount of payment</td><td>Nature of the payee</td><td>Name of the payee</td><td>PAN of the payee</td><td>Aadha ar no</td><td>Country</td><td>Address Line 1</td><td>Address Line 2</td><td>Pincode</td><td>City or Town or District</td><td>Locality or Area</td><td>Post Office</td><td>State</td><td>Remarks if any:</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>ii</td><td colspan=\"15\">as payment to resident referred to in sub-clause (ia)</td></tr><tr><td rowspan=\"5\">A</td><td colspan=\"7\">Details of payment on which tax is not deducted:</td><td colspan=\"8\">Nil</td></tr><tr><td>Date of payment</td><td>Amount of payment</td><td>Nature of the payee</td><td>Name of the payee</td><td>PAN of the payee</td><td>Aadha ar no</td><td>Country</td><td>Address Line 1</td><td>Address Line 2</td><td>Pincode</td><td>City or Town or District</td><td>Locality or Area</td><td>Post Office</td><td>State</td><td>Remarks if any:</td></tr><tr><td colspan=\"7\">Details of payment on which tax has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139</td><td colspan=\"8\">Nil</td></tr><tr><td>Date of payment</td><td>Amount of payment</td><td>Nature of the payee</td><td>Name of the payee</td><td>PAN of the payee</td><td>Aadha ar no</td><td>Country</td><td>Address Line 1</td><td>Address Line 2</td><td>Pincode</td><td>City or Town or District</td><td>Locality or Area</td><td>Post Office</td><td>State</td><td>Remarks if any:</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>iii</td><td colspan=\"15\">as payment referred to in sub-clause (ib)</td></tr><tr><td rowspan=\"3\">A</td><td colspan=\"7\">Details of payment on which levy is not deducted:</td><td colspan=\"8\">Nil</td></tr><tr><td>Date of payment</td><td>Amount of payment</td><td>Nature of the payee</td><td>Name of the payee</td><td>PAN of the payee</td><td>Aadha ar no</td><td>Country</td><td>Address Line 1</td><td>Address Line 2</td><td>Pincode</td><td>City or Town or District</td><td>Locality or Area</td><td>Post Office</td><td>State</td><td>Remarks if any:</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">B</td><td colspan=\"7\">Details of payment on which levy has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139</td><td colspan=\"8\">Nil</td></tr><tr><td>Date of payment</td><td>Amount of payment</td><td>Nature of the payee</td><td>Name of the payee</td><td>PAN of the payee</td><td>Aadha ar no</td><td>Country</td><td>Address Line 1</td><td>Address Line 2</td><td>Pincode</td><td>City or Town or District</td><td>Locality or Area</td><td>Post Office</td><td>State</td><td>Remarks if any:</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>iv</td><td colspan=\"15\">Fringe benefit tax under sub-clause (ic)</td></tr><tr><td>v</td><td colspan=\"15\">Wealth tax under sub-clause (ia)</td></tr><tr><td>vi</td><td colspan=\"15\">Royalty, license fee, service fee etc. under: 2-clause (ib)</td></tr><tr><td>vii</td><td colspan=\"8\">Salary payable outside India/to a non resident without TDS etc. under sub-clause (ii)</td><td colspan=\"7\">Nil</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadha ar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pincode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "B"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1)"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadha ar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pincode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ii"
+     },
+     {
+      "colspan": 15,
+      "rowspan": 1,
+      "text": "as payment to resident referred to in sub-clause (ia)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "A"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Details of payment on which tax is not deducted:"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadha ar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pincode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Details of payment on which tax has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadha ar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pincode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "iii"
+     },
+     {
+      "colspan": 15,
+      "rowspan": 1,
+      "text": "as payment referred to in sub-clause (ib)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "A"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Details of payment on which levy is not deducted:"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadha ar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pincode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "B"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Details of payment on which levy has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadha ar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pincode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "iv"
+     },
+     {
+      "colspan": 15,
+      "rowspan": 1,
+      "text": "Fringe benefit tax under sub-clause (ic)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "v"
+     },
+     {
+      "colspan": 15,
+      "rowspan": 1,
+      "text": "Wealth tax under sub-clause (ia)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "vi"
+     },
+     {
+      "colspan": 15,
+      "rowspan": 1,
+      "text": "Royalty, license fee, service fee etc. under: 2-clause (ib)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "vii"
+     },
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "Salary payable outside India/to a non resident without TDS etc. under sub-clause (ii)"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Ding\nKAYARE SOHANTECO.S.C\n | Date of payment | Amount of payment | Nature of payment | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\nB | Details of payment on which tax has been deducted but has not been paid during the previous year or in the subsequent year before the expiry of time prescribed under section 200(1) | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \nii | as payment to resident referred to in sub-clause (ia)\nA | Details of payment on which tax is not deducted: | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\nDetails of payment on which tax has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139 | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \niii | as payment referred to in sub-clause (ib)\nA | Details of payment on which levy is not deducted: | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \nB | Details of payment on which levy has been deducted but has not been paid on or before the due date specified in sub-section (1) of section 139 | Nil\nDate of payment | Amount of payment | Nature of the payee | Name of the payee | PAN of the payee | Aadha ar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State | Remarks if any:\n |  |  |  |  |  |  |  |  |  |  |  |  |  | \niv | Fringe benefit tax under sub-clause (ic)\nv | Wealth tax under sub-clause (ia)\nvi | Royalty, license fee, service fee etc. under: 2-clause (ib)\nvii | Salary payable outside India/to a non resident without TDS etc. under sub-clause (ii) | Nil\nScanned with CamScanner"
+}

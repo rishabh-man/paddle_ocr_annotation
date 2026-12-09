@@ -1,0 +1,157 @@
+{
+ "answer_key": "3c1162994cb39f1ec0bca002fea77b2d28dd83c9afaa30dad761ad9bfe379e67",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    84.45,
+    753.7,
+    181.14,
+    802.17
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Shanghai"
+  },
+  {
+   "bbox": [
+    301.58,
+    714.82,
+    381.23,
+    794.49
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "SOMANESCO \nAECER ACCORTA"
+  },
+  {
+   "bbox": [
+    25.19,
+    20.64,
+    526.86,
+    783.69
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " | A | pre-existed on the first day of the previous year but was not allowed in the assessment of any preceding previous year and was"
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "Scarned with CamScarner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "4fc5fa08a2ee0660fcc1aae9f1533bc8afd2ec90ebe4aaa706f45df36f45f63d",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    25.19,
+    20.64,
+    526.86,
+    783.69
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    84.45,
+    753.7,
+    181.14,
+    802.17
+   ],
+   "label": "text",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    301.58,
+    714.82,
+    381.23,
+    794.49
+   ],
+   "label": "seal",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.927
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 21,
+ "page_id": "85999b0380b67fee-p0021",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    25.19,
+    20.64,
+    526.86,
+    783.69
+   ],
+   "block": "p003",
+   "html": "<table><tr><td></td><td>A</td><td colspan=\"2\">pre-existed on the first day of the previous year but was not allowed in the assessment of any preceding previous year and was</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "pre-existed on the first day of the previous year but was not allowed in the assessment of any preceding previous year and was"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Shanghai\nSOMANESCO \nAECER ACCORTA\n | A | pre-existed on the first day of the previous year but was not allowed in the assessment of any preceding previous year and was\nScarned with CamScarner"
+}

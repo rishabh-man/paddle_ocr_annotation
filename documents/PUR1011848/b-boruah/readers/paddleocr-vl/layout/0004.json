@@ -1,0 +1,671 @@
+{
+ "answer_key": "2c743de7f748878a2d5e21b37d4e1a83c1e440194637b159a284bad892086ead",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    116.88,
+    9.6,
+    489.36,
+    28.32
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "NORTH EAST SEVEN SISTER'S CONST.CO"
+  },
+  {
+   "bbox": [
+    109.92,
+    45.36,
+    496.56,
+    73.92
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Specialist in:Plant Piping, Heavy, Eraction, Heat Exchanger Overloading Structural Steel, Insulation, and Cross-Country Pipe line etc."
+  },
+  {
+   "bbox": [
+    132.24,
+    72.72,
+    510.0,
+    87.6
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Email:-nessco55@yahoo.com/nessco55@gmail.com M.no-7002093396"
+  },
+  {
+   "bbox": [
+    125.28,
+    761.76,
+    224.16,
+    818.88
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "Signatory of Contractor\nwith seal"
+  },
+  {
+   "bbox": [
+    377.52,
+    749.28,
+    460.08,
+    822.24
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "N 10 11 12 13 14 15 16 17 18 19 20"
+  },
+  {
+   "bbox": [
+    143.04,
+    29.52,
+    463.2,
+    45.36
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "H.O.-TELGARAM, KANAIGHAT, GOLAGHAT, ASSAM (785699)"
+  },
+  {
+   "bbox": [
+    318.96,
+    100.8,
+    536.64,
+    184.32
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Work Order\nWO number/date.12-11-2022\nNESSCO/NRL/RTA-23/02/808/22-23\nContact person : Sri Naitik Borgohain\nE-MAIL ID : Nessco55@yahoo.com"
+  },
+  {
+   "bbox": [
+    24.72,
+    114.72,
+    278.4,
+    170.16
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "PAN | : AAHFN5400\nGSTN | \nASSAM | : 18AAHFN5480E1Z5"
+  },
+  {
+   "bbox": [
+    24.0,
+    193.92,
+    537.12,
+    817.44
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "JOB NAME:-Replacement of 28\" Inch column Overhead line in CDU Atmospheric Column during RTA-23\nITEM NO | Service Description | SOR QTY. | UOM | UNIT RATE | AMOUNT INR | \nReplacement of 28\" Inch column Overhead line-RTA-2023\n10 | Dismantling of existing piping by flange | 2300.00 | ID | 2400 | 5520000.00\n | Dismantling of existing piping by flange cutting / wheel cutting/hacksaw cutting,transport of new pipes,flanges,fittings etc.from owner's storage point to pre-fabrication yards and pre-fabrication yard to worksite,preservation of all materials,cleaning,marking,pre-fabrication and any structural member/plate/supports dismantling and refitting to facilitate for the job etc.including supply of machinerices,tools,tackles,manpower fabrication including cutting,grinding,edge preparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc.to match with the mating edges of uneven,different thickness wherever required),fit-up,preheating, post heating wherever necessary,welding,eraction of pipe and fittings at all elevation in original position withr pipe supports (as per drawing) fulfilling NDT(Radiography,DP test,hydro test ect.) performance as required by NRL with all arrangement for inspection,flange opening & box up,fixing of gaskets,bolts,nuts wherever required, cleaning,flushing by water,compressed air draining & drying by compressed air,cleaning of the area, completing all such works in all respect as per specification,drawings,instruction and satisfaction of E.I.C/his representative & inspection officer. |  |  |  | \n20 | SS Plate welding upto 8 mm thk. | 60.00 | RM | 1900 | 114000.00\n | To & fro transportation of material of all sizes from owners storage point to working site,cutting/grinding,plate bending to required shape & size, edge preparation by grinding,fit up & welding with proper electrode inside column/vessel,ensuring inter stage & final job quality deploying adequate resources and complete the job as par satisfaction E.I.C |  |  |  | \nPlease return duly signed copy of this W.O. within 7 days as token of acceptance of all conditions. B. Boruah Construction Authorised Signatory of Contractor with seal B. Boruah Construction Authorised Signatory with seal Proprietor"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3506,
+  "sha256": "e20415a7cd2b2ba3407a384eb5e4ed8be1fef23a978363d456558e1c5f4ebc8c",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    116.88,
+    9.6,
+    489.36,
+    28.32
+   ],
+   "label": "doc_title",
+   "score": 0.544
+  },
+  {
+   "bbox": [
+    143.04,
+    29.52,
+    463.2,
+    45.36
+   ],
+   "label": "header",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    109.92,
+    45.36,
+    496.56,
+    73.92
+   ],
+   "label": "text",
+   "score": 0.56
+  },
+  {
+   "bbox": [
+    132.24,
+    72.72,
+    510.0,
+    87.6
+   ],
+   "label": "text",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    411.6,
+    73.92,
+    510.24,
+    86.88
+   ],
+   "label": "text",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    24.72,
+    114.72,
+    278.4,
+    170.16
+   ],
+   "label": "table",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    324.24,
+    120.96,
+    456.48,
+    132.48
+   ],
+   "label": "text",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    318.96,
+    100.8,
+    536.64,
+    184.32
+   ],
+   "label": "table",
+   "score": 0.748
+  },
+  {
+   "bbox": [
+    323.52,
+    135.6,
+    482.4,
+    148.32
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    323.28,
+    153.84,
+    483.36,
+    166.08
+   ],
+   "label": "text",
+   "score": 0.354
+  },
+  {
+   "bbox": [
+    322.08,
+    171.12,
+    476.16,
+    183.6
+   ],
+   "label": "text",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    25.68,
+    196.08,
+    191.28,
+    238.08
+   ],
+   "label": "text",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    24.0,
+    193.92,
+    537.12,
+    817.44
+   ],
+   "label": "table",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    110.88,
+    763.44,
+    222.72,
+    774.0
+   ],
+   "label": "text",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    125.28,
+    761.76,
+    224.16,
+    818.88
+   ],
+   "label": "seal",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    77.52,
+    791.52,
+    225.6,
+    815.28
+   ],
+   "label": "text",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    78.96,
+    792.0,
+    225.84,
+    804.96
+   ],
+   "label": "text",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    133.2,
+    807.6,
+    173.04,
+    817.44
+   ],
+   "label": "text",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    240.48,
+    769.92,
+    367.2,
+    803.04
+   ],
+   "label": "text",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    292.8,
+    772.32,
+    367.92,
+    817.68
+   ],
+   "label": "text",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    298.32,
+    786.0,
+    459.12,
+    816.24
+   ],
+   "label": "text",
+   "score": 0.373
+  },
+  {
+   "bbox": [
+    377.52,
+    749.28,
+    460.08,
+    822.24
+   ],
+   "label": "seal",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    27.36,
+    209.28,
+    190.08,
+    222.0
+   ],
+   "label": "text",
+   "score": 0.325
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 4,
+ "page_id": "ce8bcfc7c4a76e97-p0004",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    318.96,
+    100.8,
+    536.64,
+    184.32
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Work Order</td></tr><tr><td>WO number/date.12-11-2022</td></tr><tr><td>NESSCO/NRL/RTA-23/02/808/22-23</td></tr><tr><td>Contact person : Sri Naitik Borgohain</td></tr><tr><td>E-MAIL ID : Nessco55@yahoo.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Work Order"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WO number/date.12-11-2022"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NESSCO/NRL/RTA-23/02/808/22-23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact person : Sri Naitik Borgohain"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E-MAIL ID : Nessco55@yahoo.com"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    24.72,
+    114.72,
+    278.4,
+    170.16
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>PAN</td><td>: AAHFN5400</td></tr><tr><td>GSTN</td><td></td></tr><tr><td>ASSAM</td><td>: 18AAHFN5480E1Z5</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ": AAHFN5400"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ": 18AAHFN5480E1Z5"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    24.0,
+    193.92,
+    537.12,
+    817.44
+   ],
+   "block": "p009",
+   "html": "<table><tr><td colspan=\"7\">JOB NAME:-Replacement of 28&quot; Inch column Overhead line in CDU Atmospheric Column during RTA-23</td></tr><tr><td>ITEM NO</td><td>Service Description</td><td>SOR QTY.</td><td>UOM</td><td>UNIT RATE</td><td>AMOUNT INR</td><td rowspan=\"6\"></td></tr><tr><td colspan=\"6\">Replacement of 28&quot; Inch column Overhead line-RTA-2023</td></tr><tr><td>10</td><td>Dismantling of existing piping by flange</td><td>2300.00</td><td>ID</td><td>2400</td><td>5520000.00</td></tr><tr><td></td><td>Dismantling of existing piping by flange cutting / wheel cutting/hacksaw cutting,transport of new pipes,flanges,fittings etc.from owner&#x27;s storage point to pre-fabrication yards and pre-fabrication yard to worksite,preservation of all materials,cleaning,marking,pre-fabrication and any structural member/plate/supports dismantling and refitting to facilitate for the job etc.including supply of machinerices,tools,tackles,manpower fabrication including cutting,grinding,edge preparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc.to match with the mating edges of uneven,different thickness wherever required),fit-up,preheating, post heating wherever necessary,welding,eraction of pipe and fittings at all elevation in original position withr pipe supports (as per drawing) fulfilling NDT(Radiography,DP test,hydro test ect.) performance as required by NRL with all arrangement for inspection,flange opening &amp; box up,fixing of gaskets,bolts,nuts wherever required, cleaning,flushing by water,compressed air draining &amp; drying by compressed air,cleaning of the area, completing all such works in all respect as per specification,drawings,instruction and satisfaction of E.I.C/his representative &amp; inspection officer.</td><td></td><td></td><td></td><td></td></tr><tr><td>20</td><td>SS Plate welding upto 8 mm thk.</td><td>60.00</td><td>RM</td><td>1900</td><td>114000.00</td></tr><tr><td></td><td>To &amp; fro transportation of material of all sizes from owners storage point to working site,cutting/grinding,plate bending to required shape &amp; size, edge preparation by grinding,fit up &amp; welding with proper electrode inside column/vessel,ensuring inter stage &amp; final job quality deploying adequate resources and complete the job as par satisfaction E.I.C</td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"7\">Please return duly signed copy of this W.O. within 7 days as token of acceptance of all conditions. B. Boruah Construction Authorised Signatory of Contractor with seal B. Boruah Construction Authorised Signatory with seal Proprietor</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "JOB NAME:-Replacement of 28\" Inch column Overhead line in CDU Atmospheric Column during RTA-23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITEM NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SOR QTY."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UOM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UNIT RATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 6,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Replacement of 28\" Inch column Overhead line-RTA-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dismantling of existing piping by flange"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2300.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ID"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2400"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5520000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dismantling of existing piping by flange cutting / wheel cutting/hacksaw cutting,transport of new pipes,flanges,fittings etc.from owner's storage point to pre-fabrication yards and pre-fabrication yard to worksite,preservation of all materials,cleaning,marking,pre-fabrication and any structural member/plate/supports dismantling and refitting to facilitate for the job etc.including supply of machinerices,tools,tackles,manpower fabrication including cutting,grinding,edge preparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc.to match with the mating edges of uneven,different thickness wherever required),fit-up,preheating, post heating wherever necessary,welding,eraction of pipe and fittings at all elevation in original position withr pipe supports (as per drawing) fulfilling NDT(Radiography,DP test,hydro test ect.) performance as required by NRL with all arrangement for inspection,flange opening & box up,fixing of gaskets,bolts,nuts wherever required, cleaning,flushing by water,compressed air draining & drying by compressed air,cleaning of the area, completing all such works in all respect as per specification,drawings,instruction and satisfaction of E.I.C/his representative & inspection officer."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SS Plate welding upto 8 mm thk."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "114000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To & fro transportation of material of all sizes from owners storage point to working site,cutting/grinding,plate bending to required shape & size, edge preparation by grinding,fit up & welding with proper electrode inside column/vessel,ensuring inter stage & final job quality deploying adequate resources and complete the job as par satisfaction E.I.C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Please return duly signed copy of this W.O. within 7 days as token of acceptance of all conditions. B. Boruah Construction Authorised Signatory of Contractor with seal B. Boruah Construction Authorised Signatory with seal Proprietor"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "NORTH EAST SEVEN SISTER'S CONST.CO\nSpecialist in:Plant Piping, Heavy, Eraction, Heat Exchanger Overloading Structural Steel, Insulation, and Cross-Country Pipe line etc.\nEmail:-nessco55@yahoo.com/nessco55@gmail.com M.no-7002093396\nSignatory of Contractor\nwith seal\nN 10 11 12 13 14 15 16 17 18 19 20\nH.O.-TELGARAM, KANAIGHAT, GOLAGHAT, ASSAM (785699)\nWork Order\nWO number/date.12-11-2022\nNESSCO/NRL/RTA-23/02/808/22-23\nContact person : Sri Naitik Borgohain\nE-MAIL ID : Nessco55@yahoo.com\nPAN | : AAHFN5400\nGSTN | \nASSAM | : 18AAHFN5480E1Z5\nJOB NAME:-Replacement of 28\" Inch column Overhead line in CDU Atmospheric Column during RTA-23\nITEM NO | Service Description | SOR QTY. | UOM | UNIT RATE | AMOUNT INR | \nReplacement of 28\" Inch column Overhead line-RTA-2023\n10 | Dismantling of existing piping by flange | 2300.00 | ID | 2400 | 5520000.00\n | Dismantling of existing piping by flange cutting / wheel cutting/hacksaw cutting,transport of new pipes,flanges,fittings etc.from owner's storage point to pre-fabrication yards and pre-fabrication yard to worksite,preservation of all materials,cleaning,marking,pre-fabrication and any structural member/plate/supports dismantling and refitting to facilitate for the job etc.including supply of machinerices,tools,tackles,manpower fabrication including cutting,grinding,edge preparation as pre job requirement(inclusive of grinding the edges of pipe fittings,flanges etc.to match with the mating edges of uneven,different thickness wherever required),fit-up,preheating, post heating wherever necessary,welding,eraction of pipe and fittings at all elevation in original position withr pipe supports (as per drawing) fulfilling NDT(Radiography,DP test,hydro test ect.) performance as required by NRL with all arrangement for inspection,flange opening & box up,fixing of gaskets,bolts,nuts wherever required, cleaning,flushing by water,compressed air draining & drying by compressed air,cleaning of the area, completing all such works in all respect as per specification,drawings,instruction and satisfaction of E.I.C/his representative & inspection officer. |  |  |  | \n20 | SS Plate welding upto 8 mm thk. | 60.00 | RM | 1900 | 114000.00\n | To & fro transportation of material of all sizes from owners storage point to working site,cutting/grinding,plate bending to required shape & size, edge preparation by grinding,fit up & welding with proper electrode inside column/vessel,ensuring inter stage & final job quality deploying adequate resources and complete the job as par satisfaction E.I.C |  |  |  | \nPlease return duly signed copy of this W.O. within 7 days as token of acceptance of all conditions. B. Boruah Construction Authorised Signatory of Contractor with seal B. Boruah Construction Authorised Signatory with seal Proprietor"
+}

@@ -1,0 +1,393 @@
+{
+ "answer_key": "23bfd5de4a9722889057903e1eebc1c9aeaecad028bb76f88bab5f54b7136f73",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    66.7,
+    106.78,
+    276.15,
+    119.98
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "GSTIN 18AAACB2894G1ZM"
+  },
+  {
+   "bbox": [
+    64.3,
+    126.7,
+    302.54,
+    140.13
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Legal Name BHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    63.82,
+    147.09,
+    303.02,
+    159.57
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Trade Name, if any BHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    61.42,
+    188.36,
+    379.79,
+    201.08
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Details of Managing / Whole-time Directors and Key Managerial Persons"
+  },
+  {
+   "bbox": [
+    67.9,
+    218.36,
+    75.09,
+    230.6
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "1"
+  },
+  {
+   "bbox": [
+    169.62,
+    218.12,
+    353.64,
+    231.8
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Name Gopal Vittal"
+  },
+  {
+   "bbox": [
+    169.62,
+    239.23,
+    517.03,
+    254.11
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Designation/Status\nManaging Director and CEO - (India and South Asia)"
+  },
+  {
+   "bbox": [
+    170.1,
+    261.31,
+    337.33,
+    274.99
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Resident of State\nHaryana"
+  },
+  {
+   "bbox": [
+    68.14,
+    31.91,
+    105.08,
+    95.02
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    505.51,
+    41.99,
+    559.49,
+    53.51
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Annexure B"
+  },
+  {
+   "bbox": [
+    78.45,
+    214.52,
+    124.76,
+    259.15
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    246.88,
+    725.62,
+    314.29,
+    775.53
+   ],
+   "id": "p012",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "752fbeb016621809cf5234f70c11a591fa039725a373db970070442b002f391f",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    68.14,
+    31.91,
+    105.08,
+    95.02
+   ],
+   "label": "header_image",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    505.51,
+    41.99,
+    559.49,
+    53.51
+   ],
+   "label": "header",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    67.18,
+    107.26,
+    99.57,
+    119.26
+   ],
+   "label": "text",
+   "score": 0.757
+  },
+  {
+   "bbox": [
+    66.7,
+    106.78,
+    276.15,
+    119.98
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    180.42,
+    107.5,
+    275.43,
+    119.5
+   ],
+   "label": "text",
+   "score": 0.64
+  },
+  {
+   "bbox": [
+    65.5,
+    127.9,
+    117.56,
+    139.89
+   ],
+   "label": "text",
+   "score": 0.643
+  },
+  {
+   "bbox": [
+    64.3,
+    126.7,
+    302.54,
+    140.13
+   ],
+   "label": "text",
+   "score": 0.434
+  },
+  {
+   "bbox": [
+    179.94,
+    126.94,
+    302.3,
+    139.65
+   ],
+   "label": "text",
+   "score": 0.614
+  },
+  {
+   "bbox": [
+    65.02,
+    147.57,
+    145.39,
+    159.81
+   ],
+   "label": "text",
+   "score": 0.563
+  },
+  {
+   "bbox": [
+    63.82,
+    147.09,
+    303.02,
+    159.57
+   ],
+   "label": "text",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    180.18,
+    146.61,
+    302.3,
+    159.33
+   ],
+   "label": "text",
+   "score": 0.582
+  },
+  {
+   "bbox": [
+    61.42,
+    188.36,
+    379.79,
+    201.08
+   ],
+   "label": "paragraph_title",
+   "score": 0.595
+  },
+  {
+   "bbox": [
+    67.9,
+    218.36,
+    75.09,
+    230.6
+   ],
+   "label": "text",
+   "score": 0.589
+  },
+  {
+   "bbox": [
+    78.45,
+    214.52,
+    124.76,
+    259.15
+   ],
+   "label": "image",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    170.34,
+    218.36,
+    198.17,
+    230.84
+   ],
+   "label": "text",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    169.62,
+    218.12,
+    353.64,
+    231.8
+   ],
+   "label": "text",
+   "score": 0.67
+  },
+  {
+   "bbox": [
+    296.54,
+    217.4,
+    353.4,
+    231.56
+   ],
+   "label": "text",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    170.1,
+    239.71,
+    250.48,
+    254.11
+   ],
+   "label": "text",
+   "score": 0.401
+  },
+  {
+   "bbox": [
+    169.62,
+    239.23,
+    517.03,
+    254.11
+   ],
+   "label": "text",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    170.1,
+    261.31,
+    337.33,
+    274.99
+   ],
+   "label": "text",
+   "score": 0.76
+  },
+  {
+   "bbox": [
+    246.88,
+    725.62,
+    314.29,
+    775.53
+   ],
+   "label": "footer_image",
+   "score": 0.695
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 217,
+ "page_id": "c5fbca510b61714a-p0217",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "GSTIN 18AAACB2894G1ZM\nLegal Name BHARTI AIRTEL LIMITED\nTrade Name, if any BHARTI AIRTEL LIMITED\nDetails of Managing / Whole-time Directors and Key Managerial Persons\n1\nName Gopal Vittal\nDesignation/Status\nManaging Director and CEO - (India and South Asia)\nResident of State\nHaryana\n\nAnnexure B\n\n"
+}

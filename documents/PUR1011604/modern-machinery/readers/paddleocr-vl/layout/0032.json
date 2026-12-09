@@ -1,0 +1,379 @@
+{
+ "answer_key": "bb7422ae7b5a80f37950d36c57732f2d4b4413eb88390ff5a092db15e39b6566",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    123.12,
+    91.67,
+    222.96,
+    103.91
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "of bids mentioned above."
+  },
+  {
+   "bbox": [
+    106.08,
+    107.26,
+    542.64,
+    164.62
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(b) Where there is disqualification of bidder on non-meeting techno-commercial requirement bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR). NRL may respond in writing to any request for any information or clarification or query on the bidding conditions, bidding process and/or rejection of its bid - directly to the concerned bidder or by publishing in the e-tendering portal - depending on the nature & content of the information/clarification sought."
+  },
+  {
+   "bbox": [
+    82.32,
+    162.94,
+    546.24,
+    187.89
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "3. Any failure by Bidder to comply with the aforesaid requirement shall not excuse the Bidder, after subsequent award of contract, from performing the work in accordance with the contract."
+  },
+  {
+   "bbox": [
+    82.56,
+    187.17,
+    542.88,
+    211.41
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "4. Bidders are requested to resolve all their clarifications/queries to the Bidding Document before submission of bid and submit their ."
+  },
+  {
+   "bbox": [
+    82.08,
+    211.41,
+    544.8,
+    278.6
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "5. The responses to Bidder's queries/ clarifications raised will be furnished as expeditiously as possible in the form of Corrigendum/Addendum. Any modification of the Bidding Document, which may become necessary because of the bidder's query, or for any reason at NRL's initiative, shall be published as a Corrigendum /Addendum which shall form a part of the Bidding document. Bidder shall submit a copy of all the Corrigendum/Addendum duly signed and stamped in token of his acceptance. Bidder shall consider its impact in his bid / submit revised bid within the last bid submission date & time. Bids submitted without all Corrigendum/Addendum are liable to be rejected."
+  },
+  {
+   "bbox": [
+    66.0,
+    310.04,
+    245.52,
+    323.47
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Signature of Bidder's Authorized Signatory :"
+  },
+  {
+   "bbox": [
+    65.76,
+    323.23,
+    258.96,
+    337.15
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Name of Authorized Signatory with Designation:"
+  },
+  {
+   "bbox": [
+    56.4,
+    338.59,
+    242.64,
+    364.51
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Name of Bidding Firm / Company / Agency:\nCompany Seal:"
+  },
+  {
+   "bbox": [
+    401.04,
+    698.78,
+    479.76,
+    761.65
+   ],
+   "id": "p009",
+   "label": "seal",
+   "order": 9,
+   "text": "KCHINERY MART\nKATA\nMOD"
+  },
+  {
+   "bbox": [
+    499.44,
+    29.28,
+    541.2,
+    70.07
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    64.56,
+    56.63,
+    86.4,
+    65.27
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": " $  \\frac{1}{2}  $"
+  },
+  {
+   "bbox": [
+    66.0,
+    71.51,
+    224.4,
+    83.51
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    364.56,
+    760.69,
+    564.72,
+    774.37
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    32.4,
+    795.25,
+    71.52,
+    807.49
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    438.96,
+    796.93,
+    581.52,
+    809.64
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 13 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "850cbf5974ffa7a54ae0fe46d6082c3c040bfb0860ee7a5a1cde3e3e4b16dcf7",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    64.56,
+    56.63,
+    86.4,
+    65.27
+   ],
+   "label": "header",
+   "score": 0.401
+  },
+  {
+   "bbox": [
+    499.44,
+    29.28,
+    541.2,
+    70.07
+   ],
+   "label": "header_image",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    66.0,
+    71.51,
+    224.4,
+    83.51
+   ],
+   "label": "header",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    123.12,
+    91.67,
+    222.96,
+    103.91
+   ],
+   "label": "text",
+   "score": 0.897
+  },
+  {
+   "bbox": [
+    106.08,
+    107.26,
+    542.64,
+    164.62
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    82.32,
+    162.94,
+    546.24,
+    187.89
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    82.56,
+    187.17,
+    542.88,
+    211.41
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    82.08,
+    211.41,
+    544.8,
+    278.6
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    66.0,
+    310.04,
+    245.52,
+    323.47
+   ],
+   "label": "text",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    65.76,
+    323.23,
+    258.96,
+    337.15
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    56.4,
+    338.59,
+    242.64,
+    364.51
+   ],
+   "label": "text",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    66.48,
+    352.27,
+    129.12,
+    364.51
+   ],
+   "label": "text",
+   "score": 0.5
+  },
+  {
+   "bbox": [
+    401.04,
+    698.78,
+    479.76,
+    761.65
+   ],
+   "label": "seal",
+   "score": 0.745
+  },
+  {
+   "bbox": [
+    364.56,
+    760.69,
+    564.72,
+    774.37
+   ],
+   "label": "footer",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    32.4,
+    795.25,
+    71.52,
+    807.49
+   ],
+   "label": "footer",
+   "score": 0.822
+  },
+  {
+   "bbox": [
+    438.96,
+    796.93,
+    581.52,
+    809.64
+   ],
+   "label": "footer",
+   "score": 0.934
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 32,
+ "page_id": "7605d34cd44d7082-p0032",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "of bids mentioned above.\n(b) Where there is disqualification of bidder on non-meeting techno-commercial requirement bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR). NRL may respond in writing to any request for any information or clarification or query on the bidding conditions, bidding process and/or rejection of its bid - directly to the concerned bidder or by publishing in the e-tendering portal - depending on the nature & content of the information/clarification sought.\n3. Any failure by Bidder to comply with the aforesaid requirement shall not excuse the Bidder, after subsequent award of contract, from performing the work in accordance with the contract.\n4. Bidders are requested to resolve all their clarifications/queries to the Bidding Document before submission of bid and submit their .\n5. The responses to Bidder's queries/ clarifications raised will be furnished as expeditiously as possible in the form of Corrigendum/Addendum. Any modification of the Bidding Document, which may become necessary because of the bidder's query, or for any reason at NRL's initiative, shall be published as a Corrigendum /Addendum which shall form a part of the Bidding document. Bidder shall submit a copy of all the Corrigendum/Addendum duly signed and stamped in token of his acceptance. Bidder shall consider its impact in his bid / submit revised bid within the last bid submission date & time. Bids submitted without all Corrigendum/Addendum are liable to be rejected.\nSignature of Bidder's Authorized Signatory :\nName of Authorized Signatory with Designation:\nName of Bidding Firm / Company / Agency:\nCompany Seal:\nKCHINERY MART\nKATA\nMOD\n\n $  \\frac{1}{2}  $\nNRL Tender Ref. No: PUR1011604\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nTender: PUR1011604 Page 13 of 76"
+}

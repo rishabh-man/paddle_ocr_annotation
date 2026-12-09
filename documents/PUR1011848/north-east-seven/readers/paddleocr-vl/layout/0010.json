@@ -1,0 +1,942 @@
+{
+ "answer_key": "a697a9294e61ed6631b614303c533db1e896beb13db9587d57aa9b9f19b51053",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    1165.0,
+    364.0,
+    2276.0,
+    518.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    402.0,
+    1862.0,
+    739.0,
+    1913.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Place : Golaghat\nDate : 05.07.2010"
+  },
+  {
+   "bbox": [
+    400.0,
+    1912.0,
+    775.0,
+    1966.0
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    2268.0,
+    1774.0,
+    3010.0,
+    1829.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "As per Trial Balance Produced before us"
+  },
+  {
+   "bbox": [
+    1513.0,
+    1902.0,
+    1968.0,
+    2349.0
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "PVAR ASSOCIATES\nChartered\nAccountants\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    2351.0,
+    1903.0,
+    2954.0,
+    2282.0
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "For P V A R & ASSOCIATES\nChartered Accountants\nFirm Rego. No.: 005223C\nJohn\nO. F. Prithani (Partner)\nM. No. 94610"
+  },
+  {
+   "bbox": [
+    426.0,
+    134.0,
+    1082.0,
+    269.0
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    2518.0,
+    163.0,
+    3018.0,
+    329.0
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "G.F. Road, Bengenakhowa\nGolaghat - 785 702\nPh. No. (03774) 283136"
+  },
+  {
+   "bbox": [
+    841.0,
+    563.0,
+    2599.0,
+    614.0
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "CONTRACT TRADING & PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31-03-2009"
+  },
+  {
+   "bbox": [
+    411.0,
+    608.0,
+    3021.0,
+    1732.0
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS |  | AMOUNT(Rs.) | PARTICULARS |  | AMOUNT(Rs.)\nTo Work-in-Progress |  | 268,450.00 | By Contract Receipts |  | 4,214,545.00\nTo Materials |  | 1,708,909.00 | By Work-in-Progress |  | 321,750.00\nTo Labour Wages |  | 2,101,210.00 |  |  | \nTo Carriage & Freight |  | 68,645.00 |  |  | \nTo Machinery Hire Charges |  | 95,450.00 |  |  | \nTo Gross Profit |  | 562,081.00 |  |  | \n |  | 4,536,295.00 |  |  | 4,536,295.00\nTo Salary |  | 96,450.00 | By Gross Profit |  | 562,081.00\nTo Tender Exp. |  | 12,545.00 |  |  | \nTo General Expenses |  | 9,845.00 |  |  | \nTo Travelling Expenses |  | 25,455.00 |  |  | \nTo Site Camping Exp. |  | 121,450.00 |  |  | \nTo Printing & Stationery |  | 6,545.00 |  |  | \nTo Depreciation |  | 8,862.00 |  |  | \nTo Repairing & Maintenace |  | 85,475.00 |  |  | \nTo Salary to Partners |  | 120,000.00 |  |  | \nTo Net Profit |  | 75,454.00 |  |  | \nTOTAL : |  | 562,081.00 | TOTAL : |  | 562,081.00"
+  },
+  {
+   "bbox": [
+    773.0,
+    1853.0,
+    1260.0,
+    2307.0
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (3509 x 2480)",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "184ff5f8cd12cbc8f89d333760a272bff267134d63167af191b3bcb1326cc8b0",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    426.0,
+    134.0,
+    1082.0,
+    269.0
+   ],
+   "label": "header",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    2517.0,
+    163.0,
+    3015.0,
+    214.0
+   ],
+   "label": "header",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    2518.0,
+    163.0,
+    3018.0,
+    329.0
+   ],
+   "label": "header",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    1165.0,
+    364.0,
+    2276.0,
+    518.0
+   ],
+   "label": "doc_title",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    841.0,
+    563.0,
+    2599.0,
+    614.0
+   ],
+   "label": "figure_title",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    411.0,
+    608.0,
+    3021.0,
+    1732.0
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    402.0,
+    1862.0,
+    739.0,
+    1913.0
+   ],
+   "label": "text",
+   "score": 0.697
+  },
+  {
+   "bbox": [
+    400.0,
+    1912.0,
+    775.0,
+    1966.0
+   ],
+   "label": "text",
+   "score": 0.738
+  },
+  {
+   "bbox": [
+    2268.0,
+    1774.0,
+    3010.0,
+    1829.0
+   ],
+   "label": "text",
+   "score": 0.825
+  },
+  {
+   "bbox": [
+    773.0,
+    1853.0,
+    1260.0,
+    2307.0
+   ],
+   "label": "image",
+   "score": 0.75
+  },
+  {
+   "bbox": [
+    1513.0,
+    1902.0,
+    1968.0,
+    2349.0
+   ],
+   "label": "seal",
+   "score": 0.58
+  },
+  {
+   "bbox": [
+    2351.0,
+    1909.0,
+    2947.0,
+    2073.0
+   ],
+   "label": "text",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    2351.0,
+    1903.0,
+    2954.0,
+    2282.0
+   ],
+   "label": "text",
+   "score": 0.436
+  },
+  {
+   "bbox": [
+    2515.0,
+    2069.0,
+    2937.0,
+    2276.0
+   ],
+   "label": "text",
+   "score": 0.689
+  },
+  {
+   "bbox": [
+    2515.0,
+    2161.0,
+    2933.0,
+    2273.0
+   ],
+   "label": "text",
+   "score": 0.309
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 10,
+ "page_id": "0c73f69a697c5f2a-p0010",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    411.0,
+    608.0,
+    3021.0,
+    1732.0
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>PARTICULARS</td><td></td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td></td><td>AMOUNT(Rs.)</td></tr><tr><td>To Work-in-Progress</td><td></td><td>268,450.00</td><td>By Contract Receipts</td><td></td><td>4,214,545.00</td></tr><tr><td>To Materials</td><td></td><td>1,708,909.00</td><td>By Work-in-Progress</td><td></td><td>321,750.00</td></tr><tr><td>To Labour Wages</td><td></td><td>2,101,210.00</td><td></td><td></td><td></td></tr><tr><td>To Carriage &amp; Freight</td><td></td><td>68,645.00</td><td></td><td></td><td></td></tr><tr><td>To Machinery Hire Charges</td><td></td><td>95,450.00</td><td></td><td></td><td></td></tr><tr><td>To Gross Profit</td><td></td><td>562,081.00</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>4,536,295.00</td><td></td><td></td><td>4,536,295.00</td></tr><tr><td>To Salary</td><td></td><td>96,450.00</td><td>By Gross Profit</td><td></td><td>562,081.00</td></tr><tr><td>To Tender Exp.</td><td></td><td>12,545.00</td><td></td><td></td><td></td></tr><tr><td>To General Expenses</td><td></td><td>9,845.00</td><td></td><td></td><td></td></tr><tr><td>To Travelling Expenses</td><td></td><td>25,455.00</td><td></td><td></td><td></td></tr><tr><td>To Site Camping Exp.</td><td></td><td>121,450.00</td><td></td><td></td><td></td></tr><tr><td>To Printing &amp; Stationery</td><td></td><td>6,545.00</td><td></td><td></td><td></td></tr><tr><td>To Depreciation</td><td></td><td>8,862.00</td><td></td><td></td><td></td></tr><tr><td>To Repairing &amp; Maintenace</td><td></td><td>85,475.00</td><td></td><td></td><td></td></tr><tr><td>To Salary to Partners</td><td></td><td>120,000.00</td><td></td><td></td><td></td></tr><tr><td>To Net Profit</td><td></td><td>75,454.00</td><td></td><td></td><td></td></tr><tr><td>TOTAL :</td><td></td><td>562,081.00</td><td>TOTAL :</td><td></td><td>562,081.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Work-in-Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "268,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Contract Receipts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,214,545.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Materials"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,708,909.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Work-in-Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "321,750.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Labour Wages"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,101,210.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Carriage & Freight"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68,645.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Machinery Hire Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "95,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Gross Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "562,081.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,536,295.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,536,295.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "96,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Gross Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "562,081.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Tender Exp."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,545.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To General Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,845.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Travelling Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,455.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Site Camping Exp."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "121,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Printing & Stationery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,545.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,862.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Repairing & Maintenace"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85,475.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Salary to Partners"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "120,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Net Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75,454.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "562,081.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "562,081.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM\nGOLAGHAT :: ASSAM\nPlace : Golaghat\nDate : 05.07.2010\n\nAs per Trial Balance Produced before us\nPVAR ASSOCIATES\nChartered\nAccountants\nGOLAGHAT\nFor P V A R & ASSOCIATES\nChartered Accountants\nFirm Rego. No.: 005223C\nJohn\nO. F. Prithani (Partner)\nM. No. 94610\nP V A R & Associates\nChartered Accountants\nG.F. Road, Bengenakhowa\nGolaghat - 785 702\nPh. No. (03774) 283136\nCONTRACT TRADING & PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31-03-2009\nPARTICULARS |  | AMOUNT(Rs.) | PARTICULARS |  | AMOUNT(Rs.)\nTo Work-in-Progress |  | 268,450.00 | By Contract Receipts |  | 4,214,545.00\nTo Materials |  | 1,708,909.00 | By Work-in-Progress |  | 321,750.00\nTo Labour Wages |  | 2,101,210.00 |  |  | \nTo Carriage & Freight |  | 68,645.00 |  |  | \nTo Machinery Hire Charges |  | 95,450.00 |  |  | \nTo Gross Profit |  | 562,081.00 |  |  | \n |  | 4,536,295.00 |  |  | 4,536,295.00\nTo Salary |  | 96,450.00 | By Gross Profit |  | 562,081.00\nTo Tender Exp. |  | 12,545.00 |  |  | \nTo General Expenses |  | 9,845.00 |  |  | \nTo Travelling Expenses |  | 25,455.00 |  |  | \nTo Site Camping Exp. |  | 121,450.00 |  |  | \nTo Printing & Stationery |  | 6,545.00 |  |  | \nTo Depreciation |  | 8,862.00 |  |  | \nTo Repairing & Maintenace |  | 85,475.00 |  |  | \nTo Salary to Partners |  | 120,000.00 |  |  | \nTo Net Profit |  | 75,454.00 |  |  | \nTOTAL : |  | 562,081.00 | TOTAL : |  | 562,081.00\n"
+}

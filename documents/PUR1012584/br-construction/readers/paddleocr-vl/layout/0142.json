@@ -1,0 +1,340 @@
+{
+ "answer_key": "678e69e02344a41fb274ced62e1b8d01a053b2448717039013a8a81bf3985d3e",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    153.6,
+    112.56,
+    353.52,
+    135.36
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Profit and Loss A/C"
+  },
+  {
+   "bbox": [
+    186.0,
+    140.4,
+    320.16,
+    153.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(This file is Digitally Signed)"
+  },
+  {
+   "bbox": [
+    33.12,
+    402.48,
+    183.6,
+    438.96
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Digitally signed by: AKHIL AGARWAL  \nSigning Date: 20/10/2025 21:47:53  \nSerial No.: -174133524  \nIssued by: PantaSign Sub CA for DSC 2022"
+  },
+  {
+   "bbox": [
+    256.08,
+    403.44,
+    444.96,
+    412.56
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Digitally signed by: GAURAV K R AGARWAL"
+  },
+  {
+   "bbox": [
+    256.56,
+    412.8,
+    392.88,
+    421.2
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Signing Date: 20/10/2025 21:47:53"
+  },
+  {
+   "bbox": [
+    256.8,
+    420.24,
+    353.76,
+    429.12
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Serial No.: -1024295208"
+  },
+  {
+   "bbox": [
+    256.8,
+    428.64,
+    415.92,
+    438.48
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Issued by: SpeedSign DSC Sub CA 2022"
+  },
+  {
+   "bbox": [
+    40.08,
+    165.84,
+    467.52,
+    279.12
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Auditor Detail | Signing Person Detail\nAuditor's Name :- AKHIL AGARWAL | Signing Person Name :- GAURAV AGARWAL\nMembership No. :- 538404 | PAN :- AHUPA1755D\nFirm Name :- AKHIL AGARWAL AND ASSOCIATES | Status :- AUTHORIZED SIGNATORY\nFRN No. :- 0329255E | \nStatus :- Partner | "
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "c8290fcdfe29d079d8797f012c6c754420f8d7f0df3fabd7c42ed23ed14c9bee",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    153.6,
+    112.56,
+    353.52,
+    135.36
+   ],
+   "label": "doc_title",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    186.0,
+    140.4,
+    320.16,
+    153.84
+   ],
+   "label": "text",
+   "score": 0.643
+  },
+  {
+   "bbox": [
+    40.08,
+    165.84,
+    467.52,
+    279.12
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    33.84,
+    402.96,
+    176.16,
+    412.8
+   ],
+   "label": "text",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    33.12,
+    402.48,
+    183.6,
+    438.96
+   ],
+   "label": "text",
+   "score": 0.494
+  },
+  {
+   "bbox": [
+    34.32,
+    412.8,
+    155.52,
+    421.44
+   ],
+   "label": "text",
+   "score": 0.662
+  },
+  {
+   "bbox": [
+    34.56,
+    420.48,
+    115.92,
+    429.84
+   ],
+   "label": "text",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    34.08,
+    428.64,
+    184.8,
+    438.96
+   ],
+   "label": "text",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    256.08,
+    403.44,
+    444.96,
+    412.56
+   ],
+   "label": "text",
+   "score": 0.728
+  },
+  {
+   "bbox": [
+    256.56,
+    412.8,
+    392.88,
+    421.2
+   ],
+   "label": "text",
+   "score": 0.796
+  },
+  {
+   "bbox": [
+    256.8,
+    420.24,
+    353.76,
+    429.12
+   ],
+   "label": "text",
+   "score": 0.783
+  },
+  {
+   "bbox": [
+    256.8,
+    428.64,
+    415.92,
+    438.48
+   ],
+   "label": "text",
+   "score": 0.842
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 142,
+ "page_id": "8da967d430e3c03d-p0142",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    40.08,
+    165.84,
+    467.52,
+    279.12
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>Auditor Detail</td><td>Signing Person Detail</td></tr><tr><td>Auditor&#x27;s Name :- AKHIL AGARWAL</td><td>Signing Person Name :- GAURAV AGARWAL</td></tr><tr><td>Membership No. :- 538404</td><td>PAN :- AHUPA1755D</td></tr><tr><td>Firm Name :- AKHIL AGARWAL AND ASSOCIATES</td><td>Status :- AUTHORIZED SIGNATORY</td></tr><tr><td>FRN No. :- 0329255E</td><td></td></tr><tr><td>Status :- Partner</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Auditor Detail"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Signing Person Detail"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Auditor's Name :- AKHIL AGARWAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Signing Person Name :- GAURAV AGARWAL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Membership No. :- 538404"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN :- AHUPA1755D"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Firm Name :- AKHIL AGARWAL AND ASSOCIATES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status :- AUTHORIZED SIGNATORY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FRN No. :- 0329255E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status :- Partner"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Profit and Loss A/C\n(This file is Digitally Signed)\nDigitally signed by: AKHIL AGARWAL  \nSigning Date: 20/10/2025 21:47:53  \nSerial No.: -174133524  \nIssued by: PantaSign Sub CA for DSC 2022\nDigitally signed by: GAURAV K R AGARWAL\nSigning Date: 20/10/2025 21:47:53\nSerial No.: -1024295208\nIssued by: SpeedSign DSC Sub CA 2022\nAuditor Detail | Signing Person Detail\nAuditor's Name :- AKHIL AGARWAL | Signing Person Name :- GAURAV AGARWAL\nMembership No. :- 538404 | PAN :- AHUPA1755D\nFirm Name :- AKHIL AGARWAL AND ASSOCIATES | Status :- AUTHORIZED SIGNATORY\nFRN No. :- 0329255E | \nStatus :- Partner | "
+}

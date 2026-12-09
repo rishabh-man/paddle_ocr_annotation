@@ -1,0 +1,548 @@
+{
+ "answer_key": "3acc544c22496ece1f0d6ebc5d53b3edc7da7d9c9d89fafe869ab9817db60917",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    37.67,
+    77.99,
+    365.16,
+    92.38
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer"
+  },
+  {
+   "bbox": [
+    37.91,
+    161.73,
+    325.81,
+    175.89
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "अतिरिक्त विशिष्टि दस्तावेज /Additional Specification Documents"
+  },
+  {
+   "bbox": [
+    36.95,
+    391.61,
+    552.53,
+    409.12
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "क्रेता द्वारा जोड़ी गई बिड की विशेष शर्तें/Buyer Added Bid Specific Terms and Conditions"
+  },
+  {
+   "bbox": [
+    53.02,
+    420.88,
+    112.76,
+    433.12
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "1. Generic"
+  },
+  {
+   "bbox": [
+    69.1,
+    443.92,
+    531.42,
+    468.63
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid."
+  },
+  {
+   "bbox": [
+    37.43,
+    495.99,
+    165.3,
+    511.34
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "अस्वीकरण/Disclaimer"
+  },
+  {
+   "bbox": [
+    38.39,
+    524.06,
+    552.53,
+    615.96
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer, is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid. All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel the bid forthwith, without issuance of any prior notice or intimation :-"
+  },
+  {
+   "bbox": [
+    53.02,
+    626.28,
+    522.54,
+    650.04
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item)."
+  },
+  {
+   "bbox": [
+    53.5,
+    651.72,
+    545.82,
+    675.71
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying."
+  },
+  {
+   "bbox": [
+    53.74,
+    677.39,
+    507.43,
+    700.91
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired."
+  },
+  {
+   "bbox": [
+    53.02,
+    702.59,
+    479.6,
+    715.3
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "4. Mandating submission of documents in physical form as a pre-requisite to qualify bidders."
+  },
+  {
+   "bbox": [
+    53.26,
+    717.22,
+    298.7,
+    728.98
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "5. Publishing bids on GeM for procurement of works."
+  },
+  {
+   "bbox": [
+    53.26,
+    731.38,
+    388.19,
+    743.62
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "6. Procurement of Goods by creating a Service bid on GeM & vice-versa."
+  },
+  {
+   "bbox": [
+    52.78,
+    745.3,
+    552.53,
+    781.05
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as the case may be, shall be permitted in cases where trial / sample are allowed as per approved and published procurement policy of the Buyers' controlling Ministry / Department / State / Public Sector"
+  },
+  {
+   "bbox": [
+    40.55,
+    102.22,
+    553.97,
+    139.41
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer | No"
+  },
+  {
+   "bbox": [
+    37.91,
+    208.04,
+    365.64,
+    222.92
+   ],
+   "id": "p016",
+   "label": "figure_title",
+   "order": null,
+   "text": "परेषिती/रिपोर्टिंग अधिकारी /Consignees/Reporting Officer and Quantity"
+  },
+  {
+   "bbox": [
+    40.07,
+    232.52,
+    553.01,
+    352.01
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "क्र.सं./S.No. | परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer | पता/Address | संसाधनों की मात्रा / Number of Links | अतिरिक्त आवश्यकता /Additional Requirement\n1 | Prem Kumar Pandey | 785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562 | 1 | • Number of months for which service is required : 60"
+  },
+  {
+   "bbox": [
+    345.0,
+    793.29,
+    412.18,
+    839.12
+   ],
+   "id": "p018",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    551.09,
+    812.49,
+    566.69,
+    820.4
+   ],
+   "id": "p019",
+   "label": "number",
+   "order": null,
+   "text": "6 / 8"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "ba6f3562d824d0a07a9a6ec176affb401adf3d043fd3dd75118e53ebd198a0f9",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    37.67,
+    77.99,
+    365.16,
+    92.38
+   ],
+   "label": "text",
+   "score": 0.644
+  },
+  {
+   "bbox": [
+    40.55,
+    102.22,
+    553.97,
+    139.41
+   ],
+   "label": "table",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    37.91,
+    161.73,
+    325.81,
+    175.89
+   ],
+   "label": "text",
+   "score": 0.712
+  },
+  {
+   "bbox": [
+    37.91,
+    208.04,
+    365.64,
+    222.92
+   ],
+   "label": "figure_title",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    40.07,
+    232.52,
+    553.01,
+    352.01
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    36.95,
+    391.61,
+    552.53,
+    409.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    53.02,
+    420.88,
+    112.76,
+    433.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.861
+  },
+  {
+   "bbox": [
+    69.1,
+    443.92,
+    531.42,
+    468.63
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    37.43,
+    495.99,
+    165.3,
+    511.34
+   ],
+   "label": "paragraph_title",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    38.39,
+    524.06,
+    552.53,
+    615.96
+   ],
+   "label": "text",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    53.02,
+    626.28,
+    522.54,
+    650.04
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    53.5,
+    651.72,
+    545.82,
+    675.71
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    53.74,
+    677.39,
+    507.43,
+    700.91
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    53.02,
+    702.59,
+    479.6,
+    715.3
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    53.26,
+    717.22,
+    298.7,
+    728.98
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    53.26,
+    731.38,
+    388.19,
+    743.62
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    52.78,
+    745.3,
+    552.53,
+    781.05
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    345.0,
+    793.29,
+    412.18,
+    839.12
+   ],
+   "label": "footer_image",
+   "score": 0.843
+  },
+  {
+   "bbox": [
+    551.09,
+    812.49,
+    566.69,
+    820.4
+   ],
+   "label": "number",
+   "score": 0.97
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 19,
+ "page_id": "c5fbca510b61714a-p0019",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    40.55,
+    102.22,
+    553.97,
+    139.41
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer</td><td>No</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    40.07,
+    232.52,
+    553.01,
+    352.01
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>क्र.सं./S.No.</td><td>परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer</td><td>पता/Address</td><td>संसाधनों की मात्रा / Number of Links</td><td>अतिरिक्त आवश्यकता /Additional Requirement</td></tr><tr><td>1</td><td>Prem Kumar Pandey</td><td>785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562</td><td>1</td><td>• Number of months for which service is required : 60</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "क्र.सं./S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "पता/Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "संसाधनों की मात्रा / Number of Links"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "अतिरिक्त आवश्यकता /Additional Requirement"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Prem Kumar Pandey"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "• Number of months for which service is required : 60"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "क्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer\nअतिरिक्त विशिष्टि दस्तावेज /Additional Specification Documents\nक्रेता द्वारा जोड़ी गई बिड की विशेष शर्तें/Buyer Added Bid Specific Terms and Conditions\n1. Generic\nBidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid.\nअस्वीकरण/Disclaimer\nThe Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer, is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid. All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel the bid forthwith, without issuance of any prior notice or intimation :-\n1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item).\n2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying.\n3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired.\n4. Mandating submission of documents in physical form as a pre-requisite to qualify bidders.\n5. Publishing bids on GeM for procurement of works.\n6. Procurement of Goods by creating a Service bid on GeM & vice-versa.\n7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as the case may be, shall be permitted in cases where trial / sample are allowed as per approved and published procurement policy of the Buyers' controlling Ministry / Department / State / Public Sector\nक्रेता द्वारा निर्धारित न्यूनतम मूल्य/Minimum Floor Price defined by Buyer | No\nपरेषिती/रिपोर्टिंग अधिकारी /Consignees/Reporting Officer and Quantity\nक्र.सं./S.No. | परेषिती/रिपोर्टिंग अधिकारी /Consignee Reporting/Officer | पता/Address | संसाधनों की मात्रा / Number of Links | अतिरिक्त आवश्यकता /Additional Requirement\n1 | Prem Kumar Pandey | 785699,Numaligarh Refinery Limited, Chief General Manager (Commercial) PO-NRP, Numaligarh Warehouse office 03776-265562 | 1 | • Number of months for which service is required : 60\n\n6 / 8"
+}

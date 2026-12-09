@@ -1,0 +1,494 @@
+{
+ "answer_key": "06730c7187fb9adc246f7dd1ebcb7b4e65070c7ade3d490724954c73ce4d29c6",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    183.3,
+    216.2,
+    414.1,
+    235.4
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "TO WHOM IT MAY CONCERN"
+  },
+  {
+   "bbox": [
+    85.17,
+    285.79,
+    512.47,
+    344.09
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "This is to certify that the Financial Turnover from Contract Works of M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO., Telgaram, P.O. Kanaighat, Golaghat, (Assam ) for the last three years are as follows."
+  },
+  {
+   "bbox": [
+    83.97,
+    570.61,
+    495.19,
+    604.45
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "The above certificate issued on the basis of Trial Balance produced before\nus."
+  },
+  {
+   "bbox": [
+    84.45,
+    633.72,
+    180.66,
+    650.04
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Place : Golaghat"
+  },
+  {
+   "bbox": [
+    83.97,
+    649.56,
+    194.33,
+    665.87
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Date : 05.07.2010"
+  },
+  {
+   "bbox": [
+    376.43,
+    627.72,
+    519.91,
+    674.75
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "For P V A R & ASSOCIATES\nChartered Accountants\nFirm Reg. No.: 0052230"
+  },
+  {
+   "bbox": [
+    85.17,
+    110.86,
+    258.39,
+    147.09
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    357.48,
+    113.74,
+    511.99,
+    162.93
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "G.F. Road, Bengenakhowa\nGolaghat – 785 702\n283136"
+  },
+  {
+   "bbox": [
+    107.0,
+    379.13,
+    460.89,
+    543.26
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "FINANCIAL YEAR | TURNOVER (Rs.)\n2007-2008 | 37,12,145.00\n2008-2009 | 42,14,545.00\n2009-2010 | 55,41,214.00"
+  },
+  {
+   "bbox": [
+    250.48,
+    654.84,
+    362.76,
+    752.5
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    417.7,
+    668.51,
+    517.99,
+    722.74
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    105.56,
+    681.23,
+    229.36,
+    796.65
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "e6bd11947477ea5fb0fe88aa52edc42bcb1aa24de92ff151cac6a5bdea1702cf",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    85.17,
+    110.86,
+    258.39,
+    147.09
+   ],
+   "label": "header",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    357.48,
+    113.74,
+    511.99,
+    162.93
+   ],
+   "label": "header",
+   "score": 0.822
+  },
+  {
+   "bbox": [
+    446.49,
+    146.37,
+    511.51,
+    162.45
+   ],
+   "label": "text",
+   "score": 0.438
+  },
+  {
+   "bbox": [
+    183.3,
+    216.2,
+    414.1,
+    235.4
+   ],
+   "label": "doc_title",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    85.17,
+    285.79,
+    512.47,
+    344.09
+   ],
+   "label": "text",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    105.32,
+    380.81,
+    232.24,
+    398.32
+   ],
+   "label": "text",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    104.12,
+    380.33,
+    463.28,
+    399.76
+   ],
+   "label": "text",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    347.64,
+    381.05,
+    462.8,
+    399.28
+   ],
+   "label": "text",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    107.0,
+    379.13,
+    460.89,
+    543.26
+   ],
+   "label": "table",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    121.64,
+    427.84,
+    186.9,
+    445.12
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    121.16,
+    426.88,
+    440.25,
+    447.04
+   ],
+   "label": "text",
+   "score": 0.742
+  },
+  {
+   "bbox": [
+    361.08,
+    428.8,
+    439.05,
+    445.84
+   ],
+   "label": "text",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    119.24,
+    475.59,
+    184.5,
+    492.39
+   ],
+   "label": "text",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    118.52,
+    474.87,
+    439.29,
+    493.83
+   ],
+   "label": "text",
+   "score": 0.775
+  },
+  {
+   "bbox": [
+    360.84,
+    476.55,
+    438.57,
+    493.35
+   ],
+   "label": "text",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    119.72,
+    523.34,
+    184.74,
+    539.66
+   ],
+   "label": "text",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    119.0,
+    522.38,
+    439.53,
+    541.1
+   ],
+   "label": "text",
+   "score": 0.708
+  },
+  {
+   "bbox": [
+    360.84,
+    524.06,
+    438.57,
+    541.34
+   ],
+   "label": "text",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    83.97,
+    570.61,
+    495.19,
+    604.45
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    84.45,
+    633.72,
+    180.66,
+    650.04
+   ],
+   "label": "text",
+   "score": 0.604
+  },
+  {
+   "bbox": [
+    83.97,
+    649.56,
+    194.33,
+    665.87
+   ],
+   "label": "text",
+   "score": 0.849
+  },
+  {
+   "bbox": [
+    105.56,
+    681.23,
+    229.36,
+    796.65
+   ],
+   "label": "image",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    250.48,
+    654.84,
+    362.76,
+    752.5
+   ],
+   "label": "image",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    376.43,
+    627.72,
+    519.91,
+    674.75
+   ],
+   "label": "text",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    417.7,
+    668.51,
+    517.99,
+    722.74
+   ],
+   "label": "image",
+   "score": 0.571
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 7,
+ "page_id": "0c73f69a697c5f2a-p0007",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    107.0,
+    379.13,
+    460.89,
+    543.26
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>FINANCIAL YEAR</td><td>TURNOVER (Rs.)</td></tr><tr><td>2007-2008</td><td>37,12,145.00</td></tr><tr><td>2008-2009</td><td>42,14,545.00</td></tr><tr><td>2009-2010</td><td>55,41,214.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FINANCIAL YEAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TURNOVER (Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2007-2008"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37,12,145.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2008-2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,14,545.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2009-2010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "55,41,214.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "TO WHOM IT MAY CONCERN\nThis is to certify that the Financial Turnover from Contract Works of M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO., Telgaram, P.O. Kanaighat, Golaghat, (Assam ) for the last three years are as follows.\nThe above certificate issued on the basis of Trial Balance produced before\nus.\nPlace : Golaghat\nDate : 05.07.2010\nFor P V A R & ASSOCIATES\nChartered Accountants\nFirm Reg. No.: 0052230\nP V A R & Associates\nChartered Accountants\nG.F. Road, Bengenakhowa\nGolaghat – 785 702\n283136\nFINANCIAL YEAR | TURNOVER (Rs.)\n2007-2008 | 37,12,145.00\n2008-2009 | 42,14,545.00\n2009-2010 | 55,41,214.00\n\n\n"
+}

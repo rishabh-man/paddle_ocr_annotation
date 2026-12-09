@@ -1,0 +1,223 @@
+{
+ "answer_key": "d9becf738a64d2cdd6d85325f7cff48109a2f0057cf0b2b8e359d105d96b3fdf",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    429.84,
+    718.7,
+    505.44,
+    793.33
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "MART* MODERN RACHI IN AY"
+  },
+  {
+   "bbox": [
+    494.16,
+    38.87,
+    535.68,
+    80.87
+   ],
+   "id": "p002",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    62.4,
+    78.71,
+    220.32,
+    91.43
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": " $$ NRL\\ Tender\\ Ref.\\ No:\\ PUR1011604 $$ "
+  },
+  {
+   "bbox": [
+    65.52,
+    97.19,
+    543.6,
+    739.81
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "of 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any) – in which case, he will not be required to submit a BG for Warranty. In case WBG is not provided by the vendor, equivalent amount shall be kept on hold from his first payment [or subsequent payment(s), if insufficient from first payment] in lieu of Warranty Bank Guarantee (WBG). All compensation or other sums of money payable by the contractor to the owner under terms of the contract may be deducted from or paid by the encashment of a sufficient part of his WBG (and CPS) or from any sums which may be due or may become due to the contractor by the NRL. No interest shall be payable by the owner for the sum deposited as CPS or WBG. The CPS and/or WBG amounts will be refunded to the contractor without interest, after he duly performs and completes all obligations under the contract including the warranty period. Delayed Delivery & Liquidated Damages The inability of vendors to execute orders in accordance with the agreed/quoted delivery schedule will entitle NRL, at its options, to: a) While granting extension of the delivery period, where the delivery of goods or any part thereof is accepted after expiry of the original delivery period, NRL may recover from the vendor, the LD a sum equivalent to 0.5% (half percent) per week or part thereof of delay. The total liquidated damages shall not exceed 5% (five percent) of the total value of the goods. However, if delivery of goods (including installation & commissioning) in a staggered/splitable manner is possible and permissible, then, the LD imposed would be on the value of the portion of the delayed goods. If the contract involves assembling/integration/commissioning of all the ordered goods to get the desired product/output, then, the LD imposed would be on the total order value of goods. Compensation for loss on account of late delivery (actually incurred as well as notional) where loss is pre-estimated is termed as LD. There is no need to establish actual loss due to late delivery. Price reduction clause (PRC) for late delivery shall convey the same meaning as Liquidated Damages (LD). Where any delay in delivery is due to default by the seller/contractor, any increase in statutory duties and/or upward rise in prices due to the price variation clause (PVC) and/or any adverse fluctuation in foreign exchange during the extended/delayed delivery period are to be borne by the seller/contractor. This will be over and above levy of LD/PRC. However, the purchaser reserves his right to get any benefit of a downward revisions in statutory duties, PVC and foreign exchange rate during the extended/delayed delivery period. Thus, PVC, other variations and foreign exchange clauses operate only during the original delivery period. b) Cancel the order in part or full and purchase such cancelled quantities from elsewhere on account at the risk and cost of the vendor, without prejudice to its right as mentioned above in respect of goods delivered. Note ✧ In case of package items (ordered as a complete system), the price reduction for delayed delivery shall be applicable on the entire order value of that package and not on the value of the undelivered portions (even though a billing breakup has been approved). ✧ In case of purchase of bulk items where tolerance limit is specified (e.g. pipes, Noted & confirmed"
+  },
+  {
+   "bbox": [
+    355.2,
+    766.69,
+    553.92,
+    781.57
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    22.8,
+    801.25,
+    62.4,
+    813.0
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    433.92,
+    804.37,
+    570.0,
+    816.36
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 7 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "8d5943a6a6a25d0278d954550f47eaa2062f61e9e77e1d5cd03afab4b8c4ee4a",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    494.16,
+    38.87,
+    535.68,
+    80.87
+   ],
+   "label": "header_image",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    62.4,
+    78.71,
+    220.32,
+    91.43
+   ],
+   "label": "header",
+   "score": 0.706
+  },
+  {
+   "bbox": [
+    65.52,
+    97.19,
+    543.6,
+    739.81
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    355.68,
+    766.93,
+    422.88,
+    779.65
+   ],
+   "label": "footer",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    429.84,
+    718.7,
+    505.44,
+    793.33
+   ],
+   "label": "seal",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    355.2,
+    766.69,
+    553.92,
+    781.57
+   ],
+   "label": "footer",
+   "score": 0.712
+  },
+  {
+   "bbox": [
+    22.8,
+    801.25,
+    62.4,
+    813.0
+   ],
+   "label": "footer",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    433.92,
+    804.37,
+    570.0,
+    816.36
+   ],
+   "label": "footer",
+   "score": 0.947
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 26,
+ "page_id": "7605d34cd44d7082-p0026",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    65.52,
+    97.19,
+    543.6,
+    739.81
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>of 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any) – in which case, he will not be required to submit a BG for Warranty.\n\nIn case WBG is not provided by the vendor, equivalent amount shall be kept on hold from his first payment [or subsequent payment(s), if insufficient from first payment] in lieu of Warranty Bank Guarantee (WBG).\n\nAll compensation or other sums of money payable by the contractor to the owner under terms of the contract may be deducted from or paid by the encashment of a sufficient part of his WBG (and CPS) or from any sums which may be due or may become due to the contractor by the NRL. No interest shall be payable by the owner for the sum deposited as CPS or WBG. The CPS and/or WBG amounts will be refunded to the contractor without interest, after he duly performs and completes all obligations under the contract including the warranty period.\n\nDelayed Delivery &amp; Liquidated Damages\n\nThe inability of vendors to execute orders in accordance with the agreed/quoted delivery schedule will entitle NRL, at its options, to:\n\na) While granting extension of the delivery period, where the delivery of goods or any part thereof is accepted after expiry of the original delivery period, NRL may recover from the vendor, the LD a sum equivalent to 0.5% (half percent) per week or part thereof of delay. The total liquidated damages shall not exceed 5% (five percent) of the total value of the goods.\n\nHowever, if delivery of goods (including installation &amp; commissioning) in a staggered/splitable manner is possible and permissible, then, the LD imposed would be on the value of the portion of the delayed goods.\n\nIf the contract involves assembling/integration/commissioning of all the ordered goods to get the desired product/output, then, the LD imposed would be on the total order value of goods.\n\nCompensation for loss on account of late delivery (actually incurred as well as notional) where loss is pre-estimated is termed as LD. There is no need to establish actual loss due to late delivery. Price reduction clause (PRC) for late delivery shall convey the same meaning as Liquidated Damages (LD).\n\nWhere any delay in delivery is due to default by the seller/contractor, any increase in statutory duties and/or upward rise in prices due to the price variation clause (PVC) and/or any adverse fluctuation in foreign exchange during the extended/delayed delivery period are to be borne by the seller/contractor. This will be over and above levy of LD/PRC. However, the purchaser reserves his right to get any benefit of a downward revisions in statutory duties, PVC and foreign exchange rate during the extended/delayed delivery period. Thus, PVC, other variations and foreign exchange clauses operate only during the original delivery period.\n\nb) Cancel the order in part or full and purchase such cancelled quantities from elsewhere on account at the risk and cost of the vendor, without prejudice to its right as mentioned above in respect of goods delivered.\n\nNote\n\n✧ In case of package items (ordered as a complete system), the price reduction for delayed delivery shall be applicable on the entire order value of that package and not on the value of the undelivered portions (even though a billing breakup has been approved).\n\n✧ In case of purchase of bulk items where tolerance limit is specified (e.g. pipes,\n\nNoted &amp; confirmed</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "of 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any) – in which case, he will not be required to submit a BG for Warranty. In case WBG is not provided by the vendor, equivalent amount shall be kept on hold from his first payment [or subsequent payment(s), if insufficient from first payment] in lieu of Warranty Bank Guarantee (WBG). All compensation or other sums of money payable by the contractor to the owner under terms of the contract may be deducted from or paid by the encashment of a sufficient part of his WBG (and CPS) or from any sums which may be due or may become due to the contractor by the NRL. No interest shall be payable by the owner for the sum deposited as CPS or WBG. The CPS and/or WBG amounts will be refunded to the contractor without interest, after he duly performs and completes all obligations under the contract including the warranty period. Delayed Delivery & Liquidated Damages The inability of vendors to execute orders in accordance with the agreed/quoted delivery schedule will entitle NRL, at its options, to: a) While granting extension of the delivery period, where the delivery of goods or any part thereof is accepted after expiry of the original delivery period, NRL may recover from the vendor, the LD a sum equivalent to 0.5% (half percent) per week or part thereof of delay. The total liquidated damages shall not exceed 5% (five percent) of the total value of the goods. However, if delivery of goods (including installation & commissioning) in a staggered/splitable manner is possible and permissible, then, the LD imposed would be on the value of the portion of the delayed goods. If the contract involves assembling/integration/commissioning of all the ordered goods to get the desired product/output, then, the LD imposed would be on the total order value of goods. Compensation for loss on account of late delivery (actually incurred as well as notional) where loss is pre-estimated is termed as LD. There is no need to establish actual loss due to late delivery. Price reduction clause (PRC) for late delivery shall convey the same meaning as Liquidated Damages (LD). Where any delay in delivery is due to default by the seller/contractor, any increase in statutory duties and/or upward rise in prices due to the price variation clause (PVC) and/or any adverse fluctuation in foreign exchange during the extended/delayed delivery period are to be borne by the seller/contractor. This will be over and above levy of LD/PRC. However, the purchaser reserves his right to get any benefit of a downward revisions in statutory duties, PVC and foreign exchange rate during the extended/delayed delivery period. Thus, PVC, other variations and foreign exchange clauses operate only during the original delivery period. b) Cancel the order in part or full and purchase such cancelled quantities from elsewhere on account at the risk and cost of the vendor, without prejudice to its right as mentioned above in respect of goods delivered. Note ✧ In case of package items (ordered as a complete system), the price reduction for delayed delivery shall be applicable on the entire order value of that package and not on the value of the undelivered portions (even though a billing breakup has been approved). ✧ In case of purchase of bulk items where tolerance limit is specified (e.g. pipes, Noted & confirmed"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "MART* MODERN RACHI IN AY\n\n $$ NRL\\ Tender\\ Ref.\\ No:\\ PUR1011604 $$ \nof 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any) – in which case, he will not be required to submit a BG for Warranty. In case WBG is not provided by the vendor, equivalent amount shall be kept on hold from his first payment [or subsequent payment(s), if insufficient from first payment] in lieu of Warranty Bank Guarantee (WBG). All compensation or other sums of money payable by the contractor to the owner under terms of the contract may be deducted from or paid by the encashment of a sufficient part of his WBG (and CPS) or from any sums which may be due or may become due to the contractor by the NRL. No interest shall be payable by the owner for the sum deposited as CPS or WBG. The CPS and/or WBG amounts will be refunded to the contractor without interest, after he duly performs and completes all obligations under the contract including the warranty period. Delayed Delivery & Liquidated Damages The inability of vendors to execute orders in accordance with the agreed/quoted delivery schedule will entitle NRL, at its options, to: a) While granting extension of the delivery period, where the delivery of goods or any part thereof is accepted after expiry of the original delivery period, NRL may recover from the vendor, the LD a sum equivalent to 0.5% (half percent) per week or part thereof of delay. The total liquidated damages shall not exceed 5% (five percent) of the total value of the goods. However, if delivery of goods (including installation & commissioning) in a staggered/splitable manner is possible and permissible, then, the LD imposed would be on the value of the portion of the delayed goods. If the contract involves assembling/integration/commissioning of all the ordered goods to get the desired product/output, then, the LD imposed would be on the total order value of goods. Compensation for loss on account of late delivery (actually incurred as well as notional) where loss is pre-estimated is termed as LD. There is no need to establish actual loss due to late delivery. Price reduction clause (PRC) for late delivery shall convey the same meaning as Liquidated Damages (LD). Where any delay in delivery is due to default by the seller/contractor, any increase in statutory duties and/or upward rise in prices due to the price variation clause (PVC) and/or any adverse fluctuation in foreign exchange during the extended/delayed delivery period are to be borne by the seller/contractor. This will be over and above levy of LD/PRC. However, the purchaser reserves his right to get any benefit of a downward revisions in statutory duties, PVC and foreign exchange rate during the extended/delayed delivery period. Thus, PVC, other variations and foreign exchange clauses operate only during the original delivery period. b) Cancel the order in part or full and purchase such cancelled quantities from elsewhere on account at the risk and cost of the vendor, without prejudice to its right as mentioned above in respect of goods delivered. Note ✧ In case of package items (ordered as a complete system), the price reduction for delayed delivery shall be applicable on the entire order value of that package and not on the value of the undelivered portions (even though a billing breakup has been approved). ✧ In case of purchase of bulk items where tolerance limit is specified (e.g. pipes, Noted & confirmed\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nTender: PUR1011604 Page 7 of 76"
+}

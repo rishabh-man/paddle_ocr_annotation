@@ -1,0 +1,730 @@
+{
+ "answer_key": "2fefd5c5d678e5629c813c291bac59990125107bded33ca82dbe1aff341b3897",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    100.32,
+    210.24,
+    248.88,
+    223.44
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "SITC of End termination of 4CX10 sqmm"
+  },
+  {
+   "bbox": [
+    100.08,
+    229.68,
+    407.04,
+    271.2
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "\"Supplying and making end termination with PVC gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 kV grade as required 2CX8 sqmm and direction of Engineer-in-ChargeRepresentative"
+  },
+  {
+   "bbox": [
+    100.08,
+    323.76,
+    184.08,
+    336.48
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "S F G1 pipe 32 mm da"
+  },
+  {
+   "bbox": [
+    100.32,
+    344.16,
+    405.84,
+    394.32
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "\"Supplying and embedding following dia G.I. pipe (medium class) in pole collar foundation (during casting) for cable entry including bonding the pipe to the required shape complete as required.32 mm dia. Pipe holes will be sealed properly with putty after completion of the job.Execution will be as per the approved drawing, specification and direction of Engineer-In-Charge.\""
+  },
+  {
+   "bbox": [
+    100.32,
+    437.52,
+    184.08,
+    450.24
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "S F G I pipe 40 mm da"
+  },
+  {
+   "bbox": [
+    99.84,
+    458.16,
+    405.6,
+    511.44
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "\"Supplying and embedding following dia G.I. pipe (medium class) in pole collar\nfoundation (during casting) for cable entry\nincluding bending the pipe to the required shape complete as required. 40 mm dia\nPipe holes will be sealed properly with putty after completion of the job. Execution will\nbe as per the approved drawing, specification and direction of Engineer - In - Charge.\""
+  },
+  {
+   "bbox": [
+    99.6,
+    551.52,
+    185.76,
+    564.48
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "SITC of façade lighting"
+  },
+  {
+   "bbox": [
+    100.08,
+    571.2,
+    405.6,
+    602.16
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Supply Installation Testing commissioning of Façade lighting including all accessories, All types of Cables, Lugs, Gland, JB etc. as required and as per direction of Engineer-In-Charge/Representative."
+  },
+  {
+   "bbox": [
+    324.24,
+    687.36,
+    421.68,
+    738.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "MIS B.R. CONSTRUCTION\nPARTNER\nGourvet Agreement"
+  },
+  {
+   "bbox": [
+    412.08,
+    67.68,
+    453.12,
+    86.16
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Page\n14 OF 23"
+  },
+  {
+   "bbox": [
+    331.2,
+    92.16,
+    474.24,
+    115.92
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "4300067356-SKD/13.08.2021"
+  },
+  {
+   "bbox": [
+    66.72,
+    126.48,
+    472.8,
+    155.52
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Item No. | Service Code Description | Order qty. | Unit | Price per unit | Total value"
+  },
+  {
+   "bbox": [
+    67.2,
+    181.92,
+    469.2,
+    195.36
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "310 | SITC of end termination 2CX8 sqmm 450 | NOS | 150.00 | 67,500.00"
+  },
+  {
+   "bbox": [
+    95.52,
+    295.92,
+    468.72,
+    308.88
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "5/F GI pipe 32 mm dia | 50.000 | M | 500.00 | 25,000.00"
+  },
+  {
+   "bbox": [
+    66.72,
+    297.6,
+    83.52,
+    307.92
+   ],
+   "id": "p015",
+   "label": "aside_text",
+   "order": null,
+   "text": "320"
+  },
+  {
+   "bbox": [
+    98.16,
+    408.24,
+    467.28,
+    425.52
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "100.000 | M | 700.00 | 70.000.00"
+  },
+  {
+   "bbox": [
+    66.72,
+    409.44,
+    83.52,
+    422.4
+   ],
+   "id": "p017",
+   "label": "aside_text",
+   "order": null,
+   "text": "330"
+  },
+  {
+   "bbox": [
+    67.44,
+    521.04,
+    467.04,
+    537.6
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "SITC of façade lighting | 1 | AU | 1,800,000.00 | 1,800,000.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "68b2d29ffe1c7909283afe0bcd98e3d0bfa23e5ee1f69947d65dea57aeeaa813",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    413.28,
+    68.4,
+    432.24,
+    76.08
+   ],
+   "label": "header",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    412.08,
+    67.68,
+    453.12,
+    86.16
+   ],
+   "label": "header",
+   "score": 0.843
+  },
+  {
+   "bbox": [
+    331.2,
+    92.16,
+    474.24,
+    115.92
+   ],
+   "label": "table",
+   "score": 0.57
+  },
+  {
+   "bbox": [
+    66.72,
+    126.48,
+    472.8,
+    155.52
+   ],
+   "label": "table",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    67.44,
+    183.36,
+    83.04,
+    193.92
+   ],
+   "label": "aside_text",
+   "score": 0.378
+  },
+  {
+   "bbox": [
+    67.2,
+    181.92,
+    469.2,
+    195.36
+   ],
+   "label": "table",
+   "score": 0.583
+  },
+  {
+   "bbox": [
+    100.32,
+    210.24,
+    248.88,
+    223.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.623
+  },
+  {
+   "bbox": [
+    100.08,
+    229.68,
+    407.04,
+    271.2
+   ],
+   "label": "text",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    66.72,
+    297.6,
+    83.52,
+    307.92
+   ],
+   "label": "aside_text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    95.52,
+    295.92,
+    468.72,
+    308.88
+   ],
+   "label": "table",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    100.08,
+    323.76,
+    184.08,
+    336.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    100.08,
+    344.64,
+    405.12,
+    363.12
+   ],
+   "label": "text",
+   "score": 0.366
+  },
+  {
+   "bbox": [
+    100.32,
+    344.16,
+    405.84,
+    394.32
+   ],
+   "label": "text",
+   "score": 0.565
+  },
+  {
+   "bbox": [
+    100.08,
+    364.08,
+    404.64,
+    394.32
+   ],
+   "label": "text",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    66.72,
+    409.44,
+    83.52,
+    422.4
+   ],
+   "label": "aside_text",
+   "score": 0.772
+  },
+  {
+   "bbox": [
+    98.16,
+    408.24,
+    467.28,
+    425.52
+   ],
+   "label": "table",
+   "score": 0.537
+  },
+  {
+   "bbox": [
+    354.72,
+    410.88,
+    384.48,
+    421.68
+   ],
+   "label": "text",
+   "score": 0.354
+  },
+  {
+   "bbox": [
+    428.16,
+    410.16,
+    468.24,
+    421.68
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    100.32,
+    437.52,
+    184.08,
+    450.24
+   ],
+   "label": "paragraph_title",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    99.84,
+    458.16,
+    405.6,
+    511.44
+   ],
+   "label": "text",
+   "score": 0.569
+  },
+  {
+   "bbox": [
+    67.44,
+    521.04,
+    467.04,
+    537.6
+   ],
+   "label": "table",
+   "score": 0.679
+  },
+  {
+   "bbox": [
+    99.6,
+    551.52,
+    185.76,
+    564.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    100.08,
+    571.2,
+    405.6,
+    602.16
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    326.64,
+    687.84,
+    419.04,
+    702.24
+   ],
+   "label": "text",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    324.24,
+    687.36,
+    421.68,
+    738.0
+   ],
+   "label": "text",
+   "score": 0.595
+  },
+  {
+   "bbox": [
+    66.72,
+    521.76,
+    83.76,
+    536.16
+   ],
+   "label": "aside_text",
+   "score": 0.522
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 80,
+ "page_id": "8da967d430e3c03d-p0080",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    331.2,
+    92.16,
+    474.24,
+    115.92
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>4300067356-SKD/13.08.2021</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300067356-SKD/13.08.2021"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    66.72,
+    126.48,
+    472.8,
+    155.52
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Item No.</td><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    67.2,
+    181.92,
+    469.2,
+    195.36
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>310</td><td>SITC of end termination 2CX8 sqmm 450</td><td>NOS</td><td>150.00</td><td>67,500.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "310"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of end termination 2CX8 sqmm 450"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "67,500.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    95.52,
+    295.92,
+    468.72,
+    308.88
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>5/F GI pipe 32 mm dia</td><td>50.000</td><td>M</td><td>500.00</td><td>25,000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5/F GI pipe 32 mm dia"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,000.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    98.16,
+    408.24,
+    467.28,
+    425.52
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>100.000</td><td>M</td><td>700.00</td><td>70.000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "700.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70.000.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    67.44,
+    521.04,
+    467.04,
+    537.6
+   ],
+   "block": "p018",
+   "html": "<table><tr><td>SITC of façade lighting</td><td>1</td><td>AU</td><td>1,800,000.00</td><td>1,800,000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of façade lighting"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AU"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,800,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,800,000.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "SITC of End termination of 4CX10 sqmm\n\"Supplying and making end termination with PVC gland and copper lugs for following size of PVC insulated and PVC sheathed / XLPE aluminium conductor cable of 1.1 kV grade as required 2CX8 sqmm and direction of Engineer-in-ChargeRepresentative\nS F G1 pipe 32 mm da\n\"Supplying and embedding following dia G.I. pipe (medium class) in pole collar foundation (during casting) for cable entry including bonding the pipe to the required shape complete as required.32 mm dia. Pipe holes will be sealed properly with putty after completion of the job.Execution will be as per the approved drawing, specification and direction of Engineer-In-Charge.\"\nS F G I pipe 40 mm da\n\"Supplying and embedding following dia G.I. pipe (medium class) in pole collar\nfoundation (during casting) for cable entry\nincluding bending the pipe to the required shape complete as required. 40 mm dia\nPipe holes will be sealed properly with putty after completion of the job. Execution will\nbe as per the approved drawing, specification and direction of Engineer - In - Charge.\"\nSITC of façade lighting\nSupply Installation Testing commissioning of Façade lighting including all accessories, All types of Cables, Lugs, Gland, JB etc. as required and as per direction of Engineer-In-Charge/Representative.\nMIS B.R. CONSTRUCTION\nPARTNER\nGourvet Agreement\nPage\n14 OF 23\n4300067356-SKD/13.08.2021\nItem No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n310 | SITC of end termination 2CX8 sqmm 450 | NOS | 150.00 | 67,500.00\n5/F GI pipe 32 mm dia | 50.000 | M | 500.00 | 25,000.00\n320\n100.000 | M | 700.00 | 70.000.00\n330\nSITC of façade lighting | 1 | AU | 1,800,000.00 | 1,800,000.00"
+}

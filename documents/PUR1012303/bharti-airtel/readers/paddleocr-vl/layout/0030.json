@@ -1,0 +1,459 @@
+{
+ "answer_key": "662c288da01688081d99987b42e931e78b17db3829c7aedc28e4309e38faa1ab",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    261.51,
+    710.5,
+    326.77,
+    765.69
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "AIRL\n1"
+  },
+  {
+   "bbox": [
+    109.64,
+    760.9,
+    186.9,
+    825.2
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "AN BANK\n of CHN\nA/TD"
+  },
+  {
+   "bbox": [
+    342.36,
+    25.44,
+    532.86,
+    38.63
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "HO: Information Technology Department"
+  },
+  {
+   "bbox": [
+    74.14,
+    28.31,
+    156.67,
+    43.19
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    447.21,
+    39.59,
+    533.58,
+    51.35
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Date :- 03.03.2023"
+  },
+  {
+   "bbox": [
+    74.61,
+    40.79,
+    100.53,
+    47.03
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "� कलाहाबाद"
+  },
+  {
+   "bbox": [
+    72.7,
+    47.03,
+    234.4,
+    60.23
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "CO/ITD/CNW/PO/1883/PO1/2022-23"
+  },
+  {
+   "bbox": [
+    80.61,
+    71.51,
+    541.98,
+    764.73
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": " | SYN/ACK Reflection FloodTCP ACK floodSmurf attackPing floodPing of deathICMP Echo request floodTeardrop attackLow rate denial of service attackMydoomUDP FloodNukeHTTP/HTTPS flood attackDNS amplification attackIP fragmented attack etcAnd any other type of DDOS attacks.b) Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution.\n11 | Real time attack / threat detection of emerging internet based cyber-attacks and mitigation of the same by taking corrective action in co-ordination with Indian Bank officials.\nDDOS Mitigation Services\n12 | Statistical anomaly based attack detection - Successful bidder's solution should use past traffic pattern to differentiate between legitimate and malicious traffic. Legitimate users should not get affected during attack mitigation. Successful bidder's explain clearly the false positive and false negative rates and how false positive/negative can be avoided in the proposed solution.\n13 | Successful bidder's solution should automatically learn and adapt to changes in customer's traffic profile. The solution should identify attacks based on recent customer traffic profile and not based on static customer profile.\n14 | Successful bidder's solution should have ability to block IP's from known or suspected geographical locations.\n15 | The proposed solution shall have the capacity to handle any volume of DDOS attack traffic.\n16 | The proposed solution shall have the capability to generate ALERT and log DDOS attack that has been detected for future reference. ISP's should also notify Customer in a timely manner when DDOS attack against Customer network has been detected in their system.\n17 | ISP's shall ensure that the proposed solution is fully redundant, diversified and there should be no single point of failure. In case of any failure, the infrastructure shall failover to alternative PATH or redundant parts resume automatically.\n18 | ISP's shall provide customer with 24*7*365 access (except during excluded Events) to the customer portal in order for customer to utilize the DDOS Detection & Mitigation service.\n19 | ISP's shall provide customer with a web user id and password to access the customer portal for viewing reports and alerts of DDOS.\n20 | ISP's shall have DDoS Detection Infrastructure in High Availability\n21 | ISP's shall have ability for infra to handle any size of attacks to ensure that DDoS infra itself does not go down and become unavailable to customer for mitigation\n22 | ISP shall provide 24x7 help desk for Real Time attack reporting.\n23 | ISP shall provide the reports in a web portal to login and verify the status of Mitigation and down load reports of incidents happened during at least last one year.\n24 | DDOS prevention system should not be required to detect the attacks launched from tools such as Low Orbit Ion Canon (LOI-7000000000) or Orbit Ion Canon (HOIC), Plyoris, Slowloris etc. Including application layer attacks systems required for preventing the attacks should be"
+  },
+  {
+   "bbox": [
+    62.14,
+    783.45,
+    105.56,
+    805.53
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    275.91,
+    799.05,
+    323.41,
+    810.81
+   ],
+   "id": "p010",
+   "label": "number",
+   "order": null,
+   "text": "i\nPage 3 of 9"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "5ca1413985fbd2332869d816bda2d1b1536a87472a6ccf9d132292a06d4e4fa5",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    74.14,
+    28.31,
+    156.67,
+    43.19
+   ],
+   "label": "header_image",
+   "score": 0.624
+  },
+  {
+   "bbox": [
+    342.36,
+    25.44,
+    532.86,
+    38.63
+   ],
+   "label": "header",
+   "score": 0.873
+  },
+  {
+   "bbox": [
+    74.61,
+    40.79,
+    100.53,
+    47.03
+   ],
+   "label": "header",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    72.7,
+    47.03,
+    234.4,
+    60.23
+   ],
+   "label": "header",
+   "score": 0.778
+  },
+  {
+   "bbox": [
+    447.21,
+    39.59,
+    533.58,
+    51.35
+   ],
+   "label": "header",
+   "score": 0.756
+  },
+  {
+   "bbox": [
+    80.61,
+    71.51,
+    541.98,
+    764.73
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    261.51,
+    710.5,
+    326.77,
+    765.69
+   ],
+   "label": "seal",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    62.14,
+    783.45,
+    105.56,
+    805.53
+   ],
+   "label": "footer_image",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    109.64,
+    760.9,
+    186.9,
+    825.2
+   ],
+   "label": "seal",
+   "score": 0.661
+  },
+  {
+   "bbox": [
+    275.91,
+    799.05,
+    323.41,
+    810.81
+   ],
+   "label": "number",
+   "score": 0.957
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 30,
+ "page_id": "c5fbca510b61714a-p0030",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    80.61,
+    71.51,
+    541.98,
+    764.73
+   ],
+   "block": "p008",
+   "html": "<table><tr><td></td><td>SYN/ACK Reflection FloodTCP ACK floodSmurf attackPing floodPing of deathICMP Echo request floodTeardrop attackLow rate denial of service attackMydoomUDP FloodNukeHTTP/HTTPS flood attackDNS amplification attackIP fragmented attack etcAnd any other type of DDOS attacks.b) Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution.</td></tr><tr><td>11</td><td>Real time attack / threat detection of emerging internet based cyber-attacks and mitigation of the same by taking corrective action in co-ordination with Indian Bank officials.</td></tr><tr><td colspan=\"2\">DDOS Mitigation Services</td></tr><tr><td>12</td><td>Statistical anomaly based attack detection - Successful bidder&#x27;s solution should use past traffic pattern to differentiate between legitimate and malicious traffic. Legitimate users should not get affected during attack mitigation. Successful bidder&#x27;s explain clearly the false positive and false negative rates and how false positive/negative can be avoided in the proposed solution.</td></tr><tr><td>13</td><td>Successful bidder&#x27;s solution should automatically learn and adapt to changes in customer&#x27;s traffic profile. The solution should identify attacks based on recent customer traffic profile and not based on static customer profile.</td></tr><tr><td>14</td><td>Successful bidder&#x27;s solution should have ability to block IP&#x27;s from known or suspected geographical locations.</td></tr><tr><td>15</td><td>The proposed solution shall have the capacity to handle any volume of DDOS attack traffic.</td></tr><tr><td>16</td><td>The proposed solution shall have the capability to generate ALERT and log DDOS attack that has been detected for future reference. ISP&#x27;s should also notify Customer in a timely manner when DDOS attack against Customer network has been detected in their system.</td></tr><tr><td>17</td><td>ISP&#x27;s shall ensure that the proposed solution is fully redundant, diversified and there should be no single point of failure. In case of any failure, the infrastructure shall failover to alternative PATH or redundant parts resume automatically.</td></tr><tr><td>18</td><td>ISP&#x27;s shall provide customer with 24*7*365 access (except during excluded Events) to the customer portal in order for customer to utilize the DDOS Detection &amp; Mitigation service.</td></tr><tr><td>19</td><td>ISP&#x27;s shall provide customer with a web user id and password to access the customer portal for viewing reports and alerts of DDOS.</td></tr><tr><td>20</td><td>ISP&#x27;s shall have DDoS Detection Infrastructure in High Availability</td></tr><tr><td>21</td><td>ISP&#x27;s shall have ability for infra to handle any size of attacks to ensure that DDoS infra itself does not go down and become unavailable to customer for mitigation</td></tr><tr><td>22</td><td>ISP shall provide 24x7 help desk for Real Time attack reporting.</td></tr><tr><td>23</td><td>ISP shall provide the reports in a web portal to login and verify the status of Mitigation and down load reports of incidents happened during at least last one year.</td></tr><tr><td>24</td><td>DDOS prevention system should not be required to detect the attacks launched from tools such as Low Orbit Ion Canon (LOI-7000000000) or Orbit Ion Canon (HOIC), Plyoris, Slowloris etc. Including application layer attacks systems required for preventing the attacks should be</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SYN/ACK Reflection FloodTCP ACK floodSmurf attackPing floodPing of deathICMP Echo request floodTeardrop attackLow rate denial of service attackMydoomUDP FloodNukeHTTP/HTTPS flood attackDNS amplification attackIP fragmented attack etcAnd any other type of DDOS attacks.b) Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Real time attack / threat detection of emerging internet based cyber-attacks and mitigation of the same by taking corrective action in co-ordination with Indian Bank officials."
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "DDOS Mitigation Services"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Statistical anomaly based attack detection - Successful bidder's solution should use past traffic pattern to differentiate between legitimate and malicious traffic. Legitimate users should not get affected during attack mitigation. Successful bidder's explain clearly the false positive and false negative rates and how false positive/negative can be avoided in the proposed solution."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Successful bidder's solution should automatically learn and adapt to changes in customer's traffic profile. The solution should identify attacks based on recent customer traffic profile and not based on static customer profile."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Successful bidder's solution should have ability to block IP's from known or suspected geographical locations."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The proposed solution shall have the capacity to handle any volume of DDOS attack traffic."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "The proposed solution shall have the capability to generate ALERT and log DDOS attack that has been detected for future reference. ISP's should also notify Customer in a timely manner when DDOS attack against Customer network has been detected in their system."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP's shall ensure that the proposed solution is fully redundant, diversified and there should be no single point of failure. In case of any failure, the infrastructure shall failover to alternative PATH or redundant parts resume automatically."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP's shall provide customer with 24*7*365 access (except during excluded Events) to the customer portal in order for customer to utilize the DDOS Detection & Mitigation service."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP's shall provide customer with a web user id and password to access the customer portal for viewing reports and alerts of DDOS."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP's shall have DDoS Detection Infrastructure in High Availability"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP's shall have ability for infra to handle any size of attacks to ensure that DDoS infra itself does not go down and become unavailable to customer for mitigation"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP shall provide 24x7 help desk for Real Time attack reporting."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ISP shall provide the reports in a web portal to login and verify the status of Mitigation and down load reports of incidents happened during at least last one year."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DDOS prevention system should not be required to detect the attacks launched from tools such as Low Orbit Ion Canon (LOI-7000000000) or Orbit Ion Canon (HOIC), Plyoris, Slowloris etc. Including application layer attacks systems required for preventing the attacks should be"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "AIRL\n1\nAN BANK\n of CHN\nA/TD\nHO: Information Technology Department\n\nDate :- 03.03.2023\n� कलाहाबाद\nCO/ITD/CNW/PO/1883/PO1/2022-23\n | SYN/ACK Reflection FloodTCP ACK floodSmurf attackPing floodPing of deathICMP Echo request floodTeardrop attackLow rate denial of service attackMydoomUDP FloodNukeHTTP/HTTPS flood attackDNS amplification attackIP fragmented attack etcAnd any other type of DDOS attacks.b) Necessary DDOS detection and mitigation solution to decrypt and inspect the encrypted packets should be provided as part of the solution.\n11 | Real time attack / threat detection of emerging internet based cyber-attacks and mitigation of the same by taking corrective action in co-ordination with Indian Bank officials.\nDDOS Mitigation Services\n12 | Statistical anomaly based attack detection - Successful bidder's solution should use past traffic pattern to differentiate between legitimate and malicious traffic. Legitimate users should not get affected during attack mitigation. Successful bidder's explain clearly the false positive and false negative rates and how false positive/negative can be avoided in the proposed solution.\n13 | Successful bidder's solution should automatically learn and adapt to changes in customer's traffic profile. The solution should identify attacks based on recent customer traffic profile and not based on static customer profile.\n14 | Successful bidder's solution should have ability to block IP's from known or suspected geographical locations.\n15 | The proposed solution shall have the capacity to handle any volume of DDOS attack traffic.\n16 | The proposed solution shall have the capability to generate ALERT and log DDOS attack that has been detected for future reference. ISP's should also notify Customer in a timely manner when DDOS attack against Customer network has been detected in their system.\n17 | ISP's shall ensure that the proposed solution is fully redundant, diversified and there should be no single point of failure. In case of any failure, the infrastructure shall failover to alternative PATH or redundant parts resume automatically.\n18 | ISP's shall provide customer with 24*7*365 access (except during excluded Events) to the customer portal in order for customer to utilize the DDOS Detection & Mitigation service.\n19 | ISP's shall provide customer with a web user id and password to access the customer portal for viewing reports and alerts of DDOS.\n20 | ISP's shall have DDoS Detection Infrastructure in High Availability\n21 | ISP's shall have ability for infra to handle any size of attacks to ensure that DDoS infra itself does not go down and become unavailable to customer for mitigation\n22 | ISP shall provide 24x7 help desk for Real Time attack reporting.\n23 | ISP shall provide the reports in a web portal to login and verify the status of Mitigation and down load reports of incidents happened during at least last one year.\n24 | DDOS prevention system should not be required to detect the attacks launched from tools such as Low Orbit Ion Canon (LOI-7000000000) or Orbit Ion Canon (HOIC), Plyoris, Slowloris etc. Including application layer attacks systems required for preventing the attacks should be\n\ni\nPage 3 of 9"
+}

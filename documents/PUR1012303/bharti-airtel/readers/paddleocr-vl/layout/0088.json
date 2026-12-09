@@ -1,0 +1,105 @@
+{
+ "answer_key": "d967c342978d3fe3af1ad0975994b42c3ce4e6243dbee3cf804a5ea07ccf8908",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    198.72,
+    422.16,
+    415.92,
+    485.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Bharti Airtel Limited\nInd AS Standalone Financial Statements\nMarch 31, 2024"
+  },
+  {
+   "bbox": [
+    207.84,
+    178.56,
+    359.28,
+    302.16
+   ],
+   "id": "p002",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    257.52,
+    706.56,
+    346.8,
+    774.48
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "607acfec243782dd96597f71cf91d94164b502ed92654dd8ae84590b1443d17b",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    207.84,
+    178.56,
+    359.28,
+    302.16
+   ],
+   "label": "header_image",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    198.72,
+    422.16,
+    415.92,
+    485.04
+   ],
+   "label": "text",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    257.52,
+    706.56,
+    346.8,
+    774.48
+   ],
+   "label": "image",
+   "score": 0.537
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 88,
+ "page_id": "c5fbca510b61714a-p0088",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Bharti Airtel Limited\nInd AS Standalone Financial Statements\nMarch 31, 2024\n\n"
+}

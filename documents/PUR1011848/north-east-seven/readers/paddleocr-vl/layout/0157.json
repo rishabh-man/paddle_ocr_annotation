@@ -1,0 +1,1304 @@
+{
+ "answer_key": "c178a4a13169c8237f1187b34878879f97ef067bfd2977e72d9e384cee54a3f2",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    970.8,
+    538.56,
+    1044.0,
+    548.4
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "GENERALNOTES:"
+  },
+  {
+   "bbox": [
+    972.0,
+    551.52,
+    1038.72,
+    559.44
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "1. ALL DIMENSIONS ARE IN MM"
+  },
+  {
+   "bbox": [
+    972.96,
+    556.56,
+    1080.72,
+    565.68
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "2. PIPE MANUFACTURING STANDARD = API 5L GR.B\n3. RENDA AND REDUCED"
+  },
+  {
+   "bbox": [
+    973.44,
+    559.2,
+    1148.88,
+    574.8
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "4. CONSTRUCTION: WELDED (AT SITE)"
+  },
+  {
+   "bbox": [
+    972.96,
+    566.88,
+    1057.92,
+    576.48
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "CONSTRUCTION: WELDED (AT SITE)\nALL WEDS ARE TO BE CONTINUOUS WELD JOINTS\nPIPES TO BE CUT AS PER ACTUAL SITE"
+  },
+  {
+   "bbox": [
+    973.68,
+    571.68,
+    1085.76,
+    582.72
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.6,
+    45.12,
+    79.92,
+    66.24
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    977.28,
+    48.72,
+    1156.8,
+    257.28
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "B.O.Q FOR PIPES AND FITTINGS\nSl.No. | Material Description\n1 | AS PER DRAWING\n | "
+  },
+  {
+   "bbox": [
+    100.8,
+    90.48,
+    452.16,
+    361.2
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    560.16,
+    92.64,
+    908.4,
+    362.4
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    966.72,
+    301.92,
+    1169.52,
+    395.52
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "REFERENCEDOCUMENTS\nDOCNO | DOCTITLE | REV.\n |  | \n |  | \n |  | \n |  | \n |  | \n |  | \n |  | \n |  | "
+  },
+  {
+   "bbox": [
+    217.68,
+    347.04,
+    339.6,
+    357.6
+   ],
+   "id": "p012",
+   "label": "figure_title",
+   "order": null,
+   "text": "MODIFICATION LAYOUT #01"
+  },
+  {
+   "bbox": [
+    678.96,
+    348.72,
+    802.8,
+    359.04
+   ],
+   "id": "p013",
+   "label": "figure_title",
+   "order": null,
+   "text": "MODIFICATION LAYOUT #02"
+  },
+  {
+   "bbox": [
+    94.56,
+    398.4,
+    894.24,
+    802.32
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    966.48,
+    400.8,
+    1170.24,
+    542.64
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "LEGEND:\nGATE VALVE\nREDUCER\nNEW A10A PIPE\nPIPE SUPPORT\nCHECK VALVE\nSTRAINER\nTECHNICAL DETAILS\n1. APPLICATION\n2. TYPE\n3. MODEL NO"
+  },
+  {
+   "bbox": [
+    973.2,
+    576.0,
+    1174.08,
+    696.72
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "(for Tender purpose)\nonly\nMedian Cm. Bar\n21/104/2024"
+  },
+  {
+   "bbox": [
+    965.04,
+    692.88,
+    1170.0,
+    826.32
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": " |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \nRev. Date |  | Prepared | Checked | Approved | Owner Approved\nNUMALIGARH REFINERY LIMITED\nPROJECT: EBMS Stream pipeline modification. | Scale: Not to scale\nDRAWINGTITLE: Schematic layout for EBMS stream pipeline | Drg. Size: A3\nOriginator/Contractor | Project Code | Disc | Disc Code | Sequence Number | Rev. | Sheet\n | NRL-EBMS | MECH | M | 01 | 01 | 01 of 01"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "ae817d08c2e8e5af151b117170e68a3c7335943699592ced068f9fac19fd7b2f",
+  "variant": "original",
+  "width_px": 4960
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    45.6,
+    45.12,
+    79.92,
+    66.24
+   ],
+   "label": "image",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    100.8,
+    90.48,
+    452.16,
+    361.2
+   ],
+   "label": "image",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    217.68,
+    347.04,
+    339.6,
+    357.6
+   ],
+   "label": "figure_title",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    560.16,
+    92.64,
+    908.4,
+    362.4
+   ],
+   "label": "image",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    678.96,
+    348.72,
+    802.8,
+    359.04
+   ],
+   "label": "figure_title",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    94.56,
+    398.4,
+    894.24,
+    802.32
+   ],
+   "label": "image",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    977.28,
+    48.72,
+    1156.8,
+    257.28
+   ],
+   "label": "table",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    1021.68,
+    303.36,
+    1130.88,
+    312.48
+   ],
+   "label": "figure_title",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    966.72,
+    301.92,
+    1169.52,
+    395.52
+   ],
+   "label": "table",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    968.88,
+    400.56,
+    995.04,
+    407.52
+   ],
+   "label": "text",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    981.36,
+    411.36,
+    1109.52,
+    419.52
+   ],
+   "label": "text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    970.08,
+    403.44,
+    1168.08,
+    455.04
+   ],
+   "label": "table",
+   "score": 0.71
+  },
+  {
+   "bbox": [
+    966.48,
+    400.8,
+    1170.24,
+    542.64
+   ],
+   "label": "table",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    971.76,
+    456.96,
+    1165.44,
+    494.64
+   ],
+   "label": "table",
+   "score": 0.78
+  },
+  {
+   "bbox": [
+    969.6,
+    456.72,
+    1167.84,
+    536.64
+   ],
+   "label": "table",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    970.8,
+    538.56,
+    1044.0,
+    548.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    972.0,
+    551.52,
+    1038.72,
+    559.44
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    972.96,
+    556.56,
+    1080.72,
+    565.68
+   ],
+   "label": "text",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    973.44,
+    559.2,
+    1148.88,
+    574.8
+   ],
+   "label": "text",
+   "score": 0.778
+  },
+  {
+   "bbox": [
+    972.96,
+    566.88,
+    1057.92,
+    576.48
+   ],
+   "label": "text",
+   "score": 0.699
+  },
+  {
+   "bbox": [
+    973.68,
+    571.68,
+    1085.76,
+    582.72
+   ],
+   "label": "text",
+   "score": 0.779
+  },
+  {
+   "bbox": [
+    973.68,
+    580.8,
+    1071.84,
+    592.08
+   ],
+   "label": "text",
+   "score": 0.763
+  },
+  {
+   "bbox": [
+    974.4,
+    577.2,
+    1138.32,
+    594.24
+   ],
+   "label": "text",
+   "score": 0.544
+  },
+  {
+   "bbox": [
+    973.92,
+    579.12,
+    1139.04,
+    597.12
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    973.68,
+    584.64,
+    1142.16,
+    604.8
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    973.2,
+    576.0,
+    1174.08,
+    696.72
+   ],
+   "label": "table",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    1126.8,
+    635.28,
+    1150.32,
+    649.68
+   ],
+   "label": "text",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    1113.36,
+    646.32,
+    1166.88,
+    670.08
+   ],
+   "label": "text",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    1107.12,
+    654.72,
+    1157.28,
+    674.16
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    1097.52,
+    639.36,
+    1176.72,
+    685.68
+   ],
+   "label": "text",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    1105.44,
+    670.32,
+    1150.32,
+    687.12
+   ],
+   "label": "text",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    966.24,
+    693.36,
+    1169.52,
+    748.08
+   ],
+   "label": "table",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    965.04,
+    692.88,
+    1170.0,
+    826.32
+   ],
+   "label": "table",
+   "score": 0.44
+  },
+  {
+   "bbox": [
+    984.48,
+    753.12,
+    1144.8,
+    763.92
+   ],
+   "label": "figure_title",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    966.48,
+    751.92,
+    1167.36,
+    826.32
+   ],
+   "label": "table",
+   "score": 0.67
+  },
+  {
+   "bbox": [
+    969.12,
+    796.08,
+    1166.4,
+    824.88
+   ],
+   "label": "table",
+   "score": 0.456
+  },
+  {
+   "bbox": [
+    1013.52,
+    605.28,
+    1173.6,
+    645.84
+   ],
+   "label": "text",
+   "score": 0.307
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 157,
+ "page_id": "0c73f69a697c5f2a-p0157",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    977.28,
+    48.72,
+    1156.8,
+    257.28
+   ],
+   "block": "p008",
+   "html": "<table><tr><td colspan=\"2\">B.O.Q FOR PIPES AND FITTINGS</td></tr><tr><td>Sl.No.</td><td>Material Description</td></tr><tr><td>1</td><td>AS PER DRAWING</td></tr><tr><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "B.O.Q FOR PIPES AND FITTINGS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Material Description"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AS PER DRAWING"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    966.72,
+    301.92,
+    1169.52,
+    395.52
+   ],
+   "block": "p011",
+   "html": "<table><tr><td colspan=\"3\">REFERENCEDOCUMENTS</td></tr><tr><td>DOCNO</td><td>DOCTITLE</td><td>REV.</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "REFERENCEDOCUMENTS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DOCNO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DOCTITLE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "REV."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    966.48,
+    400.8,
+    1170.24,
+    542.64
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>LEGEND:</td></tr><tr><td>GATE VALVE</td></tr><tr><td>REDUCER</td></tr><tr><td>NEW A10A PIPE</td></tr><tr><td>PIPE SUPPORT</td></tr><tr><td>CHECK VALVE</td></tr><tr><td>STRAINER</td></tr><tr><td>TECHNICAL DETAILS</td></tr><tr><td>1. APPLICATION</td></tr><tr><td>2. TYPE</td></tr><tr><td>3. MODEL NO</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LEGEND:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GATE VALVE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "REDUCER"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NEW A10A PIPE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PIPE SUPPORT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CHECK VALVE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "STRAINER"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TECHNICAL DETAILS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. APPLICATION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2. TYPE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3. MODEL NO"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    973.2,
+    576.0,
+    1174.08,
+    696.72
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>(for Tender purpose)</td></tr><tr><td>only</td></tr><tr><td>Median Cm. Bar</td></tr><tr><td>21/104/2024</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(for Tender purpose)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "only"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Median Cm. Bar"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21/104/2024"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    965.04,
+    692.88,
+    1170.0,
+    826.32
+   ],
+   "block": "p017",
+   "html": "<table><tr><td></td><td></td><td colspan=\"3\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td colspan=\"3\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td colspan=\"3\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td colspan=\"3\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td colspan=\"3\"></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">Rev. Date</td><td colspan=\"3\"></td><td>Prepared</td><td>Checked</td><td>Approved</td><td>Owner Approved</td></tr><tr><td colspan=\"9\">NUMALIGARH REFINERY LIMITED</td></tr><tr><td colspan=\"8\">PROJECT: EBMS Stream pipeline modification.</td><td>Scale: Not to scale</td></tr><tr><td colspan=\"8\">DRAWINGTITLE: Schematic layout for EBMS stream pipeline</td><td>Drg. Size: A3</td></tr><tr><td>Originator/Contractor</td><td>Project Code</td><td>Disc</td><td>Disc Code</td><td>Sequence Number</td><td>Rev.</td><td colspan=\"3\">Sheet</td></tr><tr><td></td><td>NRL-EBMS</td><td>MECH</td><td>M</td><td>01</td><td>01</td><td colspan=\"3\">01 of 01</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Rev. Date"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Prepared"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Checked"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Approved"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Owner Approved"
+     }
+    ],
+    [
+     {
+      "colspan": 9,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     }
+    ],
+    [
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "PROJECT: EBMS Stream pipeline modification."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Scale: Not to scale"
+     }
+    ],
+    [
+     {
+      "colspan": 8,
+      "rowspan": 1,
+      "text": "DRAWINGTITLE: Schematic layout for EBMS stream pipeline"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Drg. Size: A3"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Originator/Contractor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Project Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Disc"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Disc Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sequence Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rev."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Sheet"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL-EBMS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MECH"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "01 of 01"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "GENERALNOTES:\n1. ALL DIMENSIONS ARE IN MM\n2. PIPE MANUFACTURING STANDARD = API 5L GR.B\n3. RENDA AND REDUCED\n4. CONSTRUCTION: WELDED (AT SITE)\nCONSTRUCTION: WELDED (AT SITE)\nALL WEDS ARE TO BE CONTINUOUS WELD JOINTS\nPIPES TO BE CUT AS PER ACTUAL SITE\n\n\nB.O.Q FOR PIPES AND FITTINGS\nSl.No. | Material Description\n1 | AS PER DRAWING\n | \n\n\nREFERENCEDOCUMENTS\nDOCNO | DOCTITLE | REV.\n |  | \n |  | \n |  | \n |  | \n |  | \n |  | \n |  | \n |  | \nMODIFICATION LAYOUT #01\nMODIFICATION LAYOUT #02\n\nLEGEND:\nGATE VALVE\nREDUCER\nNEW A10A PIPE\nPIPE SUPPORT\nCHECK VALVE\nSTRAINER\nTECHNICAL DETAILS\n1. APPLICATION\n2. TYPE\n3. MODEL NO\n(for Tender purpose)\nonly\nMedian Cm. Bar\n21/104/2024\n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \nRev. Date |  | Prepared | Checked | Approved | Owner Approved\nNUMALIGARH REFINERY LIMITED\nPROJECT: EBMS Stream pipeline modification. | Scale: Not to scale\nDRAWINGTITLE: Schematic layout for EBMS stream pipeline | Drg. Size: A3\nOriginator/Contractor | Project Code | Disc | Disc Code | Sequence Number | Rev. | Sheet\n | NRL-EBMS | MECH | M | 01 | 01 | 01 of 01"
+}

@@ -1,0 +1,127 @@
+{
+ "answer_key": "87b7bbbf7523162b6d263f15d0d6b2a8d442c999ad18c68f80a130ede7a5d2ad",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    34.32,
+    102.0,
+    174.24,
+    120.48
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Table of Contents"
+  },
+  {
+   "bbox": [
+    33.12,
+    127.68,
+    577.2,
+    315.84
+   ],
+   "id": "p002",
+   "label": "content",
+   "order": 2,
+   "text": "Customer Contact Details ..... 2\nIntroduction to Bharti Airtel ..... 4\nBharti Airtel’s Internet Overview ..... 6\nRequirement Summary & Proposed Solution ..... 7\nAirtel Responsibilities & Scope ..... 8\nCustomer Responsibilities & Scope ..... 8\nNetwork Details ..... 9\nService Level Agreement – Internet Lease Line Services ..... 10\nCommercial Summary ..... Error! Bookmark not defined.\nAnnexure 1 ..... Error! Bookmark not defined."
+  },
+  {
+   "bbox": [
+    480.0,
+    54.72,
+    558.48,
+    90.0
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    471.36,
+    708.96,
+    517.44,
+    742.32
+   ],
+   "id": "p004",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "1842d33772c90f865052f4b1c6d316561ac13b5a20e5453ae05193ecc45e16c3",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    480.0,
+    54.72,
+    558.48,
+    90.0
+   ],
+   "label": "header_image",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    34.32,
+    102.0,
+    174.24,
+    120.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    33.12,
+    127.68,
+    577.2,
+    315.84
+   ],
+   "label": "content",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    471.36,
+    708.96,
+    517.44,
+    742.32
+   ],
+   "label": "footer_image",
+   "score": 0.62
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 68,
+ "page_id": "c5fbca510b61714a-p0068",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Table of Contents\nCustomer Contact Details ..... 2\nIntroduction to Bharti Airtel ..... 4\nBharti Airtel’s Internet Overview ..... 6\nRequirement Summary & Proposed Solution ..... 7\nAirtel Responsibilities & Scope ..... 8\nCustomer Responsibilities & Scope ..... 8\nNetwork Details ..... 9\nService Level Agreement – Internet Lease Line Services ..... 10\nCommercial Summary ..... Error! Bookmark not defined.\nAnnexure 1 ..... Error! Bookmark not defined.\n\n"
+}

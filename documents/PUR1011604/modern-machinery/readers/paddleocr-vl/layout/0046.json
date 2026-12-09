@@ -1,0 +1,825 @@
+{
+ "answer_key": "0511ae2e4c40022d9089434ae6d72cd6d5d2bf69f60dd4387d90739867b829b0",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    60.96,
+    85.67,
+    362.88,
+    114.94
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    494.88,
+    98.87,
+    568.08,
+    110.14
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Annexure 14.1"
+  },
+  {
+   "bbox": [
+    108.72,
+    116.14,
+    367.68,
+    135.1
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Engineers & Manufacturers (On Blader's Letterhead)"
+  },
+  {
+   "bbox": [
+    58.8,
+    124.3,
+    363.12,
+    175.18
+   ],
+   "id": "p004",
+   "label": "doc_title",
+   "order": 4,
+   "text": "ENGINEERS & MANUPAC (OR BLADE)\n(On Blade's Letterhead)\nTo, MSME & NSIC REGD. UNIT\nSPECIALIST IN MINING & INDUSTRIAL MACHINERIES\nSPECIALIST IN MINING & INDUSTRIAL MACHINERIES\nSPECIALIST IN MINING & INDUSTRIAL MACHINERIES\n& THEIR COMPONENTS ETC.\nNumalisank, Relinery, Ltd."
+  },
+  {
+   "bbox": [
+    428.4,
+    113.02,
+    546.24,
+    162.94
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "18, Netaji Subhas Road\n3rd Floor\nPost Box No. 290\nKolkata - 700 001"
+  },
+  {
+   "bbox": [
+    58.56,
+    168.94,
+    208.32,
+    193.65
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Numalisach Refiney\nNumalisach Azan"
+  },
+  {
+   "bbox": [
+    232.32,
+    206.85,
+    390.48,
+    220.05
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "Subject: Bid Security Declaration"
+  },
+  {
+   "bbox": [
+    54.96,
+    244.29,
+    141.12,
+    255.8
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": " $$ Dear Sir / Madam, $$ "
+  },
+  {
+   "bbox": [
+    59.28,
+    255.8,
+    599.04,
+    304.04
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "After examining / reviewing provisions of above referred tender documents (including all corrigendum/ Addenda), we\nM/s Modern Machinery M&A have submitted our Offer/ Bid no: MM/63/109/2026-28 dt 23/57\nWe, M/s Modern Machinery M&A hereby understand that, according to your conditions, we are\nsubmitting this Bid Security Declaration."
+  },
+  {
+   "bbox": [
+    59.28,
+    303.8,
+    562.56,
+    328.75
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "We understand that we will be put on holiday/ banning list (as per Holiday Listing Policy of Numaligarh Refinery Limited in this regard), if we are in breach of our obligation(s) as per following:"
+  },
+  {
+   "bbox": [
+    75.6,
+    328.75,
+    534.24,
+    340.27
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "1. We withdraw or amend our tender suo-moto after opening of bid & within the period of bid validity; or"
+  },
+  {
+   "bbox": [
+    76.08,
+    340.99,
+    513.6,
+    352.51
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "2. We impair or derogate from the tender in any respect within the period of validity of the tender; or"
+  },
+  {
+   "bbox": [
+    76.32,
+    352.51,
+    562.8,
+    376.27
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "3. We do not accept the 'arithmetical corrections' of our bid price during evaluation, as per provision of tender document; or"
+  },
+  {
+   "bbox": [
+    76.56,
+    376.99,
+    463.68,
+    389.22
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "4. We become successful bidder and fail to sign / accept the contract, if awarded to us; or"
+  },
+  {
+   "bbox": [
+    76.32,
+    389.22,
+    562.8,
+    413.46
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "5. We refuse or fail to furnish Contract Performance Security within the stipulated time as per tender / LOA or within the extended time allowed by NRL (if any); or"
+  },
+  {
+   "bbox": [
+    77.28,
+    413.94,
+    382.08,
+    425.46
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "6. We are found to have neglected / abandoned the LOA / contract; or"
+  },
+  {
+   "bbox": [
+    77.28,
+    425.94,
+    521.28,
+    438.18
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "7. We refuse or fail to execute the awarded Contract as per the terms and conditions of the Contract; or"
+  },
+  {
+   "bbox": [
+    77.52,
+    437.94,
+    543.6,
+    449.94
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "8. We are found to be having indulged in corrupt/fraudulent /collusive/coercive practice as per procedure; or"
+  },
+  {
+   "bbox": [
+    76.8,
+    450.9,
+    423.12,
+    462.65
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "9. We commit any breach of tender conditions during execution of the contract."
+  },
+  {
+   "bbox": [
+    59.52,
+    471.29,
+    563.76,
+    496.49
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "This declaration is valid till the validity of our offer and shall extend automatically if the bid validity date is extended from our side."
+  },
+  {
+   "bbox": [
+    59.28,
+    495.05,
+    362.16,
+    523.37
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "For & on behalf of M/s Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    60.96,
+    534.88,
+    283.68,
+    553.12
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Signature : A. K. Daman.\nName : A. K. Daman."
+  },
+  {
+   "bbox": [
+    60.24,
+    556.72,
+    118.32,
+    568.72
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "Designation"
+  },
+  {
+   "bbox": [
+    172.08,
+    556.96,
+    251.28,
+    568.48
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "Panmer"
+  },
+  {
+   "bbox": [
+    60.24,
+    569.44,
+    87.84,
+    580.0
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "Date"
+  },
+  {
+   "bbox": [
+    60.24,
+    580.96,
+    170.4,
+    593.92
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "Company Seal :"
+  },
+  {
+   "bbox": [
+    152.16,
+    493.61,
+    238.56,
+    579.76
+   ],
+   "id": "p027",
+   "label": "seal",
+   "order": 27,
+   "text": "A.K.D"
+  },
+  {
+   "bbox": [
+    178.8,
+    26.16,
+    243.6,
+    84.47
+   ],
+   "id": "p028",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    415.68,
+    41.27,
+    557.04,
+    84.71
+   ],
+   "id": "p029",
+   "label": "header",
+   "order": null,
+   "text": "Phone : 033 - 4005 3026\nMobile : 98301 45540\n    : 98317 13982\nE-mail : mm_mart@rediffmail.com"
+  },
+  {
+   "bbox": [
+    64.32,
+    58.55,
+    131.52,
+    84.47
+   ],
+   "id": "p030",
+   "label": "header",
+   "order": null,
+   "text": "Job Name\nNRL Tender No."
+  },
+  {
+   "bbox": [
+    239.04,
+    58.79,
+    382.56,
+    70.55
+   ],
+   "id": "p031",
+   "label": "header",
+   "order": null,
+   "text": "wheel Keys for Operation Department"
+  },
+  {
+   "bbox": [
+    445.2,
+    803.17,
+    587.76,
+    815.16
+   ],
+   "id": "p032",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 43 of 76"
+  },
+  {
+   "bbox": [
+    38.16,
+    804.85,
+    77.52,
+    815.64
+   ],
+   "id": "p033",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "de4507f39c9aeba5d5717673a44f4e3b4d3fbb40d9eb269fe6a19ad6ec1ff44f",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    65.04,
+    58.79,
+    108.0,
+    70.07
+   ],
+   "label": "header",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    64.32,
+    58.55,
+    131.52,
+    84.47
+   ],
+   "label": "header",
+   "score": 0.522
+  },
+  {
+   "bbox": [
+    178.8,
+    26.16,
+    243.6,
+    84.47
+   ],
+   "label": "header_image",
+   "score": 0.759
+  },
+  {
+   "bbox": [
+    239.04,
+    58.79,
+    382.56,
+    70.55
+   ],
+   "label": "header",
+   "score": 0.555
+  },
+  {
+   "bbox": [
+    415.68,
+    41.27,
+    557.04,
+    84.71
+   ],
+   "label": "header",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    417.12,
+    73.19,
+    556.56,
+    84.47
+   ],
+   "label": "header",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    60.96,
+    85.67,
+    362.88,
+    114.94
+   ],
+   "label": "doc_title",
+   "score": 0.663
+  },
+  {
+   "bbox": [
+    494.88,
+    98.87,
+    568.08,
+    110.14
+   ],
+   "label": "text",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    108.72,
+    116.14,
+    367.68,
+    135.1
+   ],
+   "label": "text",
+   "score": 0.363
+  },
+  {
+   "bbox": [
+    58.8,
+    124.3,
+    363.12,
+    175.18
+   ],
+   "label": "doc_title",
+   "score": 0.476
+  },
+  {
+   "bbox": [
+    428.4,
+    113.02,
+    546.24,
+    162.94
+   ],
+   "label": "text",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    58.56,
+    168.94,
+    208.32,
+    193.65
+   ],
+   "label": "text",
+   "score": 0.532
+  },
+  {
+   "bbox": [
+    232.32,
+    206.85,
+    390.48,
+    220.05
+   ],
+   "label": "paragraph_title",
+   "score": 0.548
+  },
+  {
+   "bbox": [
+    54.96,
+    244.29,
+    141.12,
+    255.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.691
+  },
+  {
+   "bbox": [
+    59.28,
+    255.8,
+    599.04,
+    304.04
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    59.28,
+    303.8,
+    562.56,
+    328.75
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    75.6,
+    328.75,
+    534.24,
+    340.27
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    76.08,
+    340.99,
+    513.6,
+    352.51
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    76.32,
+    352.51,
+    562.8,
+    376.27
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    76.56,
+    376.99,
+    463.68,
+    389.22
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    76.32,
+    389.22,
+    562.8,
+    413.46
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    77.28,
+    413.94,
+    382.08,
+    425.46
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    77.28,
+    425.94,
+    521.28,
+    438.18
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    77.52,
+    437.94,
+    543.6,
+    449.94
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    76.8,
+    450.9,
+    423.12,
+    462.65
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    59.52,
+    471.29,
+    563.76,
+    496.49
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    59.28,
+    495.05,
+    362.16,
+    523.37
+   ],
+   "label": "text",
+   "score": 0.784
+  },
+  {
+   "bbox": [
+    60.24,
+    532.96,
+    109.68,
+    544.48
+   ],
+   "label": "text",
+   "score": 0.627
+  },
+  {
+   "bbox": [
+    60.0,
+    544.96,
+    93.12,
+    556.0
+   ],
+   "label": "text",
+   "score": 0.714
+  },
+  {
+   "bbox": [
+    60.96,
+    534.88,
+    283.68,
+    553.12
+   ],
+   "label": "text",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    60.24,
+    556.72,
+    118.32,
+    568.72
+   ],
+   "label": "text",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    172.08,
+    556.96,
+    251.28,
+    568.48
+   ],
+   "label": "text",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    60.24,
+    569.44,
+    87.84,
+    580.0
+   ],
+   "label": "text",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    60.24,
+    580.96,
+    170.4,
+    593.92
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    38.16,
+    804.85,
+    77.52,
+    815.64
+   ],
+   "label": "footer",
+   "score": 0.727
+  },
+  {
+   "bbox": [
+    445.2,
+    803.17,
+    587.76,
+    815.16
+   ],
+   "label": "footer",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    152.16,
+    493.61,
+    238.56,
+    579.76
+   ],
+   "label": "seal",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    160.56,
+    539.2,
+    282.96,
+    554.56
+   ],
+   "label": "text",
+   "score": 0.499
+  },
+  {
+   "bbox": [
+    188.16,
+    541.6,
+    282.96,
+    553.36
+   ],
+   "label": "text",
+   "score": 0.438
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 46,
+ "page_id": "7605d34cd44d7082-p0046",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "Modern Machinery Mart\nAnnexure 14.1\nEngineers & Manufacturers (On Blader's Letterhead)\nENGINEERS & MANUPAC (OR BLADE)\n(On Blade's Letterhead)\nTo, MSME & NSIC REGD. UNIT\nSPECIALIST IN MINING & INDUSTRIAL MACHINERIES\nSPECIALIST IN MINING & INDUSTRIAL MACHINERIES\nSPECIALIST IN MINING & INDUSTRIAL MACHINERIES\n& THEIR COMPONENTS ETC.\nNumalisank, Relinery, Ltd.\n18, Netaji Subhas Road\n3rd Floor\nPost Box No. 290\nKolkata - 700 001\nNumalisach Refiney\nNumalisach Azan\nSubject: Bid Security Declaration\n $$ Dear Sir / Madam, $$ \nAfter examining / reviewing provisions of above referred tender documents (including all corrigendum/ Addenda), we\nM/s Modern Machinery M&A have submitted our Offer/ Bid no: MM/63/109/2026-28 dt 23/57\nWe, M/s Modern Machinery M&A hereby understand that, according to your conditions, we are\nsubmitting this Bid Security Declaration.\nWe understand that we will be put on holiday/ banning list (as per Holiday Listing Policy of Numaligarh Refinery Limited in this regard), if we are in breach of our obligation(s) as per following:\n1. We withdraw or amend our tender suo-moto after opening of bid & within the period of bid validity; or\n2. We impair or derogate from the tender in any respect within the period of validity of the tender; or\n3. We do not accept the 'arithmetical corrections' of our bid price during evaluation, as per provision of tender document; or\n4. We become successful bidder and fail to sign / accept the contract, if awarded to us; or\n5. We refuse or fail to furnish Contract Performance Security within the stipulated time as per tender / LOA or within the extended time allowed by NRL (if any); or\n6. We are found to have neglected / abandoned the LOA / contract; or\n7. We refuse or fail to execute the awarded Contract as per the terms and conditions of the Contract; or\n8. We are found to be having indulged in corrupt/fraudulent /collusive/coercive practice as per procedure; or\n9. We commit any breach of tender conditions during execution of the contract.\nThis declaration is valid till the validity of our offer and shall extend automatically if the bid validity date is extended from our side.\nFor & on behalf of M/s Modern Machinery Mart\nSignature : A. K. Daman.\nName : A. K. Daman.\nDesignation\nPanmer\nDate\nCompany Seal :\nA.K.D\n\nPhone : 033 - 4005 3026\nMobile : 98301 45540\n    : 98317 13982\nE-mail : mm_mart@rediffmail.com\nJob Name\nNRL Tender No.\nwheel Keys for Operation Department\nTender: PUR1011604 Page 43 of 76\nSys. Gen."
+}

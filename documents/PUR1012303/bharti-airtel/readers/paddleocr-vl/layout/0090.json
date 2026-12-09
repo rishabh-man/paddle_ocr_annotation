@@ -1,0 +1,1129 @@
+{
+ "answer_key": "4bc79578b88286d60d09182452d6e7d8725bcaf8db89856f22bf9bd5cc6c922f",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    97.44,
+    606.0,
+    248.16,
+    638.88
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "As per our report of even date\nFor Deloitte Haskins & Sells LLP\nChartered Accountants\n(Firm's Registration No: 117366W / W-100018)"
+  },
+  {
+   "bbox": [
+    95.76,
+    640.32,
+    187.2,
+    701.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Vijay Agarwal\nPartner\nMembership No: 094468"
+  },
+  {
+   "bbox": [
+    98.64,
+    710.88,
+    165.12,
+    725.76
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Date: May 14, 2024\nPlace: Gurugram, India"
+  },
+  {
+   "bbox": [
+    191.04,
+    641.52,
+    272.4,
+    722.16
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "Deloitte Haskins & Sells LLP"
+  },
+  {
+   "bbox": [
+    265.68,
+    601.68,
+    477.6,
+    644.64
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For and on behalf of the Board of Directors of Bharti Airtel Limited\nA"
+  },
+  {
+   "bbox": [
+    408.96,
+    640.08,
+    498.48,
+    719.04
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Gopal Vittar\nManaging Director & CEO\nDEN: 02291778\nPlace: Gurugram, India\nPankaj Tewari\nCompany Secretary\nPlace: Gurugram, India"
+  },
+  {
+   "bbox": [
+    471.36,
+    722.16,
+    548.4,
+    797.04
+   ],
+   "id": "p007",
+   "label": "seal",
+   "order": 7,
+   "text": "Bharti Airtel Limited\nBharti Airtel Limited\nBharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    461.04,
+    58.56,
+    495.36,
+    84.24
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    96.48,
+    74.4,
+    370.8,
+    108.24
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Limited\nStandalone Statement of Profit and Loss\n(All amounts are in millions of Indian Rupees; except per share data)"
+  },
+  {
+   "bbox": [
+    108.72,
+    135.84,
+    525.84,
+    548.64
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": " | Notes | For the year ended\nMarch 31, 2024 | March 31, 2023\nIncome |  |  | \nRevenue from operations | 23 | 941,198 | 847,201\nOther income | 24 | 13,901 | 26,338\n |  | 955,099 | 873,539\nExpenses |  |  | \nNetwork operating expenses | 25 | 200,593 | 183,857\nAccess charges |  | 41,115 | 41,318\nLicense fee / Spectrum charges |  | 88,403 | 87,925\nEmployee benefits expense | 26 | 21,760 | 19,664\nSales and marketing expenses | 27 | 52,423 | 46,383\nOther expenses | 28 | 31,742 | 30,067\n |  | 436,036 | 409,214\nProfit before depreciation, amortisation, finance costs, exceptional items and tax |  | 519,063 | 464,325\nDepreciation and amortisation expense | 29 | 291,085 | 263,550\nFinance costs | 30 | 144,054 | 145,318\nProfit before exceptional items and tax |  | 83,924 | 55,457\nExceptional items (net) | 31 | 12,763 | 42,764\nProfit before tax |  | 71,161 | 12,693\nTax expense / (credit) |  |  | \nCurrent tax | 11 | 4,738 | (178)\nDeferred tax | 11 | 16,541 | 13,767\n |  | 21,279 | 13,589\nProfit / (loss) for the year |  | 49,882 | (896)\nOther comprehensive income |  |  | \nItems not to be reclassified to profit or loss: |  |  | \n- Re-measurement loss on defined benefit plans | 26 | (160) | (123)\n- Tax credit | 11 | 40 | 31\nOther comprehensive loss for the year |  | (120) | (92)\nTotal comprehensive income / (loss) for the year |  | 49,762 | (988)\nEarnings / (loss) per share (Face value: Rs. 5 each) |  |  | \nBasic | 32 | 8.74 | (0.16)\nDiluted | 32 | 8.55 | (0.16)"
+  },
+  {
+   "bbox": [
+    97.2,
+    572.64,
+    437.76,
+    584.64
+   ],
+   "id": "p011",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "The accompanying notes 1 to 45 form an integral part of these Standalone Financial Statements."
+  },
+  {
+   "bbox": [
+    95.52,
+    599.52,
+    498.72,
+    728.4
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "9e1e2fc4072e7576fb0449420adf45416cf017545324decbd6b76962fd4ba500",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    96.48,
+    74.4,
+    370.8,
+    108.24
+   ],
+   "label": "header",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    461.04,
+    58.56,
+    495.36,
+    84.24
+   ],
+   "label": "header_image",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    108.72,
+    135.84,
+    525.84,
+    548.64
+   ],
+   "label": "table",
+   "score": 0.917
+  },
+  {
+   "bbox": [
+    97.2,
+    572.64,
+    437.76,
+    584.64
+   ],
+   "label": "vision_footnote",
+   "score": 0.687
+  },
+  {
+   "bbox": [
+    98.88,
+    606.48,
+    186.48,
+    614.16
+   ],
+   "label": "text",
+   "score": 0.5
+  },
+  {
+   "bbox": [
+    97.44,
+    606.0,
+    248.16,
+    638.88
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    98.64,
+    613.92,
+    198.24,
+    621.6
+   ],
+   "label": "text",
+   "score": 0.545
+  },
+  {
+   "bbox": [
+    98.64,
+    622.8,
+    175.44,
+    630.24
+   ],
+   "label": "text",
+   "score": 0.537
+  },
+  {
+   "bbox": [
+    98.64,
+    628.8,
+    247.68,
+    637.68
+   ],
+   "label": "text",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    95.52,
+    599.52,
+    498.72,
+    728.4
+   ],
+   "label": "image",
+   "score": 0.576
+  },
+  {
+   "bbox": [
+    95.76,
+    640.32,
+    187.2,
+    701.52
+   ],
+   "label": "text",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    98.64,
+    684.96,
+    168.96,
+    706.08
+   ],
+   "label": "text",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    98.64,
+    710.88,
+    165.12,
+    725.76
+   ],
+   "label": "text",
+   "score": 0.468
+  },
+  {
+   "bbox": [
+    191.04,
+    641.52,
+    272.4,
+    722.16
+   ],
+   "label": "seal",
+   "score": 0.414
+  },
+  {
+   "bbox": [
+    265.68,
+    601.68,
+    477.6,
+    644.64
+   ],
+   "label": "text",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    417.12,
+    643.68,
+    498.0,
+    671.52
+   ],
+   "label": "text",
+   "score": 0.394
+  },
+  {
+   "bbox": [
+    408.96,
+    640.08,
+    498.48,
+    719.04
+   ],
+   "label": "text",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    417.6,
+    690.0,
+    482.4,
+    714.0
+   ],
+   "label": "text",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    417.84,
+    711.6,
+    482.88,
+    719.28
+   ],
+   "label": "text",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    471.36,
+    722.16,
+    548.4,
+    797.04
+   ],
+   "label": "seal",
+   "score": 0.947
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 90,
+ "page_id": "c5fbca510b61714a-p0090",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    108.72,
+    135.84,
+    525.84,
+    548.64
+   ],
+   "block": "p010",
+   "html": "<table><tr><td rowspan=\"2\"></td><td rowspan=\"2\">Notes</td><td colspan=\"2\">For the year ended</td></tr><tr><td>March 31, 2024</td><td>March 31, 2023</td></tr><tr><td>Income</td><td></td><td></td><td></td></tr><tr><td>Revenue from operations</td><td>23</td><td>941,198</td><td>847,201</td></tr><tr><td>Other income</td><td>24</td><td>13,901</td><td>26,338</td></tr><tr><td></td><td></td><td>955,099</td><td>873,539</td></tr><tr><td>Expenses</td><td></td><td></td><td></td></tr><tr><td>Network operating expenses</td><td>25</td><td>200,593</td><td>183,857</td></tr><tr><td>Access charges</td><td></td><td>41,115</td><td>41,318</td></tr><tr><td>License fee / Spectrum charges</td><td></td><td>88,403</td><td>87,925</td></tr><tr><td>Employee benefits expense</td><td>26</td><td>21,760</td><td>19,664</td></tr><tr><td>Sales and marketing expenses</td><td>27</td><td>52,423</td><td>46,383</td></tr><tr><td>Other expenses</td><td>28</td><td>31,742</td><td>30,067</td></tr><tr><td></td><td></td><td>436,036</td><td>409,214</td></tr><tr><td>Profit before depreciation, amortisation, finance costs, exceptional items and tax</td><td></td><td>519,063</td><td>464,325</td></tr><tr><td>Depreciation and amortisation expense</td><td>29</td><td>291,085</td><td>263,550</td></tr><tr><td>Finance costs</td><td>30</td><td>144,054</td><td>145,318</td></tr><tr><td>Profit before exceptional items and tax</td><td></td><td>83,924</td><td>55,457</td></tr><tr><td>Exceptional items (net)</td><td>31</td><td>12,763</td><td>42,764</td></tr><tr><td>Profit before tax</td><td></td><td>71,161</td><td>12,693</td></tr><tr><td>Tax expense / (credit)</td><td></td><td></td><td></td></tr><tr><td>Current tax</td><td>11</td><td>4,738</td><td>(178)</td></tr><tr><td>Deferred tax</td><td>11</td><td>16,541</td><td>13,767</td></tr><tr><td></td><td></td><td>21,279</td><td>13,589</td></tr><tr><td>Profit / (loss) for the year</td><td></td><td>49,882</td><td>(896)</td></tr><tr><td>Other comprehensive income</td><td></td><td></td><td></td></tr><tr><td>Items not to be reclassified to profit or loss:</td><td></td><td></td><td></td></tr><tr><td>- Re-measurement loss on defined benefit plans</td><td>26</td><td>(160)</td><td>(123)</td></tr><tr><td>- Tax credit</td><td>11</td><td>40</td><td>31</td></tr><tr><td>Other comprehensive loss for the year</td><td></td><td>(120)</td><td>(92)</td></tr><tr><td>Total comprehensive income / (loss) for the year</td><td></td><td>49,762</td><td>(988)</td></tr><tr><td>Earnings / (loss) per share (Face value: Rs. 5 each)</td><td></td><td></td><td></td></tr><tr><td>Basic</td><td>32</td><td>8.74</td><td>(0.16)</td></tr><tr><td>Diluted</td><td>32</td><td>8.55</td><td>(0.16)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Notes"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "For the year ended"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Revenue from operations"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "941,198"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "847,201"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,901"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26,338"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "955,099"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "873,539"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Network operating expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200,593"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "183,857"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41,115"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41,318"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "License fee / Spectrum charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "88,403"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "87,925"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Employee benefits expense"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,760"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19,664"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sales and marketing expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52,423"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46,383"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,742"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30,067"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "436,036"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "409,214"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before depreciation, amortisation, finance costs, exceptional items and tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "519,063"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "464,325"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation and amortisation expense"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "291,085"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "263,550"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Finance costs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "144,054"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "145,318"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before exceptional items and tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "83,924"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "55,457"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Exceptional items (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,763"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,764"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "71,161"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,693"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax expense / (credit)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,738"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(178)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deferred tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,541"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,767"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,279"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,589"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit / (loss) for the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,882"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(896)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other comprehensive income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Items not to be reclassified to profit or loss:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Re-measurement loss on defined benefit plans"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(160)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(123)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Tax credit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other comprehensive loss for the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(120)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(92)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total comprehensive income / (loss) for the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,762"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(988)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Earnings / (loss) per share (Face value: Rs. 5 each)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Basic"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8.74"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(0.16)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Diluted"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8.55"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(0.16)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "As per our report of even date\nFor Deloitte Haskins & Sells LLP\nChartered Accountants\n(Firm's Registration No: 117366W / W-100018)\nVijay Agarwal\nPartner\nMembership No: 094468\nDate: May 14, 2024\nPlace: Gurugram, India\nDeloitte Haskins & Sells LLP\nFor and on behalf of the Board of Directors of Bharti Airtel Limited\nA\nGopal Vittar\nManaging Director & CEO\nDEN: 02291778\nPlace: Gurugram, India\nPankaj Tewari\nCompany Secretary\nPlace: Gurugram, India\nBharti Airtel Limited\nBharti Airtel Limited\nBharti Airtel Limited\n\nBharti Airtel Limited\nStandalone Statement of Profit and Loss\n(All amounts are in millions of Indian Rupees; except per share data)\n | Notes | For the year ended\nMarch 31, 2024 | March 31, 2023\nIncome |  |  | \nRevenue from operations | 23 | 941,198 | 847,201\nOther income | 24 | 13,901 | 26,338\n |  | 955,099 | 873,539\nExpenses |  |  | \nNetwork operating expenses | 25 | 200,593 | 183,857\nAccess charges |  | 41,115 | 41,318\nLicense fee / Spectrum charges |  | 88,403 | 87,925\nEmployee benefits expense | 26 | 21,760 | 19,664\nSales and marketing expenses | 27 | 52,423 | 46,383\nOther expenses | 28 | 31,742 | 30,067\n |  | 436,036 | 409,214\nProfit before depreciation, amortisation, finance costs, exceptional items and tax |  | 519,063 | 464,325\nDepreciation and amortisation expense | 29 | 291,085 | 263,550\nFinance costs | 30 | 144,054 | 145,318\nProfit before exceptional items and tax |  | 83,924 | 55,457\nExceptional items (net) | 31 | 12,763 | 42,764\nProfit before tax |  | 71,161 | 12,693\nTax expense / (credit) |  |  | \nCurrent tax | 11 | 4,738 | (178)\nDeferred tax | 11 | 16,541 | 13,767\n |  | 21,279 | 13,589\nProfit / (loss) for the year |  | 49,882 | (896)\nOther comprehensive income |  |  | \nItems not to be reclassified to profit or loss: |  |  | \n- Re-measurement loss on defined benefit plans | 26 | (160) | (123)\n- Tax credit | 11 | 40 | 31\nOther comprehensive loss for the year |  | (120) | (92)\nTotal comprehensive income / (loss) for the year |  | 49,762 | (988)\nEarnings / (loss) per share (Face value: Rs. 5 each) |  |  | \nBasic | 32 | 8.74 | (0.16)\nDiluted | 32 | 8.55 | (0.16)\nThe accompanying notes 1 to 45 form an integral part of these Standalone Financial Statements.\n"
+}

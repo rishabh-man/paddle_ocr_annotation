@@ -1,0 +1,446 @@
+{
+ "answer_key": "09b7385fefe6f6cb953031f48f5ac3e9a6a3d5b53e8131784239aec48fce4b85",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    41.75,
+    34.32,
+    542.03,
+    59.28
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Job Name : Piping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)"
+  },
+  {
+   "bbox": [
+    39.35,
+    58.8,
+    191.24,
+    71.04
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NRL Tender No. : PUR1011848"
+  },
+  {
+   "bbox": [
+    497.4,
+    74.16,
+    560.75,
+    87.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Annexure 2"
+  },
+  {
+   "bbox": [
+    258.9,
+    87.6,
+    335.92,
+    101.76
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bidder Details"
+  },
+  {
+   "bbox": [
+    35.27,
+    112.8,
+    552.11,
+    710.13
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Name of the Bidder | B Boruah Construction\nAddress- Registered Office (& website, if available) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nContact Person for bid | Name & designation: Binod Baruah , Proprietor Email ID: binodboruah1969@gmail.com Mobile: 9954382216\nNature of Business | Contract\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Proprietorship\nNRL Vendor Code | (if available)\nPAN | (mandatory #) ACQPB2050F\nGSTN | (if registered #) 18ACQPB2050F1ZX\nCIN | (if available #)\nPF regn. | (if registered #) NETSK3127948000\nESIC regn. | (if registered #) 43000763590001099\nBANK A/C & IFSC | (##)\nUDYAM (MSME) | No. : UDYAM-AS-12-0000711 (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: Binod Baruah , Proprietor Date: 20-06-2026 Place : Telgaram (SIGNATURE)"
+  },
+  {
+   "bbox": [
+    34.07,
+    711.09,
+    176.6,
+    736.77
+   ],
+   "id": "p006",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "## Attach copy\n## Attach cancelled cheque copy"
+  },
+  {
+   "bbox": [
+    372.39,
+    728.85,
+    501.0,
+    776.61
+   ],
+   "id": "p007",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "7a04d65ac521c1ff8ed1c0638ef6c609c03d98054e00562299b7ff9d7e1b337e",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    39.35,
+    35.76,
+    83.5,
+    47.76
+   ],
+   "label": "header",
+   "score": 0.545
+  },
+  {
+   "bbox": [
+    41.75,
+    34.32,
+    542.03,
+    59.28
+   ],
+   "label": "text",
+   "score": 0.587
+  },
+  {
+   "bbox": [
+    116.13,
+    34.32,
+    541.31,
+    58.8
+   ],
+   "label": "header",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    39.35,
+    58.8,
+    191.24,
+    71.04
+   ],
+   "label": "text",
+   "score": 0.801
+  },
+  {
+   "bbox": [
+    497.4,
+    74.16,
+    560.75,
+    87.84
+   ],
+   "label": "text",
+   "score": 0.803
+  },
+  {
+   "bbox": [
+    258.9,
+    87.6,
+    335.92,
+    101.76
+   ],
+   "label": "figure_title",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    35.27,
+    112.8,
+    552.11,
+    710.13
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    34.31,
+    710.61,
+    96.46,
+    722.37
+   ],
+   "label": "text",
+   "score": 0.514
+  },
+  {
+   "bbox": [
+    34.07,
+    711.09,
+    176.6,
+    736.77
+   ],
+   "label": "vision_footnote",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    34.55,
+    721.41,
+    176.36,
+    736.29
+   ],
+   "label": "text",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    372.15,
+    729.33,
+    498.6,
+    750.45
+   ],
+   "label": "footer",
+   "score": 0.465
+  },
+  {
+   "bbox": [
+    372.39,
+    728.85,
+    501.0,
+    776.61
+   ],
+   "label": "footer_image",
+   "score": 0.595
+  },
+  {
+   "bbox": [
+    428.3,
+    741.81,
+    500.76,
+    775.65
+   ],
+   "label": "footer_image",
+   "score": 0.475
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 43,
+ "page_id": "ce8bcfc7c4a76e97-p0043",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    35.27,
+    112.8,
+    552.11,
+    710.13
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Name of the Bidder</td><td>B Boruah Construction</td></tr><tr><td>Address- Registered Office (&amp; website, if available)</td><td>Telgaram,P.O-Kanaighat, Assam PIN: 785699</td></tr><tr><td>Address- Place of business (Office from where GST invoice will be raised if different from above)</td><td>Telgaram,P.O-Kanaighat, Assam PIN: 785699</td></tr><tr><td>Contact Person for bid</td><td>Name &amp; designation: Binod Baruah , Proprietor Email ID: binodboruah1969@gmail.com Mobile: 9954382216</td></tr><tr><td>Nature of Business</td><td>Contract</td></tr><tr><td>Constitution / Legal status</td><td>(Prop. / Co./PSU/Govt etc.) Proprietorship</td></tr><tr><td>NRL Vendor Code</td><td>(if available)</td></tr><tr><td>PAN</td><td>(mandatory #) ACQPB2050F</td></tr><tr><td>GSTN</td><td>(if registered #) 18ACQPB2050F1ZX</td></tr><tr><td>CIN</td><td>(if available #)</td></tr><tr><td>PF regn.</td><td>(if registered #) NETSK3127948000</td></tr><tr><td>ESIC regn.</td><td>(if registered #) 43000763590001099</td></tr><tr><td>BANK A/C &amp; IFSC</td><td>(##)</td></tr><tr><td>UDYAM (MSME)</td><td>No. : UDYAM-AS-12-0000711 (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐</td></tr><tr><td>Authorised Signatory / Attorney</td><td>Name &amp; designation: Binod Baruah , Proprietor Date: 20-06-2026 Place : Telgaram (SIGNATURE)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Bidder"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B Boruah Construction"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Registered Office (& website, if available)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Telgaram,P.O-Kanaighat, Assam PIN: 785699"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Place of business (Office from where GST invoice will be raised if different from above)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Telgaram,P.O-Kanaighat, Assam PIN: 785699"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person for bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: Binod Baruah , Proprietor Email ID: binodboruah1969@gmail.com Mobile: 9954382216"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution / Legal status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Prop. / Co./PSU/Govt etc.) Proprietorship"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL Vendor Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(mandatory #) ACQPB2050F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) 18ACQPB2050F1ZX"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) NETSK3127948000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESIC regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) 43000763590001099"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BANK A/C & IFSC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(##)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM (MSME)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. : UDYAM-AS-12-0000711 (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Authorised Signatory / Attorney"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: Binod Baruah , Proprietor Date: 20-06-2026 Place : Telgaram (SIGNATURE)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Job Name : Piping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)\nNRL Tender No. : PUR1011848\nAnnexure 2\nBidder Details\nName of the Bidder | B Boruah Construction\nAddress- Registered Office (& website, if available) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | Telgaram,P.O-Kanaighat, Assam PIN: 785699\nContact Person for bid | Name & designation: Binod Baruah , Proprietor Email ID: binodboruah1969@gmail.com Mobile: 9954382216\nNature of Business | Contract\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Proprietorship\nNRL Vendor Code | (if available)\nPAN | (mandatory #) ACQPB2050F\nGSTN | (if registered #) 18ACQPB2050F1ZX\nCIN | (if available #)\nPF regn. | (if registered #) NETSK3127948000\nESIC regn. | (if registered #) 43000763590001099\nBANK A/C & IFSC | (##)\nUDYAM (MSME) | No. : UDYAM-AS-12-0000711 (if available #) Micro ☑ / Small ☐ / Medium ☐ Service ☑ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: Binod Baruah , Proprietor Date: 20-06-2026 Place : Telgaram (SIGNATURE)\n## Attach copy\n## Attach cancelled cheque copy\n"
+}

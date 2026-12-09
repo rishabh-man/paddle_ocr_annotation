@@ -1,0 +1,145 @@
+{
+ "answer_key": "6a05e160a224bb81abb45a25c80025764df573530b2dbf78e0ca0fd71dab18f9",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    334.93,
+    756.82,
+    418.9,
+    836.0
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "83311\n82507\n78472\n7514"
+  },
+  {
+   "bbox": [
+    2.88,
+    20.88,
+    563.33,
+    802.89
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "Description"
+  },
+  {
+   "bbox": [
+    472.64,
+    796.17,
+    557.57,
+    825.68
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "Propener\nMia Dipak Kumar Daka\nPurabangla, Lekbulan\nIdakhat Aitam - Tata"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "eda4da11bf4453d77ce18da564cb8daa12b0140851fe1810698b76a98e4500fe",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    2.88,
+    20.88,
+    563.33,
+    802.89
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    334.93,
+    756.82,
+    418.9,
+    836.0
+   ],
+   "label": "seal",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    499.27,
+    794.97,
+    534.3,
+    804.81
+   ],
+   "label": "footer",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    472.64,
+    796.17,
+    557.57,
+    825.68
+   ],
+   "label": "footer",
+   "score": 0.723
+  },
+  {
+   "bbox": [
+    469.52,
+    816.32,
+    557.57,
+    826.64
+   ],
+   "label": "footer",
+   "score": 0.31
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 50,
+ "page_id": "85999b0380b67fee-p0050",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    2.88,
+    20.88,
+    563.33,
+    802.89
+   ],
+   "block": "p002",
+   "html": "<table><tr><td colspan=\"5\">Description</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Description"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "83311\n82507\n78472\n7514\nDescription\nPropener\nMia Dipak Kumar Daka\nPurabangla, Lekbulan\nIdakhat Aitam - Tata"
+}

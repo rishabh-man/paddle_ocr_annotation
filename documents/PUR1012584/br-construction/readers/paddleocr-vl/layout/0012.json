@@ -1,0 +1,259 @@
+{
+ "answer_key": "00c29d9304890bc1c83c23d96009bb7ca346b40e327af727ee4b59975816061d",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    34.32,
+    78.48,
+    454.08,
+    168.48
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "16)(a) That the partner wishing to retire from the partnership shall give at least three months notice of his intention to do the order and the continuing partner shall have the right to absorb the interest of the retiring partner or to induct fresh partners. The interest of the retiring partner shall be valued in accordance with the relevant provisions of the Indian Partnership Act, except that the Stock in Trade shall be valued at cost and there shall be no value for any goodwill.\n(b) That in case of death of any partner, the Partnership business shall not stand dissolved, ispo facto and the same shall be carried on by the surviving partner/s along with the heirs and representatives of the deceased partner, if they so agree and desire, and in case they do not so agree and desire, the deceased partner shall be deemed to have retired and provision of the clause (16) above will apply.\n17) That the firm shall be entitled to take loans and advances from bank or banks, company or companies, financial corporation and such other source or sources as may be found necessary and convenient and available, for the purpose of its business and the managing partner is authorized to enter into any such agreement as required by the firm."
+  },
+  {
+   "bbox": [
+    47.52,
+    178.32,
+    453.84,
+    256.08
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": ""
+  },
+  {
+   "bbox": [
+    28.56,
+    265.68,
+    454.56,
+    342.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    28.8,
+    352.32,
+    453.84,
+    427.44
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "18) That every one of the partners shall be just and faithful to the other in all matters relating to the said partnership and shall at all times give to the other a just and faithful account of the same without any concealment or suppression and shall also upon every reasonable request, furnish a full and correct explanation thereof to the other."
+  },
+  {
+   "bbox": [
+    28.8,
+    439.44,
+    453.36,
+    485.28
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "19) That none of the said partners shall without the consent of the employ any money or goods or effects belonging to the said partnership or engage the credit thereof in any matter or thing except upon account of and for the said partnership."
+  },
+  {
+   "bbox": [
+    27.12,
+    526.08,
+    453.36,
+    571.92
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "20) That none of the said partners shall lend any money or deliver up on credit any of the goods belonging to the partnership to the any person whom the other by notice in writing has forbidden him to trust."
+  },
+  {
+   "bbox": [
+    26.4,
+    583.44,
+    453.36,
+    630.72
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "21) That none of the partners shall without the consent of the others be entitled to release or compound any debt or right due or belonging to or any action brought by the said partnership."
+  },
+  {
+   "bbox": [
+    22.8,
+    640.8,
+    453.6,
+    701.52
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "22) That the partners shall be just and faithful to one another and shall not do anything or suffer anything to be done to the prejudice of the firm and each of them shall indemnify the firm for the loss caused to it by his fraud or willful neglect in the conduct of the firm."
+  },
+  {
+   "bbox": [
+    450.72,
+    83.04,
+    500.4,
+    266.88
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    190.08,
+    719.52,
+    304.8,
+    768.0
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "279c043a492686924bc00c63eb671352026f6b4b55c1307f140f59ac97c19863",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    450.72,
+    83.04,
+    500.4,
+    266.88
+   ],
+   "label": "image",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    34.32,
+    78.48,
+    454.08,
+    168.48
+   ],
+   "label": "text",
+   "score": 0.995
+  },
+  {
+   "bbox": [
+    47.52,
+    178.32,
+    453.84,
+    256.08
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    28.56,
+    265.68,
+    454.56,
+    342.48
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    28.8,
+    352.32,
+    453.84,
+    427.44
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    28.8,
+    439.44,
+    453.36,
+    485.28
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    27.12,
+    526.08,
+    453.36,
+    571.92
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    26.4,
+    583.44,
+    453.36,
+    630.72
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    22.8,
+    640.8,
+    453.6,
+    701.52
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    190.08,
+    719.52,
+    304.8,
+    768.0
+   ],
+   "label": "image",
+   "score": 0.47
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 12,
+ "page_id": "8da967d430e3c03d-p0012",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "16)(a) That the partner wishing to retire from the partnership shall give at least three months notice of his intention to do the order and the continuing partner shall have the right to absorb the interest of the retiring partner or to induct fresh partners. The interest of the retiring partner shall be valued in accordance with the relevant provisions of the Indian Partnership Act, except that the Stock in Trade shall be valued at cost and there shall be no value for any goodwill.\n(b) That in case of death of any partner, the Partnership business shall not stand dissolved, ispo facto and the same shall be carried on by the surviving partner/s along with the heirs and representatives of the deceased partner, if they so agree and desire, and in case they do not so agree and desire, the deceased partner shall be deemed to have retired and provision of the clause (16) above will apply.\n17) That the firm shall be entitled to take loans and advances from bank or banks, company or companies, financial corporation and such other source or sources as may be found necessary and convenient and available, for the purpose of its business and the managing partner is authorized to enter into any such agreement as required by the firm.\n\n\n18) That every one of the partners shall be just and faithful to the other in all matters relating to the said partnership and shall at all times give to the other a just and faithful account of the same without any concealment or suppression and shall also upon every reasonable request, furnish a full and correct explanation thereof to the other.\n19) That none of the said partners shall without the consent of the employ any money or goods or effects belonging to the said partnership or engage the credit thereof in any matter or thing except upon account of and for the said partnership.\n20) That none of the said partners shall lend any money or deliver up on credit any of the goods belonging to the partnership to the any person whom the other by notice in writing has forbidden him to trust.\n21) That none of the partners shall without the consent of the others be entitled to release or compound any debt or right due or belonging to or any action brought by the said partnership.\n22) That the partners shall be just and faithful to one another and shall not do anything or suffer anything to be done to the prejudice of the firm and each of them shall indemnify the firm for the loss caused to it by his fraud or willful neglect in the conduct of the firm.\n\n"
+}

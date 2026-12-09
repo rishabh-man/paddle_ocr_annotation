@@ -1,0 +1,477 @@
+{
+ "answer_key": "147f726746c2f4b35d6788db6620233ec8f324be2759ff6b1b1204dc3e6c05cb",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    83.28,
+    181.44,
+    516.0,
+    204.24
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INDEPENDENT AUDITOR'S REPORT ON AUDIT OF QUARTERLY AND ANNUAL STANDALONE FINANCIAL RESULTS"
+  },
+  {
+   "bbox": [
+    84.24,
+    213.6,
+    246.0,
+    225.12
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "TO THE BOARD OF DIRECTORS OF"
+  },
+  {
+   "bbox": [
+    84.24,
+    225.12,
+    205.44,
+    235.68
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "i\nBHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    84.24,
+    246.24,
+    124.32,
+    257.76
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Opinion"
+  },
+  {
+   "bbox": [
+    83.28,
+    264.96,
+    516.24,
+    320.64
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "We have audited the accompanying Statement of Audited Standalone Financial Results for the quarter and year ended March 31, 2025 of BHARTI AIRTEL LIMITED (\"the Company\"), (\"the Standalone Financial Results\"), being submitted by the Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (\"the LODR Regulations\")."
+  },
+  {
+   "bbox": [
+    83.52,
+    326.64,
+    514.8,
+    348.96
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "In our opinion and to the best of our information and according to the explanations given to us, the Standalone Financial Results:"
+  },
+  {
+   "bbox": [
+    100.32,
+    355.44,
+    474.0,
+    367.68
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "(i) are presented in accordance with the requirements of the LODR Regulations; and"
+  },
+  {
+   "bbox": [
+    100.08,
+    376.8,
+    515.76,
+    453.84
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "(ii) give a true and fair view in conformity with the recognition and measurement principles laid down in the Indian Accounting Standards as notified by the Ministry of Corporate Affairs ('MCA') under Section 133 of the Companies Act, 2013 (\"Act\"), read together with Rule 3 of the Companies (Indian Accounting Standards) Rules, 2015 (as amended from time to time) (\"Ind AS \") and other accounting principles generally accepted in India of the net profit and other comprehensive income and other financial information of the Company for the quarter and year ended March 31, 2025."
+  },
+  {
+   "bbox": [
+    83.76,
+    471.12,
+    166.56,
+    482.4
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "Basis for Opinion"
+  },
+  {
+   "bbox": [
+    82.8,
+    489.6,
+    515.76,
+    587.76
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "We conducted our audit in accordance with the Standards on Auditing (\"SAs\") specified under Section 143(10) of the Act. Our responsibilities under those Standards are further described in Auditor's Responsibilities for Audit of the Standalone Financial Results section of our report below. We are independent of the Company in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India (\"ICAI\") together with the ethical requirements that are relevant to our audit of the Standalone Financial Results under the provisions of the Act and the Rules thereunder, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the ICAI's Code of Ethics. We believe that the audit evidence obtained by us is sufficient and appropriate to provide a basis for our audit opinion."
+  },
+  {
+   "bbox": [
+    82.56,
+    594.0,
+    514.56,
+    616.8
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "Management’s and Those Charged with Governance’s Responsibilities for the Standalone Financial Results"
+  },
+  {
+   "bbox": [
+    82.32,
+    623.04,
+    515.04,
+    700.32
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "This Standalone Financial Results are the responsibility of the Company's management and have been approved by the Board of Directors for issuance. The Standalone Financial Results have been compiled from the related Audited Standalone Financial Statements for the year ended March 31, 2025, the Audited Interim Condensed Standalone Financial Statements for the quarter and nine months ended December 31, 2024 and the Audited Standalone Financial Results for the quarter and year ended March 31, 2024. This responsibility includes the preparation and presentation of the Standalone Financial Results that give a true and fair view of the net profit/(loss) and other comprehensive income/(loss)"
+  },
+  {
+   "bbox": [
+    265.2,
+    690.48,
+    343.92,
+    759.84
+   ],
+   "id": "p013",
+   "label": "seal",
+   "order": 13,
+   "text": "Airtel Limited\nGupw"
+  },
+  {
+   "bbox": [
+    377.28,
+    699.12,
+    461.04,
+    774.48
+   ],
+   "id": "p014",
+   "label": "seal",
+   "order": 14,
+   "text": "Chartered\nAcountr"
+  },
+  {
+   "bbox": [
+    60.96,
+    37.2,
+    239.28,
+    77.52
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "Deloitte\nHaskins & Sells LLP"
+  },
+  {
+   "bbox": [
+    439.92,
+    37.92,
+    518.4,
+    97.44
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "Chartered Accountants\n7th Floor Building 10\nTower B\nDLF Cyber City Complex\nDLF City Phase II\nGurugram-122 002\nHaryana, India"
+  },
+  {
+   "bbox": [
+    440.64,
+    102.24,
+    511.2,
+    120.72
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "Tel: +91 124 679 2000\nFax: +91 124 679 2012"
+  },
+  {
+   "bbox": [
+    469.2,
+    718.32,
+    514.08,
+    728.4
+   ],
+   "id": "p018",
+   "label": "number",
+   "order": null,
+   "text": "Page 1 of 3"
+  },
+  {
+   "bbox": [
+    60.96,
+    734.88,
+    511.44,
+    758.16
+   ],
+   "id": "p019",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: One International Center, Tower 3, 31st floor, Senapati Bapat Marg, Elphinstone Road (West), Mం�at Road, Manarashtra, India.\nDeloitte Haskins & Sells LLP is registered with Limited Liability having LLP identification No: AAB-8737"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "62ca94c0c049f5c02715458f5dc6575e08c95ffa82c8d199877adb8865c93fff",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    62.16,
+    37.44,
+    139.44,
+    56.4
+   ],
+   "label": "header",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    60.96,
+    37.2,
+    239.28,
+    77.52
+   ],
+   "label": "header",
+   "score": 0.848
+  },
+  {
+   "bbox": [
+    61.44,
+    57.12,
+    239.28,
+    77.28
+   ],
+   "label": "header",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    439.92,
+    37.92,
+    518.4,
+    97.44
+   ],
+   "label": "header",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    440.64,
+    102.24,
+    511.2,
+    120.72
+   ],
+   "label": "header",
+   "score": 0.679
+  },
+  {
+   "bbox": [
+    83.28,
+    181.44,
+    516.0,
+    204.24
+   ],
+   "label": "doc_title",
+   "score": 0.751
+  },
+  {
+   "bbox": [
+    84.24,
+    213.6,
+    246.0,
+    225.12
+   ],
+   "label": "text",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    84.24,
+    225.12,
+    205.44,
+    235.68
+   ],
+   "label": "text",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    84.24,
+    246.24,
+    124.32,
+    257.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    83.28,
+    264.96,
+    516.24,
+    320.64
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    83.52,
+    326.64,
+    514.8,
+    348.96
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    100.32,
+    355.44,
+    474.0,
+    367.68
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    100.08,
+    376.8,
+    515.76,
+    453.84
+   ],
+   "label": "text",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    83.76,
+    471.12,
+    166.56,
+    482.4
+   ],
+   "label": "paragraph_title",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    82.8,
+    489.6,
+    515.76,
+    587.76
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    82.56,
+    594.0,
+    514.56,
+    616.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.751
+  },
+  {
+   "bbox": [
+    82.32,
+    623.04,
+    515.04,
+    700.32
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    265.2,
+    690.48,
+    343.92,
+    759.84
+   ],
+   "label": "seal",
+   "score": 0.527
+  },
+  {
+   "bbox": [
+    469.2,
+    718.32,
+    514.08,
+    728.4
+   ],
+   "label": "number",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    60.96,
+    734.88,
+    511.44,
+    758.16
+   ],
+   "label": "footer",
+   "score": 0.758
+  },
+  {
+   "bbox": [
+    377.28,
+    699.12,
+    461.04,
+    774.48
+   ],
+   "label": "seal",
+   "score": 0.925
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 103,
+ "page_id": "c5fbca510b61714a-p0103",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "INDEPENDENT AUDITOR'S REPORT ON AUDIT OF QUARTERLY AND ANNUAL STANDALONE FINANCIAL RESULTS\nTO THE BOARD OF DIRECTORS OF\ni\nBHARTI AIRTEL LIMITED\nOpinion\nWe have audited the accompanying Statement of Audited Standalone Financial Results for the quarter and year ended March 31, 2025 of BHARTI AIRTEL LIMITED (\"the Company\"), (\"the Standalone Financial Results\"), being submitted by the Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (\"the LODR Regulations\").\nIn our opinion and to the best of our information and according to the explanations given to us, the Standalone Financial Results:\n(i) are presented in accordance with the requirements of the LODR Regulations; and\n(ii) give a true and fair view in conformity with the recognition and measurement principles laid down in the Indian Accounting Standards as notified by the Ministry of Corporate Affairs ('MCA') under Section 133 of the Companies Act, 2013 (\"Act\"), read together with Rule 3 of the Companies (Indian Accounting Standards) Rules, 2015 (as amended from time to time) (\"Ind AS \") and other accounting principles generally accepted in India of the net profit and other comprehensive income and other financial information of the Company for the quarter and year ended March 31, 2025.\nBasis for Opinion\nWe conducted our audit in accordance with the Standards on Auditing (\"SAs\") specified under Section 143(10) of the Act. Our responsibilities under those Standards are further described in Auditor's Responsibilities for Audit of the Standalone Financial Results section of our report below. We are independent of the Company in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India (\"ICAI\") together with the ethical requirements that are relevant to our audit of the Standalone Financial Results under the provisions of the Act and the Rules thereunder, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the ICAI's Code of Ethics. We believe that the audit evidence obtained by us is sufficient and appropriate to provide a basis for our audit opinion.\nManagement’s and Those Charged with Governance’s Responsibilities for the Standalone Financial Results\nThis Standalone Financial Results are the responsibility of the Company's management and have been approved by the Board of Directors for issuance. The Standalone Financial Results have been compiled from the related Audited Standalone Financial Statements for the year ended March 31, 2025, the Audited Interim Condensed Standalone Financial Statements for the quarter and nine months ended December 31, 2024 and the Audited Standalone Financial Results for the quarter and year ended March 31, 2024. This responsibility includes the preparation and presentation of the Standalone Financial Results that give a true and fair view of the net profit/(loss) and other comprehensive income/(loss)\nAirtel Limited\nGupw\nChartered\nAcountr\nDeloitte\nHaskins & Sells LLP\nChartered Accountants\n7th Floor Building 10\nTower B\nDLF Cyber City Complex\nDLF City Phase II\nGurugram-122 002\nHaryana, India\nTel: +91 124 679 2000\nFax: +91 124 679 2012\nPage 1 of 3\nRegd. Office: One International Center, Tower 3, 31st floor, Senapati Bapat Marg, Elphinstone Road (West), Mం�at Road, Manarashtra, India.\nDeloitte Haskins & Sells LLP is registered with Limited Liability having LLP identification No: AAB-8737"
+}

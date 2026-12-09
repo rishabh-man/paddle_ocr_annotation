@@ -1,0 +1,799 @@
+{
+ "answer_key": "a0c271d1a34b424e4f106f9f48a223965e56d8012698dcb30f368c941e880e67",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    78.72,
+    739.2,
+    249.36,
+    756.72
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "KISHORE KUMAR DUTTA"
+  },
+  {
+   "bbox": [
+    312.96,
+    711.36,
+    397.44,
+    753.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "MISBIL CONSTRUCTION\nGroup Agent\nMARTIN"
+  },
+  {
+   "bbox": [
+    441.84,
+    708.48,
+    474.96,
+    720.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "page 19"
+  },
+  {
+   "bbox": [
+    67.68,
+    74.88,
+    446.16,
+    103.92
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Vendor No. 11106446 | W.B. No.: 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017"
+  },
+  {
+   "bbox": [
+    65.52,
+    135.84,
+    479.04,
+    716.4
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "00770 CEL0101203 | 50.000 | M | 320.21 | 16,010.50\n50 mm dia |  |  | Rs.THREE | Rs.SIXTEEN\n |  |  | HUNDRED TWENTY | THOUSAND TEN &\n |  |  | & PAISE | PAISE FIFTY ONLY\n |  |  | TWENTY-ONE ONLY | \n00780 CEL0101206 | 50.000 | M | 720.96 | 36,048.00\n100 mm dia |  |  | Rs.SEVEN | Rs.THIRTY-SIX\n |  |  | HUNDRED TWENTY | THOUSAND\n |  |  | & PAISE | FORTY-EIGHT ONLY\n |  |  | NINETY-SIX ONLY | \n00790 |  |  |  | \nSTREET LIGHT INSTALLATION |  |  |  | \n00800 CEL04054XX |  |  |  | \nSUPPLY AND INSTALLATION OF STREET LIGHT |  |  |  | \nPOLESSupply and installation of following street light pole withmarshalling box to accomodate 2 Nos. of 4x10sqmm PVCarmoured cable with Elemex terminal block, earthing of pole/marshalling box but excluding lighting fixtures etc. with 8 SWGGI wire including making PCC (1:3:6) foundation, painting andnumbering all complete with labour and materials as per standarddrawings, specifications and directions of Engineer-in-Charge.NOTE: Cable required from lighting fixture to Marshalling box willbe supplied by Owner free of cost.\n00810 CEL0405403 | 30.000 | EA | 10,426.86 | 312,805.80\n9 MTR height (single ARM) |  | Rs.TEN THOUSAND |  | Rs.THREE LAC"
+  },
+  {
+   "bbox": [
+    126.96,
+    708.24,
+    190.08,
+    734.88
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "74a146501716ac6706e8e4bb4d372f82a8e7e47b1edef947148c94c55d295a01",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    69.6,
+    78.24,
+    138.72,
+    88.32
+   ],
+   "label": "header",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    68.88,
+    77.04,
+    191.52,
+    99.36
+   ],
+   "label": "header",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    67.68,
+    74.88,
+    446.16,
+    103.92
+   ],
+   "label": "table",
+   "score": 0.442
+  },
+  {
+   "bbox": [
+    69.84,
+    89.76,
+    190.8,
+    99.12
+   ],
+   "label": "header",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    331.92,
+    76.08,
+    410.16,
+    100.32
+   ],
+   "label": "header",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    69.36,
+    138.48,
+    463.44,
+    165.6
+   ],
+   "label": "table",
+   "score": 0.511
+  },
+  {
+   "bbox": [
+    68.4,
+    181.44,
+    266.16,
+    302.88
+   ],
+   "label": "text",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    65.52,
+    135.84,
+    479.04,
+    716.4
+   ],
+   "label": "table",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    67.92,
+    312.0,
+    263.04,
+    401.04
+   ],
+   "label": "table",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    68.64,
+    309.84,
+    470.88,
+    434.64
+   ],
+   "label": "table",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    279.12,
+    311.52,
+    469.92,
+    368.88
+   ],
+   "label": "table",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    68.16,
+    476.88,
+    269.52,
+    667.44
+   ],
+   "label": "text",
+   "score": 0.502
+  },
+  {
+   "bbox": [
+    68.16,
+    671.76,
+    475.2,
+    701.28
+   ],
+   "label": "table",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    126.96,
+    708.24,
+    190.08,
+    734.88
+   ],
+   "label": "image",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    78.72,
+    739.2,
+    249.36,
+    756.72
+   ],
+   "label": "text",
+   "score": 0.691
+  },
+  {
+   "bbox": [
+    279.12,
+    672.24,
+    472.08,
+    699.6
+   ],
+   "label": "table",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    280.8,
+    673.2,
+    387.84,
+    699.12
+   ],
+   "label": "text",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    395.28,
+    673.2,
+    471.6,
+    698.64
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    312.96,
+    711.36,
+    397.44,
+    753.36
+   ],
+   "label": "text",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    441.84,
+    708.48,
+    474.96,
+    720.48
+   ],
+   "label": "text",
+   "score": 0.34
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 57,
+ "page_id": "8da967d430e3c03d-p0057",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    67.68,
+    74.88,
+    446.16,
+    103.92
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Vendor No. 11106446</td><td>W.B. No.: 24976719</td></tr><tr><td>Contractor Name: B.R. CONSTRUCTION</td><td>Date: 12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vendor No. 11106446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "W.B. No.: 24976719"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contractor Name: B.R. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date: 12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    65.52,
+    135.84,
+    479.04,
+    716.4
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>00770 CEL0101203</td><td>50.000</td><td>M</td><td>320.21</td><td>16,010.50</td></tr><tr><td>50 mm dia</td><td></td><td></td><td>Rs.THREE</td><td>Rs.SIXTEEN</td></tr><tr><td></td><td></td><td></td><td>HUNDRED TWENTY</td><td>THOUSAND TEN &amp;</td></tr><tr><td></td><td></td><td></td><td>&amp; PAISE</td><td>PAISE FIFTY ONLY</td></tr><tr><td></td><td></td><td></td><td>TWENTY-ONE ONLY</td><td></td></tr><tr><td>00780 CEL0101206</td><td>50.000</td><td>M</td><td>720.96</td><td>36,048.00</td></tr><tr><td>100 mm dia</td><td></td><td></td><td>Rs.SEVEN</td><td>Rs.THIRTY-SIX</td></tr><tr><td></td><td></td><td></td><td>HUNDRED TWENTY</td><td>THOUSAND</td></tr><tr><td></td><td></td><td></td><td>&amp; PAISE</td><td>FORTY-EIGHT ONLY</td></tr><tr><td></td><td></td><td></td><td>NINETY-SIX ONLY</td><td></td></tr><tr><td>00790</td><td></td><td></td><td></td><td></td></tr><tr><td>STREET LIGHT INSTALLATION</td><td></td><td></td><td></td><td></td></tr><tr><td>00800 CEL04054XX</td><td></td><td></td><td></td><td></td></tr><tr><td>SUPPLY AND INSTALLATION OF STREET LIGHT</td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"5\">POLESSupply and installation of following street light pole withmarshalling box to accomodate 2 Nos. of 4x10sqmm PVCarmoured cable with Elemex terminal block, earthing of pole/marshalling box but excluding lighting fixtures etc. with 8 SWGGI wire including making PCC (1:3:6) foundation, painting andnumbering all complete with labour and materials as per standarddrawings, specifications and directions of Engineer-in-Charge.NOTE: Cable required from lighting fixture to Marshalling box willbe supplied by Owner free of cost.</td></tr><tr><td>00810 CEL0405403</td><td>30.000</td><td>EA</td><td>10,426.86</td><td>312,805.80</td></tr><tr><td>9 MTR height (single ARM)</td><td></td><td>Rs.TEN THOUSAND</td><td></td><td>Rs.THREE LAC</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00770 CEL0101203"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "320.21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,010.50"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50 mm dia"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THREE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SIXTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED TWENTY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND TEN &"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "& PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE FIFTY ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-ONE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00780 CEL0101206"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "720.96"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36,048.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100 mm dia"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVEN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THIRTY-SIX"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED TWENTY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "& PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FORTY-EIGHT ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NINETY-SIX ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00790"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "STREET LIGHT INSTALLATION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00800 CEL04054XX"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SUPPLY AND INSTALLATION OF STREET LIGHT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "POLESSupply and installation of following street light pole withmarshalling box to accomodate 2 Nos. of 4x10sqmm PVCarmoured cable with Elemex terminal block, earthing of pole/marshalling box but excluding lighting fixtures etc. with 8 SWGGI wire including making PCC (1:3:6) foundation, painting andnumbering all complete with labour and materials as per standarddrawings, specifications and directions of Engineer-in-Charge.NOTE: Cable required from lighting fixture to Marshalling box willbe supplied by Owner free of cost."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00810 CEL0405403"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,426.86"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "312,805.80"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9 MTR height (single ARM)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TEN THOUSAND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THREE LAC"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "KISHORE KUMAR DUTTA\nMISBIL CONSTRUCTION\nGroup Agent\nMARTIN\npage 19\nVendor No. 11106446 | W.B. No.: 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017\n00770 CEL0101203 | 50.000 | M | 320.21 | 16,010.50\n50 mm dia |  |  | Rs.THREE | Rs.SIXTEEN\n |  |  | HUNDRED TWENTY | THOUSAND TEN &\n |  |  | & PAISE | PAISE FIFTY ONLY\n |  |  | TWENTY-ONE ONLY | \n00780 CEL0101206 | 50.000 | M | 720.96 | 36,048.00\n100 mm dia |  |  | Rs.SEVEN | Rs.THIRTY-SIX\n |  |  | HUNDRED TWENTY | THOUSAND\n |  |  | & PAISE | FORTY-EIGHT ONLY\n |  |  | NINETY-SIX ONLY | \n00790 |  |  |  | \nSTREET LIGHT INSTALLATION |  |  |  | \n00800 CEL04054XX |  |  |  | \nSUPPLY AND INSTALLATION OF STREET LIGHT |  |  |  | \nPOLESSupply and installation of following street light pole withmarshalling box to accomodate 2 Nos. of 4x10sqmm PVCarmoured cable with Elemex terminal block, earthing of pole/marshalling box but excluding lighting fixtures etc. with 8 SWGGI wire including making PCC (1:3:6) foundation, painting andnumbering all complete with labour and materials as per standarddrawings, specifications and directions of Engineer-in-Charge.NOTE: Cable required from lighting fixture to Marshalling box willbe supplied by Owner free of cost.\n00810 CEL0405403 | 30.000 | EA | 10,426.86 | 312,805.80\n9 MTR height (single ARM) |  | Rs.TEN THOUSAND |  | Rs.THREE LAC\n"
+}

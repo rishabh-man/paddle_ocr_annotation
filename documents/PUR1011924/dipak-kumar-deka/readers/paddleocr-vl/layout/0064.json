@@ -1,0 +1,858 @@
+{
+ "answer_key": "8e36de9ace00c60d43839d21597ddd82c2beeaca4a025bc5b3b0d3561b056431",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    134.11,
+    43.19,
+    537.9,
+    79.9
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "DIPAK KUMAR DEKA\nPROFIT & LOSS A/C FOR THE YEAR ENDED 31ST MARCH 2024\n31.03.2024 31.03.2023"
+  },
+  {
+   "bbox": [
+    69.58,
+    705.95,
+    169.86,
+    751.78
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "PROPRIETOR\nPLACE:- DERGAON\nDATE:-25-09-2024"
+  },
+  {
+   "bbox": [
+    332.53,
+    601.57,
+    561.41,
+    646.92
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "As per Our Annexed Report of Even Date\nFor Mayank Somani & Co\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    439.53,
+    650.52,
+    545.58,
+    686.27
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "25109"
+  },
+  {
+   "bbox": [
+    388.19,
+    687.95,
+    550.38,
+    749.14
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "CA Mayank Somani\nProprietor\nCA Mayank Somani\nProprietor\nMembership No. 066959\nFirm Registration No. 328645E"
+  },
+  {
+   "bbox": [
+    54.22,
+    73.67,
+    548.7,
+    581.89
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | SCHEDULE | Rs | P | Rs | P\nIncome |  |  |  |  | \nContract & Supply |  |  | 48242615.18 |  | 32565415.36\nClosing Stock/WIP |  |  | 19054720.00 |  | 16238570.00\nTOTAL (I) |  |  | 67297335.18 |  | 48803985.36\nDirect Expenditure |  |  |  |  | \nOpening Stock/WIP |  |  | 16238570.00 |  | 17341322.00\nDirect Expenditure | F |  | 45530805.38 |  | 26184596.03\nTOTAL (II) |  |  | 61769375.38 |  | 43525918.03\nGross Profit (I-II) |  |  | 5527959.80 |  | 5278067.33\nAdministrative & Other Expenses | G |  | 1548726.61 |  | 2080263.72\nOther Income-Rent |  |  | 546000.00 |  | 58273.08\nProfit before Depreciation, Interest & Tax(PBDIT) (III-IV+V) |  |  | 4525233.19 |  | 3256076.69\nDepreciation |  |  | 1229042.00 |  | 1280499.00\nProfit before Interest & Tax(PBIT) (VI-VII) |  |  | 3296191.19 |  | 1975577.69\nInterest |  |  | 1313894.00 |  | 841611.00\nProfit before tax (PBT) (VIII-IX) |  |  | 1982297.19 |  | 1133966.69\nIncome Tax |  |  | 527892.00 |  | 367644.00\nProfit after Tax (PAT) (X-XI) |  |  | 1454405.19 |  | 766322.69"
+  },
+  {
+   "bbox": [
+    255.75,
+    642.36,
+    345.96,
+    731.38
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    495.67,
+    769.77,
+    563.81,
+    794.01
+   ],
+   "id": "p008",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    469.76,
+    794.73,
+    561.17,
+    827.84
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nMrs Dipak Kumar Daka\nPurabangla, Lembulan\nGolaghat Asam, TCHI"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "d21cca45a782d8c71776bf4a91bc74ca6c85d73a9921c7de54e9eac5b5f1235e",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    134.11,
+    43.19,
+    537.9,
+    79.9
+   ],
+   "label": "text",
+   "score": 0.483
+  },
+  {
+   "bbox": [
+    54.22,
+    73.67,
+    548.7,
+    581.89
+   ],
+   "label": "table",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    69.58,
+    705.95,
+    169.86,
+    751.78
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    255.75,
+    642.36,
+    345.96,
+    731.38
+   ],
+   "label": "image",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    332.53,
+    601.57,
+    561.41,
+    646.92
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    439.53,
+    650.52,
+    545.58,
+    686.27
+   ],
+   "label": "text",
+   "score": 0.812
+  },
+  {
+   "bbox": [
+    388.19,
+    687.95,
+    550.38,
+    749.14
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    495.67,
+    769.77,
+    563.81,
+    794.01
+   ],
+   "label": "footer_image",
+   "score": 0.743
+  },
+  {
+   "bbox": [
+    469.76,
+    794.73,
+    561.17,
+    827.84
+   ],
+   "label": "footer",
+   "score": 0.937
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 64,
+ "page_id": "85999b0380b67fee-p0064",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    54.22,
+    73.67,
+    548.7,
+    581.89
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>PARTICULARS</td><td>SCHEDULE</td><td>Rs</td><td>P</td><td>Rs</td><td>P</td></tr><tr><td>Income</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Contract &amp; Supply</td><td></td><td></td><td>48242615.18</td><td></td><td>32565415.36</td></tr><tr><td>Closing Stock/WIP</td><td></td><td></td><td>19054720.00</td><td></td><td>16238570.00</td></tr><tr><td>TOTAL (I)</td><td></td><td></td><td>67297335.18</td><td></td><td>48803985.36</td></tr><tr><td>Direct Expenditure</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Opening Stock/WIP</td><td></td><td></td><td>16238570.00</td><td></td><td>17341322.00</td></tr><tr><td>Direct Expenditure</td><td>F</td><td></td><td>45530805.38</td><td></td><td>26184596.03</td></tr><tr><td>TOTAL (II)</td><td></td><td></td><td>61769375.38</td><td></td><td>43525918.03</td></tr><tr><td>Gross Profit (I-II)</td><td></td><td></td><td>5527959.80</td><td></td><td>5278067.33</td></tr><tr><td>Administrative &amp; Other Expenses</td><td>G</td><td></td><td>1548726.61</td><td></td><td>2080263.72</td></tr><tr><td>Other Income-Rent</td><td></td><td></td><td>546000.00</td><td></td><td>58273.08</td></tr><tr><td>Profit before Depreciation, Interest &amp; Tax(PBDIT) (III-IV+V)</td><td></td><td></td><td>4525233.19</td><td></td><td>3256076.69</td></tr><tr><td>Depreciation</td><td></td><td></td><td>1229042.00</td><td></td><td>1280499.00</td></tr><tr><td>Profit before Interest &amp; Tax(PBIT) (VI-VII)</td><td></td><td></td><td>3296191.19</td><td></td><td>1975577.69</td></tr><tr><td>Interest</td><td></td><td></td><td>1313894.00</td><td></td><td>841611.00</td></tr><tr><td>Profit before tax (PBT) (VIII-IX)</td><td></td><td></td><td>1982297.19</td><td></td><td>1133966.69</td></tr><tr><td>Income Tax</td><td></td><td></td><td>527892.00</td><td></td><td>367644.00</td></tr><tr><td>Profit after Tax (PAT) (X-XI)</td><td></td><td></td><td>1454405.19</td><td></td><td>766322.69</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SCHEDULE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract & Supply"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48242615.18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32565415.36"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Closing Stock/WIP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19054720.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16238570.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (I)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "67297335.18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48803985.36"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Direct Expenditure"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Opening Stock/WIP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16238570.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17341322.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Direct Expenditure"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45530805.38"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26184596.03"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL (II)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "61769375.38"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43525918.03"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Profit (I-II)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5527959.80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5278067.33"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Administrative & Other Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1548726.61"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2080263.72"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Income-Rent"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "546000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58273.08"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before Depreciation, Interest & Tax(PBDIT) (III-IV+V)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4525233.19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3256076.69"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1229042.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1280499.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before Interest & Tax(PBIT) (VI-VII)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3296191.19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1975577.69"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1313894.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "841611.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before tax (PBT) (VIII-IX)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1982297.19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1133966.69"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "527892.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "367644.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit after Tax (PAT) (X-XI)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1454405.19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "766322.69"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "DIPAK KUMAR DEKA\nPROFIT & LOSS A/C FOR THE YEAR ENDED 31ST MARCH 2024\n31.03.2024 31.03.2023\nPROPRIETOR\nPLACE:- DERGAON\nDATE:-25-09-2024\nAs per Our Annexed Report of Even Date\nFor Mayank Somani & Co\nChartered Accountants\n25109\nCA Mayank Somani\nProprietor\nCA Mayank Somani\nProprietor\nMembership No. 066959\nFirm Registration No. 328645E\nPARTICULARS | SCHEDULE | Rs | P | Rs | P\nIncome |  |  |  |  | \nContract & Supply |  |  | 48242615.18 |  | 32565415.36\nClosing Stock/WIP |  |  | 19054720.00 |  | 16238570.00\nTOTAL (I) |  |  | 67297335.18 |  | 48803985.36\nDirect Expenditure |  |  |  |  | \nOpening Stock/WIP |  |  | 16238570.00 |  | 17341322.00\nDirect Expenditure | F |  | 45530805.38 |  | 26184596.03\nTOTAL (II) |  |  | 61769375.38 |  | 43525918.03\nGross Profit (I-II) |  |  | 5527959.80 |  | 5278067.33\nAdministrative & Other Expenses | G |  | 1548726.61 |  | 2080263.72\nOther Income-Rent |  |  | 546000.00 |  | 58273.08\nProfit before Depreciation, Interest & Tax(PBDIT) (III-IV+V) |  |  | 4525233.19 |  | 3256076.69\nDepreciation |  |  | 1229042.00 |  | 1280499.00\nProfit before Interest & Tax(PBIT) (VI-VII) |  |  | 3296191.19 |  | 1975577.69\nInterest |  |  | 1313894.00 |  | 841611.00\nProfit before tax (PBT) (VIII-IX) |  |  | 1982297.19 |  | 1133966.69\nIncome Tax |  |  | 527892.00 |  | 367644.00\nProfit after Tax (PAT) (X-XI) |  |  | 1454405.19 |  | 766322.69\n\n\nProprietor\nMrs Dipak Kumar Daka\nPurabangla, Lembulan\nGolaghat Asam, TCHI"
+}

@@ -1,0 +1,492 @@
+{
+ "answer_key": "e0e00486cb892b5225dd2617bc673cd6e552954613adf5d3b5b809c0fa30b261",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    1026.0,
+    15.0,
+    2478.0,
+    215.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    596.0,
+    275.0,
+    2916.0,
+    336.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "PROFIT & LOSS APPROPRIATION ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2013"
+  },
+  {
+   "bbox": [
+    358.0,
+    334.0,
+    3154.0,
+    1721.0
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Provision for Income Tax | 32,111.00 | To Net Profit transferred from Profit & Loss A/c | 547,218.00\nTo Interest on Partner's Capital A/c |  |  | \nBinod Baruah | 51,766.00 |  | \nNaitik Borgohain | 51,766.00 |  | \nNandeswar bora | 51,766.00 |  | \nTo Remuneration to Partners' |  |  | \nBinod Baruah | 96,000.00 |  | \nNaitik Borgohain | 96,000.00 |  | \nNandeswar bora | 96,000.00 |  | \nTo Net Profit Transferred to |  |  | \nPartner's Capital A/c |  |  | \nBinod Baruah | 23,936.33 |  | \nNaitik Borgohain | 23,936.33 |  | \nNandeswar bora | 23,936.34 |  | \nTOTAL : | 547,218.00 | TOTAL : | 547,218.00"
+  },
+  {
+   "bbox": [
+    1346.0,
+    1892.0,
+    1988.0,
+    2454.0
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (3509 x 2480)",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "7dc9a3765e8dc2b3f3b876ee154b0d04c53c2f9c0b9f599ef9a0a00ff2d29f62",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    1026.0,
+    15.0,
+    2478.0,
+    215.0
+   ],
+   "label": "doc_title",
+   "score": 0.784
+  },
+  {
+   "bbox": [
+    596.0,
+    275.0,
+    2916.0,
+    336.0
+   ],
+   "label": "text",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    358.0,
+    334.0,
+    3154.0,
+    1721.0
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    1346.0,
+    1892.0,
+    1988.0,
+    2454.0
+   ],
+   "label": "image",
+   "score": 0.654
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 25,
+ "page_id": "0c73f69a697c5f2a-p0025",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    358.0,
+    334.0,
+    3154.0,
+    1721.0
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Provision for Income Tax</td><td>32,111.00</td><td>To Net Profit transferred from Profit &amp; Loss A/c</td><td>547,218.00</td></tr><tr><td>To Interest on Partner&#x27;s Capital A/c</td><td></td><td></td><td></td></tr><tr><td>Binod Baruah</td><td>51,766.00</td><td></td><td></td></tr><tr><td>Naitik Borgohain</td><td>51,766.00</td><td></td><td></td></tr><tr><td>Nandeswar bora</td><td>51,766.00</td><td></td><td></td></tr><tr><td>To Remuneration to Partners&#x27;</td><td></td><td></td><td></td></tr><tr><td>Binod Baruah</td><td>96,000.00</td><td></td><td></td></tr><tr><td>Naitik Borgohain</td><td>96,000.00</td><td></td><td></td></tr><tr><td>Nandeswar bora</td><td>96,000.00</td><td></td><td></td></tr><tr><td>To Net Profit Transferred to</td><td></td><td></td><td></td></tr><tr><td>Partner&#x27;s Capital A/c</td><td></td><td></td><td></td></tr><tr><td>Binod Baruah</td><td>23,936.33</td><td></td><td></td></tr><tr><td>Naitik Borgohain</td><td>23,936.33</td><td></td><td></td></tr><tr><td>Nandeswar bora</td><td>23,936.34</td><td></td><td></td></tr><tr><td>TOTAL :</td><td>547,218.00</td><td>TOTAL :</td><td>547,218.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Provision for Income Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32,111.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Net Profit transferred from Profit & Loss A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "547,218.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Interest on Partner's Capital A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Baruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51,766.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51,766.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nandeswar bora"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51,766.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Remuneration to Partners'"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Baruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "96,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "96,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nandeswar bora"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "96,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Net Profit Transferred to"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Partner's Capital A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Binod Baruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,936.33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,936.33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nandeswar bora"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,936.34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "547,218.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "547,218.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nPROFIT & LOSS APPROPRIATION ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2013\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Provision for Income Tax | 32,111.00 | To Net Profit transferred from Profit & Loss A/c | 547,218.00\nTo Interest on Partner's Capital A/c |  |  | \nBinod Baruah | 51,766.00 |  | \nNaitik Borgohain | 51,766.00 |  | \nNandeswar bora | 51,766.00 |  | \nTo Remuneration to Partners' |  |  | \nBinod Baruah | 96,000.00 |  | \nNaitik Borgohain | 96,000.00 |  | \nNandeswar bora | 96,000.00 |  | \nTo Net Profit Transferred to |  |  | \nPartner's Capital A/c |  |  | \nBinod Baruah | 23,936.33 |  | \nNaitik Borgohain | 23,936.33 |  | \nNandeswar bora | 23,936.34 |  | \nTOTAL : | 547,218.00 | TOTAL : | 547,218.00\n"
+}

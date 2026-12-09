@@ -8,9 +8,9 @@ import fitz  # PyMuPDF
 from PIL import Image, ImageDraw, ImageFont
 import streamlit as st
 
-DOCS_ROOT = Path("/Users/rishabh/Documents/paddle_vl_testing/documents")
-GOLDEN_ROOT = Path("/Users/rishabh/Documents/paddle_vl_testing/golden_dataset")
-PDF_ROOT = Path("/Users/rishabh/Downloads/bidder_documents")
+DOCS_ROOT = Path("documents")
+GOLDEN_ROOT = Path("golden_dataset")
+PDF_ROOT = Path("bidder_documents")
 READER_REL_PATH = Path("readers/paddleocr-vl/layout")
 
 DEFAULT_LABELS = [

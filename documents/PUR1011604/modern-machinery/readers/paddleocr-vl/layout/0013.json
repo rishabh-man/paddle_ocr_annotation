@@ -1,0 +1,810 @@
+{
+ "answer_key": "8e6031f3033fae52dd86095681d5f79a6ca9ba240db76610b9c0685268e76969",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    252.72,
+    14.88,
+    319.92,
+    28.8
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Tax Invoice"
+  },
+  {
+   "bbox": [
+    47.52,
+    557.92,
+    508.8,
+    585.28
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Tax Amount (in words) : Indian Rupees Twenty Thousand Nine Hundred Twenty Eight and Ninety Six paise Only"
+  },
+  {
+   "bbox": [
+    47.52,
+    646.71,
+    224.64,
+    659.43
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Company's PAN : AAEFM 9702F"
+  },
+  {
+   "bbox": [
+    47.04,
+    661.59,
+    92.16,
+    671.9
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Declaration"
+  },
+  {
+   "bbox": [
+    46.56,
+    670.7,
+    277.68,
+    702.62
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "We declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details"
+  },
+  {
+   "bbox": [
+    292.32,
+    608.07,
+    393.12,
+    618.87
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    292.56,
+    619.35,
+    484.08,
+    630.15
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "A/c Holder's Name : Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    292.8,
+    630.39,
+    463.68,
+    640.95
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Bank Name : State Bank of India"
+  },
+  {
+   "bbox": [
+    292.32,
+    639.75,
+    437.76,
+    651.27
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "A/c No. : 30057174127"
+  },
+  {
+   "bbox": [
+    292.32,
+    652.23,
+    533.52,
+    682.7
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Branch & IFS Code : CHETLA & SBIN0003691\nfor Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    431.76,
+    658.47,
+    535.2,
+    708.86
+   ],
+   "id": "p011",
+   "label": "seal",
+   "order": 11,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    454.8,
+    694.22,
+    534.24,
+    705.5
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    401.28,
+    12.48,
+    529.92,
+    25.2
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "(TRIPLICATE FOR SUPPLIER)"
+  },
+  {
+   "bbox": [
+    44.64,
+    35.75,
+    537.12,
+    559.36
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "Modern Machinery Mart 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com Consignee (Ship to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06 | Invoice No. MM/203/2025-26 | Dated 26-Mar-26\nDelivery Note 234151024 | Mode/Terms of Payment\nReference No. & Date. | Other References\nBuyer's Order No. 72006344 | Dated 19-Feb-26\nDispatch Doc No. 234151024 | Delivery Note Date 26-Mar-26\nDispatched through TCI FREIGHT -FREIGHT PAID | Destination REFINERY STORES\nTerms of Delivery\nBuyer (Bill to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06 Place of Supply : Haryana | HSN/SAC | Quantity | Rate | per | Amount\nDescription of Goods | 7318 | 400 NOS | 202.54 | NOS | 81,016.00\nF SHAPE KEY 6185052074 F SHAPE WHEEL KEY 12IN AND ABOVE | 7318 | 200 NOS | 176.28 | NOS | 35,256.00\nF SHAPE KEY 6185052064 F SHAPE WHEEL KEY SIZE 6IN TO 10 IN |  |  |  |  | 1,16,272.00\nIGST SALES Rounded Off |  |  | 18 | % | 20,928.96\nTotal |  | 600 NOS |  |  | ₹ 1,37,201.00\nAmount Chargeable (in words) | E. & O.E\nIndian Rupees One Lakh Thirty Seven Thousand Two Hundred One Only\n | Taxable Value | IGST | Total\nRate | Amount | Tax Amount\n | 1,16,272.00 | 18% | 20,928.96 | 20,928.96\nTotal: 1,16,272.00 | 20,928.96 | 20,928.96"
+  },
+  {
+   "bbox": [
+    210.96,
+    710.3,
+    364.8,
+    720.86
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": "This is a Computer Generated Invoice"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "13ca4aa27eaddbac42dc0019513854317a385a8b612758febdb0163de8421ac7",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    45.84,
+    282.68,
+    534.0,
+    501.29
+   ],
+   "label": "table",
+   "score": 0.371
+  },
+  {
+   "bbox": [
+    252.72,
+    14.88,
+    319.92,
+    28.8
+   ],
+   "label": "doc_title",
+   "score": 0.432
+  },
+  {
+   "bbox": [
+    401.28,
+    12.48,
+    529.92,
+    25.2
+   ],
+   "label": "header",
+   "score": 0.801
+  },
+  {
+   "bbox": [
+    44.64,
+    35.75,
+    537.12,
+    559.36
+   ],
+   "label": "table",
+   "score": 0.908
+  },
+  {
+   "bbox": [
+    44.88,
+    510.65,
+    534.48,
+    556.0
+   ],
+   "label": "table",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    47.52,
+    557.92,
+    508.8,
+    585.28
+   ],
+   "label": "text",
+   "score": 0.677
+  },
+  {
+   "bbox": [
+    47.52,
+    646.71,
+    224.64,
+    659.43
+   ],
+   "label": "text",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    47.04,
+    661.59,
+    92.16,
+    671.9
+   ],
+   "label": "text",
+   "score": 0.576
+  },
+  {
+   "bbox": [
+    46.56,
+    670.7,
+    277.68,
+    702.62
+   ],
+   "label": "text",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    292.32,
+    608.07,
+    393.12,
+    618.87
+   ],
+   "label": "text",
+   "score": 0.576
+  },
+  {
+   "bbox": [
+    292.56,
+    619.35,
+    484.08,
+    630.15
+   ],
+   "label": "text",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    292.8,
+    630.39,
+    463.68,
+    640.95
+   ],
+   "label": "text",
+   "score": 0.866
+  },
+  {
+   "bbox": [
+    292.32,
+    639.75,
+    437.76,
+    651.27
+   ],
+   "label": "text",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    292.8,
+    650.79,
+    491.04,
+    663.03
+   ],
+   "label": "text",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    292.32,
+    652.23,
+    533.52,
+    682.7
+   ],
+   "label": "text",
+   "score": 0.463
+  },
+  {
+   "bbox": [
+    425.28,
+    663.51,
+    534.72,
+    673.82
+   ],
+   "label": "text",
+   "score": 0.526
+  },
+  {
+   "bbox": [
+    431.76,
+    658.47,
+    535.2,
+    708.86
+   ],
+   "label": "seal",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    462.72,
+    651.51,
+    525.6,
+    707.42
+   ],
+   "label": "seal",
+   "score": 0.56
+  },
+  {
+   "bbox": [
+    454.8,
+    694.22,
+    534.24,
+    705.5
+   ],
+   "label": "text",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    210.96,
+    710.3,
+    364.8,
+    720.86
+   ],
+   "label": "footer",
+   "score": 0.886
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 13,
+ "page_id": "7605d34cd44d7082-p0013",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    44.64,
+    35.75,
+    537.12,
+    559.36
+   ],
+   "block": "p014",
+   "html": "<table><tr><td rowspan=\"7\">Modern Machinery Mart 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com Consignee (Ship to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06</td><td colspan=\"2\">Invoice No. MM/203/2025-26</td><td colspan=\"3\">Dated 26-Mar-26</td></tr><tr><td colspan=\"2\">Delivery Note 234151024</td><td colspan=\"3\">Mode/Terms of Payment</td></tr><tr><td colspan=\"2\">Reference No. &amp; Date.</td><td colspan=\"3\">Other References</td></tr><tr><td colspan=\"2\">Buyer&#x27;s Order No. 72006344</td><td colspan=\"3\">Dated 19-Feb-26</td></tr><tr><td colspan=\"2\">Dispatch Doc No. 234151024</td><td colspan=\"3\">Delivery Note Date 26-Mar-26</td></tr><tr><td colspan=\"2\">Dispatched through TCI FREIGHT -FREIGHT PAID</td><td colspan=\"3\">Destination REFINERY STORES</td></tr><tr><td colspan=\"5\">Terms of Delivery</td></tr><tr><td>Buyer (Bill to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06 Place of Supply : Haryana</td><td>HSN/SAC</td><td>Quantity</td><td>Rate</td><td>per</td><td>Amount</td></tr><tr><td>Description of Goods</td><td>7318</td><td>400 NOS</td><td>202.54</td><td>NOS</td><td>81,016.00</td></tr><tr><td>F SHAPE KEY 6185052074 F SHAPE WHEEL KEY 12IN AND ABOVE</td><td>7318</td><td>200 NOS</td><td>176.28</td><td>NOS</td><td>35,256.00</td></tr><tr><td>F SHAPE KEY 6185052064 F SHAPE WHEEL KEY SIZE 6IN TO 10 IN</td><td></td><td></td><td></td><td></td><td>1,16,272.00</td></tr><tr><td>IGST SALES Rounded Off</td><td></td><td></td><td>18</td><td>%</td><td>20,928.96</td></tr><tr><td>Total</td><td></td><td>600 NOS</td><td></td><td></td><td>₹ 1,37,201.00</td></tr><tr><td colspan=\"5\">Amount Chargeable (in words)</td><td>E. &amp; O.E</td></tr><tr><td colspan=\"6\">Indian Rupees One Lakh Thirty Seven Thousand Two Hundred One Only</td></tr><tr><td rowspan=\"2\"></td><td rowspan=\"2\">Taxable Value</td><td colspan=\"3\">IGST</td><td>Total</td></tr><tr><td>Rate</td><td colspan=\"2\">Amount</td><td>Tax Amount</td></tr><tr><td></td><td>1,16,272.00</td><td>18%</td><td colspan=\"2\">20,928.96</td><td>20,928.96</td></tr><tr><td colspan=\"3\">Total: 1,16,272.00</td><td colspan=\"2\">20,928.96</td><td>20,928.96</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 7,
+      "text": "Modern Machinery Mart 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com Consignee (Ship to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Invoice No. MM/203/2025-26"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Dated 26-Mar-26"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Delivery Note 234151024"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Mode/Terms of Payment"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Reference No. & Date."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Other References"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Buyer's Order No. 72006344"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Dated 19-Feb-26"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Dispatch Doc No. 234151024"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Delivery Note Date 26-Mar-26"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Dispatched through TCI FREIGHT -FREIGHT PAID"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Destination REFINERY STORES"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Terms of Delivery"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Buyer (Bill to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06 Place of Supply : Haryana"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HSN/SAC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "per"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of Goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7318"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "202.54"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81,016.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F SHAPE KEY 6185052074 F SHAPE WHEEL KEY 12IN AND ABOVE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7318"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "176.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35,256.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F SHAPE KEY 6185052064 F SHAPE WHEEL KEY SIZE 6IN TO 10 IN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,16,272.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IGST SALES Rounded Off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,928.96"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "600 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "₹ 1,37,201.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Amount Chargeable (in words)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E. & O.E"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Indian Rupees One Lakh Thirty Seven Thousand Two Hundred One Only"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Taxable Value"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "IGST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,16,272.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18%"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "20,928.96"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,928.96"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total: 1,16,272.00"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "20,928.96"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,928.96"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Tax Invoice\nTax Amount (in words) : Indian Rupees Twenty Thousand Nine Hundred Twenty Eight and Ninety Six paise Only\nCompany's PAN : AAEFM 9702F\nDeclaration\nWe declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details\n\nA/c Holder's Name : Modern Machinery Mart\nBank Name : State Bank of India\nA/c No. : 30057174127\nBranch & IFS Code : CHETLA & SBIN0003691\nfor Modern Machinery Mart\nAuthorised Signatory\nAuthorised Signatory\n(TRIPLICATE FOR SUPPLIER)\nModern Machinery Mart 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com Consignee (Ship to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06 | Invoice No. MM/203/2025-26 | Dated 26-Mar-26\nDelivery Note 234151024 | Mode/Terms of Payment\nReference No. & Date. | Other References\nBuyer's Order No. 72006344 | Dated 19-Feb-26\nDispatch Doc No. 234151024 | Delivery Note Date 26-Mar-26\nDispatched through TCI FREIGHT -FREIGHT PAID | Destination REFINERY STORES\nTerms of Delivery\nBuyer (Bill to) INDIAN OIL CORPORATION LTD PANIPAT REFINERY Panipat Refinery PANIPAT, P.O.Panipat Refinery 132140, HARYANA GSTIN/UIN : 06AAACI1681G1ZT State Name : Haryana, Code : 06 Place of Supply : Haryana | HSN/SAC | Quantity | Rate | per | Amount\nDescription of Goods | 7318 | 400 NOS | 202.54 | NOS | 81,016.00\nF SHAPE KEY 6185052074 F SHAPE WHEEL KEY 12IN AND ABOVE | 7318 | 200 NOS | 176.28 | NOS | 35,256.00\nF SHAPE KEY 6185052064 F SHAPE WHEEL KEY SIZE 6IN TO 10 IN |  |  |  |  | 1,16,272.00\nIGST SALES Rounded Off |  |  | 18 | % | 20,928.96\nTotal |  | 600 NOS |  |  | ₹ 1,37,201.00\nAmount Chargeable (in words) | E. & O.E\nIndian Rupees One Lakh Thirty Seven Thousand Two Hundred One Only\n | Taxable Value | IGST | Total\nRate | Amount | Tax Amount\n | 1,16,272.00 | 18% | 20,928.96 | 20,928.96\nTotal: 1,16,272.00 | 20,928.96 | 20,928.96\nThis is a Computer Generated Invoice"
+}

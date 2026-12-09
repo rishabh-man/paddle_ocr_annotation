@@ -1,0 +1,860 @@
+{
+ "answer_key": "e9da5c52472ca410a87d1aa4da7876914be2e674cc8cf2bda6855c76753aa0d1",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    141.36,
+    116.16,
+    351.36,
+    150.96
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "EMPLOYEES' STATE INSURANCE CORPORATION\nReturn of Declaration Form\nRegulation 14"
+  },
+  {
+   "bbox": [
+    38.64,
+    159.6,
+    200.16,
+    168.96
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Name & Address of Factory or Establishment"
+  },
+  {
+   "bbox": [
+    42.72,
+    171.84,
+    92.64,
+    179.76
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "BINOD BORUAH"
+  },
+  {
+   "bbox": [
+    43.2,
+    180.24,
+    147.12,
+    188.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Telgaram 1no Ponka Grant Kanaighat"
+  },
+  {
+   "bbox": [
+    42.96,
+    192.0,
+    73.68,
+    200.64
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Kanaighat"
+  },
+  {
+   "bbox": [
+    42.96,
+    204.0,
+    71.28,
+    212.4
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Golaghat"
+  },
+  {
+   "bbox": [
+    39.36,
+    215.76,
+    115.44,
+    225.84
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "43000763590001099"
+  },
+  {
+   "bbox": [
+    127.68,
+    219.6,
+    187.92,
+    228.24
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": ""
+  },
+  {
+   "bbox": [
+    38.4,
+    231.84,
+    385.44,
+    264.96
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "I send herewith Declaration Forms in respect of the employees mentioned below. I hereby declare that every person employed as an employee within the meaning of Section 2(9) of the Employees' State Insurance Act, 1948 on \nin this factory or establishment and is respect of a remuneration not exceeding Rs. 15,000/-\n(excluding remuneration for overtime work) per month has been included in this list (excepting only those in respect of\nwhom declaration forms have been sent to the Corporation in the past)."
+  },
+  {
+   "bbox": [
+    24.72,
+    13.68,
+    90.96,
+    23.04
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "11/13/23, 2:24 PM"
+  },
+  {
+   "bbox": [
+    332.88,
+    14.16,
+    375.36,
+    23.52
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "FormThree"
+  },
+  {
+   "bbox": [
+    38.16,
+    34.32,
+    83.04,
+    78.0
+   ],
+   "id": "p012",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    85.44,
+    46.8,
+    114.24,
+    58.56
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "ESIC"
+  },
+  {
+   "bbox": [
+    491.04,
+    51.12,
+    563.28,
+    65.04
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "Insurance"
+  },
+  {
+   "bbox": [
+    85.2,
+    60.48,
+    231.84,
+    70.56
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "Employees’ State Insurance Corporation"
+  },
+  {
+   "bbox": [
+    274.08,
+    84.96,
+    344.88,
+    92.4
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "Mon 13 Nov 2023, 2:24:03 PM"
+  },
+  {
+   "bbox": [
+    37.68,
+    95.52,
+    152.16,
+    106.56
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "1 / 1"
+  },
+  {
+   "bbox": [
+    186.96,
+    95.76,
+    198.24,
+    106.08
+   ],
+   "id": "p018",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    315.12,
+    96.0,
+    326.16,
+    106.08
+   ],
+   "id": "p019",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    246.72,
+    96.24,
+    259.2,
+    106.08
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    363.84,
+    96.24,
+    402.0,
+    107.76
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "Business Objects"
+  },
+  {
+   "bbox": [
+    201.36,
+    97.44,
+    243.6,
+    105.6
+   ],
+   "id": "p022",
+   "label": "header",
+   "order": null,
+   "text": "Main Report"
+  },
+  {
+   "bbox": [
+    330.72,
+    97.68,
+    356.16,
+    105.12
+   ],
+   "id": "p023",
+   "label": "header",
+   "order": null,
+   "text": "100%"
+  },
+  {
+   "bbox": [
+    81.12,
+    117.6,
+    112.56,
+    127.68
+   ],
+   "id": "p024",
+   "label": "header",
+   "order": null,
+   "text": "Image"
+  },
+  {
+   "bbox": [
+    36.96,
+    287.28,
+    576.72,
+    346.56
+   ],
+   "id": "p025",
+   "label": "table",
+   "order": null,
+   "text": "Date | 13/11/2023 | Designation\nSI No | Employee Name | Insurance No. | From Date. | To Date. | Exemption Status. | Registration Date | Aadhaar Status\nSelf | Dependant\n1 |  |  |  |  |  |  |  | "
+  },
+  {
+   "bbox": [
+    211.68,
+    477.12,
+    244.32,
+    485.28
+   ],
+   "id": "p026",
+   "label": "number",
+   "order": null,
+   "text": "Page 1 of 1"
+  },
+  {
+   "bbox": [
+    299.76,
+    492.48,
+    316.32,
+    499.44
+   ],
+   "id": "p027",
+   "label": "number",
+   "order": null,
+   "text": "Close"
+  },
+  {
+   "bbox": [
+    89.28,
+    501.6,
+    528.24,
+    509.04
+   ],
+   "id": "p028",
+   "label": "footer",
+   "order": null,
+   "text": "DISCLAIMER: Copyright © 2021, ESIC, India. All Rights Reserved. Best viewed in 1024 x 768 pixels, Site maintained by : ESIC. Designed and Developed by CMS Computers LTD.IP Address : 17."
+  },
+  {
+   "bbox": [
+    23.52,
+    768.24,
+    434.16,
+    779.76
+   ],
+   "id": "p029",
+   "label": "footer",
+   "order": null,
+   "text": "https://www.esic.in/ESICInsurance1/Employee/FormThree.aspx?userPk=+FBm5gPRfybjVzB3TnTH5zWcJrhNEMI7"
+  },
+  {
+   "bbox": [
+    575.28,
+    768.96,
+    587.76,
+    778.32
+   ],
+   "id": "p030",
+   "label": "number",
+   "order": null,
+   "text": "1/1"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "012cc63e1d3b4d2e7e1d283601a6d2aff93c1e42428f2ba0f47dd1470836e4f9",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    24.72,
+    13.68,
+    90.96,
+    23.04
+   ],
+   "label": "header",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    332.88,
+    14.16,
+    375.36,
+    23.52
+   ],
+   "label": "header",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    38.16,
+    34.32,
+    83.04,
+    78.0
+   ],
+   "label": "header_image",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    85.44,
+    46.8,
+    114.24,
+    58.56
+   ],
+   "label": "header",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    85.2,
+    60.48,
+    231.84,
+    70.56
+   ],
+   "label": "header",
+   "score": 0.886
+  },
+  {
+   "bbox": [
+    491.04,
+    51.12,
+    563.28,
+    65.04
+   ],
+   "label": "header",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    274.08,
+    84.96,
+    344.88,
+    92.4
+   ],
+   "label": "header",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    38.16,
+    95.76,
+    49.44,
+    106.56
+   ],
+   "label": "header_image",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    37.92,
+    95.28,
+    73.92,
+    107.28
+   ],
+   "label": "header_image",
+   "score": 0.455
+  },
+  {
+   "bbox": [
+    37.68,
+    95.52,
+    152.16,
+    106.56
+   ],
+   "label": "header",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    137.76,
+    97.68,
+    151.92,
+    105.84
+   ],
+   "label": "header",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    186.96,
+    95.76,
+    198.24,
+    106.08
+   ],
+   "label": "header_image",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    201.36,
+    97.44,
+    243.6,
+    105.6
+   ],
+   "label": "header",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    246.72,
+    96.24,
+    259.2,
+    106.08
+   ],
+   "label": "header_image",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    315.12,
+    96.0,
+    326.16,
+    106.08
+   ],
+   "label": "header_image",
+   "score": 0.726
+  },
+  {
+   "bbox": [
+    330.72,
+    97.68,
+    356.16,
+    105.12
+   ],
+   "label": "header",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    363.84,
+    96.24,
+    402.0,
+    107.76
+   ],
+   "label": "header",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    81.12,
+    117.6,
+    112.56,
+    127.68
+   ],
+   "label": "header",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    141.36,
+    116.16,
+    351.36,
+    150.96
+   ],
+   "label": "doc_title",
+   "score": 0.844
+  },
+  {
+   "bbox": [
+    38.64,
+    159.6,
+    200.16,
+    168.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    42.72,
+    171.84,
+    92.64,
+    179.76
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    43.2,
+    180.24,
+    147.12,
+    188.64
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    42.96,
+    192.0,
+    73.68,
+    200.64
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    42.96,
+    204.0,
+    71.28,
+    212.4
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    39.36,
+    215.76,
+    115.44,
+    225.84
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    127.68,
+    219.6,
+    187.92,
+    228.24
+   ],
+   "label": "text",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    38.4,
+    231.84,
+    385.44,
+    264.96
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    36.96,
+    287.28,
+    576.72,
+    346.56
+   ],
+   "label": "table",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    211.68,
+    477.12,
+    244.32,
+    485.28
+   ],
+   "label": "number",
+   "score": 0.75
+  },
+  {
+   "bbox": [
+    299.76,
+    492.48,
+    316.32,
+    499.44
+   ],
+   "label": "number",
+   "score": 0.559
+  },
+  {
+   "bbox": [
+    89.28,
+    501.6,
+    528.24,
+    509.04
+   ],
+   "label": "footer",
+   "score": 0.719
+  },
+  {
+   "bbox": [
+    23.52,
+    768.24,
+    434.16,
+    779.76
+   ],
+   "label": "footer",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    575.28,
+    768.96,
+    587.76,
+    778.32
+   ],
+   "label": "number",
+   "score": 0.98
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 20,
+ "page_id": "ce8bcfc7c4a76e97-p0020",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    36.96,
+    287.28,
+    576.72,
+    346.56
+   ],
+   "block": "p025",
+   "html": "<table><tr><td>Date</td><td>13/11/2023</td><td colspan=\"7\">Designation</td></tr><tr><td rowspan=\"2\">SI No</td><td rowspan=\"2\">Employee Name</td><td rowspan=\"2\">Insurance No.</td><td rowspan=\"2\">From Date.</td><td rowspan=\"2\">To Date.</td><td rowspan=\"2\">Exemption Status.</td><td rowspan=\"2\">Registration Date</td><td colspan=\"2\">Aadhaar Status</td></tr><tr><td>Self</td><td>Dependant</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13/11/2023"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Designation"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "SI No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Employee Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Insurance No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "From Date."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "To Date."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Exemption Status."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Registration Date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Aadhaar Status"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Self"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dependant"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "EMPLOYEES' STATE INSURANCE CORPORATION\nReturn of Declaration Form\nRegulation 14\nName & Address of Factory or Establishment\nBINOD BORUAH\nTelgaram 1no Ponka Grant Kanaighat\nKanaighat\nGolaghat\n43000763590001099\n\nI send herewith Declaration Forms in respect of the employees mentioned below. I hereby declare that every person employed as an employee within the meaning of Section 2(9) of the Employees' State Insurance Act, 1948 on \nin this factory or establishment and is respect of a remuneration not exceeding Rs. 15,000/-\n(excluding remuneration for overtime work) per month has been included in this list (excepting only those in respect of\nwhom declaration forms have been sent to the Corporation in the past).\n11/13/23, 2:24 PM\nFormThree\n\nESIC\nInsurance\nEmployees’ State Insurance Corporation\nMon 13 Nov 2023, 2:24:03 PM\n1 / 1\n\n\n\nBusiness Objects\nMain Report\n100%\nImage\nDate | 13/11/2023 | Designation\nSI No | Employee Name | Insurance No. | From Date. | To Date. | Exemption Status. | Registration Date | Aadhaar Status\nSelf | Dependant\n1 |  |  |  |  |  |  |  | \nPage 1 of 1\nClose\nDISCLAIMER: Copyright © 2021, ESIC, India. All Rights Reserved. Best viewed in 1024 x 768 pixels, Site maintained by : ESIC. Designed and Developed by CMS Computers LTD.IP Address : 17.\nhttps://www.esic.in/ESICInsurance1/Employee/FormThree.aspx?userPk=+FBm5gPRfybjVzB3TnTH5zWcJrhNEMI7\n1/1"
+}

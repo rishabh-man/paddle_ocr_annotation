@@ -1,0 +1,386 @@
+{
+ "answer_key": "c36fe8a7a815703c3d7f31532da6459802e5be0905169d4ee9b56298bede79b1",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    64.56,
+    365.71,
+    91.43,
+    377.95
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Note:"
+  },
+  {
+   "bbox": [
+    80.87,
+    381.55,
+    542.12,
+    405.78
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "❖ The bidder shall submit the documents as per enclosed formats only (Without tempering any clause/word mentioned therein)."
+  },
+  {
+   "bbox": [
+    81.59,
+    405.54,
+    548.36,
+    430.5
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "❖ The bidder shall submit the documents Duly Sealed and signed by authorized signatory and in official letterhead (wherever applicable)."
+  },
+  {
+   "bbox": [
+    83.03,
+    430.02,
+    546.2,
+    466.49
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "❖ NRL may treat a bid as incomplete if it is not accompanied by above documents as per requirement of the tender (as mentioned above) and may reject such bid without providing any opportunity to the bidder to submit shortfall documents."
+  },
+  {
+   "bbox": [
+    434.85,
+    702.86,
+    512.13,
+    765.49
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "ACCHINERY MART * MO\nKATIA"
+  },
+  {
+   "bbox": [
+    497.97,
+    32.88,
+    539.0,
+    73.67
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    64.56,
+    74.63,
+    223.19,
+    87.35
+   ],
+   "id": "p007",
+   "label": "figure_title",
+   "order": null,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    70.8,
+    93.11,
+    553.4,
+    344.11
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": " | c) Format 2B : Certification by statutory auditor / cost auditor / practising cost accountant / practising chartered towards local content. (Format attached in Annexure 4.3) d) Format 2C : Declaration/Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.4) | c) Not Applicable d) Not Applicable\n12 | Integrity in Public Procurement- Refer Annexure 7 Annexure 7.2 & 7.2.1 Code of Integrity & Format for declaration by the Bidder for Code of Integrity (Tender below 1 Cr) Annexure 7.1 Integrity Pact (Tender Above 1 Cr) | Applicable\nNot Applicable\n13 | Settlement of Disputes -Refer Annexure 12 | Applicable\n14 | Valid Power of Attorney in the name of signatory of bid | Applicable\n15 | Any other relevant documents as per requirement of the tender | Applicable"
+  },
+  {
+   "bbox": [
+    362.38,
+    763.57,
+    561.56,
+    776.29
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    29.76,
+    798.61,
+    68.88,
+    810.36
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    440.85,
+    799.33,
+    577.64,
+    811.56
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 4 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "35295a58d813747ca05c263c891d56a3038582c0e0f36baad271c3599efcb379",
+  "variant": "original",
+  "width_px": 2546
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    497.97,
+    32.88,
+    539.0,
+    73.67
+   ],
+   "label": "header_image",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    64.56,
+    74.63,
+    223.19,
+    87.35
+   ],
+   "label": "figure_title",
+   "score": 0.611
+  },
+  {
+   "bbox": [
+    70.8,
+    93.11,
+    553.4,
+    344.11
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    64.56,
+    365.71,
+    91.43,
+    377.95
+   ],
+   "label": "paragraph_title",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    80.87,
+    381.55,
+    542.12,
+    405.78
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    81.59,
+    405.54,
+    548.36,
+    430.5
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    83.03,
+    430.02,
+    546.2,
+    466.49
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    434.85,
+    702.86,
+    512.13,
+    765.49
+   ],
+   "label": "seal",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    362.38,
+    763.57,
+    561.56,
+    776.29
+   ],
+   "label": "footer",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    29.76,
+    798.61,
+    68.88,
+    810.36
+   ],
+   "label": "footer",
+   "score": 0.824
+  },
+  {
+   "bbox": [
+    440.85,
+    799.33,
+    577.64,
+    811.56
+   ],
+   "label": "footer",
+   "score": 0.95
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 23,
+ "page_id": "7605d34cd44d7082-p0023",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    70.8,
+    93.11,
+    553.4,
+    344.11
+   ],
+   "block": "p008",
+   "html": "<table><tr><td></td><td>c) Format 2B : Certification by statutory auditor / cost auditor / practising cost accountant / practising chartered towards local content. (Format attached in Annexure 4.3) d) Format 2C : Declaration/Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.4)</td><td>c) Not Applicable d) Not Applicable</td></tr><tr><td rowspan=\"2\">12</td><td rowspan=\"2\">Integrity in Public Procurement- Refer Annexure 7 Annexure 7.2 &amp; 7.2.1 Code of Integrity &amp; Format for declaration by the Bidder for Code of Integrity (Tender below 1 Cr) Annexure 7.1 Integrity Pact (Tender Above 1 Cr)</td><td>Applicable</td></tr><tr><td>Not Applicable</td></tr><tr><td>13</td><td>Settlement of Disputes -Refer Annexure 12</td><td>Applicable</td></tr><tr><td>14</td><td>Valid Power of Attorney in the name of signatory of bid</td><td>Applicable</td></tr><tr><td>15</td><td>Any other relevant documents as per requirement of the tender</td><td>Applicable</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c) Format 2B : Certification by statutory auditor / cost auditor / practising cost accountant / practising chartered towards local content. (Format attached in Annexure 4.3) d) Format 2C : Declaration/Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.4)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c) Not Applicable d) Not Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Integrity in Public Procurement- Refer Annexure 7 Annexure 7.2 & 7.2.1 Code of Integrity & Format for declaration by the Bidder for Code of Integrity (Tender below 1 Cr) Annexure 7.1 Integrity Pact (Tender Above 1 Cr)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Not Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Settlement of Disputes -Refer Annexure 12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Valid Power of Attorney in the name of signatory of bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Any other relevant documents as per requirement of the tender"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Note:\n❖ The bidder shall submit the documents as per enclosed formats only (Without tempering any clause/word mentioned therein).\n❖ The bidder shall submit the documents Duly Sealed and signed by authorized signatory and in official letterhead (wherever applicable).\n❖ NRL may treat a bid as incomplete if it is not accompanied by above documents as per requirement of the tender (as mentioned above) and may reject such bid without providing any opportunity to the bidder to submit shortfall documents.\nACCHINERY MART * MO\nKATIA\n\nNRL Tender Ref. No: PUR1011604\n | c) Format 2B : Certification by statutory auditor / cost auditor / practising cost accountant / practising chartered towards local content. (Format attached in Annexure 4.3) d) Format 2C : Declaration/Undertaking for availing purchase preference under PP-LC Policy. (Format attached in Annexure 4.4) | c) Not Applicable d) Not Applicable\n12 | Integrity in Public Procurement- Refer Annexure 7 Annexure 7.2 & 7.2.1 Code of Integrity & Format for declaration by the Bidder for Code of Integrity (Tender below 1 Cr) Annexure 7.1 Integrity Pact (Tender Above 1 Cr) | Applicable\nNot Applicable\n13 | Settlement of Disputes -Refer Annexure 12 | Applicable\n14 | Valid Power of Attorney in the name of signatory of bid | Applicable\n15 | Any other relevant documents as per requirement of the tender | Applicable\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nTender: PUR1011604 Page 4 of 76"
+}

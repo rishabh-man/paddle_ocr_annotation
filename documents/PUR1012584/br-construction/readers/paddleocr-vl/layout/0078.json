@@ -1,0 +1,830 @@
+{
+ "answer_key": "de40f0345f9a8b1843b885645280dfc99e0de9543b885c60cad0a30213262a99",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    99.84,
+    163.92,
+    388.32,
+    176.16
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "earth electrode, including connection termination with GI thimble etc. as required"
+  },
+  {
+   "bbox": [
+    100.56,
+    220.8,
+    191.28,
+    232.8
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "laying of cable in ground\n\"Laying of one number PVC insulated and PVC sheathed / XLPE power cable of 1.1 kV grade of following size direct in ground including excavation, sand cushioning, protective covering and refilling the trench etc as required.Upto 35 sq. mm and direction of Engineer-in-Charge/Representative."
+  },
+  {
+   "bbox": [
+    100.08,
+    239.76,
+    406.32,
+    281.04
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    100.56,
+    334.56,
+    211.44,
+    346.8
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "laying of cable in existing pipe."
+  },
+  {
+   "bbox": [
+    99.36,
+    353.04,
+    406.08,
+    384.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Laying of one number PVC regulated and PVC sheathed / XLPE power cable of 1.1 kV grade of following size in the existing RCC/ HUME/ METAL pipe as required. Upto 35 sqmm and direction of Engineer-in-Charge/Representative."
+  },
+  {
+   "bbox": [
+    98.64,
+    399.6,
+    274.32,
+    412.08
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Supplying and Installation cable route m40 EA"
+  },
+  {
+   "bbox": [
+    354.96,
+    400.56,
+    383.52,
+    410.88
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "600.00"
+  },
+  {
+   "bbox": [
+    427.68,
+    400.8,
+    467.76,
+    411.36
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "24.000.00"
+  },
+  {
+   "bbox": [
+    100.32,
+    429.12,
+    245.28,
+    440.88
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Supplying and installation cable route m"
+  },
+  {
+   "bbox": [
+    99.84,
+    447.84,
+    406.08,
+    497.52
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Supplying and making and installation cable route marker with cement concrete 1:2:4 (1 cement : 2 coarse sand : 4 graded stone aggregate 20 mm nominal size ) of size 60 cm X 60 cm at the bottom and 50 cm X 50 cm at the top with a thickness of 10 cm including inscription duly engraved as required, and direction of Engineer-in-Charger Representative."
+  },
+  {
+   "bbox": [
+    101.04,
+    542.4,
+    181.2,
+    553.44
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "S F of 6 SWG 01 wire"
+  },
+  {
+   "bbox": [
+    100.08,
+    561.12,
+    405.36,
+    583.44
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Supplying and fixing 6 SWG die G.I. wire on surface or in recess for loop earthing as required and direction of Engineer-in-Charge/Representative."
+  },
+  {
+   "bbox": [
+    324.24,
+    685.92,
+    421.92,
+    738.72
+   ],
+   "id": "p013",
+   "label": "seal",
+   "order": 13,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    412.8,
+    67.68,
+    452.88,
+    86.4
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "12 OF 23"
+  },
+  {
+   "bbox": [
+    330.24,
+    90.24,
+    474.96,
+    117.36
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "W0 number | W0 number\n4300067356-SKD/13.08.2021"
+  },
+  {
+   "bbox": [
+    67.2,
+    126.72,
+    472.56,
+    154.8
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Order qty. | Unit | Price per unit | Total value"
+  },
+  {
+   "bbox": [
+    90.48,
+    190.56,
+    469.2,
+    221.04
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "laying of cable in ground | 5,000 | RM | 150.00 | 750,000.00"
+  },
+  {
+   "bbox": [
+    66.96,
+    192.24,
+    83.28,
+    203.28
+   ],
+   "id": "p018",
+   "label": "aside_text",
+   "order": null,
+   "text": "230"
+  },
+  {
+   "bbox": [
+    98.64,
+    304.56,
+    468.24,
+    320.4
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "2,200 | RM | 40.00 | 88,000.00"
+  },
+  {
+   "bbox": [
+    67.2,
+    306.24,
+    83.52,
+    317.52
+   ],
+   "id": "p020",
+   "label": "aside_text",
+   "order": null,
+   "text": "240"
+  },
+  {
+   "bbox": [
+    67.2,
+    400.32,
+    83.28,
+    411.12
+   ],
+   "id": "p021",
+   "label": "aside_text",
+   "order": null,
+   "text": "250"
+  },
+  {
+   "bbox": [
+    97.92,
+    511.92,
+    468.24,
+    528.96
+   ],
+   "id": "p022",
+   "label": "table",
+   "order": null,
+   "text": "200.000 | M | 60.00 | 12.000.00"
+  },
+  {
+   "bbox": [
+    67.2,
+    513.6,
+    83.52,
+    525.36
+   ],
+   "id": "p023",
+   "label": "aside_text",
+   "order": null,
+   "text": "260"
+  },
+  {
+   "bbox": [
+    327.12,
+    688.32,
+    418.8,
+    702.24
+   ],
+   "id": "p024",
+   "label": "footer",
+   "order": null,
+   "text": "MUS B.R. CONSTRUCTION"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "fbd6bbc7688087d5ac77b3b16ff508d4123eac1f38cd637551a81fe963fab3ce",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    412.8,
+    67.68,
+    452.88,
+    86.4
+   ],
+   "label": "header",
+   "score": 0.838
+  },
+  {
+   "bbox": [
+    330.24,
+    90.24,
+    474.96,
+    117.36
+   ],
+   "label": "table",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    334.08,
+    94.32,
+    444.0,
+    114.0
+   ],
+   "label": "header",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    67.2,
+    126.72,
+    472.56,
+    154.8
+   ],
+   "label": "table",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    66.96,
+    192.24,
+    83.28,
+    203.28
+   ],
+   "label": "aside_text",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    99.84,
+    163.92,
+    388.32,
+    176.16
+   ],
+   "label": "text",
+   "score": 0.603
+  },
+  {
+   "bbox": [
+    91.2,
+    191.28,
+    468.0,
+    204.72
+   ],
+   "label": "table",
+   "score": 0.402
+  },
+  {
+   "bbox": [
+    90.48,
+    190.56,
+    469.2,
+    221.04
+   ],
+   "label": "table",
+   "score": 0.433
+  },
+  {
+   "bbox": [
+    354.72,
+    193.44,
+    386.4,
+    202.8
+   ],
+   "label": "text",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    424.8,
+    192.72,
+    468.0,
+    203.28
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    100.56,
+    220.8,
+    191.28,
+    232.8
+   ],
+   "label": "text",
+   "score": 0.504
+  },
+  {
+   "bbox": [
+    100.08,
+    239.76,
+    406.32,
+    281.04
+   ],
+   "label": "text",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    67.2,
+    306.24,
+    83.52,
+    317.52
+   ],
+   "label": "aside_text",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    98.64,
+    304.56,
+    468.24,
+    320.4
+   ],
+   "label": "table",
+   "score": 0.374
+  },
+  {
+   "bbox": [
+    359.04,
+    306.48,
+    384.0,
+    317.28
+   ],
+   "label": "text",
+   "score": 0.371
+  },
+  {
+   "bbox": [
+    428.88,
+    306.48,
+    467.76,
+    317.28
+   ],
+   "label": "text",
+   "score": 0.331
+  },
+  {
+   "bbox": [
+    100.56,
+    334.56,
+    211.44,
+    346.8
+   ],
+   "label": "text",
+   "score": 0.55
+  },
+  {
+   "bbox": [
+    99.36,
+    353.04,
+    406.08,
+    384.96
+   ],
+   "label": "text",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    67.2,
+    400.32,
+    83.28,
+    411.12
+   ],
+   "label": "aside_text",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    98.64,
+    399.6,
+    274.32,
+    412.08
+   ],
+   "label": "text",
+   "score": 0.474
+  },
+  {
+   "bbox": [
+    354.96,
+    400.56,
+    383.52,
+    410.88
+   ],
+   "label": "text",
+   "score": 0.442
+  },
+  {
+   "bbox": [
+    427.68,
+    400.8,
+    467.76,
+    411.36
+   ],
+   "label": "text",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    100.32,
+    429.12,
+    245.28,
+    440.88
+   ],
+   "label": "text",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    67.2,
+    513.6,
+    83.52,
+    525.36
+   ],
+   "label": "aside_text",
+   "score": 0.768
+  },
+  {
+   "bbox": [
+    99.84,
+    447.84,
+    406.08,
+    497.52
+   ],
+   "label": "text",
+   "score": 0.768
+  },
+  {
+   "bbox": [
+    101.52,
+    513.84,
+    181.68,
+    526.32
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    97.92,
+    511.92,
+    468.24,
+    528.96
+   ],
+   "label": "table",
+   "score": 0.509
+  },
+  {
+   "bbox": [
+    217.68,
+    514.32,
+    271.2,
+    525.84
+   ],
+   "label": "text",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    358.8,
+    514.56,
+    384.24,
+    526.08
+   ],
+   "label": "text",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    101.04,
+    542.4,
+    181.2,
+    553.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    100.08,
+    561.12,
+    405.36,
+    583.44
+   ],
+   "label": "text",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    327.12,
+    688.32,
+    418.8,
+    702.24
+   ],
+   "label": "footer",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    324.24,
+    685.92,
+    421.92,
+    738.72
+   ],
+   "label": "seal",
+   "score": 0.449
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 78,
+ "page_id": "8da967d430e3c03d-p0078",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    330.24,
+    90.24,
+    474.96,
+    117.36
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>W0 number</td><td>W0 number</td></tr><tr><td colspan=\"2\">4300067356-SKD/13.08.2021</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "W0 number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "W0 number"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "4300067356-SKD/13.08.2021"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    67.2,
+    126.72,
+    472.56,
+    154.8
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    90.48,
+    190.56,
+    469.2,
+    221.04
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>laying of cable in ground</td><td>5,000</td><td>RM</td><td>150.00</td><td>750,000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "laying of cable in ground"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "150.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "750,000.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    98.64,
+    304.56,
+    468.24,
+    320.4
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>2,200</td><td>RM</td><td>40.00</td><td>88,000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,200"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "88,000.00"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    97.92,
+    511.92,
+    468.24,
+    528.96
+   ],
+   "block": "p022",
+   "html": "<table><tr><td>200.000</td><td>M</td><td>60.00</td><td>12.000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.000.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "earth electrode, including connection termination with GI thimble etc. as required\nlaying of cable in ground\n\"Laying of one number PVC insulated and PVC sheathed / XLPE power cable of 1.1 kV grade of following size direct in ground including excavation, sand cushioning, protective covering and refilling the trench etc as required.Upto 35 sq. mm and direction of Engineer-in-Charge/Representative.\n\nlaying of cable in existing pipe.\nLaying of one number PVC regulated and PVC sheathed / XLPE power cable of 1.1 kV grade of following size in the existing RCC/ HUME/ METAL pipe as required. Upto 35 sqmm and direction of Engineer-in-Charge/Representative.\nSupplying and Installation cable route m40 EA\n600.00\n24.000.00\nSupplying and installation cable route m\nSupplying and making and installation cable route marker with cement concrete 1:2:4 (1 cement : 2 coarse sand : 4 graded stone aggregate 20 mm nominal size ) of size 60 cm X 60 cm at the bottom and 50 cm X 50 cm at the top with a thickness of 10 cm including inscription duly engraved as required, and direction of Engineer-in-Charger Representative.\nS F of 6 SWG 01 wire\nSupplying and fixing 6 SWG die G.I. wire on surface or in recess for loop earthing as required and direction of Engineer-in-Charge/Representative.\nPARTNER\n12 OF 23\nW0 number | W0 number\n4300067356-SKD/13.08.2021\nOrder qty. | Unit | Price per unit | Total value\nlaying of cable in ground | 5,000 | RM | 150.00 | 750,000.00\n230\n2,200 | RM | 40.00 | 88,000.00\n240\n250\n200.000 | M | 60.00 | 12.000.00\n260\nMUS B.R. CONSTRUCTION"
+}

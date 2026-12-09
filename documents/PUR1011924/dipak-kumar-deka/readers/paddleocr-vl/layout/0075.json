@@ -1,0 +1,1860 @@
+{
+ "answer_key": "76c8041605306e5035b54a2a21e1281c99f831068d4ecea7d19b5dbe20e35cd2",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    31.67,
+    55.43,
+    382.43,
+    74.39
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Sr.No. BSR Code Date Challan No Bank Name & Branch"
+  },
+  {
+   "bbox": [
+    506.47,
+    62.63,
+    550.38,
+    73.91
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Amount"
+  },
+  {
+   "bbox": [
+    42.23,
+    393.77,
+    156.43,
+    405.76
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Interest u/s 234C : 47325"
+  },
+  {
+   "bbox": [
+    43.19,
+    739.54,
+    151.39,
+    753.7
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "GST Turnover Detail"
+  },
+  {
+   "bbox": [
+    34.55,
+    27.59,
+    513.19,
+    47.27
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2025-2026    PAN : AGFPD5109G    Code : DIPAKDE"
+  },
+  {
+   "bbox": [
+    31.67,
+    69.83,
+    550.61,
+    103.42
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "1 | 0510002 | 26/10/2025 04174 | HDFC BANK LTD. NARIMAN POINT | 1050145\n | Total |  |  | 1050145"
+  },
+  {
+   "bbox": [
+    32.39,
+    115.9,
+    235.12,
+    130.3
+   ],
+   "id": "p007",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of Depreciation Dipak Kumar Deka"
+  },
+  {
+   "bbox": [
+    32.63,
+    131.02,
+    549.9,
+    236.36
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Rate | Opening+ Adjusted for 115BAA/B AC/BAD | More Than 180 Days | Less Than 180 Days | Total | Sales | Sales Less Than 180 days | Balance | Depreciation (Short Gain) | WDV Closing | \nMOTOR CAR | 15% | 1540668 | 4579129 | 200000 | 6319797 | 0 | 0 | 6319797 | 932970 | 5386827\nComputer | 40% | 14 | 0 | 0 | 14 | 0 | 0 | 14 | 6 | 8\nPLANT AND MACHINARY | 15% | 5423865 | 0 | 0 | 5423865 | 0 | 0 | 5423865 | 813550 | 4610285\nTotal |  | 6964547 | 4579129 | 200000 | 11743676 | 0 | 0 | 11743676 | 1746556 | 9997120"
+  },
+  {
+   "bbox": [
+    36.95,
+    262.75,
+    189.78,
+    274.75
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "Interest Calculation u/s 234C"
+  },
+  {
+   "bbox": [
+    37.67,
+    274.75,
+    547.26,
+    363.29
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "S. No. | Installment Period | Total Tax Due | To Be Deposited (In %) | To Be Deposited (In Amount) | Deposit Amount | Remaining Tax Due(Round off in 100 Rs.) | Int Rate (in %) | Interest\n1. | First (Up to June) | 937216 | 15.00 | 140582 | 0 | 140500 | 3 | 4215\n2. | Second (Up to Sep) | 937216 | 45.00 | 421747 | 0 | 421700 | 3 | 12651\n3. | Third (Up to Dec) | 937216 | 75.00 | 702912 | 0 | 702900 | 3 | 21057\n4. | Fourth (Up to March) | 937216 | 100.00 | 937216 | 0 | 937200 | 1 | 9372\n | Total |  |  |  |  |  |  | 47325"
+  },
+  {
+   "bbox": [
+    41.75,
+    379.37,
+    192.42,
+    392.57
+   ],
+   "id": "p011",
+   "label": "figure_title",
+   "order": null,
+   "text": "Interest Calculation u/s 234B"
+  },
+  {
+   "bbox": [
+    41.27,
+    402.88,
+    551.09,
+    509.18
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "S. No. | Month | Principal | Int. 234B | Int. 234A/F | Deposit | Int Adjusted | Int Remain | Principal Adj\n1 | April-2025 | 937216 | 9372 | 0 | 0 | 0 | 56897 | 0\n2 | May-2025 | 937216 | 9372 | 0 | 0 | 0 | 66069 | 0\n3 | June-2025 | 937216 | 9372 | 0 | 0 | 0 | 75441 | 0\n4 | July-2025 | 937216 | 9372 | 0 | 0 | 0 | 84813 | 0\n5 | August-2025 | 937216 | 9372 | 0 | 0 | 0 | 94185 | 0\n6 | September-2025 | 937216 | 9372 | 0 | 0 | 0 | 103557 | 0\n7 | October-2025 | 937216 | 9372 | 0 | 1050145 | 112929 | 0 | 937216\n | Total |  | 65604 | 0 |  |  |  | "
+  },
+  {
+   "bbox": [
+    43.91,
+    540.62,
+    151.39,
+    553.81
+   ],
+   "id": "p013",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bank Account Detail"
+  },
+  {
+   "bbox": [
+    39.11,
+    549.98,
+    560.45,
+    719.86
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "S.N | Bank | Address | Account No | IFSC Code | Type | Prevalidated | Nominate for refund\n1 | HDFC Bank Ltd |  | 1646202000199 | HDFC0001646 | Current | No | No\n2 | HDFC Bank Ltd |  | 16461000015854 | HDFC0001646 | Saving | Yes | No\n3 | HDFC Bank Ltd |  | 50100026974076 | HDFC0001646 | Saving | No | No\n4 | HDFC Bank Ltd |  | 50100237764982 | HDFC0001646 | Saving | No | No\n5 | State Bank of India |  | 11288856369 | SBIN0005377 | Saving(Primary) | Yes | Yes\n6 | United Bank of India |  | 21010834724 | UTBICGLG329 | Saving | No | No\n7 | HDFC Bank Ltd |  | 50200004874592 | HDFC0001646 | Cash Credit | Yes | No"
+  },
+  {
+   "bbox": [
+    537.66,
+    768.81,
+    573.65,
+    782.01
+   ],
+   "id": "p015",
+   "label": "number",
+   "order": null,
+   "text": "Page 3"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "4ac30a90b2114f09a4fb34a044e428c6dc03ccda8942f613af125e2e16d16983",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    34.55,
+    27.59,
+    513.19,
+    47.27
+   ],
+   "label": "header",
+   "score": 0.812
+  },
+  {
+   "bbox": [
+    31.67,
+    55.43,
+    382.43,
+    74.39
+   ],
+   "label": "text",
+   "score": 0.482
+  },
+  {
+   "bbox": [
+    506.47,
+    62.63,
+    550.38,
+    73.91
+   ],
+   "label": "text",
+   "score": 0.43
+  },
+  {
+   "bbox": [
+    76.05,
+    72.47,
+    236.56,
+    86.38
+   ],
+   "label": "text",
+   "score": 0.327
+  },
+  {
+   "bbox": [
+    31.67,
+    69.83,
+    550.61,
+    103.42
+   ],
+   "label": "table",
+   "score": 0.559
+  },
+  {
+   "bbox": [
+    271.35,
+    75.83,
+    450.09,
+    89.98
+   ],
+   "label": "text",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    483.68,
+    77.51,
+    550.14,
+    89.5
+   ],
+   "label": "text",
+   "score": 0.52
+  },
+  {
+   "bbox": [
+    76.53,
+    86.62,
+    107.0,
+    99.58
+   ],
+   "label": "text",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    482.24,
+    93.1,
+    550.14,
+    104.62
+   ],
+   "label": "text",
+   "score": 0.486
+  },
+  {
+   "bbox": [
+    32.39,
+    115.9,
+    235.12,
+    130.3
+   ],
+   "label": "figure_title",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    32.63,
+    131.02,
+    549.9,
+    236.36
+   ],
+   "label": "table",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    36.95,
+    262.75,
+    189.78,
+    274.75
+   ],
+   "label": "figure_title",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    37.67,
+    274.75,
+    547.26,
+    363.29
+   ],
+   "label": "table",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    41.75,
+    379.37,
+    192.42,
+    392.57
+   ],
+   "label": "figure_title",
+   "score": 0.699
+  },
+  {
+   "bbox": [
+    42.23,
+    393.77,
+    156.43,
+    405.76
+   ],
+   "label": "text",
+   "score": 0.753
+  },
+  {
+   "bbox": [
+    41.27,
+    402.88,
+    551.09,
+    509.18
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    43.91,
+    540.62,
+    151.39,
+    553.81
+   ],
+   "label": "figure_title",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    39.11,
+    549.98,
+    560.45,
+    719.86
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    43.19,
+    739.54,
+    151.39,
+    753.7
+   ],
+   "label": "paragraph_title",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    537.66,
+    768.81,
+    573.65,
+    782.01
+   ],
+   "label": "number",
+   "score": 0.959
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 75,
+ "page_id": "85999b0380b67fee-p0075",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    31.67,
+    69.83,
+    550.61,
+    103.42
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>1</td><td>0510002</td><td>26/10/2025 04174</td><td>HDFC BANK LTD. NARIMAN POINT</td><td>1050145</td></tr><tr><td></td><td>Total</td><td></td><td></td><td>1050145</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0510002"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26/10/2025 04174"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LTD. NARIMAN POINT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1050145"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1050145"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    32.63,
+    131.02,
+    549.9,
+    236.36
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>Rate</td><td>Opening+ Adjusted for 115BAA/B AC/BAD</td><td>More Than 180 Days</td><td>Less Than 180 Days</td><td>Total</td><td>Sales</td><td>Sales Less Than 180 days</td><td>Balance</td><td>Depreciation (Short Gain)</td><td>WDV Closing</td><td></td></tr><tr><td>MOTOR CAR</td><td>15%</td><td>1540668</td><td>4579129</td><td>200000</td><td>6319797</td><td>0</td><td>0</td><td>6319797</td><td>932970</td><td>5386827</td></tr><tr><td>Computer</td><td>40%</td><td>14</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td><td>14</td><td>6</td><td>8</td></tr><tr><td>PLANT AND MACHINARY</td><td>15%</td><td>5423865</td><td>0</td><td>0</td><td>5423865</td><td>0</td><td>0</td><td>5423865</td><td>813550</td><td>4610285</td></tr><tr><td>Total</td><td></td><td>6964547</td><td>4579129</td><td>200000</td><td>11743676</td><td>0</td><td>0</td><td>11743676</td><td>1746556</td><td>9997120</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Opening+ Adjusted for 115BAA/B AC/BAD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "More Than 180 Days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less Than 180 Days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sales"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sales Less Than 180 days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Balance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation (Short Gain)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WDV Closing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MOTOR CAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1540668"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4579129"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6319797"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6319797"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "932970"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5386827"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Computer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PLANT AND MACHINARY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5423865"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5423865"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5423865"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "813550"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4610285"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6964547"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4579129"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11743676"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11743676"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1746556"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9997120"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.67,
+    274.75,
+    547.26,
+    363.29
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>S. No.</td><td>Installment Period</td><td>Total Tax Due</td><td>To Be Deposited (In %)</td><td>To Be Deposited (In Amount)</td><td>Deposit Amount</td><td>Remaining Tax Due(Round off in 100 Rs.)</td><td>Int Rate (in %)</td><td>Interest</td></tr><tr><td>1.</td><td>First (Up to June)</td><td>937216</td><td>15.00</td><td>140582</td><td>0</td><td>140500</td><td>3</td><td>4215</td></tr><tr><td>2.</td><td>Second (Up to Sep)</td><td>937216</td><td>45.00</td><td>421747</td><td>0</td><td>421700</td><td>3</td><td>12651</td></tr><tr><td>3.</td><td>Third (Up to Dec)</td><td>937216</td><td>75.00</td><td>702912</td><td>0</td><td>702900</td><td>3</td><td>21057</td></tr><tr><td>4.</td><td>Fourth (Up to March)</td><td>937216</td><td>100.00</td><td>937216</td><td>0</td><td>937200</td><td>1</td><td>9372</td></tr><tr><td></td><td>Total</td><td></td><td></td><td></td><td></td><td></td><td></td><td>47325</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Installment Period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Tax Due"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Be Deposited (In %)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Be Deposited (In Amount)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deposit Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remaining Tax Due(Round off in 100 Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Int Rate (in %)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "First (Up to June)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "140582"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "140500"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4215"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Second (Up to Sep)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "421747"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "421700"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12651"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Third (Up to Dec)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "702912"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "702900"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21057"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fourth (Up to March)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937200"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47325"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    41.27,
+    402.88,
+    551.09,
+    509.18
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>S. No.</td><td>Month</td><td>Principal</td><td>Int. 234B</td><td>Int. 234A/F</td><td>Deposit</td><td>Int Adjusted</td><td>Int Remain</td><td>Principal Adj</td></tr><tr><td>1</td><td>April-2025</td><td>937216</td><td>9372</td><td>0</td><td>0</td><td>0</td><td>56897</td><td>0</td></tr><tr><td>2</td><td>May-2025</td><td>937216</td><td>9372</td><td>0</td><td>0</td><td>0</td><td>66069</td><td>0</td></tr><tr><td>3</td><td>June-2025</td><td>937216</td><td>9372</td><td>0</td><td>0</td><td>0</td><td>75441</td><td>0</td></tr><tr><td>4</td><td>July-2025</td><td>937216</td><td>9372</td><td>0</td><td>0</td><td>0</td><td>84813</td><td>0</td></tr><tr><td>5</td><td>August-2025</td><td>937216</td><td>9372</td><td>0</td><td>0</td><td>0</td><td>94185</td><td>0</td></tr><tr><td>6</td><td>September-2025</td><td>937216</td><td>9372</td><td>0</td><td>0</td><td>0</td><td>103557</td><td>0</td></tr><tr><td>7</td><td>October-2025</td><td>937216</td><td>9372</td><td>0</td><td>1050145</td><td>112929</td><td>0</td><td>937216</td></tr><tr><td></td><td>Total</td><td></td><td>65604</td><td>0</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Month"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Principal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Int. 234B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Int. 234A/F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deposit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Int Adjusted"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Int Remain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Principal Adj"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "April-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "56897"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "May-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66069"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "June-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75441"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "July-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "84813"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "August-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "94185"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "September-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "103557"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "October-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9372"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1050145"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "112929"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "937216"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "65604"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    39.11,
+    549.98,
+    560.45,
+    719.86
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>S.N</td><td>Bank</td><td>Address</td><td>Account No</td><td>IFSC Code</td><td>Type</td><td>Prevalidated</td><td>Nominate for refund</td></tr><tr><td>1</td><td>HDFC Bank Ltd</td><td></td><td>1646202000199</td><td>HDFC0001646</td><td>Current</td><td>No</td><td>No</td></tr><tr><td>2</td><td>HDFC Bank Ltd</td><td></td><td>16461000015854</td><td>HDFC0001646</td><td>Saving</td><td>Yes</td><td>No</td></tr><tr><td>3</td><td>HDFC Bank Ltd</td><td></td><td>50100026974076</td><td>HDFC0001646</td><td>Saving</td><td>No</td><td>No</td></tr><tr><td>4</td><td>HDFC Bank Ltd</td><td></td><td>50100237764982</td><td>HDFC0001646</td><td>Saving</td><td>No</td><td>No</td></tr><tr><td>5</td><td>State Bank of India</td><td></td><td>11288856369</td><td>SBIN0005377</td><td>Saving(Primary)</td><td>Yes</td><td>Yes</td></tr><tr><td>6</td><td>United Bank of India</td><td></td><td>21010834724</td><td>UTBICGLG329</td><td>Saving</td><td>No</td><td>No</td></tr><tr><td>7</td><td>HDFC Bank Ltd</td><td></td><td>50200004874592</td><td>HDFC0001646</td><td>Cash Credit</td><td>Yes</td><td>No</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.N"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Account No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IFSC Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Prevalidated"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nominate for refund"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1646202000199"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16461000015854"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50100026974076"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50100237764982"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State Bank of India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11288856369"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBIN0005377"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving(Primary)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "United Bank of India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21010834724"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UTBICGLG329"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50200004874592"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash Credit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Sr.No. BSR Code Date Challan No Bank Name & Branch\nAmount\nInterest u/s 234C : 47325\nGST Turnover Detail\nNAME OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2025-2026    PAN : AGFPD5109G    Code : DIPAKDE\n1 | 0510002 | 26/10/2025 04174 | HDFC BANK LTD. NARIMAN POINT | 1050145\n | Total |  |  | 1050145\nDetails of Depreciation Dipak Kumar Deka\nRate | Opening+ Adjusted for 115BAA/B AC/BAD | More Than 180 Days | Less Than 180 Days | Total | Sales | Sales Less Than 180 days | Balance | Depreciation (Short Gain) | WDV Closing | \nMOTOR CAR | 15% | 1540668 | 4579129 | 200000 | 6319797 | 0 | 0 | 6319797 | 932970 | 5386827\nComputer | 40% | 14 | 0 | 0 | 14 | 0 | 0 | 14 | 6 | 8\nPLANT AND MACHINARY | 15% | 5423865 | 0 | 0 | 5423865 | 0 | 0 | 5423865 | 813550 | 4610285\nTotal |  | 6964547 | 4579129 | 200000 | 11743676 | 0 | 0 | 11743676 | 1746556 | 9997120\nInterest Calculation u/s 234C\nS. No. | Installment Period | Total Tax Due | To Be Deposited (In %) | To Be Deposited (In Amount) | Deposit Amount | Remaining Tax Due(Round off in 100 Rs.) | Int Rate (in %) | Interest\n1. | First (Up to June) | 937216 | 15.00 | 140582 | 0 | 140500 | 3 | 4215\n2. | Second (Up to Sep) | 937216 | 45.00 | 421747 | 0 | 421700 | 3 | 12651\n3. | Third (Up to Dec) | 937216 | 75.00 | 702912 | 0 | 702900 | 3 | 21057\n4. | Fourth (Up to March) | 937216 | 100.00 | 937216 | 0 | 937200 | 1 | 9372\n | Total |  |  |  |  |  |  | 47325\nInterest Calculation u/s 234B\nS. No. | Month | Principal | Int. 234B | Int. 234A/F | Deposit | Int Adjusted | Int Remain | Principal Adj\n1 | April-2025 | 937216 | 9372 | 0 | 0 | 0 | 56897 | 0\n2 | May-2025 | 937216 | 9372 | 0 | 0 | 0 | 66069 | 0\n3 | June-2025 | 937216 | 9372 | 0 | 0 | 0 | 75441 | 0\n4 | July-2025 | 937216 | 9372 | 0 | 0 | 0 | 84813 | 0\n5 | August-2025 | 937216 | 9372 | 0 | 0 | 0 | 94185 | 0\n6 | September-2025 | 937216 | 9372 | 0 | 0 | 0 | 103557 | 0\n7 | October-2025 | 937216 | 9372 | 0 | 1050145 | 112929 | 0 | 937216\n | Total |  | 65604 | 0 |  |  |  | \nBank Account Detail\nS.N | Bank | Address | Account No | IFSC Code | Type | Prevalidated | Nominate for refund\n1 | HDFC Bank Ltd |  | 1646202000199 | HDFC0001646 | Current | No | No\n2 | HDFC Bank Ltd |  | 16461000015854 | HDFC0001646 | Saving | Yes | No\n3 | HDFC Bank Ltd |  | 50100026974076 | HDFC0001646 | Saving | No | No\n4 | HDFC Bank Ltd |  | 50100237764982 | HDFC0001646 | Saving | No | No\n5 | State Bank of India |  | 11288856369 | SBIN0005377 | Saving(Primary) | Yes | Yes\n6 | United Bank of India |  | 21010834724 | UTBICGLG329 | Saving | No | No\n7 | HDFC Bank Ltd |  | 50200004874592 | HDFC0001646 | Cash Credit | Yes | No\nPage 3"
+}

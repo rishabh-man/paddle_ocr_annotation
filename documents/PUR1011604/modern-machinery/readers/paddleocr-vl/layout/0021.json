@@ -1,0 +1,522 @@
+{
+ "answer_key": "0d951623de42e1f98c31800c46a050de31d8f91c9803511bd9f472d24d0aeff4",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    159.6,
+    99.59,
+    409.2,
+    114.7
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Purchase of Wheel Keys for Operation Department"
+  },
+  {
+   "bbox": [
+    54.96,
+    149.5,
+    207.84,
+    163.42
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Pre-Bid Qualification Criterion:"
+  },
+  {
+   "bbox": [
+    54.96,
+    173.98,
+    501.12,
+    204.45
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Bidder shall be a manufacturer or authorized dealer for industrial Forged wheel keys supplying to any Indian PSU/Private Company Sectors in last 7(seven) years."
+  },
+  {
+   "bbox": [
+    71.76,
+    214.53,
+    453.36,
+    229.17
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "- Bidders must submit the relevant PO copies as supporting document for PQC."
+  },
+  {
+   "bbox": [
+    55.2,
+    264.68,
+    102.0,
+    277.88
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "Item list:"
+  },
+  {
+   "bbox": [
+    55.2,
+    488.57,
+    205.92,
+    502.25
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "Special Condition of Contract:"
+  },
+  {
+   "bbox": [
+    106.8,
+    514.01,
+    392.4,
+    527.2
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "a) All wheel keys must be forged type with rounded handles."
+  },
+  {
+   "bbox": [
+    107.04,
+    529.12,
+    514.56,
+    557.2
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "b) Material to be supplied strictly as per specification provided in item text. Material Specification: carbon steel grade SAE 1018"
+  },
+  {
+   "bbox": [
+    107.04,
+    559.6,
+    513.6,
+    588.16
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "c) Bidder shall perform test ensuring material specification and supply the documents along with supply. (Test certificate of the build material (SAE 1018))"
+  },
+  {
+   "bbox": [
+    106.8,
+    590.32,
+    511.2,
+    643.11
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "d) Materials shall be supplied in distinguishable individual packets ready to be used at site and inspected before dispatch. Inspection shall be carried out by a Third Party that is listed in NABCB site. Certificate should mention the material to be of Forged Type."
+  },
+  {
+   "bbox": [
+    120.72,
+    655.11,
+    507.36,
+    709.58
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "The items shall be dispatched to NRL site only after IRN indicates compliance. The inspection report shall be submitted along with supply. Bidder is to note that entire responsibility and expenditure for arranging the TPI shall be in bidder's scope. Accordingly, bidder's quote should include the TPI charges."
+  },
+  {
+   "bbox": [
+    406.08,
+    715.34,
+    483.36,
+    791.89
+   ],
+   "id": "p012",
+   "label": "seal",
+   "order": 12,
+   "text": "KOLAT\nMART*MODERN MACHINERY"
+  },
+  {
+   "bbox": [
+    369.12,
+    16.32,
+    454.32,
+    85.67
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "7521050\n2315"
+  },
+  {
+   "bbox": [
+    56.4,
+    287.48,
+    478.32,
+    439.86
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "SN | Item Code | Item Description | Qty | UOM\n1 | M-KEYS-025 | Wheel Keys, S type 6\" for Valve Opening | 240 | NOS\n2 | M-KEYS-027 | Wheel Key S-type 12\", MOC: EN 8, Forged | 290 | NOS\n3 | M-KEYS-028 | Wheel Key S-type 18\", MOC: EN 8, Forged | 280 | NOS\n4 | M-KEYS-029 | Wheel Key F-type 8\", Handle with Pointed | 700 | NOS\n |  | Total | 1510 | "
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "21949d9847ce59c3a2fdc0882c4ffc6d93b6caaad29caffe66fe5b4f7f4a8f24",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    369.12,
+    16.32,
+    454.32,
+    85.67
+   ],
+   "label": "header",
+   "score": 0.567
+  },
+  {
+   "bbox": [
+    159.6,
+    99.59,
+    409.2,
+    114.7
+   ],
+   "label": "doc_title",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    54.96,
+    149.5,
+    207.84,
+    163.42
+   ],
+   "label": "paragraph_title",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    54.96,
+    173.98,
+    501.12,
+    204.45
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    71.76,
+    214.53,
+    453.36,
+    229.17
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    55.2,
+    264.68,
+    102.0,
+    277.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.742
+  },
+  {
+   "bbox": [
+    56.4,
+    287.48,
+    478.32,
+    439.86
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    55.2,
+    488.57,
+    205.92,
+    502.25
+   ],
+   "label": "paragraph_title",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    106.8,
+    514.01,
+    392.4,
+    527.2
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    107.04,
+    529.12,
+    514.56,
+    557.2
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    107.04,
+    559.6,
+    513.6,
+    588.16
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    106.8,
+    590.32,
+    511.2,
+    643.11
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    120.72,
+    655.11,
+    507.36,
+    709.58
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    406.08,
+    715.34,
+    483.36,
+    791.89
+   ],
+   "label": "seal",
+   "score": 0.974
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 21,
+ "page_id": "7605d34cd44d7082-p0021",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    56.4,
+    287.48,
+    478.32,
+    439.86
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>SN</td><td>Item Code</td><td>Item Description</td><td>Qty</td><td>UOM</td></tr><tr><td>1</td><td>M-KEYS-025</td><td>Wheel Keys, S type 6&quot; for Valve Opening</td><td>240</td><td>NOS</td></tr><tr><td>2</td><td>M-KEYS-027</td><td>Wheel Key S-type 12&quot;, MOC: EN 8, Forged</td><td>290</td><td>NOS</td></tr><tr><td>3</td><td>M-KEYS-028</td><td>Wheel Key S-type 18&quot;, MOC: EN 8, Forged</td><td>280</td><td>NOS</td></tr><tr><td>4</td><td>M-KEYS-029</td><td>Wheel Key F-type 8&quot;, Handle with Pointed</td><td>700</td><td>NOS</td></tr><tr><td></td><td></td><td>Total</td><td>1510</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qty"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UOM"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M-KEYS-025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Wheel Keys, S type 6\" for Valve Opening"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "240"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M-KEYS-027"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Wheel Key S-type 12\", MOC: EN 8, Forged"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "290"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M-KEYS-028"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Wheel Key S-type 18\", MOC: EN 8, Forged"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "280"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M-KEYS-029"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Wheel Key F-type 8\", Handle with Pointed"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "700"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1510"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Purchase of Wheel Keys for Operation Department\nPre-Bid Qualification Criterion:\nBidder shall be a manufacturer or authorized dealer for industrial Forged wheel keys supplying to any Indian PSU/Private Company Sectors in last 7(seven) years.\n- Bidders must submit the relevant PO copies as supporting document for PQC.\nItem list:\nSpecial Condition of Contract:\na) All wheel keys must be forged type with rounded handles.\nb) Material to be supplied strictly as per specification provided in item text. Material Specification: carbon steel grade SAE 1018\nc) Bidder shall perform test ensuring material specification and supply the documents along with supply. (Test certificate of the build material (SAE 1018))\nd) Materials shall be supplied in distinguishable individual packets ready to be used at site and inspected before dispatch. Inspection shall be carried out by a Third Party that is listed in NABCB site. Certificate should mention the material to be of Forged Type.\nThe items shall be dispatched to NRL site only after IRN indicates compliance. The inspection report shall be submitted along with supply. Bidder is to note that entire responsibility and expenditure for arranging the TPI shall be in bidder's scope. Accordingly, bidder's quote should include the TPI charges.\nKOLAT\nMART*MODERN MACHINERY\n7521050\n2315\nSN | Item Code | Item Description | Qty | UOM\n1 | M-KEYS-025 | Wheel Keys, S type 6\" for Valve Opening | 240 | NOS\n2 | M-KEYS-027 | Wheel Key S-type 12\", MOC: EN 8, Forged | 290 | NOS\n3 | M-KEYS-028 | Wheel Key S-type 18\", MOC: EN 8, Forged | 280 | NOS\n4 | M-KEYS-029 | Wheel Key F-type 8\", Handle with Pointed | 700 | NOS\n |  | Total | 1510 | "
+}

@@ -1,0 +1,171 @@
+{
+ "answer_key": "e856bb595dbae835417603372d9e45c3e36c58135e84592c03e385284bc4c0d9",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    127.2,
+    148.08,
+    465.36,
+    245.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "GOVERNMENT OF INDIA\nMINISTRY OF COMMUNICATIONS\nDEPARTMENT OF TELECOMMUNICATIONS\nSANCHAR BHAWAN, 20, ASHOKA ROAD,\nNEW DELHI-110 001, INDIA."
+  },
+  {
+   "bbox": [
+    85.92,
+    407.76,
+    505.2,
+    497.52
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "ADDITIONAL AUTHORISATION DATED 08TH FEBRUARY, 2024\nUNDER EXISTING\nUNIFIED LICENSE NO. 20-430/2014 AS-I/39 DATED 16.10.2014."
+  },
+  {
+   "bbox": [
+    110.64,
+    564.96,
+    482.88,
+    586.32
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "TOTAL PAGES 04 + 32 PAGES (AMENDMENTS)"
+  },
+  {
+   "bbox": [
+    18.48,
+    656.16,
+    65.28,
+    708.24
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "2"
+  },
+  {
+   "bbox": [
+    252.72,
+    713.04,
+    323.28,
+    763.44
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    466.32,
+    721.92,
+    569.04,
+    806.16
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "8c8545183c726e8645bd8fff35d529f25f53b8eb269e0e45c7cc672bcfc8dc53",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    127.2,
+    148.08,
+    465.36,
+    245.04
+   ],
+   "label": "text",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    85.92,
+    407.76,
+    505.2,
+    497.52
+   ],
+   "label": "doc_title",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    110.64,
+    564.96,
+    482.88,
+    586.32
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    18.48,
+    656.16,
+    65.28,
+    708.24
+   ],
+   "label": "seal",
+   "score": 0.617
+  },
+  {
+   "bbox": [
+    252.72,
+    713.04,
+    323.28,
+    763.44
+   ],
+   "label": "image",
+   "score": 0.605
+  },
+  {
+   "bbox": [
+    466.32,
+    721.92,
+    569.04,
+    806.16
+   ],
+   "label": "image",
+   "score": 0.404
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 245,
+ "page_id": "c5fbca510b61714a-p0245",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "GOVERNMENT OF INDIA\nMINISTRY OF COMMUNICATIONS\nDEPARTMENT OF TELECOMMUNICATIONS\nSANCHAR BHAWAN, 20, ASHOKA ROAD,\nNEW DELHI-110 001, INDIA.\nADDITIONAL AUTHORISATION DATED 08TH FEBRUARY, 2024\nUNDER EXISTING\nUNIFIED LICENSE NO. 20-430/2014 AS-I/39 DATED 16.10.2014.\nTOTAL PAGES 04 + 32 PAGES (AMENDMENTS)\n2\n\n"
+}

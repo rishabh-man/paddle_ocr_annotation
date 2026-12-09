@@ -1,0 +1,413 @@
+{
+ "answer_key": "1d2c2a8d4fe42053a787b8fd56c3090ad52feb848222d7a8097532842465a019",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    54.96,
+    72.71,
+    213.12,
+    85.43
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    420.72,
+    707.18,
+    499.92,
+    781.09
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "CHINERY MARTMO"
+  },
+  {
+   "bbox": [
+    485.52,
+    32.16,
+    529.44,
+    73.67
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    66.72,
+    56.39,
+    85.44,
+    64.79
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": " $ ^{10} $"
+  },
+  {
+   "bbox": [
+    58.32,
+    89.51,
+    539.04,
+    735.5
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": " |  |  | \n8 | Qty Tolerance: Not Applicable For items like Structural Steel, Plates, Tor Steel, Cement, Bulk Chemical 5% qty tolerance by weight and for Cable and Pipe materials 5% qty tolerance by length shall be permissible. Payment will be made on actuals within the tolerance limits. | Noted & confirmed\n9 | Dispatch & Invoice details Bidders are requested to furnish following information: SN | Sought Information | Bidder's response\na | Mode of dispatch (By Road/Rail/Air) | \nb | Dispatch point of goods (Name of the place with State & PIN) | \nc | GSTIN (of Invoicing State) | \nd | Applicable GST % (In case of multiple items, may use separate sheet, if required) | \n10 | Purchase Preference for MSEs: Applicable Bidder to note that, in order to avail benefit under the policy, the bidder must UDYAM registration certificate in relevant section of GeM, as per its pro-failing which, purchase preference shall not be granted. Additionally, bidders are required to confirm following: a) Please confirm the relevant NIC Code of the offered Goods (As men-in the submitted UDYAM certificate) 25991 b) Mention the UDYAM No. UDAM-WB-10-0007504 | Noted & confirmed\n11 | Purchase Preference Policy linked with Local Content (PP-LC): Not Ap- Bidder to note that, in order to avail benefit under the policy, the bidder must relevant section of GeM, as per its provision, failing to which, purchase pre- shall not be granted. | Noted & confirmed"
+  },
+  {
+   "bbox": [
+    351.12,
+    762.13,
+    398.16,
+    774.37
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & S"
+  },
+  {
+   "bbox": [
+    436.32,
+    762.37,
+    550.08,
+    778.21
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "uthorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    18.24,
+    796.69,
+    56.64,
+    809.64
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    434.64,
+    798.61,
+    565.92,
+    811.08
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "ender: PUR1011604 Page 9 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "b11028eb3a3af8e78aef98a5f80d45be11b41d00004471d9b47c7a1b06239a1a",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    66.72,
+    56.39,
+    85.44,
+    64.79
+   ],
+   "label": "header",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    485.52,
+    32.16,
+    529.44,
+    73.67
+   ],
+   "label": "header_image",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    54.96,
+    72.71,
+    213.12,
+    85.43
+   ],
+   "label": "paragraph_title",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    58.32,
+    89.51,
+    539.04,
+    735.5
+   ],
+   "label": "table",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    351.12,
+    762.13,
+    398.16,
+    774.37
+   ],
+   "label": "footer",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    420.72,
+    707.18,
+    499.92,
+    781.09
+   ],
+   "label": "seal",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    436.32,
+    762.37,
+    550.08,
+    778.21
+   ],
+   "label": "footer",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    18.24,
+    796.69,
+    56.64,
+    809.64
+   ],
+   "label": "footer",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    434.64,
+    798.61,
+    565.92,
+    811.08
+   ],
+   "label": "footer",
+   "score": 0.918
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 28,
+ "page_id": "7605d34cd44d7082-p0028",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    58.32,
+    89.51,
+    539.04,
+    735.5
+   ],
+   "block": "p005",
+   "html": "<table><tr><td></td><td></td><td></td><td></td></tr><tr><td>8</td><td colspan=\"2\">Qty Tolerance: Not Applicable\nFor items like Structural Steel, Plates, Tor Steel, Cement, Bulk Chemical 5% qty tolerance by weight and for Cable and Pipe materials 5% qty tolerance by length shall be permissible. Payment will be made on actuals within the tolerance limits.</td><td>Noted &amp; confirmed</td></tr><tr><td rowspan=\"5\">9</td><td>Dispatch &amp; Invoice details\nBidders are requested to furnish following information:\nSN</td><td>Sought Information</td><td>Bidder&#x27;s response</td></tr><tr><td>a</td><td>Mode of dispatch\n(By Road/Rail/Air)</td><td></td></tr><tr><td>b</td><td>Dispatch point of goods\n(Name of the place with State &amp; PIN)</td><td></td></tr><tr><td>c</td><td>GSTIN\n(of Invoicing State)</td><td></td></tr><tr><td>d</td><td>Applicable GST %\n(In case of multiple items, may use separate sheet, if required)</td><td></td></tr><tr><td>10</td><td colspan=\"2\">Purchase Preference for MSEs: Applicable\nBidder to note that, in order to avail benefit under the policy, the bidder must UDYAM registration certificate in relevant section of GeM, as per its pro-failing which, purchase preference shall not be granted.\nAdditionally, bidders are required to confirm following:\na) Please confirm the relevant NIC Code of the offered Goods (As men-in the submitted UDYAM certificate)\n25991\nb) Mention the UDYAM No.\nUDAM-WB-10-0007504</td><td>Noted &amp; confirmed</td></tr><tr><td>11</td><td colspan=\"2\">Purchase Preference Policy linked with Local Content (PP-LC): Not Ap-\nBidder to note that, in order to avail benefit under the policy, the bidder must\nrelevant section of GeM, as per its provision, failing to which, purchase pre-\nshall not be granted.</td><td>Noted &amp; confirmed</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Qty Tolerance: Not Applicable For items like Structural Steel, Plates, Tor Steel, Cement, Bulk Chemical 5% qty tolerance by weight and for Cable and Pipe materials 5% qty tolerance by length shall be permissible. Payment will be made on actuals within the tolerance limits."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dispatch & Invoice details Bidders are requested to furnish following information: SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sought Information"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder's response"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mode of dispatch (By Road/Rail/Air)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dispatch point of goods (Name of the place with State & PIN)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTIN (of Invoicing State)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applicable GST % (In case of multiple items, may use separate sheet, if required)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Purchase Preference for MSEs: Applicable Bidder to note that, in order to avail benefit under the policy, the bidder must UDYAM registration certificate in relevant section of GeM, as per its pro-failing which, purchase preference shall not be granted. Additionally, bidders are required to confirm following: a) Please confirm the relevant NIC Code of the offered Goods (As men-in the submitted UDYAM certificate) 25991 b) Mention the UDYAM No. UDAM-WB-10-0007504"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Purchase Preference Policy linked with Local Content (PP-LC): Not Ap- Bidder to note that, in order to avail benefit under the policy, the bidder must relevant section of GeM, as per its provision, failing to which, purchase pre- shall not be granted."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "NRL Tender Ref. No: PUR1011604\nCHINERY MARTMO\n\n $ ^{10} $\n |  |  | \n8 | Qty Tolerance: Not Applicable For items like Structural Steel, Plates, Tor Steel, Cement, Bulk Chemical 5% qty tolerance by weight and for Cable and Pipe materials 5% qty tolerance by length shall be permissible. Payment will be made on actuals within the tolerance limits. | Noted & confirmed\n9 | Dispatch & Invoice details Bidders are requested to furnish following information: SN | Sought Information | Bidder's response\na | Mode of dispatch (By Road/Rail/Air) | \nb | Dispatch point of goods (Name of the place with State & PIN) | \nc | GSTIN (of Invoicing State) | \nd | Applicable GST % (In case of multiple items, may use separate sheet, if required) | \n10 | Purchase Preference for MSEs: Applicable Bidder to note that, in order to avail benefit under the policy, the bidder must UDYAM registration certificate in relevant section of GeM, as per its pro-failing which, purchase preference shall not be granted. Additionally, bidders are required to confirm following: a) Please confirm the relevant NIC Code of the offered Goods (As men-in the submitted UDYAM certificate) 25991 b) Mention the UDYAM No. UDAM-WB-10-0007504 | Noted & confirmed\n11 | Purchase Preference Policy linked with Local Content (PP-LC): Not Ap- Bidder to note that, in order to avail benefit under the policy, the bidder must relevant section of GeM, as per its provision, failing to which, purchase pre- shall not be granted. | Noted & confirmed\nSigned & S\nuthorised Signatory of bidder\nSys. Gen.\nender: PUR1011604 Page 9 of 76"
+}

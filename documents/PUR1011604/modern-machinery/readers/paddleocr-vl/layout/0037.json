@@ -1,0 +1,640 @@
+{
+ "answer_key": "02e5793f2787010be3db488ff582572d362a93d2638650f5800f59417c3a8907",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    226.8,
+    126.46,
+    359.52,
+    141.82
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Concurrent Commitments"
+  },
+  {
+   "bbox": [
+    160.32,
+    138.46,
+    425.52,
+    156.22
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(Bidder to state all their jobs being executed / yet to be complete)"
+  },
+  {
+   "bbox": [
+    37.92,
+    445.14,
+    136.08,
+    478.25
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "A. K. Damer\nName of Bidder"
+  },
+  {
+   "bbox": [
+    370.32,
+    409.86,
+    447.6,
+    475.37
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "MODENNACCHINERY MART\nMOLKATA"
+  },
+  {
+   "bbox": [
+    300.24,
+    466.01,
+    543.6,
+    493.37
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "(Signature of the authorized signatory of bidder with stamp, date & place)"
+  },
+  {
+   "bbox": [
+    49.2,
+    65.03,
+    370.08,
+    85.67
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": " $$ \\mathrm{Job~Name:~Purchase~of~Forged~Wheel~Keys~for~Operation~Department} $$ "
+  },
+  {
+   "bbox": [
+    49.2,
+    80.15,
+    188.16,
+    95.27
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender No.: PUR1011604"
+  },
+  {
+   "bbox": [
+    485.76,
+    105.82,
+    554.4,
+    119.02
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 2.3"
+  },
+  {
+   "bbox": [
+    141.6,
+    115.42,
+    167.76,
+    138.22
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.72,
+    157.18,
+    563.28,
+    436.02
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "SN | Full Postal Address of Client & Name of Officer-in-Charge | Description of the work | Value of contract in INR | Scheduled completion period | Date of commencement of work | Expected date of completion | Percentage complete as on date\n1. | Hoidstone Cement Ltd Sujan Corporah Park Scitlow | Chain | 1,21,500 | 28.6.2026 | 27.4.2026 | 28.5.2026 | 100%\n2. | Kollkuh GOCL Paradeep Refinery Via: Kujang | Washer Splin Pin | 2,44,773 | 209.2026 | 10.5.2026 | 7.8.2026 | 100%\n3. | Odisha - Tsuyu GOCL Panipat Refinery | Bolt, Nut SS-304 | 319,500 | 21.7.2026 | 22.5.2026 | 22.6.2026 | 100%\n | Panipat Hargur |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | "
+  },
+  {
+   "bbox": [
+    6.72,
+    799.81,
+    45.12,
+    811.32
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    412.8,
+    810.12,
+    553.92,
+    825.0
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 21 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "a04328a90d37bb48e3a3e6c7a12c23d81f3ffd807cf10eeae9500fcf6ef06799",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    49.2,
+    65.99,
+    92.64,
+    78.23
+   ],
+   "label": "header",
+   "score": 0.536
+  },
+  {
+   "bbox": [
+    49.2,
+    65.03,
+    370.08,
+    85.67
+   ],
+   "label": "header",
+   "score": 0.742
+  },
+  {
+   "bbox": [
+    49.2,
+    80.15,
+    188.16,
+    95.27
+   ],
+   "label": "header",
+   "score": 0.797
+  },
+  {
+   "bbox": [
+    129.84,
+    82.31,
+    187.44,
+    94.79
+   ],
+   "label": "header",
+   "score": 0.389
+  },
+  {
+   "bbox": [
+    485.76,
+    105.82,
+    554.4,
+    119.02
+   ],
+   "label": "header",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    141.6,
+    115.42,
+    167.76,
+    138.22
+   ],
+   "label": "header_image",
+   "score": 0.358
+  },
+  {
+   "bbox": [
+    226.8,
+    126.46,
+    359.52,
+    141.82
+   ],
+   "label": "doc_title",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    160.32,
+    138.46,
+    425.52,
+    156.22
+   ],
+   "label": "text",
+   "score": 0.647
+  },
+  {
+   "bbox": [
+    36.72,
+    157.18,
+    563.28,
+    436.02
+   ],
+   "label": "table",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    37.92,
+    445.14,
+    136.08,
+    478.25
+   ],
+   "label": "text",
+   "score": 0.826
+  },
+  {
+   "bbox": [
+    37.92,
+    465.29,
+    108.96,
+    478.01
+   ],
+   "label": "text",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    370.32,
+    409.86,
+    447.6,
+    475.37
+   ],
+   "label": "seal",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    300.24,
+    466.01,
+    543.6,
+    493.37
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    6.72,
+    799.81,
+    45.12,
+    811.32
+   ],
+   "label": "footer",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    412.8,
+    810.12,
+    553.92,
+    825.0
+   ],
+   "label": "footer",
+   "score": 0.971
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 37,
+ "page_id": "7605d34cd44d7082-p0037",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    36.72,
+    157.18,
+    563.28,
+    436.02
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>SN</td><td>Full Postal Address of Client &amp; Name of Officer-in-Charge</td><td>Description of the work</td><td>Value of contract in INR</td><td>Scheduled completion period</td><td>Date of commencement of work</td><td>Expected date of completion</td><td>Percentage complete as on date</td></tr><tr><td>1.</td><td>Hoidstone Cement Ltd Sujan Corporah Park Scitlow</td><td>Chain</td><td>1,21,500</td><td>28.6.2026</td><td>27.4.2026</td><td>28.5.2026</td><td>100%</td></tr><tr><td>2.</td><td>Kollkuh GOCL Paradeep Refinery Via: Kujang</td><td>Washer Splin Pin</td><td>2,44,773</td><td>209.2026</td><td>10.5.2026</td><td>7.8.2026</td><td>100%</td></tr><tr><td>3.</td><td>Odisha - Tsuyu GOCL Panipat Refinery</td><td>Bolt, Nut SS-304</td><td>319,500</td><td>21.7.2026</td><td>22.5.2026</td><td>22.6.2026</td><td>100%</td></tr><tr><td></td><td>Panipat Hargur</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Full Postal Address of Client & Name of Officer-in-Charge"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of the work"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Value of contract in INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Scheduled completion period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of commencement of work"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Expected date of completion"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Percentage complete as on date"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hoidstone Cement Ltd Sujan Corporah Park Scitlow"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,21,500"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.6.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27.4.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.5.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kollkuh GOCL Paradeep Refinery Via: Kujang"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Washer Splin Pin"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,44,773"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "209.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.5.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7.8.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Odisha - Tsuyu GOCL Panipat Refinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bolt, Nut SS-304"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "319,500"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21.7.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22.5.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22.6.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Panipat Hargur"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Concurrent Commitments\n(Bidder to state all their jobs being executed / yet to be complete)\nA. K. Damer\nName of Bidder\nMODENNACCHINERY MART\nMOLKATA\n(Signature of the authorized signatory of bidder with stamp, date & place)\n $$ \\mathrm{Job~Name:~Purchase~of~Forged~Wheel~Keys~for~Operation~Department} $$ \nNRL Tender No.: PUR1011604\nAnnexure 2.3\n\nSN | Full Postal Address of Client & Name of Officer-in-Charge | Description of the work | Value of contract in INR | Scheduled completion period | Date of commencement of work | Expected date of completion | Percentage complete as on date\n1. | Hoidstone Cement Ltd Sujan Corporah Park Scitlow | Chain | 1,21,500 | 28.6.2026 | 27.4.2026 | 28.5.2026 | 100%\n2. | Kollkuh GOCL Paradeep Refinery Via: Kujang | Washer Splin Pin | 2,44,773 | 209.2026 | 10.5.2026 | 7.8.2026 | 100%\n3. | Odisha - Tsuyu GOCL Panipat Refinery | Bolt, Nut SS-304 | 319,500 | 21.7.2026 | 22.5.2026 | 22.6.2026 | 100%\n | Panipat Hargur |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \nSys. Gen.\nTender: PUR1011604 Page 21 of 76"
+}

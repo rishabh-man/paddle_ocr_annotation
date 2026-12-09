@@ -1,0 +1,525 @@
+{
+ "answer_key": "4fd2fef217db7428c39c9b1c2222ef047925f72f78f4693e94b77fe9d0c00a29",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    20.16,
+    223.18,
+    245.52,
+    290.86
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "आयकर विभाग\nINCOME TAX DEPARTMENT"
+  },
+  {
+   "bbox": [
+    360.72,
+    233.5,
+    552.0,
+    291.82
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "भारत सरकार\nGOVT. OF INDIA"
+  },
+  {
+   "bbox": [
+    134.16,
+    304.3,
+    376.8,
+    349.65
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "स्थायी लेखा संख्या कार्ड\nPermanent Account Number Card"
+  },
+  {
+   "bbox": [
+    195.12,
+    350.61,
+    317.52,
+    372.69
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "AIGPM1020J"
+  },
+  {
+   "bbox": [
+    23.76,
+    410.61,
+    99.6,
+    424.29
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Name"
+  },
+  {
+   "bbox": [
+    28.32,
+    423.81,
+    215.28,
+    445.65
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "SURAJIT MAHANTA"
+  },
+  {
+   "bbox": [
+    27.36,
+    458.61,
+    211.68,
+    474.69
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "पिता का नाम / Father's Name"
+  },
+  {
+   "bbox": [
+    27.6,
+    473.25,
+    291.84,
+    495.08
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "LAKSHMI KANTA MAHANTA"
+  },
+  {
+   "bbox": [
+    22.32,
+    515.0,
+    192.24,
+    550.28
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "जन्म की तारीख / Date of Birth\n03/05/1966"
+  },
+  {
+   "bbox": [
+    294.0,
+    513.08,
+    403.68,
+    541.4
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Suwjit Mihauki"
+  },
+  {
+   "bbox": [
+    282.0,
+    547.4,
+    413.76,
+    565.4
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "हस्ताक्षर / Signature"
+  },
+  {
+   "bbox": [
+    491.76,
+    532.52,
+    542.88,
+    548.12
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "149429"
+  },
+  {
+   "bbox": [
+    415.2,
+    607.16,
+    539.76,
+    690.91
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    522.0,
+    28.32,
+    565.92,
+    74.15
+   ],
+   "id": "p014",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    279.84,
+    223.18,
+    327.6,
+    296.38
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    26.16,
+    305.98,
+    126.48,
+    406.29
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    402.96,
+    317.98,
+    551.04,
+    463.65
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    464.16,
+    604.28,
+    535.2,
+    640.99
+   ],
+   "id": "p018",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3474,
+  "sha256": "a1b21871625c0d21dbeead7d2f80e51276d77e2d140680a4760bfa31620c6e82",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    522.0,
+    28.32,
+    565.92,
+    74.15
+   ],
+   "label": "header_image",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    20.16,
+    223.18,
+    245.52,
+    290.86
+   ],
+   "label": "paragraph_title",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    279.84,
+    223.18,
+    327.6,
+    296.38
+   ],
+   "label": "image",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    360.72,
+    233.5,
+    552.0,
+    291.82
+   ],
+   "label": "paragraph_title",
+   "score": 0.784
+  },
+  {
+   "bbox": [
+    402.96,
+    317.98,
+    551.04,
+    463.65
+   ],
+   "label": "image",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    26.16,
+    305.98,
+    126.48,
+    406.29
+   ],
+   "label": "image",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    164.4,
+    303.82,
+    347.76,
+    326.14
+   ],
+   "label": "text",
+   "score": 0.537
+  },
+  {
+   "bbox": [
+    134.16,
+    304.3,
+    376.8,
+    349.65
+   ],
+   "label": "text",
+   "score": 0.591
+  },
+  {
+   "bbox": [
+    134.64,
+    326.38,
+    376.56,
+    348.21
+   ],
+   "label": "text",
+   "score": 0.42
+  },
+  {
+   "bbox": [
+    195.12,
+    350.61,
+    317.52,
+    372.69
+   ],
+   "label": "text",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    23.76,
+    410.61,
+    99.6,
+    424.29
+   ],
+   "label": "text",
+   "score": 0.767
+  },
+  {
+   "bbox": [
+    28.32,
+    423.81,
+    215.28,
+    445.65
+   ],
+   "label": "text",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    27.36,
+    458.61,
+    211.68,
+    474.69
+   ],
+   "label": "text",
+   "score": 0.886
+  },
+  {
+   "bbox": [
+    27.6,
+    473.25,
+    291.84,
+    495.08
+   ],
+   "label": "text",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    22.08,
+    514.76,
+    191.76,
+    532.28
+   ],
+   "label": "text",
+   "score": 0.605
+  },
+  {
+   "bbox": [
+    22.32,
+    515.0,
+    192.24,
+    550.28
+   ],
+   "label": "text",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    28.08,
+    530.84,
+    129.84,
+    550.28
+   ],
+   "label": "footer",
+   "score": 0.575
+  },
+  {
+   "bbox": [
+    294.0,
+    513.08,
+    403.68,
+    541.4
+   ],
+   "label": "text",
+   "score": 0.639
+  },
+  {
+   "bbox": [
+    282.0,
+    547.4,
+    413.76,
+    565.4
+   ],
+   "label": "text",
+   "score": 0.76
+  },
+  {
+   "bbox": [
+    491.76,
+    532.52,
+    542.88,
+    548.12
+   ],
+   "label": "text",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    467.04,
+    605.96,
+    509.28,
+    639.07
+   ],
+   "label": "image",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    464.16,
+    604.28,
+    535.2,
+    640.99
+   ],
+   "label": "image",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    415.2,
+    607.16,
+    539.76,
+    690.91
+   ],
+   "label": "text",
+   "score": 0.402
+  },
+  {
+   "bbox": [
+    414.96,
+    630.19,
+    539.28,
+    655.87
+   ],
+   "label": "text",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    440.88,
+    644.83,
+    519.12,
+    664.51
+   ],
+   "label": "text",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    425.52,
+    655.15,
+    534.96,
+    678.43
+   ],
+   "label": "text",
+   "score": 0.596
+  },
+  {
+   "bbox": [
+    430.8,
+    668.11,
+    530.88,
+    690.67
+   ],
+   "label": "text",
+   "score": 0.626
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 59,
+ "page_id": "54a05e0e1699993a-p0059",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "आयकर विभाग\nINCOME TAX DEPARTMENT\nभारत सरकार\nGOVT. OF INDIA\nस्थायी लेखा संख्या कार्ड\nPermanent Account Number Card\nAIGPM1020J\nName\nSURAJIT MAHANTA\nपिता का नाम / Father's Name\nLAKSHMI KANTA MAHANTA\nजन्म की तारीख / Date of Birth\n03/05/1966\nSuwjit Mihauki\nहस्ताक्षर / Signature\n149429\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\n\n\n\n"
+}

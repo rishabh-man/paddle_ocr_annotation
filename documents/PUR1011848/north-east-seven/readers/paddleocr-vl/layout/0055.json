@@ -1,0 +1,365 @@
+{
+ "answer_key": "8204227c2820292dd0fc2d9b92144942179a67baaa404fc0a913559c7dc4325a",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    124.76,
+    202.04,
+    464.96,
+    270.43
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "IN WITNESS WHEREOF the PARTNERS have hereto put their signatures at Sub Registry office, Golaghat, Dist.- Golaghat on the 18th day of august/2023"
+  },
+  {
+   "bbox": [
+    124.76,
+    296.58,
+    208.73,
+    318.42
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "WITNESSES: -"
+  },
+  {
+   "bbox": [
+    123.8,
+    330.18,
+    267.99,
+    444.88
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "1.\n2.\n3."
+  },
+  {
+   "bbox": [
+    105.32,
+    450.39,
+    297.02,
+    553.09
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "2. Soci Atul gogei\nLata Puspak Gogoi\nMaidamoni\nGolaghat\n1. Harba Su-Muli.\n( $ 1^{ST} $ PART)"
+  },
+  {
+   "bbox": [
+    342.36,
+    289.15,
+    492.07,
+    348.41
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": ""
+  },
+  {
+   "bbox": [
+    342.84,
+    351.53,
+    518.95,
+    392.57
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "2. Si Binal Bach."
+  },
+  {
+   "bbox": [
+    343.08,
+    432.64,
+    499.51,
+    471.75
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "3. Dr. Naddh Bagh"
+  },
+  {
+   "bbox": [
+    311.42,
+    476.07,
+    452.73,
+    517.82
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "(Signature of the Executants)"
+  },
+  {
+   "bbox": [
+    119.96,
+    583.57,
+    188.58,
+    601.09
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Drafted by: -"
+  },
+  {
+   "bbox": [
+    118.76,
+    692.99,
+    186.9,
+    710.74
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "ADVOCATE"
+  },
+  {
+   "bbox": [
+    97.89,
+    727.06,
+    221.45,
+    780.33
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "JUGANTA BIJOY DUTTA\nAdvocate\nGolaghat Bar Association\nEnrolment No. 746 of 2008"
+  },
+  {
+   "bbox": [
+    252.88,
+    181.89,
+    281.43,
+    198.68
+   ],
+   "id": "p012",
+   "label": "number",
+   "order": null,
+   "text": "(P/7)"
+  },
+  {
+   "bbox": [
+    135.07,
+    601.57,
+    187.14,
+    638.52
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c4b3bbda7e69031f1b172e0d22d0dcc68232fd96de1b1f997adc30291e95ded5",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    252.88,
+    181.89,
+    281.43,
+    198.68
+   ],
+   "label": "number",
+   "score": 0.494
+  },
+  {
+   "bbox": [
+    124.76,
+    202.04,
+    464.96,
+    270.43
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    124.76,
+    296.58,
+    208.73,
+    318.42
+   ],
+   "label": "text",
+   "score": 0.722
+  },
+  {
+   "bbox": [
+    123.8,
+    330.18,
+    267.99,
+    444.88
+   ],
+   "label": "text",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    105.32,
+    450.39,
+    297.02,
+    553.09
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    342.36,
+    288.67,
+    490.88,
+    324.66
+   ],
+   "label": "text",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    342.36,
+    289.15,
+    492.07,
+    348.41
+   ],
+   "label": "text",
+   "score": 0.686
+  },
+  {
+   "bbox": [
+    376.19,
+    325.86,
+    441.93,
+    346.73
+   ],
+   "label": "text",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    342.84,
+    351.53,
+    518.95,
+    392.57
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    343.08,
+    432.64,
+    499.51,
+    471.75
+   ],
+   "label": "text",
+   "score": 0.845
+  },
+  {
+   "bbox": [
+    374.51,
+    475.59,
+    433.53,
+    495.99
+   ],
+   "label": "text",
+   "score": 0.615
+  },
+  {
+   "bbox": [
+    311.42,
+    476.07,
+    452.73,
+    517.82
+   ],
+   "label": "text",
+   "score": 0.599
+  },
+  {
+   "bbox": [
+    310.7,
+    498.15,
+    451.05,
+    517.34
+   ],
+   "label": "text",
+   "score": 0.621
+  },
+  {
+   "bbox": [
+    119.96,
+    583.57,
+    188.58,
+    601.09
+   ],
+   "label": "text",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    135.07,
+    601.57,
+    187.14,
+    638.52
+   ],
+   "label": "image",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    118.76,
+    692.99,
+    186.9,
+    710.74
+   ],
+   "label": "text",
+   "score": 0.848
+  },
+  {
+   "bbox": [
+    97.89,
+    727.06,
+    221.45,
+    780.33
+   ],
+   "label": "text",
+   "score": 0.958
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 55,
+ "page_id": "0c73f69a697c5f2a-p0055",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "IN WITNESS WHEREOF the PARTNERS have hereto put their signatures at Sub Registry office, Golaghat, Dist.- Golaghat on the 18th day of august/2023\nWITNESSES: -\n1.\n2.\n3.\n2. Soci Atul gogei\nLata Puspak Gogoi\nMaidamoni\nGolaghat\n1. Harba Su-Muli.\n( $ 1^{ST} $ PART)\n\n2. Si Binal Bach.\n3. Dr. Naddh Bagh\n(Signature of the Executants)\nDrafted by: -\nADVOCATE\nJUGANTA BIJOY DUTTA\nAdvocate\nGolaghat Bar Association\nEnrolment No. 746 of 2008\n(P/7)\n"
+}

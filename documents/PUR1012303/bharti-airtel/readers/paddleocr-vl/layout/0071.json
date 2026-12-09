@@ -1,0 +1,237 @@
+{
+ "answer_key": "2095c4ecffab0645eaab17bc144a9913954e93a57b743f4bc2714380329bc098",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    34.32,
+    101.76,
+    295.68,
+    119.28
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Bharti Airtel's Internet Overview"
+  },
+  {
+   "bbox": [
+    50.4,
+    122.16,
+    579.84,
+    217.68
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Best route with Multiple Upstream Providers: Airtel’s strategic peering with global upstream providers is backed by Service Level Agreements (SLAs) across the entire route ensuring a world-class Internet experience to customers. Routing design in Enterprise Internet Service is made in such a way so as to offer the Best Route, wherein customer traffic is announced to all Airtel peering points on transoceanic sides of India (Singapore, Hong Kong, Los Angeles, London, and New York). Using the dynamic selection mechanism of routing device, the best available route is selected and traffic is sent on that route."
+  },
+  {
+   "bbox": [
+    50.16,
+    484.56,
+    578.4,
+    533.28
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Redundancy with Multiple Cable Systems: Airtel has multiple international cable systems either by ownership or as a consortium partner. Airtel Internet infrastructure offers three paths on every route, which ensures the shortest and least congested route. Airtel provides 225,000+ Kms of global network connectivity."
+  },
+  {
+   "bbox": [
+    49.92,
+    542.64,
+    579.36,
+    641.52
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Multipath backbone within the country: The Internet backbone has redundant ring architecture, and is designed in three-tier architecture to provide a high level of redundancy and scalability. Airtel has more than 140 ISP POPs in India. These POPs are connected by high speed optical fiber network. Airtel internet network runs on SDH/ASON/OTN with redundancy at all levels. Every ASON node is connected to three other such nodes and provides highly redundant internet backbone for our customers."
+  },
+  {
+   "bbox": [
+    33.84,
+    702.0,
+    151.2,
+    716.16
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "Cable Landing Stations"
+  },
+  {
+   "bbox": [
+    32.4,
+    724.08,
+    578.16,
+    754.56
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Airtel offers capability of four Cable landing station through the Mumbai and Chennai CLSs which are connected to four different cable systems (two each at both locations). The Mumbai CLS is on the western coast of India."
+  },
+  {
+   "bbox": [
+    479.76,
+    54.72,
+    558.96,
+    90.24
+   ],
+   "id": "p007",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    80.16,
+    227.52,
+    575.04,
+    447.12
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    501.84,
+    674.64,
+    548.4,
+    708.0
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "394ea2bdfe3458962867b892d3e040c20e9deac18c4e3c4ee7f3dec2bcb22373",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    479.76,
+    54.72,
+    558.96,
+    90.24
+   ],
+   "label": "header_image",
+   "score": 0.844
+  },
+  {
+   "bbox": [
+    34.32,
+    101.76,
+    295.68,
+    119.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.826
+  },
+  {
+   "bbox": [
+    50.4,
+    122.16,
+    579.84,
+    217.68
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    80.16,
+    227.52,
+    575.04,
+    447.12
+   ],
+   "label": "image",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    50.16,
+    484.56,
+    578.4,
+    533.28
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    49.92,
+    542.64,
+    579.36,
+    641.52
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    33.84,
+    702.0,
+    151.2,
+    716.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    501.84,
+    674.64,
+    548.4,
+    708.0
+   ],
+   "label": "footer_image",
+   "score": 0.621
+  },
+  {
+   "bbox": [
+    32.4,
+    724.08,
+    578.16,
+    754.56
+   ],
+   "label": "text",
+   "score": 0.98
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 71,
+ "page_id": "c5fbca510b61714a-p0071",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Bharti Airtel's Internet Overview\nBest route with Multiple Upstream Providers: Airtel’s strategic peering with global upstream providers is backed by Service Level Agreements (SLAs) across the entire route ensuring a world-class Internet experience to customers. Routing design in Enterprise Internet Service is made in such a way so as to offer the Best Route, wherein customer traffic is announced to all Airtel peering points on transoceanic sides of India (Singapore, Hong Kong, Los Angeles, London, and New York). Using the dynamic selection mechanism of routing device, the best available route is selected and traffic is sent on that route.\nRedundancy with Multiple Cable Systems: Airtel has multiple international cable systems either by ownership or as a consortium partner. Airtel Internet infrastructure offers three paths on every route, which ensures the shortest and least congested route. Airtel provides 225,000+ Kms of global network connectivity.\nMultipath backbone within the country: The Internet backbone has redundant ring architecture, and is designed in three-tier architecture to provide a high level of redundancy and scalability. Airtel has more than 140 ISP POPs in India. These POPs are connected by high speed optical fiber network. Airtel internet network runs on SDH/ASON/OTN with redundancy at all levels. Every ASON node is connected to three other such nodes and provides highly redundant internet backbone for our customers.\nCable Landing Stations\nAirtel offers capability of four Cable landing station through the Mumbai and Chennai CLSs which are connected to four different cable systems (two each at both locations). The Mumbai CLS is on the western coast of India.\n\n\n"
+}

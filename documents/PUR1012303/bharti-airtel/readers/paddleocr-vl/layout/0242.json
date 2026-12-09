@@ -1,0 +1,551 @@
+{
+ "answer_key": "ba93804e9eea1c4ddc1def880f51cfc278dfb42bffd4722e94d4881aeb6a2565",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    65.04,
+    111.12,
+    158.88,
+    124.56
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Date: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    64.32,
+    136.8,
+    216.72,
+    190.32
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "To,\nCGM (Commercial),\nNumaligarh Refinery Limited\nNumaligarh, Assam."
+  },
+  {
+   "bbox": [
+    65.04,
+    201.36,
+    274.32,
+    228.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Sub:  $ \\underline{\\text{Undertaking w.r.t. Escalation Matrix}} $\nRef No.  $ \\underline{\\text{GEM/2026/B/7541016}} $"
+  },
+  {
+   "bbox": [
+    65.52,
+    252.96,
+    147.12,
+    266.4
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Dear Sir/Madam"
+  },
+  {
+   "bbox": [
+    64.32,
+    278.64,
+    562.32,
+    305.52
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "M/s Bharti Airtel Limited have our dedicated toll-free number for service support. Below is the escalation matrix and toll-free number."
+  },
+  {
+   "bbox": [
+    64.8,
+    542.16,
+    185.04,
+    568.8
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    64.32,
+    619.92,
+    294.48,
+    673.44
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Name: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $"
+  },
+  {
+   "bbox": [
+    493.2,
+    3.12,
+    579.36,
+    70.08
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.24,
+    25.92,
+    130.08,
+    78.0
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.52,
+    53.28,
+    242.16,
+    78.96
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    72.24,
+    324.48,
+    532.8,
+    483.84
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Airtel Business : Global Services Management Center\nWEB: www.airtel.in/business ||1800102001 Toll Free || +91 124 4609696 (Toll no) || E-mail:enterprise.data@airtel.com\nInternational Tollfree Numbers, originitaing from USA - 8662154114; Canada - 8663211411; UK - 8081785031; Hong Kong - 800932046, UAE - 8000911922 Australia - 1800154142; Thailand - 1800120666813; Japan - 6633812604; France - 800744118; Malaysia - 1800815085; Singapore - 8009101013\nEscalation Level 1 (1 Hr.) | Escalation Level 2 (3 Hrs.) | Escalation Level 3 (4 hrs.) | Escalation Level 4 (6 Hrs.)\nService Manager | Operation Manager | Ankur Walia | Sanjay Raina\nContact: +91 8130394801 | Mob: +919599068463 | Mob: +91-9871893569 | Mob: +9170420 00229\nMail: | Mail: | Mail: | Mail:\nservice.manager@airtel.com | Operation.manager@airtel.com | ankur.walia@airtel.com | sanjay.raina@airtel.com"
+  },
+  {
+   "bbox": [
+    206.88,
+    571.68,
+    275.52,
+    622.32
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    585.36,
+    750.48,
+    591.12,
+    756.96
+   ],
+   "id": "p013",
+   "label": "number",
+   "order": null,
+   "text": "月"
+  },
+  {
+   "bbox": [
+    45.36,
+    754.56,
+    507.6,
+    778.08
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "65f45cf881021b3440f22ad56296340e6d64f8c56ab2925bc0b13eb980187b14",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.24,
+    25.92,
+    130.08,
+    78.0
+   ],
+   "label": "header",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    155.52,
+    53.28,
+    242.16,
+    78.96
+   ],
+   "label": "header",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    493.2,
+    3.12,
+    579.36,
+    70.08
+   ],
+   "label": "header_image",
+   "score": 0.838
+  },
+  {
+   "bbox": [
+    65.04,
+    111.12,
+    158.88,
+    124.56
+   ],
+   "label": "text",
+   "score": 0.716
+  },
+  {
+   "bbox": [
+    64.32,
+    136.8,
+    216.72,
+    190.32
+   ],
+   "label": "doc_title",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    65.04,
+    201.36,
+    274.32,
+    228.48
+   ],
+   "label": "text",
+   "score": 0.851
+  },
+  {
+   "bbox": [
+    65.52,
+    252.96,
+    147.12,
+    266.4
+   ],
+   "label": "text",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    64.32,
+    278.64,
+    562.32,
+    305.52
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    130.56,
+    338.16,
+    474.0,
+    355.68
+   ],
+   "label": "text",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    79.44,
+    361.92,
+    524.16,
+    386.4
+   ],
+   "label": "text",
+   "score": 0.532
+  },
+  {
+   "bbox": [
+    83.04,
+    385.2,
+    520.56,
+    408.24
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    72.24,
+    324.48,
+    532.8,
+    483.84
+   ],
+   "label": "table",
+   "score": 0.61
+  },
+  {
+   "bbox": [
+    73.92,
+    406.8,
+    529.92,
+    481.44
+   ],
+   "label": "table",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    64.8,
+    542.16,
+    185.04,
+    568.8
+   ],
+   "label": "text",
+   "score": 0.873
+  },
+  {
+   "bbox": [
+    206.88,
+    571.68,
+    275.52,
+    622.32
+   ],
+   "label": "image",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    64.32,
+    619.92,
+    294.48,
+    673.44
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    45.84,
+    755.76,
+    394.08,
+    765.84
+   ],
+   "label": "footer",
+   "score": 0.658
+  },
+  {
+   "bbox": [
+    45.36,
+    754.56,
+    507.6,
+    778.08
+   ],
+   "label": "footer",
+   "score": 0.538
+  },
+  {
+   "bbox": [
+    45.84,
+    766.08,
+    507.36,
+    777.12
+   ],
+   "label": "footer",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    585.36,
+    750.48,
+    591.12,
+    756.96
+   ],
+   "label": "number",
+   "score": 0.318
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 242,
+ "page_id": "c5fbca510b61714a-p0242",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    72.24,
+    324.48,
+    532.8,
+    483.84
+   ],
+   "block": "p011",
+   "html": "<table><tr><td colspan=\"4\">Airtel Business : Global Services Management Center</td></tr><tr><td colspan=\"4\">WEB: www.airtel.in/business ||1800102001 Toll Free || +91 124 4609696 (Toll no) || E-mail:enterprise.data@airtel.com</td></tr><tr><td colspan=\"4\">International Tollfree Numbers, originitaing from USA - 8662154114; Canada - 8663211411; UK - 8081785031; Hong Kong - 800932046, UAE - 8000911922 Australia - 1800154142; Thailand - 1800120666813; Japan - 6633812604; France - 800744118; Malaysia - 1800815085; Singapore - 8009101013</td></tr><tr><td>Escalation Level 1 (1 Hr.)</td><td>Escalation Level 2 (3 Hrs.)</td><td>Escalation Level 3 (4 hrs.)</td><td>Escalation Level 4 (6 Hrs.)</td></tr><tr><td>Service Manager</td><td>Operation Manager</td><td>Ankur Walia</td><td>Sanjay Raina</td></tr><tr><td>Contact: +91 8130394801</td><td>Mob: +919599068463</td><td>Mob: +91-9871893569</td><td>Mob: +9170420 00229</td></tr><tr><td>Mail:</td><td>Mail:</td><td>Mail:</td><td>Mail:</td></tr><tr><td>service.manager@airtel.com</td><td>Operation.manager@airtel.com</td><td>ankur.walia@airtel.com</td><td>sanjay.raina@airtel.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Airtel Business : Global Services Management Center"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "WEB: www.airtel.in/business ||1800102001 Toll Free || +91 124 4609696 (Toll no) || E-mail:enterprise.data@airtel.com"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "International Tollfree Numbers, originitaing from USA - 8662154114; Canada - 8663211411; UK - 8081785031; Hong Kong - 800932046, UAE - 8000911922 Australia - 1800154142; Thailand - 1800120666813; Japan - 6633812604; France - 800744118; Malaysia - 1800815085; Singapore - 8009101013"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Escalation Level 1 (1 Hr.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Escalation Level 2 (3 Hrs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Escalation Level 3 (4 hrs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Escalation Level 4 (6 Hrs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Manager"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Operation Manager"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ankur Walia"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sanjay Raina"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact: +91 8130394801"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mob: +919599068463"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mob: +91-9871893569"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mob: +9170420 00229"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mail:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mail:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mail:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mail:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "service.manager@airtel.com"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Operation.manager@airtel.com"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ankur.walia@airtel.com"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "sanjay.raina@airtel.com"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Date: 08 Jun 2026\nTo,\nCGM (Commercial),\nNumaligarh Refinery Limited\nNumaligarh, Assam.\nSub:  $ \\underline{\\text{Undertaking w.r.t. Escalation Matrix}} $\nRef No.  $ \\underline{\\text{GEM/2026/B/7541016}} $\nDear Sir/Madam\nM/s Bharti Airtel Limited have our dedicated toll-free number for service support. Below is the escalation matrix and toll-free number.\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nAirtel Business : Global Services Management Center\nWEB: www.airtel.in/business ||1800102001 Toll Free || +91 124 4609696 (Toll no) || E-mail:enterprise.data@airtel.com\nInternational Tollfree Numbers, originitaing from USA - 8662154114; Canada - 8663211411; UK - 8081785031; Hong Kong - 800932046, UAE - 8000911922 Australia - 1800154142; Thailand - 1800120666813; Japan - 6633812604; France - 800744118; Malaysia - 1800815085; Singapore - 8009101013\nEscalation Level 1 (1 Hr.) | Escalation Level 2 (3 Hrs.) | Escalation Level 3 (4 hrs.) | Escalation Level 4 (6 Hrs.)\nService Manager | Operation Manager | Ankur Walia | Sanjay Raina\nContact: +91 8130394801 | Mob: +919599068463 | Mob: +91-9871893569 | Mob: +9170420 00229\nMail: | Mail: | Mail: | Mail:\nservice.manager@airtel.com | Operation.manager@airtel.com | ankur.walia@airtel.com | sanjay.raina@airtel.com\n\n月\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

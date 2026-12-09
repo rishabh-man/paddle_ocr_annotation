@@ -1,0 +1,283 @@
+{
+ "answer_key": "343dec728b94024ec025386946ba05eeb0d7e3a787529b1cd411db100f660ad2",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    573.49,
+    536.7,
+    674.51,
+    595.0
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "rti Airtel Linied\nGu\nC"
+  },
+  {
+   "bbox": [
+    216.92,
+    38.15,
+    466.95,
+    104.36
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED\n(A GOVERNMENT OF INDIA UNDERTAKING)"
+  },
+  {
+   "bbox": [
+    471.51,
+    38.15,
+    548.78,
+    107.48
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    69.83,
+    169.62,
+    792.33,
+    447.93
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "SCHEDULE OF RATES\n1.Tender No. | PUR1012303\n2.Job Name. | Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\n3.Quoted Currency. | INR\n4.Note | Please do not write the price here. This SOR is for information of technical description only. Quote in the BOQ/ priced bid section as described.\n5.Tender Inviting Organization. | NUMALIGARH REFINERY LIMITED COMMERCIAL DEPARTMENT, NRL SITE (NUMALIGARH)"
+  },
+  {
+   "bbox": [
+    700.19,
+    541.98,
+    779.61,
+    554.69
+   ],
+   "id": "p005",
+   "label": "number",
+   "order": null,
+   "text": "SOR Page 1 of 2"
+  },
+  {
+   "bbox": [
+    10.56,
+    573.17,
+    49.91,
+    585.4
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    687.23,
+    573.41,
+    830.0,
+    585.16
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012303 Page 91 of 97"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "7cabf2b4a4fc1355ee45c443ad5993b9cccdcaa57dd9b668db57874d2df2dc57",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    216.92,
+    38.15,
+    466.95,
+    104.36
+   ],
+   "label": "header",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    471.51,
+    38.15,
+    548.78,
+    107.48
+   ],
+   "label": "header_image",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    319.62,
+    182.82,
+    582.85,
+    207.29
+   ],
+   "label": "doc_title",
+   "score": 0.623
+  },
+  {
+   "bbox": [
+    69.83,
+    169.62,
+    792.33,
+    447.93
+   ],
+   "label": "table",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    10.56,
+    573.17,
+    49.91,
+    585.4
+   ],
+   "label": "footer",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    573.49,
+    536.7,
+    674.51,
+    595.0
+   ],
+   "label": "seal",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    700.19,
+    541.98,
+    779.61,
+    554.69
+   ],
+   "label": "number",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    687.23,
+    573.41,
+    830.0,
+    585.16
+   ],
+   "label": "footer",
+   "score": 0.895
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 197,
+ "page_id": "c5fbca510b61714a-p0197",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    69.83,
+    169.62,
+    792.33,
+    447.93
+   ],
+   "block": "p004",
+   "html": "<table><tr><td colspan=\"2\">SCHEDULE OF RATES</td></tr><tr><td>1.Tender No.</td><td>PUR1012303</td></tr><tr><td>2.Job Name.</td><td>Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months</td></tr><tr><td>3.Quoted Currency.</td><td>INR</td></tr><tr><td>4.Note</td><td>Please do not write the price here. This SOR is for information of technical description only. Quote in the BOQ/ priced bid section as described.</td></tr><tr><td>5.Tender Inviting Organization.</td><td>NUMALIGARH REFINERY LIMITED COMMERCIAL DEPARTMENT, NRL SITE (NUMALIGARH)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "SCHEDULE OF RATES"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1.Tender No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PUR1012303"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.Job Name."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3.Quoted Currency."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INR"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4.Note"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Please do not write the price here. This SOR is for information of technical description only. Quote in the BOQ/ priced bid section as described."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5.Tender Inviting Organization."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED COMMERCIAL DEPARTMENT, NRL SITE (NUMALIGARH)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "rti Airtel Linied\nGu\nC\nNUMALIGARH\nREFINERY\nLIMITED\n(A GOVERNMENT OF INDIA UNDERTAKING)\n\nSCHEDULE OF RATES\n1.Tender No. | PUR1012303\n2.Job Name. | Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\n3.Quoted Currency. | INR\n4.Note | Please do not write the price here. This SOR is for information of technical description only. Quote in the BOQ/ priced bid section as described.\n5.Tender Inviting Organization. | NUMALIGARH REFINERY LIMITED COMMERCIAL DEPARTMENT, NRL SITE (NUMALIGARH)\nSOR Page 1 of 2\nSys. Gen.\nTender: PUR1012303 Page 91 of 97"
+}

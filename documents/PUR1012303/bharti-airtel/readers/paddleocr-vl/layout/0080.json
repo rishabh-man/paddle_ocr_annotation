@@ -1,0 +1,929 @@
+{
+ "answer_key": "bd0396ce70aba47ea2ef27f97906bab905dbbc3f73dc7084e35a21adcb7cbddb",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    70.32,
+    101.04,
+    86.88,
+    113.04
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "To,"
+  },
+  {
+   "bbox": [
+    69.84,
+    122.88,
+    201.84,
+    135.12
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Bharti Airtel Services Limited"
+  },
+  {
+   "bbox": [
+    69.6,
+    145.44,
+    111.6,
+    157.68
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "Mumbai"
+  },
+  {
+   "bbox": [
+    69.12,
+    167.52,
+    541.92,
+    209.28
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "This is to certify that, for last fine Financial Years Bharti Airtel Limited had following Turnover, Operating profit and Net worth as per Statement of Account (audited) which has been duly verified by me and found correct."
+  },
+  {
+   "bbox": [
+    429.36,
+    219.6,
+    540.96,
+    232.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Amount (INR in Million)"
+  },
+  {
+   "bbox": [
+    73.92,
+    361.68,
+    310.56,
+    375.12
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Signature of Authorized Signatory (with official seal)"
+  },
+  {
+   "bbox": [
+    74.64,
+    383.04,
+    251.76,
+    395.76
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Name: CA DHANANJAY VIJAY NIRHALI"
+  },
+  {
+   "bbox": [
+    74.64,
+    404.88,
+    285.12,
+    417.84
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Designation: Chartered Accountant Proprietor"
+  },
+  {
+   "bbox": [
+    73.92,
+    425.52,
+    330.72,
+    439.2
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Address: 102, Raj Legacy, Brahmand, Thane(w) 400607"
+  },
+  {
+   "bbox": [
+    74.64,
+    448.56,
+    219.12,
+    461.04
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Telephone & Fax :9323226282"
+  },
+  {
+   "bbox": [
+    74.88,
+    471.12,
+    243.12,
+    483.84
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Email Address: cadvnirhali@ncsfin.in"
+  },
+  {
+   "bbox": [
+    74.88,
+    496.08,
+    166.08,
+    509.04
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Date: 04th July 2025"
+  },
+  {
+   "bbox": [
+    74.64,
+    519.6,
+    135.84,
+    532.08
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Place: Thane"
+  },
+  {
+   "bbox": [
+    69.84,
+    542.4,
+    136.56,
+    554.64
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Certificate no."
+  },
+  {
+   "bbox": [
+    405.84,
+    423.84,
+    496.56,
+    441.6
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "For D. V. NIRHALI & CO.\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    406.56,
+    455.76,
+    442.08,
+    463.68
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Proprietor"
+  },
+  {
+   "bbox": [
+    406.08,
+    461.76,
+    490.8,
+    479.28
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "CA Dhananjay Vijay Nirhali\nM. No. 147305"
+  },
+  {
+   "bbox": [
+    498.0,
+    427.92,
+    545.52,
+    476.64
+   ],
+   "id": "p018",
+   "label": "seal",
+   "order": 18,
+   "text": "M.No.\n147305\nD.V.NIRHALI & CO.,S LTD"
+  },
+  {
+   "bbox": [
+    286.08,
+    495.12,
+    452.16,
+    508.56
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "UDIN: 25147305BMIKFG5440"
+  },
+  {
+   "bbox": [
+    379.68,
+    23.52,
+    500.88,
+    74.64
+   ],
+   "id": "p020",
+   "label": "header",
+   "order": null,
+   "text": "102, Raj Legacy, Brahmand, GB Road, Thane (w) 400607\ncadvnirhali@ncsfin.in\n9619206282/9323226282"
+  },
+  {
+   "bbox": [
+    77.28,
+    29.76,
+    262.8,
+    74.64
+   ],
+   "id": "p021",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    70.56,
+    239.28,
+    540.24,
+    339.36
+   ],
+   "id": "p022",
+   "label": "table",
+   "order": null,
+   "text": "Year | Total Turnover | Net Profit* | EBITA | PBT | PAT | Net worth\n2020-21 | 643259 | 303720 | 83745 | (184652) | (251976) | 773601\n2021-22 | 706419 | 365136 | 119212 | (42342) | (36250) | 789298\n2022-23 | 847201 | 464325 | 200775 | 12693 | (896) | 789934\n2023-24 | 941198 | 519063 | 227978 | 71161 | 49882 | 1008619\n2024-25 | 1089439 | 621236 | 296125 | 178644 | 235018 | 1401311"
+  },
+  {
+   "bbox": [
+    186.72,
+    547.44,
+    354.96,
+    564.48
+   ],
+   "id": "p023",
+   "label": "table",
+   "order": null,
+   "text": "E | R | 2 | 5 | 2 | 6 | 0 | 2 | 5"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "a27937f8096e03743a136b0b697830071b12ead395a086befb2a0efd2d1d7d22",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    77.52,
+    31.44,
+    128.88,
+    74.16
+   ],
+   "label": "header_image",
+   "score": 0.673
+  },
+  {
+   "bbox": [
+    77.28,
+    29.76,
+    262.8,
+    74.64
+   ],
+   "label": "header_image",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    137.04,
+    30.24,
+    254.4,
+    48.72
+   ],
+   "label": "header",
+   "score": 0.504
+  },
+  {
+   "bbox": [
+    135.12,
+    29.52,
+    263.76,
+    73.92
+   ],
+   "label": "header",
+   "score": 0.382
+  },
+  {
+   "bbox": [
+    136.8,
+    58.56,
+    264.24,
+    73.68
+   ],
+   "label": "header",
+   "score": 0.484
+  },
+  {
+   "bbox": [
+    380.4,
+    24.24,
+    499.68,
+    36.96
+   ],
+   "label": "header",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    379.68,
+    23.52,
+    500.88,
+    74.64
+   ],
+   "label": "header",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    403.92,
+    51.12,
+    499.44,
+    61.92
+   ],
+   "label": "header",
+   "score": 0.382
+  },
+  {
+   "bbox": [
+    402.0,
+    63.84,
+    500.4,
+    74.4
+   ],
+   "label": "header",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    70.32,
+    101.04,
+    86.88,
+    113.04
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    69.84,
+    122.88,
+    201.84,
+    135.12
+   ],
+   "label": "text",
+   "score": 0.936
+  },
+  {
+   "bbox": [
+    69.6,
+    145.44,
+    111.6,
+    157.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    69.12,
+    167.52,
+    541.92,
+    209.28
+   ],
+   "label": "text",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    429.36,
+    219.6,
+    540.96,
+    232.32
+   ],
+   "label": "text",
+   "score": 0.613
+  },
+  {
+   "bbox": [
+    70.56,
+    239.28,
+    540.24,
+    339.36
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    73.92,
+    361.68,
+    310.56,
+    375.12
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    74.64,
+    383.04,
+    251.76,
+    395.76
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    74.64,
+    404.88,
+    285.12,
+    417.84
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    73.92,
+    425.52,
+    330.72,
+    439.2
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    74.64,
+    448.56,
+    219.12,
+    461.04
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    74.88,
+    471.12,
+    243.12,
+    483.84
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    74.88,
+    496.08,
+    166.08,
+    509.04
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    102.96,
+    496.56,
+    121.44,
+    508.08
+   ],
+   "label": "inline_formula",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    74.64,
+    519.6,
+    135.84,
+    532.08
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    69.84,
+    542.4,
+    136.56,
+    554.64
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    186.72,
+    547.44,
+    354.96,
+    564.48
+   ],
+   "label": "table",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    405.84,
+    423.84,
+    496.56,
+    441.6
+   ],
+   "label": "text",
+   "score": 0.886
+  },
+  {
+   "bbox": [
+    406.56,
+    455.76,
+    442.08,
+    463.68
+   ],
+   "label": "text",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    406.08,
+    461.76,
+    490.8,
+    479.28
+   ],
+   "label": "text",
+   "score": 0.832
+  },
+  {
+   "bbox": [
+    406.08,
+    470.64,
+    452.88,
+    479.04
+   ],
+   "label": "text",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    498.0,
+    427.92,
+    545.52,
+    476.64
+   ],
+   "label": "seal",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    286.08,
+    495.12,
+    452.16,
+    508.56
+   ],
+   "label": "text",
+   "score": 0.805
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 80,
+ "page_id": "c5fbca510b61714a-p0080",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    70.56,
+    239.28,
+    540.24,
+    339.36
+   ],
+   "block": "p022",
+   "html": "<table><tr><td>Year</td><td>Total Turnover</td><td>Net Profit*</td><td>EBITA</td><td>PBT</td><td>PAT</td><td>Net worth</td></tr><tr><td>2020-21</td><td>643259</td><td>303720</td><td>83745</td><td>(184652)</td><td>(251976)</td><td>773601</td></tr><tr><td>2021-22</td><td>706419</td><td>365136</td><td>119212</td><td>(42342)</td><td>(36250)</td><td>789298</td></tr><tr><td>2022-23</td><td>847201</td><td>464325</td><td>200775</td><td>12693</td><td>(896)</td><td>789934</td></tr><tr><td>2023-24</td><td>941198</td><td>519063</td><td>227978</td><td>71161</td><td>49882</td><td>1008619</td></tr><tr><td>2024-25</td><td>1089439</td><td>621236</td><td>296125</td><td>178644</td><td>235018</td><td>1401311</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Profit*"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EBITA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PBT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net worth"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2020-21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "643259"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "303720"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "83745"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(184652)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(251976)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "773601"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2021-22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "706419"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "365136"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "119212"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(42342)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(36250)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "789298"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2022-23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "847201"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "464325"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200775"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12693"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(896)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "789934"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "941198"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "519063"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "227978"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "71161"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49882"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1008619"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2024-25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1089439"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "621236"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "296125"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "178644"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235018"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1401311"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    186.72,
+    547.44,
+    354.96,
+    564.48
+   ],
+   "block": "p023",
+   "html": "<table><tr><td>E</td><td>R</td><td>2</td><td>5</td><td>2</td><td>6</td><td>0</td><td>2</td><td>5</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "R"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "To,\nBharti Airtel Services Limited\nMumbai\nThis is to certify that, for last fine Financial Years Bharti Airtel Limited had following Turnover, Operating profit and Net worth as per Statement of Account (audited) which has been duly verified by me and found correct.\nAmount (INR in Million)\nSignature of Authorized Signatory (with official seal)\nName: CA DHANANJAY VIJAY NIRHALI\nDesignation: Chartered Accountant Proprietor\nAddress: 102, Raj Legacy, Brahmand, Thane(w) 400607\nTelephone & Fax :9323226282\nEmail Address: cadvnirhali@ncsfin.in\nDate: 04th July 2025\nPlace: Thane\nCertificate no.\nFor D. V. NIRHALI & CO.\nChartered Accountants\nProprietor\nCA Dhananjay Vijay Nirhali\nM. No. 147305\nM.No.\n147305\nD.V.NIRHALI & CO.,S LTD\nUDIN: 25147305BMIKFG5440\n102, Raj Legacy, Brahmand, GB Road, Thane (w) 400607\ncadvnirhali@ncsfin.in\n9619206282/9323226282\n\nYear | Total Turnover | Net Profit* | EBITA | PBT | PAT | Net worth\n2020-21 | 643259 | 303720 | 83745 | (184652) | (251976) | 773601\n2021-22 | 706419 | 365136 | 119212 | (42342) | (36250) | 789298\n2022-23 | 847201 | 464325 | 200775 | 12693 | (896) | 789934\n2023-24 | 941198 | 519063 | 227978 | 71161 | 49882 | 1008619\n2024-25 | 1089439 | 621236 | 296125 | 178644 | 235018 | 1401311\nE | R | 2 | 5 | 2 | 6 | 0 | 2 | 5"
+}

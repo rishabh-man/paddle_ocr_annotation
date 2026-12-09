@@ -1,0 +1,774 @@
+{
+ "answer_key": "99a8d5c557ddf2df4a082be5c1eb57fa76840edcb55e4c3a8a3ded8ffe9a409b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    64.8,
+    609.36,
+    150.0,
+    621.12
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "00710 CEL01001XX"
+  },
+  {
+   "bbox": [
+    64.08,
+    621.12,
+    265.44,
+    698.88
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "LAYING OF LT POWER/ CONTROL/ TELEPHONE/ INSTRUMENT/CCTV/ COMPUTER AND OTHER CABLES IN TRENCHESHorizontal and vertical laying of one or more armoured / unarmouredPILCA / PVC insulated and PVC sheathed / XLPE LT power(voltage grade up to 1.1 KV)/ control/ telephone/"
+  },
+  {
+   "bbox": [
+    112.08,
+    705.84,
+    192.24,
+    716.64
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "USRA CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    276.96,
+    556.56,
+    287.04,
+    567.36
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "H"
+  },
+  {
+   "bbox": [
+    305.04,
+    668.88,
+    479.76,
+    722.88
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER"
+  },
+  {
+   "bbox": [
+    364.8,
+    725.04,
+    481.92,
+    738.72
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "M-143077-1    page 17"
+  },
+  {
+   "bbox": [
+    61.92,
+    66.96,
+    441.84,
+    94.56
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Vender No. 11106446 | Wm. M. 24976719 | \nContractor Name: B. R. CONSTRUCTION | Date: 12.01.2017"
+  },
+  {
+   "bbox": [
+    64.08,
+    130.32,
+    463.68,
+    158.64
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "0.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    61.68,
+    163.92,
+    462.48,
+    490.32
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "with inscription thereon, bolted/ welded to35 mm x 35 mm x 6 mm angle iron, 60cm long and fixing the same in ground as required. Job includes painting with one coat of redoxide and finishing paint. | PAISE TEN ONLY | SIXTY-FIVE ONLY\n00680 CEL01003XXHT CABLE LAYING IN TRENCHESHorizontal and vertical laying of one or more armoured / unarmouredPILCA / PVC insulated and PVC sheathed/ XLPE HT power cables of voltage grade exceeding 1.1 KV but not exceeding 33 KV of following sizes in pre-excavated cable trench or existing trench / RCC or Humeor Stoneware or Metal pipe / masonry duct, fixing of number tags (if required), testing plus transportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable, if any, to stores etc. all complete with labour and materials as per the drawings, specifications and directions of the Engineer-in-charge. NOTE: Cables will be supplied by the Owner free of cost. |  | "
+  },
+  {
+   "bbox": [
+    277.2,
+    488.88,
+    469.92,
+    544.56
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "62.30 | 24,920.00 | \nRs.SIXTY-TWO & | Rs.TWENTY-FOUR\nPAISE THIRTY | THOUSAND NINE\nONLY | HUNDRED TWENTY\n | ONLY"
+  },
+  {
+   "bbox": [
+    282.24,
+    553.92,
+    469.68,
+    600.72
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "18,082.00 | \nRs.NINETY & | Rs.EIGHTEEN\nPAISE FORTY-ONE | THOUSAND\nONLY | EIGHTY-TWO ONLY"
+  },
+  {
+   "bbox": [
+    63.6,
+    554.88,
+    258.48,
+    578.88
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "200.000\nOverall diameter > 75 mm"
+  },
+  {
+   "bbox": [
+    355.68,
+    636.96,
+    419.04,
+    664.56
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    110.64,
+    708.0,
+    194.16,
+    750.0
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "c49034abc08f9036cceaee63bd362afb0a2c5674df312422576ea62ad2c06c26",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    61.68,
+    163.92,
+    462.48,
+    490.32
+   ],
+   "label": "table",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    63.6,
+    70.56,
+    135.12,
+    80.4
+   ],
+   "label": "header",
+   "score": 0.382
+  },
+  {
+   "bbox": [
+    63.12,
+    68.64,
+    186.0,
+    91.68
+   ],
+   "label": "header",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    61.92,
+    66.96,
+    441.84,
+    94.56
+   ],
+   "label": "table",
+   "score": 0.455
+  },
+  {
+   "bbox": [
+    331.44,
+    66.72,
+    443.76,
+    95.76
+   ],
+   "label": "table",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    335.28,
+    69.6,
+    404.88,
+    91.68
+   ],
+   "label": "header",
+   "score": 0.664
+  },
+  {
+   "bbox": [
+    64.08,
+    130.32,
+    463.68,
+    158.64
+   ],
+   "label": "table",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    63.6,
+    554.88,
+    258.48,
+    578.88
+   ],
+   "label": "table",
+   "score": 0.532
+  },
+  {
+   "bbox": [
+    64.8,
+    609.36,
+    150.0,
+    621.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    64.08,
+    621.12,
+    265.44,
+    698.88
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    112.08,
+    705.84,
+    192.24,
+    716.64
+   ],
+   "label": "text",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    110.64,
+    708.0,
+    194.16,
+    750.0
+   ],
+   "label": "image",
+   "score": 0.729
+  },
+  {
+   "bbox": [
+    276.72,
+    491.28,
+    287.28,
+    502.08
+   ],
+   "label": "paragraph_title",
+   "score": 0.548
+  },
+  {
+   "bbox": [
+    277.2,
+    488.88,
+    469.92,
+    544.56
+   ],
+   "label": "table",
+   "score": 0.546
+  },
+  {
+   "bbox": [
+    276.96,
+    556.56,
+    287.04,
+    567.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.544
+  },
+  {
+   "bbox": [
+    282.24,
+    553.92,
+    469.68,
+    600.72
+   ],
+   "label": "table",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    355.68,
+    636.96,
+    419.04,
+    664.56
+   ],
+   "label": "image",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    306.72,
+    668.64,
+    480.0,
+    686.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.423
+  },
+  {
+   "bbox": [
+    305.04,
+    668.88,
+    479.76,
+    722.88
+   ],
+   "label": "text",
+   "score": 0.743
+  },
+  {
+   "bbox": [
+    366.72,
+    688.32,
+    419.04,
+    703.92
+   ],
+   "label": "text",
+   "score": 0.358
+  },
+  {
+   "bbox": [
+    321.6,
+    705.84,
+    465.36,
+    720.72
+   ],
+   "label": "text",
+   "score": 0.437
+  },
+  {
+   "bbox": [
+    365.52,
+    725.52,
+    421.68,
+    738.72
+   ],
+   "label": "text",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    364.8,
+    725.04,
+    481.92,
+    738.72
+   ],
+   "label": "text",
+   "score": 0.533
+  },
+  {
+   "bbox": [
+    444.72,
+    725.52,
+    481.68,
+    737.28
+   ],
+   "label": "text",
+   "score": 0.502
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 55,
+ "page_id": "8da967d430e3c03d-p0055",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    61.92,
+    66.96,
+    441.84,
+    94.56
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Vender No. 11106446</td><td>Wm. M. 24976719</td><td></td></tr><tr><td colspan=\"2\">Contractor Name: B. R. CONSTRUCTION</td><td>Date: 12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vender No. 11106446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Wm. M. 24976719"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Contractor Name: B. R. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date: 12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    64.08,
+    130.32,
+    463.68,
+    158.64
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>0.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    61.68,
+    163.92,
+    462.48,
+    490.32
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>with inscription thereon, bolted/ welded to35 mm x 35 mm x 6 mm angle iron, 60cm long and fixing the same in ground as required. Job includes painting with one coat of redoxide and finishing paint.</td><td>PAISE TEN ONLY</td><td>SIXTY-FIVE ONLY</td></tr><tr><td>00680 CEL01003XXHT CABLE LAYING IN TRENCHESHorizontal and vertical laying of one or more armoured / unarmouredPILCA / PVC insulated and PVC sheathed/ XLPE HT power cables of voltage grade exceeding 1.1 KV but not exceeding 33 KV of following sizes in pre-excavated cable trench or existing trench / RCC or Humeor Stoneware or Metal pipe / masonry duct, fixing of number tags (if required), testing plus transportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable, if any, to stores etc. all complete with labour and materials as per the drawings, specifications and directions of the Engineer-in-charge. NOTE: Cables will be supplied by the Owner free of cost.</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "with inscription thereon, bolted/ welded to35 mm x 35 mm x 6 mm angle iron, 60cm long and fixing the same in ground as required. Job includes painting with one coat of redoxide and finishing paint."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE TEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SIXTY-FIVE ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00680 CEL01003XXHT CABLE LAYING IN TRENCHESHorizontal and vertical laying of one or more armoured / unarmouredPILCA / PVC insulated and PVC sheathed/ XLPE HT power cables of voltage grade exceeding 1.1 KV but not exceeding 33 KV of following sizes in pre-excavated cable trench or existing trench / RCC or Humeor Stoneware or Metal pipe / masonry duct, fixing of number tags (if required), testing plus transportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable, if any, to stores etc. all complete with labour and materials as per the drawings, specifications and directions of the Engineer-in-charge. NOTE: Cables will be supplied by the Owner free of cost."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    277.2,
+    488.88,
+    469.92,
+    544.56
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>62.30</td><td>24,920.00</td><td></td></tr><tr><td>Rs.SIXTY-TWO &amp;</td><td colspan=\"2\">Rs.TWENTY-FOUR</td></tr><tr><td>PAISE THIRTY</td><td colspan=\"2\">THOUSAND NINE</td></tr><tr><td>ONLY</td><td colspan=\"2\">HUNDRED TWENTY</td></tr><tr><td></td><td colspan=\"2\">ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "62.30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24,920.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SIXTY-TWO &"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Rs.TWENTY-FOUR"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE THIRTY"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "THOUSAND NINE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "HUNDRED TWENTY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    282.24,
+    553.92,
+    469.68,
+    600.72
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>18,082.00</td><td></td></tr><tr><td>Rs.NINETY &amp;</td><td>Rs.EIGHTEEN</td></tr><tr><td>PAISE FORTY-ONE</td><td>THOUSAND</td></tr><tr><td>ONLY</td><td>EIGHTY-TWO ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,082.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.NINETY &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.EIGHTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE FORTY-ONE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EIGHTY-TWO ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    63.6,
+    554.88,
+    258.48,
+    578.88
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>200.000</td></tr><tr><td>Overall diameter &gt; 75 mm</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "200.000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Overall diameter > 75 mm"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "00710 CEL01001XX\nLAYING OF LT POWER/ CONTROL/ TELEPHONE/ INSTRUMENT/CCTV/ COMPUTER AND OTHER CABLES IN TRENCHESHorizontal and vertical laying of one or more armoured / unarmouredPILCA / PVC insulated and PVC sheathed / XLPE LT power(voltage grade up to 1.1 KV)/ control/ telephone/\nUSRA CONSTRUCTION\nH\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1    page 17\nVender No. 11106446 | Wm. M. 24976719 | \nContractor Name: B. R. CONSTRUCTION | Date: 12.01.2017\n0.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \nwith inscription thereon, bolted/ welded to35 mm x 35 mm x 6 mm angle iron, 60cm long and fixing the same in ground as required. Job includes painting with one coat of redoxide and finishing paint. | PAISE TEN ONLY | SIXTY-FIVE ONLY\n00680 CEL01003XXHT CABLE LAYING IN TRENCHESHorizontal and vertical laying of one or more armoured / unarmouredPILCA / PVC insulated and PVC sheathed/ XLPE HT power cables of voltage grade exceeding 1.1 KV but not exceeding 33 KV of following sizes in pre-excavated cable trench or existing trench / RCC or Humeor Stoneware or Metal pipe / masonry duct, fixing of number tags (if required), testing plus transportation from stores to site, unpacking, straightening, dressing of cable and returning the empty drum with unused cable, if any, to stores etc. all complete with labour and materials as per the drawings, specifications and directions of the Engineer-in-charge. NOTE: Cables will be supplied by the Owner free of cost. |  | \n62.30 | 24,920.00 | \nRs.SIXTY-TWO & | Rs.TWENTY-FOUR\nPAISE THIRTY | THOUSAND NINE\nONLY | HUNDRED TWENTY\n | ONLY\n18,082.00 | \nRs.NINETY & | Rs.EIGHTEEN\nPAISE FORTY-ONE | THOUSAND\nONLY | EIGHTY-TWO ONLY\n200.000\nOverall diameter > 75 mm\n\n"
+}

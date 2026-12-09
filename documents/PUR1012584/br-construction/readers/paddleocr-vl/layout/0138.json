@@ -1,0 +1,662 @@
+{
+ "answer_key": "992a73336ae474b860e33d9e4daa26e18c5b8bc2126583f4a532627c9f4450d7",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    160.8,
+    37.68,
+    345.84,
+    61.2
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "List of Tools & Tackles"
+  },
+  {
+   "bbox": [
+    285.84,
+    665.28,
+    433.92,
+    742.8
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Guaranteed"
+  },
+  {
+   "bbox": [
+    9.84,
+    72.96,
+    497.52,
+    687.6
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Equipment Description | Qnty\n1 | Digital Multimeter | 4 Nos\n2 | Earth Resistance tester/Magger | 2 Nos\n3 | Clamp on meter (AC/DC) | 6 Nos\n4 | Voltmeter | 10 Nos\n5 | Ammeter | 10 Nos\n6 | Datalogger - Voltage & Current | 2 Nos.\n7 | Datalogger - Temperature | 2 Nos.\n8 | Insulation Resistance tester (Megger) | 5 Nos\n9 | Electrician's tool kit complete | 20 Set\n10 | Crimping plier for control cables. | 4 Nos\n11 | Clamping tool 1.5sqmm to 300sq.mm | 10 Nos\n12 | Welding machine. | 4 Nos\n13 | Grinding machine. | 2 Nos\n14 | Gas cutting set. | 2 Nos\n15 | Cable drum jack for cable laying. | 3 Nos\n16 | Portable drill machine & hole cutter | 7 Nos\n17 | Dewatering pump | 1 Nos\n18 | Hand crimping tool with accessories as per requirements of relevant sizes of cables. | As per Req.\n19 | Grease gun | 1 Nos\n20 | Feruling machine for control cables | 2 Nos\n21 | Pipe bending Machine | 1 Nos\n22 | Aluminium Ladder from upto 12Mtr | 5 Nos\n23 | Hammer(.25kg to 10Kg) | 20 Nos\n24 | Chain Pulley upto 5 ton | 7 Nos\n25 | Rope Pulley | 12 Nos\n26 | Transformer oil filtration machine | 1 Nos\n27 | Cable & Panel test kit | 1 Nos\n28 | Krone Tester/ Tele-Kit Set | 4 Nos\n29 | Concrete Mixture machine | 2 Nos\n30 | Tailor | 1 Nos\n31 | Vibrator | 2 Nos"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "ae43d6ef6d4dc822b03382681de190f231eff40ec9279966792658e800506f65",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    160.8,
+    37.68,
+    345.84,
+    61.2
+   ],
+   "label": "paragraph_title",
+   "score": 0.671
+  },
+  {
+   "bbox": [
+    9.84,
+    72.96,
+    497.52,
+    687.6
+   ],
+   "label": "table",
+   "score": 0.995
+  },
+  {
+   "bbox": [
+    285.84,
+    665.28,
+    433.92,
+    742.8
+   ],
+   "label": "text",
+   "score": 0.461
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 138,
+ "page_id": "8da967d430e3c03d-p0138",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    9.84,
+    72.96,
+    497.52,
+    687.6
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Sl. No.</td><td>Equipment Description</td><td>Qnty</td></tr><tr><td>1</td><td>Digital Multimeter</td><td>4 Nos</td></tr><tr><td>2</td><td>Earth Resistance tester/Magger</td><td>2 Nos</td></tr><tr><td>3</td><td>Clamp on meter (AC/DC)</td><td>6 Nos</td></tr><tr><td>4</td><td>Voltmeter</td><td>10 Nos</td></tr><tr><td>5</td><td>Ammeter</td><td>10 Nos</td></tr><tr><td>6</td><td>Datalogger - Voltage &amp; Current</td><td>2 Nos.</td></tr><tr><td>7</td><td>Datalogger - Temperature</td><td>2 Nos.</td></tr><tr><td>8</td><td>Insulation Resistance tester (Megger)</td><td>5 Nos</td></tr><tr><td>9</td><td>Electrician&#x27;s tool kit complete</td><td>20 Set</td></tr><tr><td>10</td><td>Crimping plier for control cables.</td><td>4 Nos</td></tr><tr><td>11</td><td>Clamping tool 1.5sqmm to 300sq.mm</td><td>10 Nos</td></tr><tr><td>12</td><td>Welding machine.</td><td>4 Nos</td></tr><tr><td>13</td><td>Grinding machine.</td><td>2 Nos</td></tr><tr><td>14</td><td>Gas cutting set.</td><td>2 Nos</td></tr><tr><td>15</td><td>Cable drum jack for cable laying.</td><td>3 Nos</td></tr><tr><td>16</td><td>Portable drill machine &amp; hole cutter</td><td>7 Nos</td></tr><tr><td>17</td><td>Dewatering pump</td><td>1 Nos</td></tr><tr><td>18</td><td>Hand crimping tool with accessories as per requirements of relevant sizes of cables.</td><td>As per Req.</td></tr><tr><td>19</td><td>Grease gun</td><td>1 Nos</td></tr><tr><td>20</td><td>Feruling machine for control cables</td><td>2 Nos</td></tr><tr><td>21</td><td>Pipe bending Machine</td><td>1 Nos</td></tr><tr><td>22</td><td>Aluminium Ladder from upto 12Mtr</td><td>5 Nos</td></tr><tr><td>23</td><td>Hammer(.25kg to 10Kg)</td><td>20 Nos</td></tr><tr><td>24</td><td>Chain Pulley upto 5 ton</td><td>7 Nos</td></tr><tr><td>25</td><td>Rope Pulley</td><td>12 Nos</td></tr><tr><td>26</td><td>Transformer oil filtration machine</td><td>1 Nos</td></tr><tr><td>27</td><td>Cable &amp; Panel test kit</td><td>1 Nos</td></tr><tr><td>28</td><td>Krone Tester/ Tele-Kit Set</td><td>4 Nos</td></tr><tr><td>29</td><td>Concrete Mixture machine</td><td>2 Nos</td></tr><tr><td>30</td><td>Tailor</td><td>1 Nos</td></tr><tr><td>31</td><td>Vibrator</td><td>2 Nos</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Equipment Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qnty"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Digital Multimeter"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Earth Resistance tester/Magger"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Clamp on meter (AC/DC)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Voltmeter"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ammeter"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Datalogger - Voltage & Current"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Datalogger - Temperature"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Insulation Resistance tester (Megger)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrician's tool kit complete"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20 Set"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Crimping plier for control cables."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Clamping tool 1.5sqmm to 300sq.mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Welding machine."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Grinding machine."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gas cutting set."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cable drum jack for cable laying."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Portable drill machine & hole cutter"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dewatering pump"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hand crimping tool with accessories as per requirements of relevant sizes of cables."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per Req."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Grease gun"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Feruling machine for control cables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pipe bending Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aluminium Ladder from upto 12Mtr"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Hammer(.25kg to 10Kg)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chain Pulley upto 5 ton"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rope Pulley"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Transformer oil filtration machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cable & Panel test kit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Krone Tester/ Tele-Kit Set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Concrete Mixture machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tailor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 Nos"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vibrator"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Nos"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "List of Tools & Tackles\nGuaranteed\nSl. No. | Equipment Description | Qnty\n1 | Digital Multimeter | 4 Nos\n2 | Earth Resistance tester/Magger | 2 Nos\n3 | Clamp on meter (AC/DC) | 6 Nos\n4 | Voltmeter | 10 Nos\n5 | Ammeter | 10 Nos\n6 | Datalogger - Voltage & Current | 2 Nos.\n7 | Datalogger - Temperature | 2 Nos.\n8 | Insulation Resistance tester (Megger) | 5 Nos\n9 | Electrician's tool kit complete | 20 Set\n10 | Crimping plier for control cables. | 4 Nos\n11 | Clamping tool 1.5sqmm to 300sq.mm | 10 Nos\n12 | Welding machine. | 4 Nos\n13 | Grinding machine. | 2 Nos\n14 | Gas cutting set. | 2 Nos\n15 | Cable drum jack for cable laying. | 3 Nos\n16 | Portable drill machine & hole cutter | 7 Nos\n17 | Dewatering pump | 1 Nos\n18 | Hand crimping tool with accessories as per requirements of relevant sizes of cables. | As per Req.\n19 | Grease gun | 1 Nos\n20 | Feruling machine for control cables | 2 Nos\n21 | Pipe bending Machine | 1 Nos\n22 | Aluminium Ladder from upto 12Mtr | 5 Nos\n23 | Hammer(.25kg to 10Kg) | 20 Nos\n24 | Chain Pulley upto 5 ton | 7 Nos\n25 | Rope Pulley | 12 Nos\n26 | Transformer oil filtration machine | 1 Nos\n27 | Cable & Panel test kit | 1 Nos\n28 | Krone Tester/ Tele-Kit Set | 4 Nos\n29 | Concrete Mixture machine | 2 Nos\n30 | Tailor | 1 Nos\n31 | Vibrator | 2 Nos"
+}

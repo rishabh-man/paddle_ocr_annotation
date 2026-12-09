@@ -1,0 +1,421 @@
+{
+ "answer_key": "69673e6a1a84e431c4cd32752f97bacda022228daeaafe831f080f3e2d8ef086",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    249.04,
+    95.02,
+    345.24,
+    139.41
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]"
+  },
+  {
+   "bbox": [
+    239.92,
+    160.53,
+    354.36,
+    174.93
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Registration Certificate"
+  },
+  {
+   "bbox": [
+    66.22,
+    193.4,
+    259.11,
+    207.56
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Registration Number :18AAACB2894G1ZM"
+  },
+  {
+   "bbox": [
+    34.31,
+    631.32,
+    518.23,
+    658.43
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "This is a system generated digitally signed Registration Certificate issued based on the deemed approval of the application for registration"
+  },
+  {
+   "bbox": [
+    247.36,
+    725.38,
+    314.53,
+    776.25
+   ],
+   "id": "p005",
+   "label": "seal",
+   "order": 5,
+   "text": "iArlteril\nBari\nGuipary\nB"
+  },
+  {
+   "bbox": [
+    277.83,
+    15.84,
+    315.01,
+    76.55
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    279.03,
+    71.75,
+    314.53,
+    80.14
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "सत्यमेव जयते"
+  },
+  {
+   "bbox": [
+    60.46,
+    220.28,
+    534.06,
+    591.25
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "1. | Legal Name | BHARTI AIRTEL LIMITED\n2. | Trade Name, if any | BHARTI AIRTEL LIMITED\n3. | Constitution of Business | Public Limited Company\n4. | Address of Principal Place of Business | 2nd Floor, Bharti House, Bharti House, G.S. Road, SIXMILE,KHANAPARA, GUWAHATi, Kamrup Metropolitan,\n5. | Date of Liability | 01/07/2017\n6. | Period of Validity | From 01/07/2017 To NA\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority\n\nSignature\nName | \nDesignation | \nJurisdictional Office | \n9. Date of issue of Certificate | 19/09/2017"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "353f7b1b07d6a146829ad5cb3545c906535fc3370d8531211c429acda7ad94ec",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    277.83,
+    15.84,
+    315.01,
+    76.55
+   ],
+   "label": "header_image",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    279.03,
+    71.75,
+    314.53,
+    80.14
+   ],
+   "label": "header",
+   "score": 0.455
+  },
+  {
+   "bbox": [
+    249.04,
+    95.02,
+    345.24,
+    139.41
+   ],
+   "label": "doc_title",
+   "score": 0.865
+  },
+  {
+   "bbox": [
+    239.92,
+    160.53,
+    354.36,
+    174.93
+   ],
+   "label": "paragraph_title",
+   "score": 0.793
+  },
+  {
+   "bbox": [
+    66.22,
+    193.4,
+    259.11,
+    207.56
+   ],
+   "label": "text",
+   "score": 0.743
+  },
+  {
+   "bbox": [
+    60.46,
+    220.28,
+    534.06,
+    591.25
+   ],
+   "label": "table",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    34.31,
+    631.32,
+    518.23,
+    658.43
+   ],
+   "label": "text",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    247.36,
+    725.38,
+    314.53,
+    776.25
+   ],
+   "label": "seal",
+   "score": 0.597
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 215,
+ "page_id": "c5fbca510b61714a-p0215",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    60.46,
+    220.28,
+    534.06,
+    591.25
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>1.</td><td>Legal Name</td><td>BHARTI AIRTEL LIMITED</td></tr><tr><td>2.</td><td>Trade Name, if any</td><td>BHARTI AIRTEL LIMITED</td></tr><tr><td>3.</td><td>Constitution of Business</td><td>Public Limited Company</td></tr><tr><td>4.</td><td>Address of Principal Place of Business</td><td>2nd Floor, Bharti House, Bharti House, G.S. Road, SIXMILE,KHANAPARA, GUWAHATi, Kamrup Metropolitan,</td></tr><tr><td>5.</td><td>Date of Liability</td><td>01/07/2017</td></tr><tr><td>6.</td><td>Period of Validity</td><td>From 01/07/2017 To NA</td></tr><tr><td>7.</td><td>Type of Registration</td><td>Regular</td></tr><tr><td>8.</td><td colspan=\"2\">Particulars of Approving Authority</td></tr><tr><td colspan=\"3\"></td></tr><tr><td colspan=\"3\">Signature</td></tr><tr><td colspan=\"2\">Name</td><td></td></tr><tr><td colspan=\"2\">Designation</td><td></td></tr><tr><td colspan=\"2\">Jurisdictional Office</td><td></td></tr><tr><td colspan=\"2\">9. Date of issue of Certificate</td><td>19/09/2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Legal Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BHARTI AIRTEL LIMITED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade Name, if any"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BHARTI AIRTEL LIMITED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Public Limited Company"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address of Principal Place of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2nd Floor, Bharti House, Bharti House, G.S. Road, SIXMILE,KHANAPARA, GUWAHATi, Kamrup Metropolitan,"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Liability"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01/07/2017"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Period of Validity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "From 01/07/2017 To NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Registration"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Regular"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Particulars of Approving Authority"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Signature"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Designation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Jurisdictional Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "9. Date of issue of Certificate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19/09/2017"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]\nRegistration Certificate\nRegistration Number :18AAACB2894G1ZM\nThis is a system generated digitally signed Registration Certificate issued based on the deemed approval of the application for registration\niArlteril\nBari\nGuipary\nB\n\nसत्यमेव जयते\n1. | Legal Name | BHARTI AIRTEL LIMITED\n2. | Trade Name, if any | BHARTI AIRTEL LIMITED\n3. | Constitution of Business | Public Limited Company\n4. | Address of Principal Place of Business | 2nd Floor, Bharti House, Bharti House, G.S. Road, SIXMILE,KHANAPARA, GUWAHATi, Kamrup Metropolitan,\n5. | Date of Liability | 01/07/2017\n6. | Period of Validity | From 01/07/2017 To NA\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority\n\nSignature\nName | \nDesignation | \nJurisdictional Office | \n9. Date of issue of Certificate | 19/09/2017"
+}

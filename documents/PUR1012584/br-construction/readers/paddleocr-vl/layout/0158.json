@@ -1,0 +1,577 @@
+{
+ "answer_key": "5c831e2703133fcd9c3db200f6677b71bc4711a5ec411bbd0308d40b9ba93111",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    40.07,
+    93.34,
+    503.35,
+    106.3
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "6) Contractor shall take care for safety & security of their staff and materials inside the refinery premises."
+  },
+  {
+   "bbox": [
+    40.31,
+    117.58,
+    130.52,
+    130.06
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "4.00 NRL's Scope:"
+  },
+  {
+   "bbox": [
+    39.59,
+    141.57,
+    542.46,
+    166.53
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "1) NRL will provide the contractor a suitable place / area for establishing his site office. However, all facilities for running the site office like distribution of power, water etc. will have to be arranged by the contractor."
+  },
+  {
+   "bbox": [
+    40.07,
+    177.33,
+    543.42,
+    202.76
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "2) Power, air, water from the nearest place will be provided by NRL free of cost subject to availability and job requirement and as decided by EIC."
+  },
+  {
+   "bbox": [
+    40.31,
+    213.32,
+    520.86,
+    226.28
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "3) Subject to job requirement NRL will provide material handling equipment (Crane, hydra etc.) Free of cost."
+  },
+  {
+   "bbox": [
+    39.83,
+    237.79,
+    543.66,
+    262.03
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "4) NRL shall charge extra for issue of any tools and tackles/consumables/PPE in case contractor fails to provide the requirement as mentioned."
+  },
+  {
+   "bbox": [
+    40.55,
+    274.03,
+    134.83,
+    285.07
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "5.0 Payment terms:"
+  },
+  {
+   "bbox": [
+    39.83,
+    285.79,
+    543.42,
+    322.02
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Payment shall be released on submission of monthly RA bill with all certified measurement sheets, Proof Wage, PF & ESI payment of previous month. Contractor is responsible for wage payment on time irrespective of RA bill payment."
+  },
+  {
+   "bbox": [
+    40.31,
+    333.54,
+    440.73,
+    346.01
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "All other statutory laws and rules as per contractual terms and condition shall be complied."
+  },
+  {
+   "bbox": [
+    39.83,
+    357.53,
+    234.64,
+    370.01
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "Special Note Related to Payment Terms:"
+  },
+  {
+   "bbox": [
+    39.83,
+    381.77,
+    541.98,
+    406.0
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "i) Payment shall be made to all the workers within 7 days of the month through Bank and should be deposited in the Bank Account of individual workers."
+  },
+  {
+   "bbox": [
+    40.31,
+    417.52,
+    541.74,
+    442.48
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "ii) One activity unit represents one working man day during office hours. The off day, holiday will be added as per admissible as per labour act for payment of monthly bill."
+  },
+  {
+   "bbox": [
+    40.31,
+    453.51,
+    493.03,
+    466.23
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "iii) The OT will be as per attendance/access system record and attendance records of assisting group."
+  },
+  {
+   "bbox": [
+    39.83,
+    477.51,
+    444.81,
+    489.99
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "v) Contractor should submit the following documents along with all the bills from 1st RA bill."
+  },
+  {
+   "bbox": [
+    40.07,
+    501.74,
+    452.97,
+    514.46
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "a) Workers Payment: Wage sheet with bank transfer document duly endorsed by the banker."
+  },
+  {
+   "bbox": [
+    40.31,
+    525.98,
+    128.36,
+    537.98
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "b) Provident Fund :"
+  },
+  {
+   "bbox": [
+    40.79,
+    549.74,
+    128.6,
+    561.25
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Ø ECR with TRRN."
+  },
+  {
+   "bbox": [
+    40.79,
+    573.49,
+    173.46,
+    585.49
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Ø Challan endorsed by Bank."
+  },
+  {
+   "bbox": [
+    40.79,
+    597.97,
+    171.06,
+    609.96
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "∅ Payment confirmation slip."
+  },
+  {
+   "bbox": [
+    40.79,
+    622.2,
+    174.66,
+    634.2
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "c) Employee State Insurance:"
+  },
+  {
+   "bbox": [
+    40.79,
+    645.96,
+    176.58,
+    658.19
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "∅ Monthly contribution details."
+  },
+  {
+   "bbox": [
+    41.03,
+    669.71,
+    171.06,
+    682.19
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Ø Payment confirmation slip."
+  },
+  {
+   "bbox": [
+    480.32,
+    13.44,
+    527.34,
+    35.03
+   ],
+   "id": "p023",
+   "label": "number",
+   "order": null,
+   "text": "Page\n15 OF 17"
+  },
+  {
+   "bbox": [
+    380.51,
+    46.31,
+    517.51,
+    68.87
+   ],
+   "id": "p024",
+   "label": "header",
+   "order": null,
+   "text": "Contract number/date\n4600008210-MON/01.05.2021"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "25e663c1c9d4e27069b8407c4bc8858f3136dd7d1d683fa97ec3609aae4927ec",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    480.32,
+    13.44,
+    527.34,
+    35.03
+   ],
+   "label": "number",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    384.11,
+    46.55,
+    464.24,
+    55.91
+   ],
+   "label": "header",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    380.51,
+    46.31,
+    517.51,
+    68.87
+   ],
+   "label": "header",
+   "score": 0.848
+  },
+  {
+   "bbox": [
+    40.07,
+    93.34,
+    503.35,
+    106.3
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    40.31,
+    117.58,
+    130.52,
+    130.06
+   ],
+   "label": "paragraph_title",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    39.59,
+    141.57,
+    542.46,
+    166.53
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    40.07,
+    177.33,
+    543.42,
+    202.76
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    40.31,
+    213.32,
+    520.86,
+    226.28
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    39.83,
+    237.79,
+    543.66,
+    262.03
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    40.55,
+    274.03,
+    134.83,
+    285.07
+   ],
+   "label": "paragraph_title",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    39.83,
+    285.79,
+    543.42,
+    322.02
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    40.31,
+    333.54,
+    440.73,
+    346.01
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    39.83,
+    357.53,
+    234.64,
+    370.01
+   ],
+   "label": "paragraph_title",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    39.83,
+    381.77,
+    541.98,
+    406.0
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    40.31,
+    417.52,
+    541.74,
+    442.48
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    40.31,
+    453.51,
+    493.03,
+    466.23
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    39.83,
+    477.51,
+    444.81,
+    489.99
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    40.07,
+    501.74,
+    452.97,
+    514.46
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    40.31,
+    525.98,
+    128.36,
+    537.98
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    40.79,
+    549.74,
+    128.6,
+    561.25
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    40.79,
+    573.49,
+    173.46,
+    585.49
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    40.79,
+    597.97,
+    171.06,
+    609.96
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    40.79,
+    622.2,
+    174.66,
+    634.2
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    40.79,
+    645.96,
+    176.58,
+    658.19
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    41.03,
+    669.71,
+    171.06,
+    682.19
+   ],
+   "label": "text",
+   "score": 0.967
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 158,
+ "page_id": "8da967d430e3c03d-p0158",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "6) Contractor shall take care for safety & security of their staff and materials inside the refinery premises.\n4.00 NRL's Scope:\n1) NRL will provide the contractor a suitable place / area for establishing his site office. However, all facilities for running the site office like distribution of power, water etc. will have to be arranged by the contractor.\n2) Power, air, water from the nearest place will be provided by NRL free of cost subject to availability and job requirement and as decided by EIC.\n3) Subject to job requirement NRL will provide material handling equipment (Crane, hydra etc.) Free of cost.\n4) NRL shall charge extra for issue of any tools and tackles/consumables/PPE in case contractor fails to provide the requirement as mentioned.\n5.0 Payment terms:\nPayment shall be released on submission of monthly RA bill with all certified measurement sheets, Proof Wage, PF & ESI payment of previous month. Contractor is responsible for wage payment on time irrespective of RA bill payment.\nAll other statutory laws and rules as per contractual terms and condition shall be complied.\nSpecial Note Related to Payment Terms:\ni) Payment shall be made to all the workers within 7 days of the month through Bank and should be deposited in the Bank Account of individual workers.\nii) One activity unit represents one working man day during office hours. The off day, holiday will be added as per admissible as per labour act for payment of monthly bill.\niii) The OT will be as per attendance/access system record and attendance records of assisting group.\nv) Contractor should submit the following documents along with all the bills from 1st RA bill.\na) Workers Payment: Wage sheet with bank transfer document duly endorsed by the banker.\nb) Provident Fund :\nØ ECR with TRRN.\nØ Challan endorsed by Bank.\n∅ Payment confirmation slip.\nc) Employee State Insurance:\n∅ Monthly contribution details.\nØ Payment confirmation slip.\nPage\n15 OF 17\nContract number/date\n4600008210-MON/01.05.2021"
+}

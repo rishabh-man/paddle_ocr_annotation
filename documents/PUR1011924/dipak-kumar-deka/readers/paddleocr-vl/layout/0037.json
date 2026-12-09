@@ -1,0 +1,500 @@
+{
+ "answer_key": "29850caed9c51544966bb2d3713ba80dc42b75f7e6eb89d6771e99e00695434d",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    154.99,
+    81.82,
+    428.98,
+    125.74
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "DIPAK KUMAR DEKA\nCAPITAL A/C FOR THE YEAR ENDED 31ST MARCH 2023\nAMOUNT PARICULARS"
+  },
+  {
+   "bbox": [
+    120.44,
+    317.94,
+    220.49,
+    372.65
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": ""
+  },
+  {
+   "bbox": [
+    0.0,
+    112.3,
+    589.0,
+    275.47
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT Rs. P | PARTICULARS | AMOUNT Rs. P\nTo Drawings | 152011.80 By | By Balance B/F | 12471031.45\nTo Adity Birla Life Insurance | 51125.00 By | Net Profit as per Profit & Loss A/c | 766322.69\nTo HDFC Life Insurance | 50000.00 By | Interest on HDFC Fixed Deposit | 615239.30\nTo Donation | 2700.00 By | Interest on HDFC A/c 50100026974076 | 630.00\n |  | Interest on HDFC A/c 50100237764982 | 477.00\n |  | Interest on HDFC Bank S/B A/c 1641000015854 | 1573.00\n |  | Interest on SBI S/B A/c | 6577.00\n |  | Interest on PNB S/B A/c | 12971.00\nTo Balance C/F | 13899734.64 By | By Gain on Land Sale | 262000.00\n |  | By Receipt from LICI | 18750.00\n | 14155571.44 |  | 14155571.44"
+  },
+  {
+   "bbox": [
+    119.0,
+    268.99,
+    220.49,
+    372.17
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    279.27,
+    334.02,
+    364.68,
+    420.88
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    245.68,
+    746.02,
+    345.24,
+    780.33
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nDe Dias Kuma Dada\nruhanglu, Lihukua\nGalaghal, Anan, 78411"
+  },
+  {
+   "bbox": [
+    383.15,
+    820.64,
+    479.84,
+    830.0
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "ad9eddab7a244277b5bf9c89cb62e95356cc0954124cac38670467c9798c5727",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    154.99,
+    81.82,
+    428.98,
+    125.74
+   ],
+   "label": "doc_title",
+   "score": 0.512
+  },
+  {
+   "bbox": [
+    206.09,
+    122.38,
+    249.76,
+    133.17
+   ],
+   "label": "text",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    7.68,
+    130.3,
+    292.46,
+    274.75
+   ],
+   "label": "table",
+   "score": 0.326
+  },
+  {
+   "bbox": [
+    0.0,
+    112.3,
+    589.0,
+    275.47
+   ],
+   "label": "table",
+   "score": 0.715
+  },
+  {
+   "bbox": [
+    294.62,
+    122.86,
+    577.25,
+    270.67
+   ],
+   "label": "table",
+   "score": 0.512
+  },
+  {
+   "bbox": [
+    119.0,
+    268.99,
+    220.49,
+    372.17
+   ],
+   "label": "image",
+   "score": 0.659
+  },
+  {
+   "bbox": [
+    120.44,
+    317.94,
+    220.49,
+    372.65
+   ],
+   "label": "text",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    279.27,
+    334.02,
+    364.68,
+    420.88
+   ],
+   "label": "image",
+   "score": 0.688
+  },
+  {
+   "bbox": [
+    245.68,
+    746.02,
+    345.24,
+    780.33
+   ],
+   "label": "footer",
+   "score": 0.518
+  },
+  {
+   "bbox": [
+    383.15,
+    820.64,
+    479.84,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.892
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 37,
+ "page_id": "85999b0380b67fee-p0037",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    0.0,
+    112.3,
+    589.0,
+    275.47
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT Rs. P</td><td>PARTICULARS</td><td>AMOUNT Rs. P</td></tr><tr><td>To Drawings</td><td>152011.80 By</td><td>By Balance B/F</td><td>12471031.45</td></tr><tr><td>To Adity Birla Life Insurance</td><td>51125.00 By</td><td>Net Profit as per Profit &amp; Loss A/c</td><td>766322.69</td></tr><tr><td>To HDFC Life Insurance</td><td>50000.00 By</td><td>Interest on HDFC Fixed Deposit</td><td>615239.30</td></tr><tr><td>To Donation</td><td>2700.00 By</td><td>Interest on HDFC A/c 50100026974076</td><td>630.00</td></tr><tr><td></td><td></td><td>Interest on HDFC A/c 50100237764982</td><td>477.00</td></tr><tr><td></td><td></td><td>Interest on HDFC Bank S/B A/c 1641000015854</td><td>1573.00</td></tr><tr><td></td><td></td><td>Interest on SBI S/B A/c</td><td>6577.00</td></tr><tr><td></td><td></td><td>Interest on PNB S/B A/c</td><td>12971.00</td></tr><tr><td>To Balance C/F</td><td>13899734.64 By</td><td>By Gain on Land Sale</td><td>262000.00</td></tr><tr><td></td><td></td><td>By Receipt from LICI</td><td>18750.00</td></tr><tr><td></td><td>14155571.44</td><td></td><td>14155571.44</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT Rs. P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT Rs. P"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Drawings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "152011.80 By"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Balance B/F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12471031.45"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Adity Birla Life Insurance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51125.00 By"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Profit as per Profit & Loss A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "766322.69"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To HDFC Life Insurance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50000.00 By"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on HDFC Fixed Deposit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "615239.30"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Donation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2700.00 By"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on HDFC A/c 50100026974076"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "630.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on HDFC A/c 50100237764982"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "477.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on HDFC Bank S/B A/c 1641000015854"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1573.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on SBI S/B A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6577.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on PNB S/B A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12971.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Balance C/F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13899734.64 By"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Gain on Land Sale"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "262000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Receipt from LICI"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18750.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14155571.44"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14155571.44"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "DIPAK KUMAR DEKA\nCAPITAL A/C FOR THE YEAR ENDED 31ST MARCH 2023\nAMOUNT PARICULARS\n\nPARTICULARS | AMOUNT Rs. P | PARTICULARS | AMOUNT Rs. P\nTo Drawings | 152011.80 By | By Balance B/F | 12471031.45\nTo Adity Birla Life Insurance | 51125.00 By | Net Profit as per Profit & Loss A/c | 766322.69\nTo HDFC Life Insurance | 50000.00 By | Interest on HDFC Fixed Deposit | 615239.30\nTo Donation | 2700.00 By | Interest on HDFC A/c 50100026974076 | 630.00\n |  | Interest on HDFC A/c 50100237764982 | 477.00\n |  | Interest on HDFC Bank S/B A/c 1641000015854 | 1573.00\n |  | Interest on SBI S/B A/c | 6577.00\n |  | Interest on PNB S/B A/c | 12971.00\nTo Balance C/F | 13899734.64 By | By Gain on Land Sale | 262000.00\n |  | By Receipt from LICI | 18750.00\n | 14155571.44 |  | 14155571.44\n\n\nProprietor\nDe Dias Kuma Dada\nruhanglu, Lihukua\nGalaghal, Anan, 78411\nScanned with CamScanner"
+}

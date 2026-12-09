@@ -1,0 +1,1388 @@
+{
+ "answer_key": "6b345892973c29166052fbaa24066b6454a26685c081b672790ceaa20d7fc0f5",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    72.94,
+    204.92,
+    104.6,
+    216.68
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "TOTAL"
+  },
+  {
+   "bbox": [
+    486.32,
+    194.36,
+    520.62,
+    205.16
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "1025478"
+  },
+  {
+   "bbox": [
+    52.78,
+    21.36,
+    545.34,
+    46.55
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2025-2026    PAN : AGFPD5109G    Code : DIPAKDE"
+  },
+  {
+   "bbox": [
+    44.15,
+    44.87,
+    566.21,
+    201.08
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "74 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7593 | 7593 | 194C\n75 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 29415 | 29415 | 194C\n76 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 879 | 879 | 194C\n77 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1644 | 1644 | 194C\n78 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 25373 | 25373 | 194C\n79 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1631 | 1631 | 194C\n80 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7296 | 7296 | 194C\n81 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6090 | 6090 | 194C\n82 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1617 | 1617 | 194C\n83 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2964 | 2964 | 194C\n84 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3728 | 3728 | 194C"
+  },
+  {
+   "bbox": [
+    48.46,
+    227.0,
+    286.22,
+    245.47
+   ],
+   "id": "p005",
+   "label": "figure_title",
+   "order": null,
+   "text": "Head wise Summary on Income and TDS thereon"
+  },
+  {
+   "bbox": [
+    47.74,
+    232.04,
+    548.7,
+    447.04
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Head | Section | Amount Paid/Credited As per 26AS | As per Computation | Location of Income for Comparison | TDS\nBusiness | 194C | 35545532 | 40847067 | (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit & Loss A/c:40847067 | \nHouse Property | 194I(b) | 6214010 | 6823000 | Rent Receivable/Lettable Value 6823000 | 621401\nOther Sources | 194A | 365868 | 990544 | Interest Income:463694 Rental Income:526850 | 38083\nOther Sources | 194I(a) | 526850 | as above as above |  | 10537\nTotal |  | 42652260 | 48660611 |  | 1025478"
+  },
+  {
+   "bbox": [
+    55.18,
+    447.28,
+    574.85,
+    538.22
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "S.No | Name of the Collector | Tax Deduction and Tax Collection AccountNumber of the Collector | Total tax collected | Amount out of (4)claimed during the year\n1 | ESCORTS KUBOTA LIMITED | RTKE01510F | 47723 | 47723\n2 | AUTO AXIS PRIVATE LIMITED | SHLA01162A | 10100 | 10100\nTOTAL | 57823"
+  },
+  {
+   "bbox": [
+    56.14,
+    447.99,
+    265.83,
+    466.47
+   ],
+   "id": "p008",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of T.C.S.(26 AS Import Date:05 Sep 2025)"
+  },
+  {
+   "bbox": [
+    547.5,
+    515.66,
+    574.13,
+    525.98
+   ],
+   "id": "p009",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "57823"
+  },
+  {
+   "bbox": [
+    52.54,
+    542.78,
+    576.53,
+    771.69
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "S.NO | INFORMATION CATEGORY | DERIVED VALUE(Rs.) | As Per Computation | Difference\n1 | Rent received | 6214010 | Rent Receivable | 6823000 | -608990\n2 | Interest from savings bank | 97826 | Interest from saving bank a/c | 97826 | NIL\n3 | Interest from deposit | 365868 | Interest on FDR | 365868 | NIL\n4 | Rent on plant & machinery | 526850 | Rent on plant and machinery | 526850 | NIL\n5 | Business receipts | 35545531 | Trading Account->Sales/ Gross receipts of business | 34024064 | \n |  |  | Trading Account->Gross receipts from Profession |  | \n |  |  | Profit and Loss | 6823003 | \n |  |  | Account->Other income |  | \n |  |  | Turnover from speculative activity |  | \n |  |  | No account case gross receipts business /profession |  | \n |  |  |  | 40847067 | -5301536"
+  },
+  {
+   "bbox": [
+    55.9,
+    545.9,
+    232.48,
+    562.93
+   ],
+   "id": "p011",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of Taxpayer Information Summary (TIS)"
+  },
+  {
+   "bbox": [
+    543.42,
+    775.05,
+    580.12,
+    788.01
+   ],
+   "id": "p012",
+   "label": "number",
+   "order": null,
+   "text": "Page 6"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "c3d88c5e607432494ff2109b4493116f6a4e84e2843f7875ffdad3dbaa8fe682",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    52.78,
+    21.36,
+    545.34,
+    46.55
+   ],
+   "label": "header",
+   "score": 0.773
+  },
+  {
+   "bbox": [
+    44.15,
+    44.87,
+    566.21,
+    201.08
+   ],
+   "label": "table",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    72.94,
+    204.92,
+    104.6,
+    216.68
+   ],
+   "label": "text",
+   "score": 0.475
+  },
+  {
+   "bbox": [
+    486.32,
+    194.36,
+    520.62,
+    205.16
+   ],
+   "label": "text",
+   "score": 0.425
+  },
+  {
+   "bbox": [
+    48.46,
+    227.0,
+    286.22,
+    245.47
+   ],
+   "label": "figure_title",
+   "score": 0.773
+  },
+  {
+   "bbox": [
+    47.74,
+    232.04,
+    548.7,
+    447.04
+   ],
+   "label": "table",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    56.14,
+    447.99,
+    265.83,
+    466.47
+   ],
+   "label": "figure_title",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    55.18,
+    447.28,
+    574.85,
+    538.22
+   ],
+   "label": "table",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    80.37,
+    527.66,
+    111.08,
+    539.18
+   ],
+   "label": "text",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    547.5,
+    515.66,
+    574.13,
+    525.98
+   ],
+   "label": "vision_footnote",
+   "score": 0.386
+  },
+  {
+   "bbox": [
+    55.9,
+    545.9,
+    232.48,
+    562.93
+   ],
+   "label": "figure_title",
+   "score": 0.816
+  },
+  {
+   "bbox": [
+    53.26,
+    546.14,
+    571.01,
+    655.56
+   ],
+   "label": "table",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    52.54,
+    542.78,
+    576.53,
+    771.69
+   ],
+   "label": "table",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    543.42,
+    775.05,
+    580.12,
+    788.01
+   ],
+   "label": "number",
+   "score": 0.731
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 78,
+ "page_id": "85999b0380b67fee-p0078",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    44.15,
+    44.87,
+    566.21,
+    201.08
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>74</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>7593</td><td>7593</td><td>194C</td></tr><tr><td>75</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>29415</td><td>29415</td><td>194C</td></tr><tr><td>76</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>879</td><td>879</td><td>194C</td></tr><tr><td>77</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1644</td><td>1644</td><td>194C</td></tr><tr><td>78</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>25373</td><td>25373</td><td>194C</td></tr><tr><td>79</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1631</td><td>1631</td><td>194C</td></tr><tr><td>80</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>7296</td><td>7296</td><td>194C</td></tr><tr><td>81</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>6090</td><td>6090</td><td>194C</td></tr><tr><td>82</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1617</td><td>1617</td><td>194C</td></tr><tr><td>83</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2964</td><td>2964</td><td>194C</td></tr><tr><td>84</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3728</td><td>3728</td><td>194C</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "74"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7593"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7593"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29415"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29415"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "76"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "879"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "879"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1644"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1644"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25373"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25373"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1631"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1631"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7296"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7296"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6090"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6090"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "82"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1617"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1617"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "83"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2964"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2964"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "84"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3728"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3728"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    47.74,
+    232.04,
+    548.7,
+    447.04
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Head</td><td>Section</td><td>Amount Paid/Credited As per 26AS</td><td>As per Computation</td><td>Location of Income for Comparison</td><td>TDS</td></tr><tr><td>Business</td><td>194C</td><td>35545532</td><td>40847067</td><td>(Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit &amp; Loss A/c:40847067</td><td></td></tr><tr><td>House Property</td><td>194I(b)</td><td>6214010</td><td>6823000</td><td>Rent Receivable/Lettable Value 6823000</td><td>621401</td></tr><tr><td>Other Sources</td><td>194A</td><td>365868</td><td>990544</td><td>Interest Income:463694 Rental Income:526850</td><td>38083</td></tr><tr><td>Other Sources</td><td>194I(a)</td><td>526850</td><td>as above as above</td><td></td><td>10537</td></tr><tr><td>Total</td><td></td><td>42652260</td><td>48660611</td><td></td><td>1025478</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Head"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount Paid/Credited As per 26AS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per Computation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location of Income for Comparison"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35545532"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40847067"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit & Loss A/c:40847067"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "House Property"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194I(b)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6214010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6823000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent Receivable/Lettable Value 6823000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "621401"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Sources"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "365868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "990544"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest Income:463694 Rental Income:526850"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38083"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Sources"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194I(a)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "526850"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "as above as above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10537"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42652260"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48660611"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1025478"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    55.18,
+    447.28,
+    574.85,
+    538.22
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>S.No</td><td>Name of the Collector</td><td>Tax Deduction and Tax Collection AccountNumber of the Collector</td><td>Total tax collected</td><td>Amount out of (4)claimed during the year</td></tr><tr><td>1</td><td>ESCORTS KUBOTA LIMITED</td><td>RTKE01510F</td><td>47723</td><td>47723</td></tr><tr><td>2</td><td>AUTO AXIS PRIVATE LIMITED</td><td>SHLA01162A</td><td>10100</td><td>10100</td></tr><tr><td colspan=\"4\">TOTAL</td><td>57823</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Collector"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Deduction and Tax Collection AccountNumber of the Collector"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total tax collected"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount out of (4)claimed during the year"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESCORTS KUBOTA LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RTKE01510F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47723"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47723"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AUTO AXIS PRIVATE LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLA01162A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10100"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10100"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57823"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    52.54,
+    542.78,
+    576.53,
+    771.69
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>S.NO</td><td>INFORMATION CATEGORY</td><td>DERIVED VALUE(Rs.)</td><td colspan=\"2\">As Per Computation</td><td>Difference</td></tr><tr><td>1</td><td>Rent received</td><td>6214010</td><td>Rent Receivable</td><td>6823000</td><td>-608990</td></tr><tr><td>2</td><td>Interest from savings bank</td><td>97826</td><td>Interest from saving bank a/c</td><td>97826</td><td>NIL</td></tr><tr><td>3</td><td>Interest from deposit</td><td>365868</td><td>Interest on FDR</td><td>365868</td><td>NIL</td></tr><tr><td>4</td><td>Rent on plant &amp; machinery</td><td>526850</td><td>Rent on plant and machinery</td><td>526850</td><td>NIL</td></tr><tr><td>5</td><td>Business receipts</td><td>35545531</td><td>Trading Account-&gt;Sales/ Gross receipts of business</td><td>34024064</td><td></td></tr><tr><td></td><td></td><td></td><td>Trading Account-&gt;Gross receipts from Profession</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Profit and Loss</td><td>6823003</td><td></td></tr><tr><td></td><td></td><td></td><td>Account-&gt;Other income</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Turnover from speculative activity</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>No account case gross receipts business /profession</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>40847067</td><td>-5301536</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INFORMATION CATEGORY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DERIVED VALUE(Rs.)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "As Per Computation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Difference"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent received"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6214010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent Receivable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6823000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-608990"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from savings bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "97826"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from saving bank a/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "97826"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from deposit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "365868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on FDR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "365868"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent on plant & machinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "526850"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent on plant and machinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "526850"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business receipts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35545531"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trading Account->Sales/ Gross receipts of business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34024064"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trading Account->Gross receipts from Profession"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit and Loss"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6823003"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Account->Other income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Turnover from speculative activity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No account case gross receipts business /profession"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40847067"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-5301536"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "TOTAL\n1025478\nNAME OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2025-2026    PAN : AGFPD5109G    Code : DIPAKDE\n74 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7593 | 7593 | 194C\n75 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 29415 | 29415 | 194C\n76 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 879 | 879 | 194C\n77 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1644 | 1644 | 194C\n78 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 25373 | 25373 | 194C\n79 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1631 | 1631 | 194C\n80 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 7296 | 7296 | 194C\n81 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 6090 | 6090 | 194C\n82 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1617 | 1617 | 194C\n83 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2964 | 2964 | 194C\n84 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3728 | 3728 | 194C\nHead wise Summary on Income and TDS thereon\nHead | Section | Amount Paid/Credited As per 26AS | As per Computation | Location of Income for Comparison | TDS\nBusiness | 194C | 35545532 | 40847067 | (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit & Loss A/c:40847067 | \nHouse Property | 194I(b) | 6214010 | 6823000 | Rent Receivable/Lettable Value 6823000 | 621401\nOther Sources | 194A | 365868 | 990544 | Interest Income:463694 Rental Income:526850 | 38083\nOther Sources | 194I(a) | 526850 | as above as above |  | 10537\nTotal |  | 42652260 | 48660611 |  | 1025478\nS.No | Name of the Collector | Tax Deduction and Tax Collection AccountNumber of the Collector | Total tax collected | Amount out of (4)claimed during the year\n1 | ESCORTS KUBOTA LIMITED | RTKE01510F | 47723 | 47723\n2 | AUTO AXIS PRIVATE LIMITED | SHLA01162A | 10100 | 10100\nTOTAL | 57823\nDetails of T.C.S.(26 AS Import Date:05 Sep 2025)\n57823\nS.NO | INFORMATION CATEGORY | DERIVED VALUE(Rs.) | As Per Computation | Difference\n1 | Rent received | 6214010 | Rent Receivable | 6823000 | -608990\n2 | Interest from savings bank | 97826 | Interest from saving bank a/c | 97826 | NIL\n3 | Interest from deposit | 365868 | Interest on FDR | 365868 | NIL\n4 | Rent on plant & machinery | 526850 | Rent on plant and machinery | 526850 | NIL\n5 | Business receipts | 35545531 | Trading Account->Sales/ Gross receipts of business | 34024064 | \n |  |  | Trading Account->Gross receipts from Profession |  | \n |  |  | Profit and Loss | 6823003 | \n |  |  | Account->Other income |  | \n |  |  | Turnover from speculative activity |  | \n |  |  | No account case gross receipts business /profession |  | \n |  |  |  | 40847067 | -5301536\nDetails of Taxpayer Information Summary (TIS)\nPage 6"
+}

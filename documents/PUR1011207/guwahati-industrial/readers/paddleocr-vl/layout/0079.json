@@ -1,0 +1,477 @@
+{
+ "answer_key": "07843cd0e20c7c89880d3cd94587f155d0afa2a68f0dbca07784f660128615d9",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    51.11,
+    38.15,
+    227.95,
+    50.87
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "For any assistance, you may contact:"
+  },
+  {
+   "bbox": [
+    50.87,
+    64.07,
+    344.81,
+    77.26
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "1. District Industries Centre: DIC Kamrup Metropolitan ( ASSAM )"
+  },
+  {
+   "bbox": [
+    51.59,
+    89.98,
+    131.97,
+    102.7
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "2. MSME-DFO:"
+  },
+  {
+   "bbox": [
+    203.0,
+    91.18,
+    294.18,
+    101.98
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "GUWAHATI (ASSAM)"
+  },
+  {
+   "bbox": [
+    64.79,
+    152.85,
+    323.45,
+    164.84
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Visit : www.msme.gov.in ; www.dcmsme.gov.in ; ww"
+  },
+  {
+   "bbox": [
+    147.81,
+    180.92,
+    263.23,
+    190.76
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Follow us @minmsme &"
+  },
+  {
+   "bbox": [
+    392.8,
+    418.71,
+    517.58,
+    472.22
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    382.48,
+    684.09,
+    489.26,
+    699.45
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "For, Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    267.31,
+    16.56,
+    392.32,
+    27.11
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "Print : Udyam Registration Certificate"
+  },
+  {
+   "bbox": [
+    34.07,
+    17.04,
+    96.22,
+    26.39
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "10/18/23, 4:24 AM"
+  },
+  {
+   "bbox": [
+    484.94,
+    34.79,
+    524.53,
+    95.5
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    326.81,
+    120.45,
+    397.6,
+    191.24
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    402.16,
+    154.29,
+    423.03,
+    164.36
+   ],
+   "id": "p013",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "v.in"
+  },
+  {
+   "bbox": [
+    66.71,
+    173.24,
+    143.73,
+    196.04
+   ],
+   "id": "p014",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    264.19,
+    175.16,
+    321.54,
+    195.56
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    430.95,
+    392.8,
+    503.18,
+    425.43
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    440.31,
+    696.81,
+    515.42,
+    737.12
+   ],
+   "id": "p017",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    38.63,
+    757.76,
+    287.94,
+    769.27
+   ],
+   "id": "p018",
+   "label": "footer",
+   "order": null,
+   "text": "https://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx"
+  },
+  {
+   "bbox": [
+    530.05,
+    760.4,
+    543.01,
+    769.75
+   ],
+   "id": "p019",
+   "label": "number",
+   "order": null,
+   "text": "2/4"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3477,
+  "sha256": "8be660fd66ed7021217e66411ebeb2e544cf4f22dd0745abd907d4c384eb561d",
+  "variant": "original",
+  "width_px": 2488
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    34.07,
+    17.04,
+    96.22,
+    26.39
+   ],
+   "label": "header",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    267.31,
+    16.56,
+    392.32,
+    27.11
+   ],
+   "label": "header",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    51.11,
+    38.15,
+    227.95,
+    50.87
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    51.35,
+    64.07,
+    191.48,
+    77.02
+   ],
+   "label": "text",
+   "score": 0.548
+  },
+  {
+   "bbox": [
+    50.87,
+    64.07,
+    344.81,
+    77.26
+   ],
+   "label": "text",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    202.28,
+    64.79,
+    344.33,
+    76.54
+   ],
+   "label": "text",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    51.59,
+    89.98,
+    131.97,
+    102.7
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    203.0,
+    91.18,
+    294.18,
+    101.98
+   ],
+   "label": "text",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    484.94,
+    34.79,
+    524.53,
+    95.5
+   ],
+   "label": "header_image",
+   "score": 0.509
+  },
+  {
+   "bbox": [
+    64.79,
+    152.85,
+    323.45,
+    164.84
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    66.71,
+    173.24,
+    143.73,
+    196.04
+   ],
+   "label": "footer_image",
+   "score": 0.822
+  },
+  {
+   "bbox": [
+    147.81,
+    180.92,
+    263.23,
+    190.76
+   ],
+   "label": "text",
+   "score": 0.686
+  },
+  {
+   "bbox": [
+    264.19,
+    175.16,
+    321.54,
+    195.56
+   ],
+   "label": "image",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    326.81,
+    120.45,
+    397.6,
+    191.24
+   ],
+   "label": "image",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    402.16,
+    154.29,
+    423.03,
+    164.36
+   ],
+   "label": "vision_footnote",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    430.95,
+    392.8,
+    503.18,
+    425.43
+   ],
+   "label": "image",
+   "score": 0.608
+  },
+  {
+   "bbox": [
+    392.8,
+    418.71,
+    517.58,
+    472.22
+   ],
+   "label": "text",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    382.48,
+    684.09,
+    489.26,
+    699.45
+   ],
+   "label": "text",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    440.31,
+    696.81,
+    515.42,
+    737.12
+   ],
+   "label": "footer_image",
+   "score": 0.516
+  },
+  {
+   "bbox": [
+    38.63,
+    757.76,
+    287.94,
+    769.27
+   ],
+   "label": "footer",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    530.05,
+    760.4,
+    543.01,
+    769.75
+   ],
+   "label": "number",
+   "score": 0.974
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 79,
+ "page_id": "54a05e0e1699993a-p0079",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "For any assistance, you may contact:\n1. District Industries Centre: DIC Kamrup Metropolitan ( ASSAM )\n2. MSME-DFO:\nGUWAHATI (ASSAM)\nVisit : www.msme.gov.in ; www.dcmsme.gov.in ; ww\nFollow us @minmsme &\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\nFor, Guwahati Industrial Art\nPrint : Udyam Registration Certificate\n10/18/23, 4:24 AM\n\n\nv.in\n\n\n\n\nhttps://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx\n2/4"
+}

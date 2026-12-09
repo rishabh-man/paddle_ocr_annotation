@@ -1,0 +1,363 @@
+{
+ "answer_key": "1b36a576d5765926be7df54b6cf5c5deafd3d417feabdb624eb585e817863e09",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    40.8,
+    628.08,
+    96.72,
+    638.64
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "1"
+  },
+  {
+   "bbox": [
+    89.28,
+    639.84,
+    138.72,
+    660.48
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": " $$ \\textcircled{1}a_{tt}a_{t} $$ "
+  },
+  {
+   "bbox": [
+    50.64,
+    663.36,
+    187.68,
+    718.32
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1\nM/s B.R.Construction\nGouray Agarma\nPartner\nउप मुख्य बिजली इंजीनियर/निर्माण\nपू० सी० रेल, मालीगाँद\nDy. Chief Electrical Engineer/CON/MLG\nN.F. Railway, Maligaon"
+  },
+  {
+   "bbox": [
+    218.88,
+    649.2,
+    352.8,
+    693.12
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": ""
+  },
+  {
+   "bbox": [
+    356.4,
+    679.92,
+    501.36,
+    732.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": ""
+  },
+  {
+   "bbox": [
+    399.36,
+    24.72,
+    421.2,
+    42.96
+   ],
+   "id": "p006",
+   "label": "number",
+   "order": null,
+   "text": "٦٦"
+  },
+  {
+   "bbox": [
+    200.64,
+    52.32,
+    296.4,
+    69.84
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "H. F. Railway (Construction)"
+  },
+  {
+   "bbox": [
+    176.64,
+    71.52,
+    321.84,
+    90.48
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "Tender Case: ELICON 01/2017-18/HJ-LMG"
+  },
+  {
+   "bbox": [
+    31.44,
+    101.04,
+    505.2,
+    631.92
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Description of work | Qty Nos | Unit Each | Rate 202.41 | Total Amount 120231.5\nby & wiring of light/ fan (call bell/lexhaust fan points (concealed) by 1.5mmsq PVC insulated core HRFR copper wire 1.1 KV grade Con. to IS 694/1990 concealed through heavy gauge conduit pipe of suitable size with earth continuity of 5core 1.5mmsq HRFR copper wire (including moulded switch 6A, Cover and MS concealed box 2.5mm nick with ceiling rose or batten holder with shed and all accessories (As per Technical Specification OR/ELECT/CONIGS/02 (INTERNAL ELECTRIFICATION)). | Nos | 40 | Each | 202.41\nby & erection of 2 way light point (concealed) for step light by single core HRFR PVC insulated (2.5mmstranded copper wire Con. to IS 694/1990 through wall by 5core 1.5mm/2.5mm/3.5mm/4.5mm/5.5mm/6.5mm/7.5mm/8.5mm/9.5mm/10.5mm/11.5mm/12.5mm/13.5mm/14.5mm/15.5mm/16.5mm/17.5mm/18.5mm/19.5mm/20.5mm/21.5mm/22.5mm/23.5mm/24.5mm/25.5mm/26.5mm/27.5mm/28.5mm/29.5mm/30.5mm/31.5mm/32.5mm/33.5mm/34.5mm/35.5mm/36.5mm/37.5mm/38.5mm/39.5mm/40.5mm/41.5mm/42.5mm/43.5mm/44.5mm/45.5mm/46.5mm/47.5mm/48.5mm/49.5mm/50.5mm/51.5mm/52.5mm/53.5mm/54.5mm/55.5mm/56.5mm/57.5mm/58.5mm/59.5mm/60.5mm/61.5mm/62.5mm/63.5mm/64.5mm/65.5mm/66.5mm/67.5mm/68.5mm/69.5mm/70.5mm/71.5mm/72.5mm/73.5mm/74.5mm/75.5mm/76.5mm/77.5mm/78.5mm/79.5mm/80.5mm/81.5mm/82.5mm/83.5mm/84.5mm/85.5mm/86.5mm/87.5mm/88.5mm/89.5mm/90.5mm/91.5mm/92.5mm/93.5mm/94.5mm/95.5mm/96.5mm/97.5mm/98.5mm/99.5mm/100.5mm/101.5mm/102.5mm/103.5mm/104.5mm/105.5mm/106.5mm/107.5mm/108.5mm/109.5mm/110.5mm/111.5mm/112.5mm/113.5mm/114.5mm/115.5mm/116.5mm/117.5mm/118.5mm/119.5mm/120.5mm/121.5mm/122.5mm/123.5mm/124.5mm/125.5mm/126.5mm/127.5mm/128.5mm/129.5mm/130.5mm/131.5mm/132.5mm/133.5mm/134.5mm/135.5mm/136.5mm/137.5mm/138.5mm/139.5mm/140.5mm/141.5mm/142.5mm/143.5mm/144.5mm/145.5mm/146.5mm/147.5mm/148.5mm/149.5mm/150.5mm/151.5mm/152.5mm/153.5mm/154.5mm/155.5mm/156.5mm/157.5mm/158.5mm/159.5mm/160.5mm/161.5mm/162.5mm/163.5mm/164.5mm/165.5mm/166.5mm/167.5mm/168.5mm/169.5mm/170.5mm/171.5mm/172.5mm/173.5mm/174.5mm/175.5mm/176.5mm/177.5mm/178.5mm/179.5mm/180.5mm/181.5mm/182.5mm/183.5mm/184.5mm/185.5mm/186.5mm/187.5mm/188.5mm/189.5mm/190.5mm/191.5mm/192.5mm/193.5mm/194.5mm/195.5mm/196.5mm/197.5mm/198.5mm/199.5mm/200.5mm/201.5mm/202.5mm/203.5mm/204.5mm/205.5mm/206.5mm/207.5mm/208.5mm/209.5mm/210.5mm/211.5mm/212.5mm/213.5mm/214.5mm/215.5mm/216.5mm/217.5mm/218.5mm/219.5mm/220.5mm/221.5mm/222.5mm/223.5mm/224.5mm/225.5mm/226.5mm/227.5mm/228.5mm/229.5mm/230.5mm/231.5mm/232.5mm/233.5mm/234.5mm/235.5mm/236.5mm/237.5mm/238.5mm/239.5mm/240.5mm/241.5mm/242.5mm/243.5mm/244.5mm/245.5mm/246.5mm/247.5mm/248.5mm/249.5mm/250.5mm/251.5mm/252.5mm/253.5mm/254.5mm/255.5mm/256.5mm/257.5mm/258.5mm/259.5mm/260.5mm/261.5mm/262.5mm/263.5mm/264.5mm/265.5mm/266.5mm/267.5mm/268.5mm/269.5mm/270.5mm/271.5mm/272.5mm/273.5mm/274.5mm/275.5mm/276.5mm/277.5mm/278.5mm/279.5mm/280.5mm/281.5mm/282.5mm/283.5mm/284.5mm/285.5mm/286.5mm/287.5mm/288.5mm/289.5mm/290.5mm/291.5mm/292.5mm/293.5mm/294.5mm/295.5mm/296.5mm/297.5mm/298.5mm/299.5mm/300.5mm/301.5mm/302.5mm/303.5mm/304.5mm/305.5mm/306.5mm/307.5mm/308.5mm/309.5mm/310.5mm/311.5mm/312.5mm/313.5mm/314.5mm/315.5mm/316.5mm/317.5mm/318.5mm/319.5mm/320.5mm/321.5mm/322.5mm/323.5mm/324.5mm/325.5mm/326.5mm/327.5mm/328.5mm/329.5mm/330.5mm/331.5mm/332.5mm/333.5mm/334.5mm/335.5mm/336.5mm/337.5mm/338.5mm/339.5mm/340.5mm/341.5mm/342.5mm/343.5mm/344.5mm/345.5mm/346.5mm/347.5mm/348.5mm/349.5mm/350.5mm/351.5mm/352.5mm/353.5mm/354.5mm/355.5mm/356.5mm/357.5mm/358.5mm/359.5mm/360.5mm/361.5mm/362.5mm/363.5mm/364.5mm/365.5mm/366.5mm/367.5mm/368.5mm/369.5mm/370.5mm/371.5mm/372.5mm/373.5mm/374.5mm/375.5mm/376.5mm/377.5mm/378.5mm/379.5mm/380.5mm/381.5mm/382.5mm/383.5mm/384.5mm/385.5mm/386.5mm/387.5mm/388.5mm/389.5mm/390.5mm/391.5mm/392.5mm/393.5mm/394.5mm/395.5mm/396.5mm/397.5mm/398.5mm/399.5mm/400.5mm/401.5mm/402.5mm/403.5mm/404.5mm/405.5mm/406.5mm/407.5mm/408.5mm/409.5mm/410.5mm/411.5mm/412.5mm/413.5mm/414.5mm/415.5mm/416.5mm/417.5mm/418.5mm/419.5mm/420.5mm/421.5mm/422.5mm/423.5mm/424.5mm/425.5mm/426.5mm/427.5mm/428.5mm/429.5mm/430.5mm/431.5mm/432.5mm/433.5mm/434.5mm/435.5mm/436.5mm/437.5mm/438.5mm/439.5mm/440.5mm/441.5mm/442.5mm/443.5mm/444.5mm/445.5mm/446.5mm/447.5mm/448.5mm/449.5mm/450.5mm/451.5mm/452.5mm/453.5mm/454.5mm/455.5mm/456.5mm/457.5mm/458.5mm/459.5mm/460.5mm/461.5mm/462.5mm/463.5mm/464.5mm/465.5mm/466.5mm/467.5mm/468.5mm/469.5mm/470.5mm/471.5mm/472.5mm/473.5mm/474.5mm/475.5mm/476.5mm/477.5mm/478.5mm/479.5mm/480.5mm/481.5mm/482.5mm/483.5mm/484.5mm/485.5mm/486.5mm/487.5mm/488.5mm/489.5mm/490.5mm/491.5mm/492.5mm/493.5mm/494.5mm/495.5mm/496.5mm/497.5mm/498.5mm/499.5mm/500.5mm/501.5mm/502.5mm/503.5mm/504.5mm/505.5mm/506.5mm/507.5mm/508.5mm/509.5mm/510.5mm/511.5mm/512.5mm/513.5mm/514.5mm/515.5mm/516.5mm/517.5mm/518.5mm/519.5mm/520.5mm/521.5mm/522.5mm/523.5mm/524.5mm/525.5mm/526.5mm/527.5mm/528.5mm/529.5mm/530.5mm/531.5mm/532.5mm/533.5mm/534.5mm/535.5mm/536.5mm/537.5mm/538.5mm/539.5mm/540.5mm/541.5mm/542.5mm/543.5mm/544.5mm/545.5mm/546.5mm/547.5mm/548.5mm/549.5mm/550.5mm/551.5mm/552.5mm/553.5mm/554.5mm/555.5mm/556.5mm/557.5mm/558.5mm/559.5mm/560.5mm/561.5mm/562.5mm/563.5mm/564.5mm/565.5mm/566.5 |  |  |  | "
+  },
+  {
+   "bbox": [
+    403.44,
+    643.2,
+    457.92,
+    678.96
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "88e747b6dbbf2d8c6a9880d9665238030df494892d080a96255029e9d6586355",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    399.36,
+    24.72,
+    421.2,
+    42.96
+   ],
+   "label": "number",
+   "score": 0.777
+  },
+  {
+   "bbox": [
+    200.64,
+    52.32,
+    296.4,
+    69.84
+   ],
+   "label": "header",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    176.64,
+    71.52,
+    321.84,
+    90.48
+   ],
+   "label": "header",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    31.44,
+    101.04,
+    505.2,
+    631.92
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    40.8,
+    628.08,
+    96.72,
+    638.64
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    89.28,
+    639.84,
+    138.72,
+    660.48
+   ],
+   "label": "text",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    50.64,
+    663.36,
+    187.68,
+    718.32
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    97.2,
+    709.44,
+    142.8,
+    720.24
+   ],
+   "label": "text",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    218.88,
+    649.2,
+    352.8,
+    693.12
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    403.44,
+    643.2,
+    457.92,
+    678.96
+   ],
+   "label": "image",
+   "score": 0.851
+  },
+  {
+   "bbox": [
+    356.4,
+    679.92,
+    501.36,
+    732.96
+   ],
+   "label": "text",
+   "score": 0.947
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 94,
+ "page_id": "8da967d430e3c03d-p0094",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    31.44,
+    101.04,
+    505.2,
+    631.92
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>Description of work</td><td>Qty Nos</td><td>Unit Each</td><td>Rate 202.41</td><td>Total Amount 120231.5</td></tr><tr><td>by &amp; wiring of light/ fan (call bell/lexhaust fan points (concealed) by 1.5mmsq PVC insulated core HRFR copper wire 1.1 KV grade Con. to IS 694/1990 concealed through heavy gauge conduit pipe of suitable size with earth continuity of 5core 1.5mmsq HRFR copper wire (including moulded switch 6A, Cover and MS concealed box 2.5mm nick with ceiling rose or batten holder with shed and all accessories (As per Technical Specification OR/ELECT/CONIGS/02 (INTERNAL ELECTRIFICATION)).</td><td>Nos</td><td>40</td><td>Each</td><td>202.41</td></tr><tr><td>by &amp; erection of 2 way light point (concealed) for step light by single core HRFR PVC insulated (2.5mmstranded copper wire Con. to IS 694/1990 through wall by 5core 1.5mm/2.5mm/3.5mm/4.5mm/5.5mm/6.5mm/7.5mm/8.5mm/9.5mm/10.5mm/11.5mm/12.5mm/13.5mm/14.5mm/15.5mm/16.5mm/17.5mm/18.5mm/19.5mm/20.5mm/21.5mm/22.5mm/23.5mm/24.5mm/25.5mm/26.5mm/27.5mm/28.5mm/29.5mm/30.5mm/31.5mm/32.5mm/33.5mm/34.5mm/35.5mm/36.5mm/37.5mm/38.5mm/39.5mm/40.5mm/41.5mm/42.5mm/43.5mm/44.5mm/45.5mm/46.5mm/47.5mm/48.5mm/49.5mm/50.5mm/51.5mm/52.5mm/53.5mm/54.5mm/55.5mm/56.5mm/57.5mm/58.5mm/59.5mm/60.5mm/61.5mm/62.5mm/63.5mm/64.5mm/65.5mm/66.5mm/67.5mm/68.5mm/69.5mm/70.5mm/71.5mm/72.5mm/73.5mm/74.5mm/75.5mm/76.5mm/77.5mm/78.5mm/79.5mm/80.5mm/81.5mm/82.5mm/83.5mm/84.5mm/85.5mm/86.5mm/87.5mm/88.5mm/89.5mm/90.5mm/91.5mm/92.5mm/93.5mm/94.5mm/95.5mm/96.5mm/97.5mm/98.5mm/99.5mm/100.5mm/101.5mm/102.5mm/103.5mm/104.5mm/105.5mm/106.5mm/107.5mm/108.5mm/109.5mm/110.5mm/111.5mm/112.5mm/113.5mm/114.5mm/115.5mm/116.5mm/117.5mm/118.5mm/119.5mm/120.5mm/121.5mm/122.5mm/123.5mm/124.5mm/125.5mm/126.5mm/127.5mm/128.5mm/129.5mm/130.5mm/131.5mm/132.5mm/133.5mm/134.5mm/135.5mm/136.5mm/137.5mm/138.5mm/139.5mm/140.5mm/141.5mm/142.5mm/143.5mm/144.5mm/145.5mm/146.5mm/147.5mm/148.5mm/149.5mm/150.5mm/151.5mm/152.5mm/153.5mm/154.5mm/155.5mm/156.5mm/157.5mm/158.5mm/159.5mm/160.5mm/161.5mm/162.5mm/163.5mm/164.5mm/165.5mm/166.5mm/167.5mm/168.5mm/169.5mm/170.5mm/171.5mm/172.5mm/173.5mm/174.5mm/175.5mm/176.5mm/177.5mm/178.5mm/179.5mm/180.5mm/181.5mm/182.5mm/183.5mm/184.5mm/185.5mm/186.5mm/187.5mm/188.5mm/189.5mm/190.5mm/191.5mm/192.5mm/193.5mm/194.5mm/195.5mm/196.5mm/197.5mm/198.5mm/199.5mm/200.5mm/201.5mm/202.5mm/203.5mm/204.5mm/205.5mm/206.5mm/207.5mm/208.5mm/209.5mm/210.5mm/211.5mm/212.5mm/213.5mm/214.5mm/215.5mm/216.5mm/217.5mm/218.5mm/219.5mm/220.5mm/221.5mm/222.5mm/223.5mm/224.5mm/225.5mm/226.5mm/227.5mm/228.5mm/229.5mm/230.5mm/231.5mm/232.5mm/233.5mm/234.5mm/235.5mm/236.5mm/237.5mm/238.5mm/239.5mm/240.5mm/241.5mm/242.5mm/243.5mm/244.5mm/245.5mm/246.5mm/247.5mm/248.5mm/249.5mm/250.5mm/251.5mm/252.5mm/253.5mm/254.5mm/255.5mm/256.5mm/257.5mm/258.5mm/259.5mm/260.5mm/261.5mm/262.5mm/263.5mm/264.5mm/265.5mm/266.5mm/267.5mm/268.5mm/269.5mm/270.5mm/271.5mm/272.5mm/273.5mm/274.5mm/275.5mm/276.5mm/277.5mm/278.5mm/279.5mm/280.5mm/281.5mm/282.5mm/283.5mm/284.5mm/285.5mm/286.5mm/287.5mm/288.5mm/289.5mm/290.5mm/291.5mm/292.5mm/293.5mm/294.5mm/295.5mm/296.5mm/297.5mm/298.5mm/299.5mm/300.5mm/301.5mm/302.5mm/303.5mm/304.5mm/305.5mm/306.5mm/307.5mm/308.5mm/309.5mm/310.5mm/311.5mm/312.5mm/313.5mm/314.5mm/315.5mm/316.5mm/317.5mm/318.5mm/319.5mm/320.5mm/321.5mm/322.5mm/323.5mm/324.5mm/325.5mm/326.5mm/327.5mm/328.5mm/329.5mm/330.5mm/331.5mm/332.5mm/333.5mm/334.5mm/335.5mm/336.5mm/337.5mm/338.5mm/339.5mm/340.5mm/341.5mm/342.5mm/343.5mm/344.5mm/345.5mm/346.5mm/347.5mm/348.5mm/349.5mm/350.5mm/351.5mm/352.5mm/353.5mm/354.5mm/355.5mm/356.5mm/357.5mm/358.5mm/359.5mm/360.5mm/361.5mm/362.5mm/363.5mm/364.5mm/365.5mm/366.5mm/367.5mm/368.5mm/369.5mm/370.5mm/371.5mm/372.5mm/373.5mm/374.5mm/375.5mm/376.5mm/377.5mm/378.5mm/379.5mm/380.5mm/381.5mm/382.5mm/383.5mm/384.5mm/385.5mm/386.5mm/387.5mm/388.5mm/389.5mm/390.5mm/391.5mm/392.5mm/393.5mm/394.5mm/395.5mm/396.5mm/397.5mm/398.5mm/399.5mm/400.5mm/401.5mm/402.5mm/403.5mm/404.5mm/405.5mm/406.5mm/407.5mm/408.5mm/409.5mm/410.5mm/411.5mm/412.5mm/413.5mm/414.5mm/415.5mm/416.5mm/417.5mm/418.5mm/419.5mm/420.5mm/421.5mm/422.5mm/423.5mm/424.5mm/425.5mm/426.5mm/427.5mm/428.5mm/429.5mm/430.5mm/431.5mm/432.5mm/433.5mm/434.5mm/435.5mm/436.5mm/437.5mm/438.5mm/439.5mm/440.5mm/441.5mm/442.5mm/443.5mm/444.5mm/445.5mm/446.5mm/447.5mm/448.5mm/449.5mm/450.5mm/451.5mm/452.5mm/453.5mm/454.5mm/455.5mm/456.5mm/457.5mm/458.5mm/459.5mm/460.5mm/461.5mm/462.5mm/463.5mm/464.5mm/465.5mm/466.5mm/467.5mm/468.5mm/469.5mm/470.5mm/471.5mm/472.5mm/473.5mm/474.5mm/475.5mm/476.5mm/477.5mm/478.5mm/479.5mm/480.5mm/481.5mm/482.5mm/483.5mm/484.5mm/485.5mm/486.5mm/487.5mm/488.5mm/489.5mm/490.5mm/491.5mm/492.5mm/493.5mm/494.5mm/495.5mm/496.5mm/497.5mm/498.5mm/499.5mm/500.5mm/501.5mm/502.5mm/503.5mm/504.5mm/505.5mm/506.5mm/507.5mm/508.5mm/509.5mm/510.5mm/511.5mm/512.5mm/513.5mm/514.5mm/515.5mm/516.5mm/517.5mm/518.5mm/519.5mm/520.5mm/521.5mm/522.5mm/523.5mm/524.5mm/525.5mm/526.5mm/527.5mm/528.5mm/529.5mm/530.5mm/531.5mm/532.5mm/533.5mm/534.5mm/535.5mm/536.5mm/537.5mm/538.5mm/539.5mm/540.5mm/541.5mm/542.5mm/543.5mm/544.5mm/545.5mm/546.5mm/547.5mm/548.5mm/549.5mm/550.5mm/551.5mm/552.5mm/553.5mm/554.5mm/555.5mm/556.5mm/557.5mm/558.5mm/559.5mm/560.5mm/561.5mm/562.5mm/563.5mm/564.5mm/565.5mm/566.5</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of work"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qty Nos"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate 202.41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Amount 120231.5"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "by & wiring of light/ fan (call bell/lexhaust fan points (concealed) by 1.5mmsq PVC insulated core HRFR copper wire 1.1 KV grade Con. to IS 694/1990 concealed through heavy gauge conduit pipe of suitable size with earth continuity of 5core 1.5mmsq HRFR copper wire (including moulded switch 6A, Cover and MS concealed box 2.5mm nick with ceiling rose or batten holder with shed and all accessories (As per Technical Specification OR/ELECT/CONIGS/02 (INTERNAL ELECTRIFICATION))."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nos"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Each"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "202.41"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "by & erection of 2 way light point (concealed) for step light by single core HRFR PVC insulated (2.5mmstranded copper wire Con. to IS 694/1990 through wall by 5core 1.5mm/2.5mm/3.5mm/4.5mm/5.5mm/6.5mm/7.5mm/8.5mm/9.5mm/10.5mm/11.5mm/12.5mm/13.5mm/14.5mm/15.5mm/16.5mm/17.5mm/18.5mm/19.5mm/20.5mm/21.5mm/22.5mm/23.5mm/24.5mm/25.5mm/26.5mm/27.5mm/28.5mm/29.5mm/30.5mm/31.5mm/32.5mm/33.5mm/34.5mm/35.5mm/36.5mm/37.5mm/38.5mm/39.5mm/40.5mm/41.5mm/42.5mm/43.5mm/44.5mm/45.5mm/46.5mm/47.5mm/48.5mm/49.5mm/50.5mm/51.5mm/52.5mm/53.5mm/54.5mm/55.5mm/56.5mm/57.5mm/58.5mm/59.5mm/60.5mm/61.5mm/62.5mm/63.5mm/64.5mm/65.5mm/66.5mm/67.5mm/68.5mm/69.5mm/70.5mm/71.5mm/72.5mm/73.5mm/74.5mm/75.5mm/76.5mm/77.5mm/78.5mm/79.5mm/80.5mm/81.5mm/82.5mm/83.5mm/84.5mm/85.5mm/86.5mm/87.5mm/88.5mm/89.5mm/90.5mm/91.5mm/92.5mm/93.5mm/94.5mm/95.5mm/96.5mm/97.5mm/98.5mm/99.5mm/100.5mm/101.5mm/102.5mm/103.5mm/104.5mm/105.5mm/106.5mm/107.5mm/108.5mm/109.5mm/110.5mm/111.5mm/112.5mm/113.5mm/114.5mm/115.5mm/116.5mm/117.5mm/118.5mm/119.5mm/120.5mm/121.5mm/122.5mm/123.5mm/124.5mm/125.5mm/126.5mm/127.5mm/128.5mm/129.5mm/130.5mm/131.5mm/132.5mm/133.5mm/134.5mm/135.5mm/136.5mm/137.5mm/138.5mm/139.5mm/140.5mm/141.5mm/142.5mm/143.5mm/144.5mm/145.5mm/146.5mm/147.5mm/148.5mm/149.5mm/150.5mm/151.5mm/152.5mm/153.5mm/154.5mm/155.5mm/156.5mm/157.5mm/158.5mm/159.5mm/160.5mm/161.5mm/162.5mm/163.5mm/164.5mm/165.5mm/166.5mm/167.5mm/168.5mm/169.5mm/170.5mm/171.5mm/172.5mm/173.5mm/174.5mm/175.5mm/176.5mm/177.5mm/178.5mm/179.5mm/180.5mm/181.5mm/182.5mm/183.5mm/184.5mm/185.5mm/186.5mm/187.5mm/188.5mm/189.5mm/190.5mm/191.5mm/192.5mm/193.5mm/194.5mm/195.5mm/196.5mm/197.5mm/198.5mm/199.5mm/200.5mm/201.5mm/202.5mm/203.5mm/204.5mm/205.5mm/206.5mm/207.5mm/208.5mm/209.5mm/210.5mm/211.5mm/212.5mm/213.5mm/214.5mm/215.5mm/216.5mm/217.5mm/218.5mm/219.5mm/220.5mm/221.5mm/222.5mm/223.5mm/224.5mm/225.5mm/226.5mm/227.5mm/228.5mm/229.5mm/230.5mm/231.5mm/232.5mm/233.5mm/234.5mm/235.5mm/236.5mm/237.5mm/238.5mm/239.5mm/240.5mm/241.5mm/242.5mm/243.5mm/244.5mm/245.5mm/246.5mm/247.5mm/248.5mm/249.5mm/250.5mm/251.5mm/252.5mm/253.5mm/254.5mm/255.5mm/256.5mm/257.5mm/258.5mm/259.5mm/260.5mm/261.5mm/262.5mm/263.5mm/264.5mm/265.5mm/266.5mm/267.5mm/268.5mm/269.5mm/270.5mm/271.5mm/272.5mm/273.5mm/274.5mm/275.5mm/276.5mm/277.5mm/278.5mm/279.5mm/280.5mm/281.5mm/282.5mm/283.5mm/284.5mm/285.5mm/286.5mm/287.5mm/288.5mm/289.5mm/290.5mm/291.5mm/292.5mm/293.5mm/294.5mm/295.5mm/296.5mm/297.5mm/298.5mm/299.5mm/300.5mm/301.5mm/302.5mm/303.5mm/304.5mm/305.5mm/306.5mm/307.5mm/308.5mm/309.5mm/310.5mm/311.5mm/312.5mm/313.5mm/314.5mm/315.5mm/316.5mm/317.5mm/318.5mm/319.5mm/320.5mm/321.5mm/322.5mm/323.5mm/324.5mm/325.5mm/326.5mm/327.5mm/328.5mm/329.5mm/330.5mm/331.5mm/332.5mm/333.5mm/334.5mm/335.5mm/336.5mm/337.5mm/338.5mm/339.5mm/340.5mm/341.5mm/342.5mm/343.5mm/344.5mm/345.5mm/346.5mm/347.5mm/348.5mm/349.5mm/350.5mm/351.5mm/352.5mm/353.5mm/354.5mm/355.5mm/356.5mm/357.5mm/358.5mm/359.5mm/360.5mm/361.5mm/362.5mm/363.5mm/364.5mm/365.5mm/366.5mm/367.5mm/368.5mm/369.5mm/370.5mm/371.5mm/372.5mm/373.5mm/374.5mm/375.5mm/376.5mm/377.5mm/378.5mm/379.5mm/380.5mm/381.5mm/382.5mm/383.5mm/384.5mm/385.5mm/386.5mm/387.5mm/388.5mm/389.5mm/390.5mm/391.5mm/392.5mm/393.5mm/394.5mm/395.5mm/396.5mm/397.5mm/398.5mm/399.5mm/400.5mm/401.5mm/402.5mm/403.5mm/404.5mm/405.5mm/406.5mm/407.5mm/408.5mm/409.5mm/410.5mm/411.5mm/412.5mm/413.5mm/414.5mm/415.5mm/416.5mm/417.5mm/418.5mm/419.5mm/420.5mm/421.5mm/422.5mm/423.5mm/424.5mm/425.5mm/426.5mm/427.5mm/428.5mm/429.5mm/430.5mm/431.5mm/432.5mm/433.5mm/434.5mm/435.5mm/436.5mm/437.5mm/438.5mm/439.5mm/440.5mm/441.5mm/442.5mm/443.5mm/444.5mm/445.5mm/446.5mm/447.5mm/448.5mm/449.5mm/450.5mm/451.5mm/452.5mm/453.5mm/454.5mm/455.5mm/456.5mm/457.5mm/458.5mm/459.5mm/460.5mm/461.5mm/462.5mm/463.5mm/464.5mm/465.5mm/466.5mm/467.5mm/468.5mm/469.5mm/470.5mm/471.5mm/472.5mm/473.5mm/474.5mm/475.5mm/476.5mm/477.5mm/478.5mm/479.5mm/480.5mm/481.5mm/482.5mm/483.5mm/484.5mm/485.5mm/486.5mm/487.5mm/488.5mm/489.5mm/490.5mm/491.5mm/492.5mm/493.5mm/494.5mm/495.5mm/496.5mm/497.5mm/498.5mm/499.5mm/500.5mm/501.5mm/502.5mm/503.5mm/504.5mm/505.5mm/506.5mm/507.5mm/508.5mm/509.5mm/510.5mm/511.5mm/512.5mm/513.5mm/514.5mm/515.5mm/516.5mm/517.5mm/518.5mm/519.5mm/520.5mm/521.5mm/522.5mm/523.5mm/524.5mm/525.5mm/526.5mm/527.5mm/528.5mm/529.5mm/530.5mm/531.5mm/532.5mm/533.5mm/534.5mm/535.5mm/536.5mm/537.5mm/538.5mm/539.5mm/540.5mm/541.5mm/542.5mm/543.5mm/544.5mm/545.5mm/546.5mm/547.5mm/548.5mm/549.5mm/550.5mm/551.5mm/552.5mm/553.5mm/554.5mm/555.5mm/556.5mm/557.5mm/558.5mm/559.5mm/560.5mm/561.5mm/562.5mm/563.5mm/564.5mm/565.5mm/566.5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "1\n $$ \\textcircled{1}a_{tt}a_{t} $$ \nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1\nM/s B.R.Construction\nGouray Agarma\nPartner\nउप मुख्य बिजली इंजीनियर/निर्माण\nपू० सी० रेल, मालीगाँद\nDy. Chief Electrical Engineer/CON/MLG\nN.F. Railway, Maligaon\n\n\n٦٦\nH. F. Railway (Construction)\nTender Case: ELICON 01/2017-18/HJ-LMG\nDescription of work | Qty Nos | Unit Each | Rate 202.41 | Total Amount 120231.5\nby & wiring of light/ fan (call bell/lexhaust fan points (concealed) by 1.5mmsq PVC insulated core HRFR copper wire 1.1 KV grade Con. to IS 694/1990 concealed through heavy gauge conduit pipe of suitable size with earth continuity of 5core 1.5mmsq HRFR copper wire (including moulded switch 6A, Cover and MS concealed box 2.5mm nick with ceiling rose or batten holder with shed and all accessories (As per Technical Specification OR/ELECT/CONIGS/02 (INTERNAL ELECTRIFICATION)). | Nos | 40 | Each | 202.41\nby & erection of 2 way light point (concealed) for step light by single core HRFR PVC insulated (2.5mmstranded copper wire Con. to IS 694/1990 through wall by 5core 1.5mm/2.5mm/3.5mm/4.5mm/5.5mm/6.5mm/7.5mm/8.5mm/9.5mm/10.5mm/11.5mm/12.5mm/13.5mm/14.5mm/15.5mm/16.5mm/17.5mm/18.5mm/19.5mm/20.5mm/21.5mm/22.5mm/23.5mm/24.5mm/25.5mm/26.5mm/27.5mm/28.5mm/29.5mm/30.5mm/31.5mm/32.5mm/33.5mm/34.5mm/35.5mm/36.5mm/37.5mm/38.5mm/39.5mm/40.5mm/41.5mm/42.5mm/43.5mm/44.5mm/45.5mm/46.5mm/47.5mm/48.5mm/49.5mm/50.5mm/51.5mm/52.5mm/53.5mm/54.5mm/55.5mm/56.5mm/57.5mm/58.5mm/59.5mm/60.5mm/61.5mm/62.5mm/63.5mm/64.5mm/65.5mm/66.5mm/67.5mm/68.5mm/69.5mm/70.5mm/71.5mm/72.5mm/73.5mm/74.5mm/75.5mm/76.5mm/77.5mm/78.5mm/79.5mm/80.5mm/81.5mm/82.5mm/83.5mm/84.5mm/85.5mm/86.5mm/87.5mm/88.5mm/89.5mm/90.5mm/91.5mm/92.5mm/93.5mm/94.5mm/95.5mm/96.5mm/97.5mm/98.5mm/99.5mm/100.5mm/101.5mm/102.5mm/103.5mm/104.5mm/105.5mm/106.5mm/107.5mm/108.5mm/109.5mm/110.5mm/111.5mm/112.5mm/113.5mm/114.5mm/115.5mm/116.5mm/117.5mm/118.5mm/119.5mm/120.5mm/121.5mm/122.5mm/123.5mm/124.5mm/125.5mm/126.5mm/127.5mm/128.5mm/129.5mm/130.5mm/131.5mm/132.5mm/133.5mm/134.5mm/135.5mm/136.5mm/137.5mm/138.5mm/139.5mm/140.5mm/141.5mm/142.5mm/143.5mm/144.5mm/145.5mm/146.5mm/147.5mm/148.5mm/149.5mm/150.5mm/151.5mm/152.5mm/153.5mm/154.5mm/155.5mm/156.5mm/157.5mm/158.5mm/159.5mm/160.5mm/161.5mm/162.5mm/163.5mm/164.5mm/165.5mm/166.5mm/167.5mm/168.5mm/169.5mm/170.5mm/171.5mm/172.5mm/173.5mm/174.5mm/175.5mm/176.5mm/177.5mm/178.5mm/179.5mm/180.5mm/181.5mm/182.5mm/183.5mm/184.5mm/185.5mm/186.5mm/187.5mm/188.5mm/189.5mm/190.5mm/191.5mm/192.5mm/193.5mm/194.5mm/195.5mm/196.5mm/197.5mm/198.5mm/199.5mm/200.5mm/201.5mm/202.5mm/203.5mm/204.5mm/205.5mm/206.5mm/207.5mm/208.5mm/209.5mm/210.5mm/211.5mm/212.5mm/213.5mm/214.5mm/215.5mm/216.5mm/217.5mm/218.5mm/219.5mm/220.5mm/221.5mm/222.5mm/223.5mm/224.5mm/225.5mm/226.5mm/227.5mm/228.5mm/229.5mm/230.5mm/231.5mm/232.5mm/233.5mm/234.5mm/235.5mm/236.5mm/237.5mm/238.5mm/239.5mm/240.5mm/241.5mm/242.5mm/243.5mm/244.5mm/245.5mm/246.5mm/247.5mm/248.5mm/249.5mm/250.5mm/251.5mm/252.5mm/253.5mm/254.5mm/255.5mm/256.5mm/257.5mm/258.5mm/259.5mm/260.5mm/261.5mm/262.5mm/263.5mm/264.5mm/265.5mm/266.5mm/267.5mm/268.5mm/269.5mm/270.5mm/271.5mm/272.5mm/273.5mm/274.5mm/275.5mm/276.5mm/277.5mm/278.5mm/279.5mm/280.5mm/281.5mm/282.5mm/283.5mm/284.5mm/285.5mm/286.5mm/287.5mm/288.5mm/289.5mm/290.5mm/291.5mm/292.5mm/293.5mm/294.5mm/295.5mm/296.5mm/297.5mm/298.5mm/299.5mm/300.5mm/301.5mm/302.5mm/303.5mm/304.5mm/305.5mm/306.5mm/307.5mm/308.5mm/309.5mm/310.5mm/311.5mm/312.5mm/313.5mm/314.5mm/315.5mm/316.5mm/317.5mm/318.5mm/319.5mm/320.5mm/321.5mm/322.5mm/323.5mm/324.5mm/325.5mm/326.5mm/327.5mm/328.5mm/329.5mm/330.5mm/331.5mm/332.5mm/333.5mm/334.5mm/335.5mm/336.5mm/337.5mm/338.5mm/339.5mm/340.5mm/341.5mm/342.5mm/343.5mm/344.5mm/345.5mm/346.5mm/347.5mm/348.5mm/349.5mm/350.5mm/351.5mm/352.5mm/353.5mm/354.5mm/355.5mm/356.5mm/357.5mm/358.5mm/359.5mm/360.5mm/361.5mm/362.5mm/363.5mm/364.5mm/365.5mm/366.5mm/367.5mm/368.5mm/369.5mm/370.5mm/371.5mm/372.5mm/373.5mm/374.5mm/375.5mm/376.5mm/377.5mm/378.5mm/379.5mm/380.5mm/381.5mm/382.5mm/383.5mm/384.5mm/385.5mm/386.5mm/387.5mm/388.5mm/389.5mm/390.5mm/391.5mm/392.5mm/393.5mm/394.5mm/395.5mm/396.5mm/397.5mm/398.5mm/399.5mm/400.5mm/401.5mm/402.5mm/403.5mm/404.5mm/405.5mm/406.5mm/407.5mm/408.5mm/409.5mm/410.5mm/411.5mm/412.5mm/413.5mm/414.5mm/415.5mm/416.5mm/417.5mm/418.5mm/419.5mm/420.5mm/421.5mm/422.5mm/423.5mm/424.5mm/425.5mm/426.5mm/427.5mm/428.5mm/429.5mm/430.5mm/431.5mm/432.5mm/433.5mm/434.5mm/435.5mm/436.5mm/437.5mm/438.5mm/439.5mm/440.5mm/441.5mm/442.5mm/443.5mm/444.5mm/445.5mm/446.5mm/447.5mm/448.5mm/449.5mm/450.5mm/451.5mm/452.5mm/453.5mm/454.5mm/455.5mm/456.5mm/457.5mm/458.5mm/459.5mm/460.5mm/461.5mm/462.5mm/463.5mm/464.5mm/465.5mm/466.5mm/467.5mm/468.5mm/469.5mm/470.5mm/471.5mm/472.5mm/473.5mm/474.5mm/475.5mm/476.5mm/477.5mm/478.5mm/479.5mm/480.5mm/481.5mm/482.5mm/483.5mm/484.5mm/485.5mm/486.5mm/487.5mm/488.5mm/489.5mm/490.5mm/491.5mm/492.5mm/493.5mm/494.5mm/495.5mm/496.5mm/497.5mm/498.5mm/499.5mm/500.5mm/501.5mm/502.5mm/503.5mm/504.5mm/505.5mm/506.5mm/507.5mm/508.5mm/509.5mm/510.5mm/511.5mm/512.5mm/513.5mm/514.5mm/515.5mm/516.5mm/517.5mm/518.5mm/519.5mm/520.5mm/521.5mm/522.5mm/523.5mm/524.5mm/525.5mm/526.5mm/527.5mm/528.5mm/529.5mm/530.5mm/531.5mm/532.5mm/533.5mm/534.5mm/535.5mm/536.5mm/537.5mm/538.5mm/539.5mm/540.5mm/541.5mm/542.5mm/543.5mm/544.5mm/545.5mm/546.5mm/547.5mm/548.5mm/549.5mm/550.5mm/551.5mm/552.5mm/553.5mm/554.5mm/555.5mm/556.5mm/557.5mm/558.5mm/559.5mm/560.5mm/561.5mm/562.5mm/563.5mm/564.5mm/565.5mm/566.5 |  |  |  | \n"
+}

@@ -1,0 +1,913 @@
+{
+ "answer_key": "e90cb3cd45c5936376a26cff314dded9d9db8d696b0e4f7c6d6b7a1cbeffff24",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    338.77,
+    721.06,
+    413.38,
+    790.41
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "FRANCE\nDOU\nFRANCE\nACCOUNTS"
+  },
+  {
+   "bbox": [
+    73.18,
+    13.44,
+    562.61,
+    749.38
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": " |  | Date of payment | Amount of payment | Name of the payee | PAN of the payee | Aadhaar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State\n |  |  |  |  |  |  |  |  |  |  |  | \nvii | Payment to PF/other fund etc. under sub-clause (iv) | \nix | Tax paid by employer for perquisites under sub-clause (v) | \nc) | Amounts debited to profit and loss account being, interest, salary, bonus, commission or remuneration inadmissible under section 40(b)40(ba) and computation thereof. | NA\nParticulars | Section | Amount debited to P/L A/C | Description | Amount admissible | Amount inadmissible | Remarks\n |  |  |  |  |  | \nd) | Disallowance/deemed income under section 40A(3):\nA | On the basis of the examination of books of account and other relevant documents/evidence, whether the expenditure covered under section 40A(3) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A); | Amount | Name of the payee | PAN of the payee | Aadhaar no | Remarks if any:\nB | On the basis of the examination of books of account and other relevant documents/evidence, whether the payment referred to in section 40A(3A) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A); |  |  |  |  | \nDate of payment | Nature of payment | Amount | Name of the payee | PAN of the payee | Aadhaar no | Remarks if any:\ne) | provision for payment of gratuity not allowable under section 40A(7); | Nil\nf) | any sum paid by the assessee as an employer not allowable under section 40A(9); | Nil\ng) | particulars of any liability of a contingent nature; | Nil\nNature of Liability | Amount |  | Remarks if any:\n |  |  | \nh) | amount of deduction inadmissible in terms of section 14A in respect of the expenditure incurred in relation to income which does not form part of the total income; | Nil\nParticulars | Amount |  | Remarks if any:\n |  |  | \ni) | amount inadmissible under the proviso to section 38(1)(ii). | Nil\n22 | Amount of interest inadmissible under section 23 of the Micro, Small and Medium Enterprises Development Act, 2006. | Nil\n23 | Particulars of payments made to persons specified under section 40A(2)(b). | Nil\nName of Related Party | Relation | Date | Payment made(Amount) | Nature of transaction | PAN of Related Party | Aadhaar no.\n24 | Amounts deemed to be profits and gains under section 32AC or 32AD or 33AB or 33ABA or 33AC. | Nil\nSection | Description | Amount |  | Remarks if any:\n |  |  |  | \n25 | Any amount of profit chargeable to tax under section 41 and computation thereof. | Nil\nName of Party | Amount of Income | Section |  | Description of transaction | Computation if any | Remarks if any:\n26 | In respect of any sum referred to in clause (a), (c), (d), (e), (f), (g), (h), (i), (j), (k), (l), (m), (n), (o) (if section 43B, the liability for which:-"
+  },
+  {
+   "bbox": [
+    138.67,
+    742.9,
+    226.96,
+    783.45
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "0b28a3f55a4db92412381f34e363625f4441b16e642ecf06994a6e6c631b2d43",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    73.18,
+    13.44,
+    562.61,
+    749.38
+   ],
+   "label": "table",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    138.67,
+    742.9,
+    226.96,
+    783.45
+   ],
+   "label": "image",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    338.77,
+    721.06,
+    413.38,
+    790.41
+   ],
+   "label": "seal",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.961
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 20,
+ "page_id": "85999b0380b67fee-p0020",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    73.18,
+    13.44,
+    562.61,
+    749.38
+   ],
+   "block": "p002",
+   "html": "<table><tr><td rowspan=\"4\"></td><td rowspan=\"2\"></td><td>Date of payment</td><td>Amount of payment</td><td>Name of the payee</td><td>PAN of the payee</td><td>Aadhaar no</td><td>Country</td><td>Address Line 1</td><td>Address Line 2</td><td>Pincode</td><td>City or Town or District</td><td>Locality or Area</td><td>Post Office</td><td>State</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>vii</td><td colspan=\"7\">Payment to PF/other fund etc. under sub-clause (iv)</td><td colspan=\"6\"></td></tr><tr><td>ix</td><td colspan=\"7\">Tax paid by employer for perquisites under sub-clause (v)</td><td colspan=\"6\"></td></tr><tr><td rowspan=\"3\">c)</td><td colspan=\"7\">Amounts debited to profit and loss account being, interest, salary, bonus, commission or remuneration inadmissible under section 40(b)40(ba) and computation thereof.</td><td colspan=\"7\">NA</td></tr><tr><td colspan=\"2\">Particulars</td><td colspan=\"2\">Section</td><td colspan=\"2\">Amount debited to P/L A/C</td><td colspan=\"2\">Description</td><td colspan=\"3\">Amount admissible</td><td colspan=\"2\">Amount inadmissible</td><td>Remarks</td></tr><tr><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"3\"></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"5\">d)</td><td colspan=\"14\">Disallowance/deemed income under section 40A(3):</td></tr><tr><td>A</td><td colspan=\"4\">On the basis of the examination of books of account and other relevant documents/evidence, whether the expenditure covered under section 40A(3) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A);</td><td>Amount</td><td colspan=\"2\">Name of the payee</td><td colspan=\"2\">PAN of the payee</td><td>Aadhaar no</td><td colspan=\"3\">Remarks if any:</td></tr><tr><td>B</td><td colspan=\"4\">On the basis of the examination of books of account and other relevant documents/evidence, whether the payment referred to in section 40A(3A) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A);</td><td></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td><td colspan=\"3\"></td></tr><tr><td colspan=\"2\">Date of payment</td><td colspan=\"2\">Nature of payment</td><td colspan=\"2\">Amount</td><td colspan=\"2\">Name of the payee</td><td colspan=\"2\">PAN of the payee</td><td>Aadhaar no</td><td colspan=\"3\">Remarks if any:</td></tr><tr><td>e)</td><td colspan=\"6\">provision for payment of gratuity not allowable under section 40A(7);</td><td colspan=\"7\">Nil</td></tr><tr><td>f)</td><td colspan=\"7\">any sum paid by the assessee as an employer not allowable under section 40A(9);</td><td colspan=\"7\">Nil</td></tr><tr><td rowspan=\"3\">g)</td><td colspan=\"7\">particulars of any liability of a contingent nature;</td><td colspan=\"7\">Nil</td></tr><tr><td colspan=\"3\">Nature of Liability</td><td colspan=\"2\">Amount</td><td colspan=\"3\"></td><td colspan=\"6\">Remarks if any:</td></tr><tr><td colspan=\"3\"></td><td colspan=\"2\"></td><td colspan=\"3\"></td><td colspan=\"6\"></td></tr><tr><td rowspan=\"3\">h)</td><td colspan=\"7\">amount of deduction inadmissible in terms of section 14A in respect of the expenditure incurred in relation to income which does not form part of the total income;</td><td colspan=\"7\">Nil</td></tr><tr><td colspan=\"3\">Particulars</td><td colspan=\"2\">Amount</td><td colspan=\"3\"></td><td colspan=\"6\">Remarks if any:</td></tr><tr><td colspan=\"3\"></td><td colspan=\"2\"></td><td colspan=\"3\"></td><td colspan=\"6\"></td></tr><tr><td>i)</td><td colspan=\"7\">amount inadmissible under the proviso to section 38(1)(ii).</td><td colspan=\"7\">Nil</td></tr><tr><td>22</td><td colspan=\"7\">Amount of interest inadmissible under section 23 of the Micro, Small and Medium Enterprises Development Act, 2006.</td><td colspan=\"7\">Nil</td></tr><tr><td rowspan=\"2\">23</td><td colspan=\"7\">Particulars of payments made to persons specified under section 40A(2)(b).</td><td colspan=\"7\">Nil</td></tr><tr><td colspan=\"2\">Name of Related Party</td><td colspan=\"2\">Relation</td><td colspan=\"2\">Date</td><td colspan=\"2\">Payment made(Amount)</td><td colspan=\"2\">Nature of transaction</td><td colspan=\"2\">PAN of Related Party</td><td colspan=\"2\">Aadhaar no.</td></tr><tr><td rowspan=\"3\">24</td><td colspan=\"7\">Amounts deemed to be profits and gains under section 32AC or 32AD or 33AB or 33ABA or 33AC.</td><td colspan=\"7\">Nil</td></tr><tr><td colspan=\"2\">Section</td><td colspan=\"2\">Description</td><td colspan=\"2\">Amount</td><td colspan=\"2\"></td><td colspan=\"6\">Remarks if any:</td></tr><tr><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"6\"></td></tr><tr><td rowspan=\"2\">25</td><td colspan=\"7\">Any amount of profit chargeable to tax under section 41 and computation thereof.</td><td colspan=\"7\">Nil</td></tr><tr><td colspan=\"2\">Name of Party</td><td colspan=\"2\">Amount of Income</td><td colspan=\"2\">Section</td><td colspan=\"2\"></td><td colspan=\"2\">Description of transaction</td><td colspan=\"2\">Computation if any</td><td colspan=\"2\">Remarks if any:</td></tr><tr><td>26</td><td colspan=\"14\">In respect of any sum referred to in clause (a), (c), (d), (e), (f), (g), (h), (i), (j), (k), (l), (m), (n), (o) (if section 43B, the liability for which:-</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Country"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address Line 2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pincode"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City or Town or District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Locality or Area"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Post Office"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "vii"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Payment to PF/other fund etc. under sub-clause (iv)"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ix"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Tax paid by employer for perquisites under sub-clause (v)"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "c)"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Amounts debited to profit and loss account being, interest, salary, bonus, commission or remuneration inadmissible under section 40(b)40(ba) and computation thereof."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount debited to P/L A/C"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Amount admissible"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount inadmissible"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "d)"
+     },
+     {
+      "colspan": 14,
+      "rowspan": 1,
+      "text": "Disallowance/deemed income under section 40A(3):"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "On the basis of the examination of books of account and other relevant documents/evidence, whether the expenditure covered under section 40A(3) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A);"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "On the basis of the examination of books of account and other relevant documents/evidence, whether the payment referred to in section 40A(3A) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A);"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date of payment"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nature of payment"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "e)"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "provision for payment of gratuity not allowable under section 40A(7);"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "f)"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "any sum paid by the assessee as an employer not allowable under section 40A(9);"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "g)"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "particulars of any liability of a contingent nature;"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Nature of Liability"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "h)"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "amount of deduction inadmissible in terms of section 14A in respect of the expenditure incurred in relation to income which does not form part of the total income;"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "i)"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "amount inadmissible under the proviso to section 38(1)(ii)."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Amount of interest inadmissible under section 23 of the Micro, Small and Medium Enterprises Development Act, 2006."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "23"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Particulars of payments made to persons specified under section 40A(2)(b)."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of Related Party"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Relation"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Payment made(Amount)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nature of transaction"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of Related Party"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "24"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Amounts deemed to be profits and gains under section 32AC or 32AD or 33AB or 33ABA or 33AC."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "25"
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Any amount of profit chargeable to tax under section 41 and computation thereof."
+     },
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of Party"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount of Income"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Description of transaction"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Computation if any"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 14,
+      "rowspan": 1,
+      "text": "In respect of any sum referred to in clause (a), (c), (d), (e), (f), (g), (h), (i), (j), (k), (l), (m), (n), (o) (if section 43B, the liability for which:-"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "FRANCE\nDOU\nFRANCE\nACCOUNTS\n |  | Date of payment | Amount of payment | Name of the payee | PAN of the payee | Aadhaar no | Country | Address Line 1 | Address Line 2 | Pincode | City or Town or District | Locality or Area | Post Office | State\n |  |  |  |  |  |  |  |  |  |  |  | \nvii | Payment to PF/other fund etc. under sub-clause (iv) | \nix | Tax paid by employer for perquisites under sub-clause (v) | \nc) | Amounts debited to profit and loss account being, interest, salary, bonus, commission or remuneration inadmissible under section 40(b)40(ba) and computation thereof. | NA\nParticulars | Section | Amount debited to P/L A/C | Description | Amount admissible | Amount inadmissible | Remarks\n |  |  |  |  |  | \nd) | Disallowance/deemed income under section 40A(3):\nA | On the basis of the examination of books of account and other relevant documents/evidence, whether the expenditure covered under section 40A(3) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A); | Amount | Name of the payee | PAN of the payee | Aadhaar no | Remarks if any:\nB | On the basis of the examination of books of account and other relevant documents/evidence, whether the payment referred to in section 40A(3A) read with rule 6DD were made by account payee cheque drawn on a bank or account payee bank draft If not, please furnish the details of amount deemed to be the profits and gains of business or profession under section 40A(3A); |  |  |  |  | \nDate of payment | Nature of payment | Amount | Name of the payee | PAN of the payee | Aadhaar no | Remarks if any:\ne) | provision for payment of gratuity not allowable under section 40A(7); | Nil\nf) | any sum paid by the assessee as an employer not allowable under section 40A(9); | Nil\ng) | particulars of any liability of a contingent nature; | Nil\nNature of Liability | Amount |  | Remarks if any:\n |  |  | \nh) | amount of deduction inadmissible in terms of section 14A in respect of the expenditure incurred in relation to income which does not form part of the total income; | Nil\nParticulars | Amount |  | Remarks if any:\n |  |  | \ni) | amount inadmissible under the proviso to section 38(1)(ii). | Nil\n22 | Amount of interest inadmissible under section 23 of the Micro, Small and Medium Enterprises Development Act, 2006. | Nil\n23 | Particulars of payments made to persons specified under section 40A(2)(b). | Nil\nName of Related Party | Relation | Date | Payment made(Amount) | Nature of transaction | PAN of Related Party | Aadhaar no.\n24 | Amounts deemed to be profits and gains under section 32AC or 32AD or 33AB or 33ABA or 33AC. | Nil\nSection | Description | Amount |  | Remarks if any:\n |  |  |  | \n25 | Any amount of profit chargeable to tax under section 41 and computation thereof. | Nil\nName of Party | Amount of Income | Section |  | Description of transaction | Computation if any | Remarks if any:\n26 | In respect of any sum referred to in clause (a), (c), (d), (e), (f), (g), (h), (i), (j), (k), (l), (m), (n), (o) (if section 43B, the liability for which:-\n\nScanned with CamScanner"
+}

@@ -1,0 +1,459 @@
+{
+ "answer_key": "e0af352e7570cfe84f156b4875a447df4dcd8fe5ebdcba5fe19bbce724339162",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    163.2,
+    165.6,
+    377.52,
+    189.12
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "ESIC Registration Code"
+  },
+  {
+   "bbox": [
+    179.52,
+    216.0,
+    398.4,
+    255.6
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "EMPLOYEES' STATE INSURANCE CORPORATION\nReturn of Declaration Form\nRegulation 14"
+  },
+  {
+   "bbox": [
+    61.92,
+    263.52,
+    234.0,
+    273.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Name & Address of Factory or Establishment"
+  },
+  {
+   "bbox": [
+    62.64,
+    275.52,
+    133.92,
+    284.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "B.R.CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    62.64,
+    289.44,
+    114.72,
+    298.56
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Gaurav Agarwal."
+  },
+  {
+   "bbox": [
+    62.4,
+    300.48,
+    252.48,
+    310.8
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "C/O DESIGENN DECOR, ANNANDI COMMERCIAL COMPEX,"
+  },
+  {
+   "bbox": [
+    62.88,
+    315.36,
+    139.92,
+    324.72
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "G.S.ROAD, Tarun Nagar"
+  },
+  {
+   "bbox": [
+    62.64,
+    322.8,
+    267.6,
+    339.6
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Employer's Code No. 43000077150001019"
+  },
+  {
+   "bbox": [
+    60.96,
+    341.28,
+    489.36,
+    388.08
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "I send herewith Declaration Forms in respect of the employees mentioned below. I hereby declare that every person employed as an employee within the meaning of Section 2(5) of the Employees' State Insurance Act, 1948 on _____ in this factory or establishment and is respect of a remuneration not exceeding Rs. 15,000/- (excluding remuneration for overtime work) per month has been included in this list (excepting only those in respect of written declaration forms have been sent to the Corporation in the past)."
+  },
+  {
+   "bbox": [
+    61.92,
+    388.56,
+    259.2,
+    398.64
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Place Local Office"
+  },
+  {
+   "bbox": [
+    61.92,
+    402.0,
+    259.92,
+    412.56
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Date 27/3/2016 Designation"
+  },
+  {
+   "bbox": [
+    352.32,
+    453.36,
+    467.04,
+    474.0
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "M/S B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    350.64,
+    468.96,
+    469.2,
+    511.2
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    350.16,
+    485.52,
+    470.16,
+    521.28
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "i\nPARTNER"
+  },
+  {
+   "bbox": [
+    109.2,
+    215.04,
+    154.56,
+    258.72
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "63f8680b8ec460fa6c944492a93fe3aa3c334a2f645ef59a04941753e4ed0518",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    163.2,
+    165.6,
+    377.52,
+    189.12
+   ],
+   "label": "doc_title",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    109.2,
+    215.04,
+    154.56,
+    258.72
+   ],
+   "label": "image",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    179.52,
+    216.0,
+    398.4,
+    255.6
+   ],
+   "label": "text",
+   "score": 0.652
+  },
+  {
+   "bbox": [
+    61.92,
+    263.52,
+    234.0,
+    273.84
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    62.64,
+    275.52,
+    133.92,
+    284.64
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    62.64,
+    289.44,
+    114.72,
+    298.56
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    62.4,
+    300.48,
+    252.48,
+    310.8
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    62.88,
+    315.36,
+    139.92,
+    324.72
+   ],
+   "label": "text",
+   "score": 0.865
+  },
+  {
+   "bbox": [
+    63.12,
+    325.92,
+    144.24,
+    335.76
+   ],
+   "label": "text",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    62.64,
+    322.8,
+    267.6,
+    339.6
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    160.56,
+    328.56,
+    226.32,
+    338.16
+   ],
+   "label": "text",
+   "score": 0.716
+  },
+  {
+   "bbox": [
+    60.96,
+    341.28,
+    489.36,
+    388.08
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    61.92,
+    388.56,
+    259.2,
+    398.64
+   ],
+   "label": "text",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    62.4,
+    390.96,
+    84.72,
+    399.6
+   ],
+   "label": "text",
+   "score": 0.659
+  },
+  {
+   "bbox": [
+    216.48,
+    388.56,
+    258.48,
+    397.2
+   ],
+   "label": "text",
+   "score": 0.669
+  },
+  {
+   "bbox": [
+    62.64,
+    403.68,
+    129.84,
+    412.8
+   ],
+   "label": "text",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    61.92,
+    402.0,
+    259.92,
+    412.56
+   ],
+   "label": "text",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    216.96,
+    401.28,
+    258.72,
+    410.16
+   ],
+   "label": "text",
+   "score": 0.67
+  },
+  {
+   "bbox": [
+    352.32,
+    453.36,
+    467.04,
+    474.0
+   ],
+   "label": "text",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    370.56,
+    469.68,
+    456.96,
+    492.72
+   ],
+   "label": "text",
+   "score": 0.304
+  },
+  {
+   "bbox": [
+    350.64,
+    468.96,
+    469.2,
+    511.2
+   ],
+   "label": "text",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    352.08,
+    491.04,
+    469.92,
+    511.44
+   ],
+   "label": "text",
+   "score": 0.438
+  },
+  {
+   "bbox": [
+    350.16,
+    485.52,
+    470.16,
+    521.28
+   ],
+   "label": "text",
+   "score": 0.603
+  },
+  {
+   "bbox": [
+    423.36,
+    493.2,
+    469.44,
+    506.88
+   ],
+   "label": "text",
+   "score": 0.442
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 24,
+ "page_id": "8da967d430e3c03d-p0024",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "ESIC Registration Code\nEMPLOYEES' STATE INSURANCE CORPORATION\nReturn of Declaration Form\nRegulation 14\nName & Address of Factory or Establishment\nB.R.CONSTRUCTION\nGaurav Agarwal.\nC/O DESIGENN DECOR, ANNANDI COMMERCIAL COMPEX,\nG.S.ROAD, Tarun Nagar\nEmployer's Code No. 43000077150001019\nI send herewith Declaration Forms in respect of the employees mentioned below. I hereby declare that every person employed as an employee within the meaning of Section 2(5) of the Employees' State Insurance Act, 1948 on _____ in this factory or establishment and is respect of a remuneration not exceeding Rs. 15,000/- (excluding remuneration for overtime work) per month has been included in this list (excepting only those in respect of written declaration forms have been sent to the Corporation in the past).\nPlace Local Office\nDate 27/3/2016 Designation\nM/S B.R. CONSTRUCTION\nPARTNER\ni\nPARTNER\n"
+}

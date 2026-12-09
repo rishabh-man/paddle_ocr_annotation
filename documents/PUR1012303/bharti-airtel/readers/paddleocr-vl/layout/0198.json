@@ -1,0 +1,489 @@
+{
+ "answer_key": "f13404372d4ea496e8a50fb03f5b7f539e6b36ac1bace3c5d5c2fb6dd193d556",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    428.08,
+    349.8,
+    509.9,
+    422.5
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Signature :\nName :\nAddress of the :\nContractor :"
+  },
+  {
+   "bbox": [
+    69.59,
+    434.25,
+    100.54,
+    458.25
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Place :\nDate :"
+  },
+  {
+   "bbox": [
+    573.73,
+    536.7,
+    674.03,
+    595.0
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "rti Airtel Linied\nGu\nC"
+  },
+  {
+   "bbox": [
+    71.03,
+    26.15,
+    129.34,
+    79.89
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    140.13,
+    52.54,
+    287.47,
+    77.73
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH REFINERY LTD.\nNumaligarh"
+  },
+  {
+   "bbox": [
+    69.11,
+    91.89,
+    794.01,
+    323.89
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Item Ref. | Description | Unit | Qty | Rate in INR | Amount\nFigures\n00010 | 1 Gbps Internet Bandwidth at Refinery The item covers the following services:\n10 | Internet Leased Link (1Gbps) | Activity unit | 1.000 |  | \n | 1Gbps Internet Bandwidth at NRL Numaligarh Data Center |  |  | Please donot Quote here. | \n20 | One Time Installation cost | Lump sum | 1.000 |  | \n | One Time Cost for installation and commissioning of 1 Gbps ILL |  |  |  | "
+  },
+  {
+   "bbox": [
+    700.91,
+    542.22,
+    779.13,
+    554.45
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "SOR Page 2 of 2"
+  },
+  {
+   "bbox": [
+    10.56,
+    573.17,
+    49.67,
+    585.16
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    687.23,
+    573.65,
+    830.24,
+    585.16
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "ender: PUR1012303 Page 92 of 97"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "459bd37218cdeee5d8b8b50477ba4e028f1e2a25c82345edf080f7471edb9193",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    71.03,
+    26.15,
+    129.34,
+    79.89
+   ],
+   "label": "header_image",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    140.13,
+    52.54,
+    287.47,
+    77.73
+   ],
+   "label": "header",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    70.55,
+    92.37,
+    791.61,
+    129.56
+   ],
+   "label": "table",
+   "score": 0.554
+  },
+  {
+   "bbox": [
+    76.79,
+    145.87,
+    300.66,
+    158.35
+   ],
+   "label": "paragraph_title",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    69.11,
+    91.89,
+    794.01,
+    323.89
+   ],
+   "label": "table",
+   "score": 0.741
+  },
+  {
+   "bbox": [
+    429.76,
+    350.52,
+    471.75,
+    362.76
+   ],
+   "label": "text",
+   "score": 0.544
+  },
+  {
+   "bbox": [
+    428.08,
+    349.8,
+    509.9,
+    422.5
+   ],
+   "label": "text",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    429.52,
+    386.75,
+    508.46,
+    422.26
+   ],
+   "label": "text",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    69.83,
+    434.25,
+    100.3,
+    445.77
+   ],
+   "label": "text",
+   "score": 0.459
+  },
+  {
+   "bbox": [
+    69.59,
+    434.25,
+    100.54,
+    458.25
+   ],
+   "label": "text",
+   "score": 0.655
+  },
+  {
+   "bbox": [
+    70.07,
+    446.49,
+    100.06,
+    458.25
+   ],
+   "label": "text",
+   "score": 0.43
+  },
+  {
+   "bbox": [
+    10.56,
+    573.17,
+    49.67,
+    585.16
+   ],
+   "label": "footer",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    573.73,
+    536.7,
+    674.03,
+    595.0
+   ],
+   "label": "seal",
+   "score": 0.502
+  },
+  {
+   "bbox": [
+    700.91,
+    542.22,
+    779.13,
+    554.45
+   ],
+   "label": "number",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    687.23,
+    573.65,
+    830.24,
+    585.16
+   ],
+   "label": "footer",
+   "score": 0.869
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 198,
+ "page_id": "c5fbca510b61714a-p0198",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    69.11,
+    91.89,
+    794.01,
+    323.89
+   ],
+   "block": "p006",
+   "html": "<table><tr><td rowspan=\"2\">Item Ref.</td><td rowspan=\"2\">Description</td><td rowspan=\"2\">Unit</td><td rowspan=\"2\">Qty</td><td>Rate in INR</td><td rowspan=\"2\">Amount</td></tr><tr><td>Figures</td></tr><tr><td>00010</td><td colspan=\"5\">1 Gbps Internet Bandwidth at Refinery The item covers the following services:</td></tr><tr><td>10</td><td>Internet Leased Link (1Gbps)</td><td>Activity unit</td><td>1.000</td><td></td><td></td></tr><tr><td></td><td>1Gbps Internet Bandwidth at NRL Numaligarh Data Center</td><td></td><td></td><td>Please donot Quote here.</td><td></td></tr><tr><td>20</td><td>One Time Installation cost</td><td>Lump sum</td><td>1.000</td><td></td><td></td></tr><tr><td></td><td>One Time Cost for installation and commissioning of 1 Gbps ILL</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Item Ref."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Qty"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate in INR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Figures"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00010"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "1 Gbps Internet Bandwidth at Refinery The item covers the following services:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Internet Leased Link (1Gbps)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Activity unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1Gbps Internet Bandwidth at NRL Numaligarh Data Center"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Please donot Quote here."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "One Time Installation cost"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Lump sum"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "One Time Cost for installation and commissioning of 1 Gbps ILL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Signature :\nName :\nAddress of the :\nContractor :\nPlace :\nDate :\nrti Airtel Linied\nGu\nC\n\nNUMALIGARH REFINERY LTD.\nNumaligarh\nItem Ref. | Description | Unit | Qty | Rate in INR | Amount\nFigures\n00010 | 1 Gbps Internet Bandwidth at Refinery The item covers the following services:\n10 | Internet Leased Link (1Gbps) | Activity unit | 1.000 |  | \n | 1Gbps Internet Bandwidth at NRL Numaligarh Data Center |  |  | Please donot Quote here. | \n20 | One Time Installation cost | Lump sum | 1.000 |  | \n | One Time Cost for installation and commissioning of 1 Gbps ILL |  |  |  | \nSOR Page 2 of 2\nSys. Gen.\nender: PUR1012303 Page 92 of 97"
+}

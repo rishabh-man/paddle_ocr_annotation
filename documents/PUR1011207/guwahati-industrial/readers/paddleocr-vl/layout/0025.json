@@ -1,0 +1,499 @@
+{
+ "answer_key": "3d5be497fb7090a6b3a77314c8ead833b7b9b6c5805e2f1cfe14e8144cf9dcfd",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    20.16,
+    88.31,
+    520.08,
+    109.9
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Job Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township."
+  },
+  {
+   "bbox": [
+    20.16,
+    112.06,
+    171.84,
+    124.78
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NRL Tender No. : PUR1011207"
+  },
+  {
+   "bbox": [
+    473.04,
+    127.9,
+    542.4,
+    140.62
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Annexure 14"
+  },
+  {
+   "bbox": [
+    62.88,
+    154.3,
+    493.2,
+    168.94
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Instructions: ONLINE EMD SUBMISSION (through the EMD Gateway of IndusInd)"
+  },
+  {
+   "bbox": [
+    14.88,
+    180.93,
+    525.84,
+    206.85
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "The EMD must be submitted ONLINE within the submission due date & time specified in the NIT and tender document through the online EMD Gateway of IndusInd Bank link as per guidance and instructions below:"
+  },
+  {
+   "bbox": [
+    15.36,
+    216.93,
+    372.24,
+    229.89
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "1. Visit EMD Submission Gateway of NRL through IndusInd Bank at the URL:"
+  },
+  {
+   "bbox": [
+    32.16,
+    232.29,
+    230.16,
+    244.28
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "• https://nureltdindusindbank.gerpegov.com"
+  },
+  {
+   "bbox": [
+    47.52,
+    244.04,
+    534.48,
+    270.2
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "The link to gateway is also available in NRL Website under  $ \\underline{\\text{https://www.nrl.co.in}} $  $ \\rightarrow $ Tenders  $ \\rightarrow $ Active Links  $ \\rightarrow $ IndusInd EMD Gateway"
+  },
+  {
+   "bbox": [
+    32.64,
+    279.56,
+    335.76,
+    291.8
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "A detailed ‘User Manual for Bidders’ is available in the EMD gateway."
+  },
+  {
+   "bbox": [
+    33.12,
+    292.28,
+    539.76,
+    318.67
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "• The manual is also available in NRL corporate website under https://www.nrl.co.in → Tenders → Tender Manual → IndusInd EMD Gateway Manual)"
+  },
+  {
+   "bbox": [
+    13.92,
+    331.39,
+    542.16,
+    360.19
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "2. Bidder Registration Screen shall appear. Bidder must read and accept the ‘Terms & Condition’s and proceed to the registration page. Then fill up the bidder profile information."
+  },
+  {
+   "bbox": [
+    14.16,
+    371.23,
+    543.84,
+    426.66
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "3. Once registration process is completed, User ID & Password will be sent to the bidder through system generated mail shared from tenderalerts@tenderwizardhelpdesk1.in at their registered e-mail Id. During the process, bidder needs to authenticate their mail id and mobile to activate their account. Once the registration is completed, the bidder's profile is created. Now the Bidder can log in using the credentials."
+  },
+  {
+   "bbox": [
+    14.4,
+    439.14,
+    549.6,
+    479.45
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "4. Upon logging in, bidder will be directed to a page under \"UnApplied\" tab listing all tenders with pending EMD or Tender Fee payments i.e. where bidder is yet to make any payment. Bidders can also locate specific tenders using the search criteria."
+  },
+  {
+   "bbox": [
+    14.64,
+    492.41,
+    544.56,
+    547.12
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "5. Bidders must click 'Request Tender Form' to proceed with the EMD payment. The EMD amount will auto-spopulate, and payments can be made via an NEFT Challan or the E-Payment gateway. ( It may be noted that NRL does not have any tender form and access to download or participate in the tender does not require any separate tender fee.)\n(The link 'Request Tender Form' does not carry any meaning, except that it is used for making EMD payment.)"
+  },
+  {
+   "bbox": [
+    14.64,
+    557.2,
+    550.32,
+    585.52
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "6. After click on Pay Now– Bidder will get an option for Credit Cards, Debit Cards, Net Banking, UPI and QR Code (Google Pay, PhonePe, PayTM) Bidders can select their preference and proceed further for the payment."
+  },
+  {
+   "bbox": [
+    14.4,
+    596.79,
+    532.32,
+    627.27
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "7. Once the transaction is complete, an acknowledgment copy i.e. EMD Deposit receipt will be generated; this can be printed or downloaded later from the bidder profile. This shall be required in the tendering process (explained below)."
+  },
+  {
+   "bbox": [
+    13.68,
+    634.47,
+    536.4,
+    667.34
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "8. For any technical help, the bidders can contact EMD Gateway Support desk: Guwahati Industrial Art\nContact No: 080-45811365, 080-45982100 and email: mail@etenderwizard.com. G. N. B. Road\nNear Guwahati Club"
+  },
+  {
+   "bbox": [
+    14.88,
+    673.82,
+    544.08,
+    740.77
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "9. The EMD amount, wherever applicable, is clearly indicated on the online procurement portals, namely CPP and GeM. However, bidders shall strictly adhere to the instructions for submission of EMD as stipulated in this tender document only. In case of any discrepancy between the instructions provided on the online portals and those contained in this tender document, the provisions of this tender document shall prevail and supersede the instructions available on the respective portals."
+  },
+  {
+   "bbox": [
+    49.92,
+    742.21,
+    544.56,
+    810.12
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "• CPP : Since the IndusInd Bank payment gateway is not available on the CPPP procurement portal, the payment mode is reflected as Offline (BG) on the CPPP portal. In case of CPPP tenders, bidders are required to make a dummy entry in the EMD fields of CPPP by entering the Transaction ID (as mentioned on the IndusInd Bank EMD payment receipt) as the Instrument Number, the payment date as the issue date, any valid date as the expiry date, and IndusInd Bank as the issuing bank."
+  },
+  {
+   "bbox": [
+    513.36,
+    27.84,
+    551.76,
+    82.07
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3478,
+  "sha256": "39839e5ac4df4cbc265df016c536b3e96710bc6c5bf8ec44e370d3304a4f5cdb",
+  "variant": "original",
+  "width_px": 2495
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    513.36,
+    27.84,
+    551.76,
+    82.07
+   ],
+   "label": "header_image",
+   "score": 0.503
+  },
+  {
+   "bbox": [
+    20.16,
+    88.31,
+    520.08,
+    109.9
+   ],
+   "label": "text",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    20.16,
+    112.06,
+    171.84,
+    124.78
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    473.04,
+    127.9,
+    542.4,
+    140.62
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    62.88,
+    154.3,
+    493.2,
+    168.94
+   ],
+   "label": "paragraph_title",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    14.88,
+    180.93,
+    525.84,
+    206.85
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    15.36,
+    216.93,
+    372.24,
+    229.89
+   ],
+   "label": "text",
+   "score": 0.73
+  },
+  {
+   "bbox": [
+    32.16,
+    232.29,
+    230.16,
+    244.28
+   ],
+   "label": "text",
+   "score": 0.488
+  },
+  {
+   "bbox": [
+    47.52,
+    244.04,
+    534.48,
+    270.2
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    32.64,
+    279.56,
+    335.76,
+    291.8
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    33.12,
+    292.28,
+    539.76,
+    318.67
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    13.92,
+    331.39,
+    542.16,
+    360.19
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    14.16,
+    371.23,
+    543.84,
+    426.66
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    14.4,
+    439.14,
+    549.6,
+    479.45
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    14.64,
+    492.41,
+    544.56,
+    547.12
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    14.64,
+    557.2,
+    550.32,
+    585.52
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    14.4,
+    596.79,
+    532.32,
+    627.27
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    14.16,
+    636.15,
+    375.36,
+    664.22
+   ],
+   "label": "text",
+   "score": 0.562
+  },
+  {
+   "bbox": [
+    13.68,
+    634.47,
+    536.4,
+    667.34
+   ],
+   "label": "text",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    407.76,
+    634.47,
+    535.44,
+    673.82
+   ],
+   "label": "text",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    14.88,
+    673.82,
+    544.08,
+    740.77
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    49.92,
+    742.21,
+    544.56,
+    810.12
+   ],
+   "label": "text",
+   "score": 0.987
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 25,
+ "page_id": "54a05e0e1699993a-p0025",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "Job Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nNRL Tender No. : PUR1011207\nAnnexure 14\nInstructions: ONLINE EMD SUBMISSION (through the EMD Gateway of IndusInd)\nThe EMD must be submitted ONLINE within the submission due date & time specified in the NIT and tender document through the online EMD Gateway of IndusInd Bank link as per guidance and instructions below:\n1. Visit EMD Submission Gateway of NRL through IndusInd Bank at the URL:\n• https://nureltdindusindbank.gerpegov.com\nThe link to gateway is also available in NRL Website under  $ \\underline{\\text{https://www.nrl.co.in}} $  $ \\rightarrow $ Tenders  $ \\rightarrow $ Active Links  $ \\rightarrow $ IndusInd EMD Gateway\nA detailed ‘User Manual for Bidders’ is available in the EMD gateway.\n• The manual is also available in NRL corporate website under https://www.nrl.co.in → Tenders → Tender Manual → IndusInd EMD Gateway Manual)\n2. Bidder Registration Screen shall appear. Bidder must read and accept the ‘Terms & Condition’s and proceed to the registration page. Then fill up the bidder profile information.\n3. Once registration process is completed, User ID & Password will be sent to the bidder through system generated mail shared from tenderalerts@tenderwizardhelpdesk1.in at their registered e-mail Id. During the process, bidder needs to authenticate their mail id and mobile to activate their account. Once the registration is completed, the bidder's profile is created. Now the Bidder can log in using the credentials.\n4. Upon logging in, bidder will be directed to a page under \"UnApplied\" tab listing all tenders with pending EMD or Tender Fee payments i.e. where bidder is yet to make any payment. Bidders can also locate specific tenders using the search criteria.\n5. Bidders must click 'Request Tender Form' to proceed with the EMD payment. The EMD amount will auto-spopulate, and payments can be made via an NEFT Challan or the E-Payment gateway. ( It may be noted that NRL does not have any tender form and access to download or participate in the tender does not require any separate tender fee.)\n(The link 'Request Tender Form' does not carry any meaning, except that it is used for making EMD payment.)\n6. After click on Pay Now– Bidder will get an option for Credit Cards, Debit Cards, Net Banking, UPI and QR Code (Google Pay, PhonePe, PayTM) Bidders can select their preference and proceed further for the payment.\n7. Once the transaction is complete, an acknowledgment copy i.e. EMD Deposit receipt will be generated; this can be printed or downloaded later from the bidder profile. This shall be required in the tendering process (explained below).\n8. For any technical help, the bidders can contact EMD Gateway Support desk: Guwahati Industrial Art\nContact No: 080-45811365, 080-45982100 and email: mail@etenderwizard.com. G. N. B. Road\nNear Guwahati Club\n9. The EMD amount, wherever applicable, is clearly indicated on the online procurement portals, namely CPP and GeM. However, bidders shall strictly adhere to the instructions for submission of EMD as stipulated in this tender document only. In case of any discrepancy between the instructions provided on the online portals and those contained in this tender document, the provisions of this tender document shall prevail and supersede the instructions available on the respective portals.\n• CPP : Since the IndusInd Bank payment gateway is not available on the CPPP procurement portal, the payment mode is reflected as Offline (BG) on the CPPP portal. In case of CPPP tenders, bidders are required to make a dummy entry in the EMD fields of CPPP by entering the Transaction ID (as mentioned on the IndusInd Bank EMD payment receipt) as the Instrument Number, the payment date as the issue date, any valid date as the expiry date, and IndusInd Bank as the issuing bank.\n"
+}

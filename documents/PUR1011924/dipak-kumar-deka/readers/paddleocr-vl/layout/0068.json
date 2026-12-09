@@ -1,0 +1,1384 @@
+{
+ "answer_key": "4e5df4550e1f55e9d9c4e2a19d762adab3baaa9656b0b08545f3385b55b59b55",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    54.94,
+    255.55,
+    84.45,
+    647.64
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "DIPAK KUMAR DEKA SCHEDULES ANNEXED TO BALANCE SHEET AND PROFIT & LOSS A/C.2023-24"
+  },
+  {
+   "bbox": [
+    82.29,
+    653.4,
+    96.45,
+    783.69
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Schedule: B- Fixed Assets"
+  },
+  {
+   "bbox": [
+    503.83,
+    319.86,
+    589.48,
+    404.8
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "MAYANK SOMANI & CO\nPHGR\nDERG\n(ASSAM)\nCHARTERED ACCOUNTANT"
+  },
+  {
+   "bbox": [
+    100.05,
+    120.22,
+    501.43,
+    795.69
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Rate | WDV As on 01.04.2023 | Addition before 180 days | Addition after 180 days | Deduction | Total as on 31.03.2024 | Provided for the year | WDV as on 31.03.2024\nLand(1 Bighas, 1 Kathia) | 0% | 628000.00 | 0.00 | 0.00 | 0.00 | 628000.00 | 0.00 | 628000.00\nLand(1 Bighas, 10 L) | 0% | 10000.00 | 0.00 | 0.00 | 0.00 | 10000.00 | 0.00 | 10000.00\nLand(1 K, 1 L) | 0% | 45000.00 | 0.00 | 0.00 | 0.00 | 45000.00 | 0.00 | 45000.00\nLand(2 B, 10 L) | 0% | 161500.00 | 0.00 | 0.00 | 0.00 | 161500.00 | 0.00 | 161500.00\nLand(2 Kathia) | 0% | 120000.00 | 0.00 | 0.00 | 0.00 | 120000.00 | 0.00 | 120000.00\nLand at Purabangla | 0% | 575000.00 | 0.00 | 0.00 | 0.00 | 575000.00 | 0.00 | 575000.00\nLand at Purabangla(2 K) | 0% | 250000.00 | 0.00 | 0.00 | 0.00 | 250000.00 | 0.00 | 250000.00\nAlankar Gems & Jewellers | 0% | 457600.00 | 0.00 | 0.00 | 0.00 | 457600.00 | 0.00 | 457600.00\nGold & Ornaments | 0% | 1116950.28 | 0.00 | 0.00 | 0.00 | 1116950.28 | 0.00 | 1116950.28\nCar Hyundai-AS05E3619 | 15% | 78176.00 | 0.00 | 0.00 | 0.00 | 78176.00 | 11726.00 | 66450.00\nCement Concreate-AS05Q6360 | 15% | 2185381.00 | 0.00 | 0.00 | 0.00 | 2185381.00 | 327807.00 | 1857574.00\nComputer | 40% | 23.00 | 0.00 | 0.00 | 0.00 | 23.00 | 9.00 | 14.00\nDG Set | 15% | 19982.00 | 0.00 | 0.00 | 0.00 | 19982.00 | 2997.00 | 16985.00\nGrill Machine | 15% | 6827.00 | 0.00 | 0.00 | 0.00 | 6827.00 | 1024.00 | 5803.00\nMixture Machine | 15% | 12333.00 | 0.00 | 0.00 | 0.00 | 12333.00 | 1850.00 | 10483.00\nTruck-AS05C3447 | 15% | 170413.00 | 0.00 | 0.00 | 0.00 | 170413.00 | 25562.00 | 144851.00\nTruck-AS05AC3413 | 15% | 1734375.00 | 0.00 | 0.00 | 0.00 | 1734375.00 | 280156.00 | 1474219.00\nTransformer | 0% | 0.00 | 857942.00 | 0.00 | 0.00 | 857942.00 | 0.00 | 857942.00\nVerbretor Machine | 15% | 12801.00 | 0.00 | 0.00 | 0.00 | 12801.00 | 1920.00 | 10881.00\nWelding Machine | 15% | 248956.51 | 0.00 | 0.00 | 0.00 | 248956.51 | 37343.00 | 211613.51\nDumper(AS-05C-5221) | 15% | 457796.00 | 0.00 | 0.00 | 0.00 | 457796.00 | 68669.00 | 389127.00\nJCB-AS05S1992 | 15% | 2493795.00 | 0.00 | 0.00 | 0.00 | 2493795.00 | 374069.00 | 2119726.00\nJCB(AS-05C-5220) | 15% | 772733.00 | 0.00 | 0.00 | 0.00 | 772733.00 | 115910.00 | 656823.00\nBuilding | 0% | 7437567.00 | 0.00 | 0.00 | 0.00 | 7437567.00 | 0.00 | 7437567.00\nTotal |  | 18995208.79 | 857942.00 | 0.00 | 0.00 | 19853150.79 | 1229042.00 | 18624108.79"
+  },
+  {
+   "bbox": [
+    471.44,
+    799.53,
+    559.01,
+    827.6
+   ],
+   "id": "p005",
+   "label": "aside_text",
+   "order": null,
+   "text": "N�a Dipak Kumar Daka\nPurabangla, Lembulan\nSolaghat, Desam, 7244"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "a5dcccca66ea00e055029e194948f2be7bb0cd489cfb5cb89f4b025e4f3d3844",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    471.44,
+    799.53,
+    559.01,
+    827.6
+   ],
+   "label": "aside_text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    54.94,
+    255.55,
+    84.45,
+    647.64
+   ],
+   "label": "doc_title",
+   "score": 0.477
+  },
+  {
+   "bbox": [
+    82.29,
+    653.4,
+    96.45,
+    783.69
+   ],
+   "label": "text",
+   "score": 0.619
+  },
+  {
+   "bbox": [
+    100.05,
+    120.22,
+    501.43,
+    795.69
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    503.83,
+    319.86,
+    589.48,
+    404.8
+   ],
+   "label": "seal",
+   "score": 0.936
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 68,
+ "page_id": "85999b0380b67fee-p0068",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    100.05,
+    120.22,
+    501.43,
+    795.69
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Particulars</td><td>Rate</td><td>WDV As on 01.04.2023</td><td>Addition before 180 days</td><td>Addition after 180 days</td><td>Deduction</td><td>Total as on 31.03.2024</td><td>Provided for the year</td><td>WDV as on 31.03.2024</td></tr><tr><td>Land(1 Bighas, 1 Kathia)</td><td>0%</td><td>628000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>628000.00</td><td>0.00</td><td>628000.00</td></tr><tr><td>Land(1 Bighas, 10 L)</td><td>0%</td><td>10000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10000.00</td><td>0.00</td><td>10000.00</td></tr><tr><td>Land(1 K, 1 L)</td><td>0%</td><td>45000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>45000.00</td><td>0.00</td><td>45000.00</td></tr><tr><td>Land(2 B, 10 L)</td><td>0%</td><td>161500.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>161500.00</td><td>0.00</td><td>161500.00</td></tr><tr><td>Land(2 Kathia)</td><td>0%</td><td>120000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>120000.00</td><td>0.00</td><td>120000.00</td></tr><tr><td>Land at Purabangla</td><td>0%</td><td>575000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>575000.00</td><td>0.00</td><td>575000.00</td></tr><tr><td>Land at Purabangla(2 K)</td><td>0%</td><td>250000.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>250000.00</td><td>0.00</td><td>250000.00</td></tr><tr><td>Alankar Gems &amp; Jewellers</td><td>0%</td><td>457600.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>457600.00</td><td>0.00</td><td>457600.00</td></tr><tr><td>Gold &amp; Ornaments</td><td>0%</td><td>1116950.28</td><td>0.00</td><td>0.00</td><td>0.00</td><td>1116950.28</td><td>0.00</td><td>1116950.28</td></tr><tr><td>Car Hyundai-AS05E3619</td><td>15%</td><td>78176.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>78176.00</td><td>11726.00</td><td>66450.00</td></tr><tr><td>Cement Concreate-AS05Q6360</td><td>15%</td><td>2185381.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>2185381.00</td><td>327807.00</td><td>1857574.00</td></tr><tr><td>Computer</td><td>40%</td><td>23.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>23.00</td><td>9.00</td><td>14.00</td></tr><tr><td>DG Set</td><td>15%</td><td>19982.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>19982.00</td><td>2997.00</td><td>16985.00</td></tr><tr><td>Grill Machine</td><td>15%</td><td>6827.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>6827.00</td><td>1024.00</td><td>5803.00</td></tr><tr><td>Mixture Machine</td><td>15%</td><td>12333.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>12333.00</td><td>1850.00</td><td>10483.00</td></tr><tr><td>Truck-AS05C3447</td><td>15%</td><td>170413.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>170413.00</td><td>25562.00</td><td>144851.00</td></tr><tr><td>Truck-AS05AC3413</td><td>15%</td><td>1734375.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>1734375.00</td><td>280156.00</td><td>1474219.00</td></tr><tr><td>Transformer</td><td>0%</td><td>0.00</td><td>857942.00</td><td>0.00</td><td>0.00</td><td>857942.00</td><td>0.00</td><td>857942.00</td></tr><tr><td>Verbretor Machine</td><td>15%</td><td>12801.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>12801.00</td><td>1920.00</td><td>10881.00</td></tr><tr><td>Welding Machine</td><td>15%</td><td>248956.51</td><td>0.00</td><td>0.00</td><td>0.00</td><td>248956.51</td><td>37343.00</td><td>211613.51</td></tr><tr><td>Dumper(AS-05C-5221)</td><td>15%</td><td>457796.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>457796.00</td><td>68669.00</td><td>389127.00</td></tr><tr><td>JCB-AS05S1992</td><td>15%</td><td>2493795.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>2493795.00</td><td>374069.00</td><td>2119726.00</td></tr><tr><td>JCB(AS-05C-5220)</td><td>15%</td><td>772733.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>772733.00</td><td>115910.00</td><td>656823.00</td></tr><tr><td>Building</td><td>0%</td><td>7437567.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>7437567.00</td><td>0.00</td><td>7437567.00</td></tr><tr><td>Total</td><td></td><td>18995208.79</td><td>857942.00</td><td>0.00</td><td>0.00</td><td>19853150.79</td><td>1229042.00</td><td>18624108.79</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WDV As on 01.04.2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Addition before 180 days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Addition after 180 days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deduction"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total as on 31.03.2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provided for the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WDV as on 31.03.2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Land(1 Bighas, 1 Kathia)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "628000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "628000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "628000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Land(1 Bighas, 10 L)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Land(1 K, 1 L)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Land(2 B, 10 L)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "161500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "161500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "161500.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Land(2 Kathia)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "120000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "120000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "120000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Land at Purabangla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "575000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "575000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "575000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Land at Purabangla(2 K)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "250000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Alankar Gems & Jewellers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "457600.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "457600.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "457600.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gold & Ornaments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1116950.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1116950.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1116950.28"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Car Hyundai-AS05E3619"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78176.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78176.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11726.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66450.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cement Concreate-AS05Q6360"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2185381.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2185381.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "327807.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1857574.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Computer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DG Set"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19982.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19982.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2997.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16985.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Grill Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6827.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6827.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1024.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5803.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mixture Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12333.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12333.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1850.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10483.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Truck-AS05C3447"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "170413.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "170413.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25562.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "144851.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Truck-AS05AC3413"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1734375.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1734375.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "280156.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1474219.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Transformer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "857942.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "857942.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "857942.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Verbretor Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12801.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12801.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1920.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10881.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Welding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "248956.51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "248956.51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37343.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "211613.51"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dumper(AS-05C-5221)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "457796.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "457796.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68669.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "389127.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "JCB-AS05S1992"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2493795.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2493795.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "374069.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2119726.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "JCB(AS-05C-5220)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "772733.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "772733.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "115910.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "656823.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7437567.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7437567.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7437567.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18995208.79"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "857942.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19853150.79"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1229042.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18624108.79"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "DIPAK KUMAR DEKA SCHEDULES ANNEXED TO BALANCE SHEET AND PROFIT & LOSS A/C.2023-24\nSchedule: B- Fixed Assets\nMAYANK SOMANI & CO\nPHGR\nDERG\n(ASSAM)\nCHARTERED ACCOUNTANT\nParticulars | Rate | WDV As on 01.04.2023 | Addition before 180 days | Addition after 180 days | Deduction | Total as on 31.03.2024 | Provided for the year | WDV as on 31.03.2024\nLand(1 Bighas, 1 Kathia) | 0% | 628000.00 | 0.00 | 0.00 | 0.00 | 628000.00 | 0.00 | 628000.00\nLand(1 Bighas, 10 L) | 0% | 10000.00 | 0.00 | 0.00 | 0.00 | 10000.00 | 0.00 | 10000.00\nLand(1 K, 1 L) | 0% | 45000.00 | 0.00 | 0.00 | 0.00 | 45000.00 | 0.00 | 45000.00\nLand(2 B, 10 L) | 0% | 161500.00 | 0.00 | 0.00 | 0.00 | 161500.00 | 0.00 | 161500.00\nLand(2 Kathia) | 0% | 120000.00 | 0.00 | 0.00 | 0.00 | 120000.00 | 0.00 | 120000.00\nLand at Purabangla | 0% | 575000.00 | 0.00 | 0.00 | 0.00 | 575000.00 | 0.00 | 575000.00\nLand at Purabangla(2 K) | 0% | 250000.00 | 0.00 | 0.00 | 0.00 | 250000.00 | 0.00 | 250000.00\nAlankar Gems & Jewellers | 0% | 457600.00 | 0.00 | 0.00 | 0.00 | 457600.00 | 0.00 | 457600.00\nGold & Ornaments | 0% | 1116950.28 | 0.00 | 0.00 | 0.00 | 1116950.28 | 0.00 | 1116950.28\nCar Hyundai-AS05E3619 | 15% | 78176.00 | 0.00 | 0.00 | 0.00 | 78176.00 | 11726.00 | 66450.00\nCement Concreate-AS05Q6360 | 15% | 2185381.00 | 0.00 | 0.00 | 0.00 | 2185381.00 | 327807.00 | 1857574.00\nComputer | 40% | 23.00 | 0.00 | 0.00 | 0.00 | 23.00 | 9.00 | 14.00\nDG Set | 15% | 19982.00 | 0.00 | 0.00 | 0.00 | 19982.00 | 2997.00 | 16985.00\nGrill Machine | 15% | 6827.00 | 0.00 | 0.00 | 0.00 | 6827.00 | 1024.00 | 5803.00\nMixture Machine | 15% | 12333.00 | 0.00 | 0.00 | 0.00 | 12333.00 | 1850.00 | 10483.00\nTruck-AS05C3447 | 15% | 170413.00 | 0.00 | 0.00 | 0.00 | 170413.00 | 25562.00 | 144851.00\nTruck-AS05AC3413 | 15% | 1734375.00 | 0.00 | 0.00 | 0.00 | 1734375.00 | 280156.00 | 1474219.00\nTransformer | 0% | 0.00 | 857942.00 | 0.00 | 0.00 | 857942.00 | 0.00 | 857942.00\nVerbretor Machine | 15% | 12801.00 | 0.00 | 0.00 | 0.00 | 12801.00 | 1920.00 | 10881.00\nWelding Machine | 15% | 248956.51 | 0.00 | 0.00 | 0.00 | 248956.51 | 37343.00 | 211613.51\nDumper(AS-05C-5221) | 15% | 457796.00 | 0.00 | 0.00 | 0.00 | 457796.00 | 68669.00 | 389127.00\nJCB-AS05S1992 | 15% | 2493795.00 | 0.00 | 0.00 | 0.00 | 2493795.00 | 374069.00 | 2119726.00\nJCB(AS-05C-5220) | 15% | 772733.00 | 0.00 | 0.00 | 0.00 | 772733.00 | 115910.00 | 656823.00\nBuilding | 0% | 7437567.00 | 0.00 | 0.00 | 0.00 | 7437567.00 | 0.00 | 7437567.00\nTotal |  | 18995208.79 | 857942.00 | 0.00 | 0.00 | 19853150.79 | 1229042.00 | 18624108.79\nN�a Dipak Kumar Daka\nPurabangla, Lembulan\nSolaghat, Desam, 7244"
+}

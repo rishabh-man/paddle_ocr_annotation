@@ -1,0 +1,547 @@
+{
+ "answer_key": "0180e6138c50cd6ebddea00270f5c5b59501d3abfbe5683686ed4d7ef6698449",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    217.13,
+    179.01,
+    415.78,
+    196.28
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "COMPLETION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    77.49,
+    246.19,
+    339.25,
+    264.43
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Name of the Department : Project Department"
+  },
+  {
+   "bbox": [
+    77.25,
+    272.35,
+    446.49,
+    292.02
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Name of Work : Civil Works at different NRL Project Site"
+  },
+  {
+   "bbox": [
+    78.21,
+    299.46,
+    392.27,
+    316.98
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Work Order No. : 4300056551-SAN/14.09.2018"
+  },
+  {
+   "bbox": [
+    80.37,
+    326.1,
+    302.78,
+    343.85
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Date of Commencement : 01.10.2018"
+  },
+  {
+   "bbox": [
+    80.13,
+    352.49,
+    303.74,
+    370.49
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Schedule Date of completion : 30.09.2020"
+  },
+  {
+   "bbox": [
+    80.37,
+    379.85,
+    303.26,
+    397.36
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Actual Date of completion : 31.03.2021"
+  },
+  {
+   "bbox": [
+    79.65,
+    406.0,
+    363.72,
+    425.2
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Name of Contractor : M/s Dipak Kumar Deka"
+  },
+  {
+   "bbox": [
+    80.37,
+    432.88,
+    344.52,
+    462.87
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Original Contract Value : Rs.4, 32, 95,610.00\n(without wages)"
+  },
+  {
+   "bbox": [
+    80.13,
+    472.71,
+    345.48,
+    503.42
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Contract Value : Rs.4, 46, 23,923.47\n(with wages)"
+  },
+  {
+   "bbox": [
+    79.89,
+    511.58,
+    339.73,
+    543.98
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Executed Value : Rs.4,30, 22,769.25\n(Without wages)"
+  },
+  {
+   "bbox": [
+    80.37,
+    551.66,
+    339.73,
+    582.85
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Executed Value : Rs.4,37,62,022.86\n(With wages)"
+  },
+  {
+   "bbox": [
+    64.3,
+    658.19,
+    138.19,
+    688.19
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "(M P Saikia)\nDGM (Project)"
+  },
+  {
+   "bbox": [
+    69.58,
+    52.31,
+    113.48,
+    91.66
+   ],
+   "id": "p014",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    135.07,
+    65.51,
+    296.06,
+    94.3
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "Numaligarh Refinery Limited\nProject Department"
+  },
+  {
+   "bbox": [
+    63.34,
+    121.18,
+    161.23,
+    136.77
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "NRL/PROJ/CIVIL/"
+  },
+  {
+   "bbox": [
+    458.01,
+    124.3,
+    540.3,
+    138.69
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "Date:30.11.2021"
+  },
+  {
+   "bbox": [
+    71.02,
+    594.37,
+    161.95,
+    659.63
+   ],
+   "id": "p018",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    377.87,
+    739.06,
+    539.58,
+    830.72
+   ],
+   "id": "p019",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "11b224406ecf6da861031c1d6d6c68efb6ae7c2999d8f0311497ad66352b657b",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    69.58,
+    52.31,
+    113.48,
+    91.66
+   ],
+   "label": "header_image",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    135.07,
+    65.51,
+    296.06,
+    94.3
+   ],
+   "label": "header",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    63.34,
+    121.18,
+    161.23,
+    136.77
+   ],
+   "label": "header",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    458.01,
+    124.3,
+    540.3,
+    138.69
+   ],
+   "label": "header",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    217.13,
+    179.01,
+    415.78,
+    196.28
+   ],
+   "label": "doc_title",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    77.49,
+    246.19,
+    339.25,
+    264.43
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    77.25,
+    272.35,
+    446.49,
+    292.02
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    78.21,
+    299.46,
+    392.27,
+    316.98
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    80.37,
+    326.1,
+    302.78,
+    343.85
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    80.13,
+    352.49,
+    303.74,
+    370.49
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    80.37,
+    379.85,
+    303.26,
+    397.36
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    79.65,
+    406.0,
+    363.72,
+    425.2
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    80.37,
+    432.88,
+    344.52,
+    462.87
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    80.37,
+    472.47,
+    155.23,
+    503.42
+   ],
+   "label": "text",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    80.13,
+    472.71,
+    345.48,
+    503.42
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    240.64,
+    475.83,
+    345.24,
+    492.63
+   ],
+   "label": "text",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    80.13,
+    512.06,
+    161.95,
+    543.74
+   ],
+   "label": "text",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    79.89,
+    511.58,
+    339.73,
+    543.98
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    239.68,
+    515.66,
+    339.73,
+    533.42
+   ],
+   "label": "text",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    80.37,
+    551.66,
+    160.03,
+    582.85
+   ],
+   "label": "text",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    80.37,
+    551.66,
+    339.73,
+    582.85
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    71.02,
+    594.37,
+    161.95,
+    659.63
+   ],
+   "label": "image",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    64.3,
+    658.19,
+    138.19,
+    688.19
+   ],
+   "label": "text",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    377.87,
+    739.06,
+    539.58,
+    830.72
+   ],
+   "label": "footer_image",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    465.44,
+    744.1,
+    537.9,
+    798.33
+   ],
+   "label": "footer_image",
+   "score": 0.619
+  },
+  {
+   "bbox": [
+    444.57,
+    798.33,
+    533.34,
+    824.72
+   ],
+   "label": "footer",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    382.43,
+    798.33,
+    536.46,
+    830.96
+   ],
+   "label": "footer",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    383.15,
+    819.68,
+    535.74,
+    830.48
+   ],
+   "label": "footer",
+   "score": 0.364
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 3,
+ "page_id": "85999b0380b67fee-p0003",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011924",
+ "text": "COMPLETION CERTIFICATE\nName of the Department : Project Department\nName of Work : Civil Works at different NRL Project Site\nWork Order No. : 4300056551-SAN/14.09.2018\nDate of Commencement : 01.10.2018\nSchedule Date of completion : 30.09.2020\nActual Date of completion : 31.03.2021\nName of Contractor : M/s Dipak Kumar Deka\nOriginal Contract Value : Rs.4, 32, 95,610.00\n(without wages)\nContract Value : Rs.4, 46, 23,923.47\n(with wages)\nExecuted Value : Rs.4,30, 22,769.25\n(Without wages)\nExecuted Value : Rs.4,37,62,022.86\n(With wages)\n(M P Saikia)\nDGM (Project)\n\nNumaligarh Refinery Limited\nProject Department\nNRL/PROJ/CIVIL/\nDate:30.11.2021\n\n"
+}

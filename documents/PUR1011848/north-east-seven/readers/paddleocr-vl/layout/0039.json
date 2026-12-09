@@ -1,0 +1,679 @@
+{
+ "answer_key": "f72fd4856a82c653ea2d802dfc882c059934a153d4c0bc1f432a4a4e37328d1d",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    555.96,
+    41.04,
+    621.94,
+    71.99
+   ],
+   "id": "p001",
+   "label": "header",
+   "order": null,
+   "text": "15 OF 19"
+  },
+  {
+   "bbox": [
+    416.07,
+    79.91,
+    661.53,
+    122.63
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "WO numberdate\n4300050485-SAR/22.05.2017"
+  },
+  {
+   "bbox": [
+    49.19,
+    132.47,
+    651.93,
+    811.14
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Service Code Description | Order qty. | Unit | Price per unit | Total value\n | 3 | NOS | 710.00 | 2,130.00\nT.EQUAL, B716.9, ASTM A 234 GR.WPB, BW, 3.0 INCH, STD\n | 8 | NOS | 1,850.00 | 14,800.00\nVLV.GATE, SHEET 51001, 0.75 INCH\n | 2 | NOS | 6,840.00 | 13,680.00\nVLV.GATE, SHEET 51501, 2.0 INCH\n | 3 | NOS | 11,720.00 | 35,160.00\nVLV.GATE, SHEET 51501, 3.0 INCH\n | 2 | NOS | 16,220.00 | 32,440.00\nVLV.GATE, SHEET 51501, 4.0 INCH\n | 1 | NOS | 16,810.00 | 16,810.00\nVLV.CHECK, SHEET 53301, 4.0 INCH\n | 24 | NOS | 75.00 | 1,800.00\nBOLT.STUD WITH 2 NUTS, B718.2, INCH\n | 80 | NOS | 95.00 | 7,600.00\nBOLT.STUD WITH 2 NUTS, B718.2, INCH"
+  },
+  {
+   "bbox": [
+    8.16,
+    207.82,
+    30.71,
+    222.46
+   ],
+   "id": "p004",
+   "label": "aside_text",
+   "order": null,
+   "text": "100"
+  },
+  {
+   "bbox": [
+    12.72,
+    281.98,
+    35.03,
+    297.82
+   ],
+   "id": "p005",
+   "label": "aside_text",
+   "order": null,
+   "text": "110"
+  },
+  {
+   "bbox": [
+    16.08,
+    356.37,
+    38.87,
+    370.77
+   ],
+   "id": "p006",
+   "label": "aside_text",
+   "order": null,
+   "text": "120"
+  },
+  {
+   "bbox": [
+    19.2,
+    428.85,
+    41.51,
+    442.76
+   ],
+   "id": "p007",
+   "label": "aside_text",
+   "order": null,
+   "text": "130"
+  },
+  {
+   "bbox": [
+    22.08,
+    500.12,
+    44.87,
+    513.56
+   ],
+   "id": "p008",
+   "label": "aside_text",
+   "order": null,
+   "text": "140"
+  },
+  {
+   "bbox": [
+    25.43,
+    571.15,
+    47.51,
+    585.07
+   ],
+   "id": "p009",
+   "label": "aside_text",
+   "order": null,
+   "text": "150"
+  },
+  {
+   "bbox": [
+    28.07,
+    640.75,
+    49.91,
+    654.67
+   ],
+   "id": "p010",
+   "label": "aside_text",
+   "order": null,
+   "text": "160"
+  },
+  {
+   "bbox": [
+    31.67,
+    722.58,
+    53.03,
+    737.94
+   ],
+   "id": "p011",
+   "label": "aside_text",
+   "order": null,
+   "text": "170"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 4167,
+  "sha256": "fe9c0e95f2d1efe52e60c3e1e34e89c20d57d4fe0ae5b5dba413c064e9bba78b",
+  "variant": "original",
+  "width_px": 2984
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    8.16,
+    207.82,
+    30.71,
+    222.46
+   ],
+   "label": "aside_text",
+   "score": 0.848
+  },
+  {
+   "bbox": [
+    12.72,
+    281.98,
+    35.03,
+    297.82
+   ],
+   "label": "aside_text",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    16.08,
+    356.37,
+    38.87,
+    370.77
+   ],
+   "label": "aside_text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    19.2,
+    428.85,
+    41.51,
+    442.76
+   ],
+   "label": "aside_text",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    22.08,
+    500.12,
+    44.87,
+    513.56
+   ],
+   "label": "aside_text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    25.43,
+    571.15,
+    47.51,
+    585.07
+   ],
+   "label": "aside_text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    28.07,
+    640.75,
+    49.91,
+    654.67
+   ],
+   "label": "aside_text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    31.67,
+    722.58,
+    53.03,
+    737.94
+   ],
+   "label": "aside_text",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    555.96,
+    41.04,
+    621.94,
+    71.99
+   ],
+   "label": "header",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    416.07,
+    79.91,
+    661.53,
+    122.63
+   ],
+   "label": "table",
+   "score": 0.363
+  },
+  {
+   "bbox": [
+    419.91,
+    82.79,
+    610.18,
+    119.27
+   ],
+   "label": "text",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    3.6,
+    131.75,
+    656.73,
+    180.23
+   ],
+   "label": "table",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    49.19,
+    132.47,
+    651.93,
+    811.14
+   ],
+   "label": "table",
+   "score": 0.663
+  },
+  {
+   "bbox": [
+    63.59,
+    312.69,
+    277.38,
+    338.37
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    74.14,
+    600.43,
+    286.5,
+    628.99
+   ],
+   "label": "text",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    75.82,
+    645.07,
+    644.5,
+    732.42
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    79.66,
+    731.22,
+    644.5,
+    815.45
+   ],
+   "label": "text",
+   "score": 0.329
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 39,
+ "page_id": "0c73f69a697c5f2a-p0039",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    416.07,
+    79.91,
+    661.53,
+    122.63
+   ],
+   "block": "p002",
+   "html": "<table><tr><td>WO numberdate</td></tr><tr><td>4300050485-SAR/22.05.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WO numberdate"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300050485-SAR/22.05.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    49.19,
+    132.47,
+    651.93,
+    811.14
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr><tr><td></td><td>3</td><td>NOS</td><td>710.00</td><td>2,130.00</td></tr><tr><td colspan=\"5\">T.EQUAL, B716.9, ASTM A 234 GR.WPB, BW, 3.0 INCH, STD</td></tr><tr><td></td><td>8</td><td>NOS</td><td>1,850.00</td><td>14,800.00</td></tr><tr><td colspan=\"5\">VLV.GATE, SHEET 51001, 0.75 INCH</td></tr><tr><td></td><td>2</td><td>NOS</td><td>6,840.00</td><td>13,680.00</td></tr><tr><td colspan=\"5\">VLV.GATE, SHEET 51501, 2.0 INCH</td></tr><tr><td></td><td>3</td><td>NOS</td><td>11,720.00</td><td>35,160.00</td></tr><tr><td colspan=\"5\">VLV.GATE, SHEET 51501, 3.0 INCH</td></tr><tr><td></td><td>2</td><td>NOS</td><td>16,220.00</td><td>32,440.00</td></tr><tr><td colspan=\"5\">VLV.GATE, SHEET 51501, 4.0 INCH</td></tr><tr><td></td><td>1</td><td>NOS</td><td>16,810.00</td><td>16,810.00</td></tr><tr><td colspan=\"5\">VLV.CHECK, SHEET 53301, 4.0 INCH</td></tr><tr><td></td><td>24</td><td>NOS</td><td>75.00</td><td>1,800.00</td></tr><tr><td colspan=\"5\">BOLT.STUD WITH 2 NUTS, B718.2, INCH</td></tr><tr><td></td><td>80</td><td>NOS</td><td>95.00</td><td>7,600.00</td></tr><tr><td colspan=\"5\">BOLT.STUD WITH 2 NUTS, B718.2, INCH</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "710.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,130.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "T.EQUAL, B716.9, ASTM A 234 GR.WPB, BW, 3.0 INCH, STD"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,850.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14,800.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "VLV.GATE, SHEET 51001, 0.75 INCH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,840.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,680.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "VLV.GATE, SHEET 51501, 2.0 INCH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,720.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35,160.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "VLV.GATE, SHEET 51501, 3.0 INCH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,220.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32,440.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "VLV.GATE, SHEET 51501, 4.0 INCH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,810.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,810.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "VLV.CHECK, SHEET 53301, 4.0 INCH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,800.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "BOLT.STUD WITH 2 NUTS, B718.2, INCH"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "95.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,600.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "BOLT.STUD WITH 2 NUTS, B718.2, INCH"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "15 OF 19\nWO numberdate\n4300050485-SAR/22.05.2017\nService Code Description | Order qty. | Unit | Price per unit | Total value\n | 3 | NOS | 710.00 | 2,130.00\nT.EQUAL, B716.9, ASTM A 234 GR.WPB, BW, 3.0 INCH, STD\n | 8 | NOS | 1,850.00 | 14,800.00\nVLV.GATE, SHEET 51001, 0.75 INCH\n | 2 | NOS | 6,840.00 | 13,680.00\nVLV.GATE, SHEET 51501, 2.0 INCH\n | 3 | NOS | 11,720.00 | 35,160.00\nVLV.GATE, SHEET 51501, 3.0 INCH\n | 2 | NOS | 16,220.00 | 32,440.00\nVLV.GATE, SHEET 51501, 4.0 INCH\n | 1 | NOS | 16,810.00 | 16,810.00\nVLV.CHECK, SHEET 53301, 4.0 INCH\n | 24 | NOS | 75.00 | 1,800.00\nBOLT.STUD WITH 2 NUTS, B718.2, INCH\n | 80 | NOS | 95.00 | 7,600.00\nBOLT.STUD WITH 2 NUTS, B718.2, INCH\n100\n110\n120\n130\n140\n150\n160\n170"
+}

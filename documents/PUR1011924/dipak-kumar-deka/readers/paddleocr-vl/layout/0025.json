@@ -1,0 +1,708 @@
+{
+ "answer_key": "a28d445fe6affc7153f8ccda7b7b2af448e2171385b6db31881a7c4b14cdfba0",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    391.07,
+    707.87,
+    470.72,
+    786.09
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "SOUTHERN CALIFORNIA"
+  },
+  {
+   "bbox": [
+    46.54,
+    24.72,
+    537.42,
+    777.45
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "a) | Details of brought forward loss or depreciation allowance, in the following manner, to the extent available:\nSerial No | Assessment Year | Nature of loss / Depreciation allowance | Amount as returned | All losses/allowances not allowed under section 115BAA/115BAC/115BAD | Amount as adjusted by withdrawal of additional depreciation on account of opting for taxation under section 115BAC/115BAD | Amount as assessed (give reference to relevant order) | Remarks\n |  |  |  |  |  | Amount | Order U/S and date | \n |  |  |  |  |  |  |  | \nb) | Whether a change in shareholding of the company has taken place in the previous year due to which the losses incurred prior to the previous year cannot be allowed to be carried forward in terms of section 79. | NA\nc) | Whether the assesse has incurred any speculation loss referred to in section 73 during the previous year, if yes, please furnish the details of the same. | No\nd) | Whether the assesse has incurred any loss referred to in section 73A in respect of any specified business during the previous year, if yes, please furnish details of the same. | No\ne) | In case of a company, please state that whether the company is deemed to be carrying on a speculation business as referred in explanation to section 73, if yes, please furnish the details of speculation loss if any incurred during the previous year. | NA\n33 | Section-wise details of deductions, if any, admissible under Chapter VIA or Chapter III (Section 10A, Section 10AA). | \nSection | Amount\n80C | 101125\n80TTA | 10000\n34 | a) | Whether the assessee is required to deduct or collect tax as per the provisions of Chapter XVII-B or Chapter XVII-BB, if yes please furnish: | Yes\nTax deduction and collection Account Number (TAN) | Section | Nature of payment | Total amount of payment or receipt of the nature specified in column (3) | Total amount on which tax was required to be deducted or collected out of (4) | Total amount on which tax was deducted or collected at specified rate out of (5) | Amount of tax deducted or collected out of (6) | Total amount on which tax was deducted or collected at less than specified rate out of (7) | Amount of tax deducted or collected on (8) | Amount of tax deducted or collected not deposited to the credit of the Central Government (out of (6) and (8)\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\nSHLD0505 3G | 194C | Payments to contractors | 273806 | 270806 | 270806 | 2708 | 0 | 0 | 0\nSHLD0505 3G | 194J | Fees for professional or technical services | 110000 | 110000 | 110000 | 11000 | 0 | 0 | 0\nb) | Whether the assesse is required to furnish the statement of tax deducted or tax collected, if yes please furnish the details | Yes\nTax deduction and collection Account Number (TAN) | Type of Form | Due date for furnishing | Date of furnishing, If furnished | Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported | Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported | If not, please furnish list of details/transactions which are not reported\nSHLD05053G | 26Q | 30-Nov-2022 | 11-Oct-2012 | Yes |  | "
+  },
+  {
+   "bbox": [
+    383.63,
+    820.64,
+    479.6,
+    829.76
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "67a849700bc54e9d702aab7a834ed12072f56638658206b0839e42ff55d1cf34",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    46.54,
+    24.72,
+    537.42,
+    777.45
+   ],
+   "label": "table",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    391.07,
+    707.87,
+    470.72,
+    786.09
+   ],
+   "label": "seal",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    383.63,
+    820.64,
+    479.6,
+    829.76
+   ],
+   "label": "footer",
+   "score": 0.945
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 25,
+ "page_id": "85999b0380b67fee-p0025",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    46.54,
+    24.72,
+    537.42,
+    777.45
+   ],
+   "block": "p002",
+   "html": "<table><tr><td rowspan=\"4\">a)</td><td colspan=\"10\">Details of brought forward loss or depreciation allowance, in the following manner, to the extent available:</td></tr><tr><td>Serial No</td><td>Assessment Year</td><td>Nature of loss / Depreciation allowance</td><td>Amount as returned</td><td>All losses/allowances not allowed under section 115BAA/115BAC/115BAD</td><td>Amount as adjusted by withdrawal of additional depreciation on account of opting for taxation under section 115BAC/115BAD</td><td colspan=\"2\">Amount as assessed (give reference to relevant order)</td><td colspan=\"2\">Remarks</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Amount</td><td>Order U/S and date</td><td colspan=\"2\"></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td></tr><tr><td>b)</td><td colspan=\"5\">Whether a change in shareholding of the company has taken place in the previous year due to which the losses incurred prior to the previous year cannot be allowed to be carried forward in terms of section 79.</td><td colspan=\"5\">NA</td></tr><tr><td>c)</td><td colspan=\"5\">Whether the assesse has incurred any speculation loss referred to in section 73 during the previous year, if yes, please furnish the details of the same.</td><td colspan=\"5\">No</td></tr><tr><td>d)</td><td colspan=\"5\">Whether the assesse has incurred any loss referred to in section 73A in respect of any specified business during the previous year, if yes, please furnish details of the same.</td><td colspan=\"5\">No</td></tr><tr><td>e)</td><td colspan=\"5\">In case of a company, please state that whether the company is deemed to be carrying on a speculation business as referred in explanation to section 73, if yes, please furnish the details of speculation loss if any incurred during the previous year.</td><td colspan=\"5\">NA</td></tr><tr><td rowspan=\"2\">33</td><td colspan=\"5\">Section-wise details of deductions, if any, admissible under Chapter VIA or Chapter III (Section 10A, Section 10AA).</td><td colspan=\"5\"></td></tr><tr><td colspan=\"4\">Section</td><td colspan=\"6\">Amount</td></tr><tr><td colspan=\"5\">80C</td><td colspan=\"6\">101125</td></tr><tr><td colspan=\"5\">80TTA</td><td colspan=\"6\">10000</td></tr><tr><td rowspan=\"5\">34</td><td>a)</td><td colspan=\"4\">Whether the assessee is required to deduct or collect tax as per the provisions of Chapter XVII-B or Chapter XVII-BB, if yes please furnish:</td><td colspan=\"5\">Yes</td></tr><tr><td>Tax deduction and collection Account Number (TAN)</td><td>Section</td><td>Nature of payment</td><td>Total amount of payment or receipt of the nature specified in column (3)</td><td>Total amount on which tax was required to be deducted or collected out of (4)</td><td>Total amount on which tax was deducted or collected at specified rate out of (5)</td><td>Amount of tax deducted or collected out of (6)</td><td>Total amount on which tax was deducted or collected at less than specified rate out of (7)</td><td>Amount of tax deducted or collected on (8)</td><td>Amount of tax deducted or collected not deposited to the credit of the Central Government (out of (6) and (8)</td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>SHLD0505 3G</td><td>194C</td><td>Payments to contractors</td><td>273806</td><td>270806</td><td>270806</td><td>2708</td><td>0</td><td>0</td><td>0</td></tr><tr><td>SHLD0505 3G</td><td>194J</td><td>Fees for professional or technical services</td><td>110000</td><td>110000</td><td>110000</td><td>11000</td><td>0</td><td>0</td><td>0</td></tr><tr><td rowspan=\"3\">b)</td><td colspan=\"5\">Whether the assesse is required to furnish the statement of tax deducted or tax collected, if yes please furnish the details</td><td colspan=\"5\">Yes</td></tr><tr><td>Tax deduction and collection Account Number (TAN)</td><td>Type of Form</td><td>Due date for furnishing</td><td>Date of furnishing, If furnished</td><td>Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported</td><td>Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported</td><td colspan=\"4\">If not, please furnish list of details/transactions which are not reported</td></tr><tr><td>SHLD05053G</td><td>26Q</td><td>30-Nov-2022</td><td>11-Oct-2012</td><td>Yes</td><td></td><td colspan=\"4\"></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "a)"
+     },
+     {
+      "colspan": 10,
+      "rowspan": 1,
+      "text": "Details of brought forward loss or depreciation allowance, in the following manner, to the extent available:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Serial No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assessment Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of loss / Depreciation allowance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount as returned"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "All losses/allowances not allowed under section 115BAA/115BAC/115BAD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount as adjusted by withdrawal of additional depreciation on account of opting for taxation under section 115BAC/115BAD"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount as assessed (give reference to relevant order)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order U/S and date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether a change in shareholding of the company has taken place in the previous year due to which the losses incurred prior to the previous year cannot be allowed to be carried forward in terms of section 79."
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether the assesse has incurred any speculation loss referred to in section 73 during the previous year, if yes, please furnish the details of the same."
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "d)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether the assesse has incurred any loss referred to in section 73A in respect of any specified business during the previous year, if yes, please furnish details of the same."
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "e)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "In case of a company, please state that whether the company is deemed to be carrying on a speculation business as referred in explanation to section 73, if yes, please furnish the details of speculation loss if any incurred during the previous year."
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "33"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Section-wise details of deductions, if any, admissible under Chapter VIA or Chapter III (Section 10A, Section 10AA)."
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "80C"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "101125"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "80TTA"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "10000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Whether the assessee is required to deduct or collect tax as per the provisions of Chapter XVII-B or Chapter XVII-BB, if yes please furnish:"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax deduction and collection Account Number (TAN)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total amount of payment or receipt of the nature specified in column (3)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total amount on which tax was required to be deducted or collected out of (4)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total amount on which tax was deducted or collected at specified rate out of (5)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of tax deducted or collected out of (6)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total amount on which tax was deducted or collected at less than specified rate out of (7)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of tax deducted or collected on (8)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of tax deducted or collected not deposited to the credit of the Central Government (out of (6) and (8)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLD0505 3G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payments to contractors"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "273806"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "270806"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "270806"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2708"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLD0505 3G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194J"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fees for professional or technical services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "110000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "110000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "110000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "b)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether the assesse is required to furnish the statement of tax deducted or tax collected, if yes please furnish the details"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax deduction and collection Account Number (TAN)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Form"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Due date for furnishing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of furnishing, If furnished"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "If not, please furnish list of details/transactions which are not reported"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLD05053G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26Q"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30-Nov-2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11-Oct-2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "SOUTHERN CALIFORNIA\na) | Details of brought forward loss or depreciation allowance, in the following manner, to the extent available:\nSerial No | Assessment Year | Nature of loss / Depreciation allowance | Amount as returned | All losses/allowances not allowed under section 115BAA/115BAC/115BAD | Amount as adjusted by withdrawal of additional depreciation on account of opting for taxation under section 115BAC/115BAD | Amount as assessed (give reference to relevant order) | Remarks\n |  |  |  |  |  | Amount | Order U/S and date | \n |  |  |  |  |  |  |  | \nb) | Whether a change in shareholding of the company has taken place in the previous year due to which the losses incurred prior to the previous year cannot be allowed to be carried forward in terms of section 79. | NA\nc) | Whether the assesse has incurred any speculation loss referred to in section 73 during the previous year, if yes, please furnish the details of the same. | No\nd) | Whether the assesse has incurred any loss referred to in section 73A in respect of any specified business during the previous year, if yes, please furnish details of the same. | No\ne) | In case of a company, please state that whether the company is deemed to be carrying on a speculation business as referred in explanation to section 73, if yes, please furnish the details of speculation loss if any incurred during the previous year. | NA\n33 | Section-wise details of deductions, if any, admissible under Chapter VIA or Chapter III (Section 10A, Section 10AA). | \nSection | Amount\n80C | 101125\n80TTA | 10000\n34 | a) | Whether the assessee is required to deduct or collect tax as per the provisions of Chapter XVII-B or Chapter XVII-BB, if yes please furnish: | Yes\nTax deduction and collection Account Number (TAN) | Section | Nature of payment | Total amount of payment or receipt of the nature specified in column (3) | Total amount on which tax was required to be deducted or collected out of (4) | Total amount on which tax was deducted or collected at specified rate out of (5) | Amount of tax deducted or collected out of (6) | Total amount on which tax was deducted or collected at less than specified rate out of (7) | Amount of tax deducted or collected on (8) | Amount of tax deducted or collected not deposited to the credit of the Central Government (out of (6) and (8)\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\nSHLD0505 3G | 194C | Payments to contractors | 273806 | 270806 | 270806 | 2708 | 0 | 0 | 0\nSHLD0505 3G | 194J | Fees for professional or technical services | 110000 | 110000 | 110000 | 11000 | 0 | 0 | 0\nb) | Whether the assesse is required to furnish the statement of tax deducted or tax collected, if yes please furnish the details | Yes\nTax deduction and collection Account Number (TAN) | Type of Form | Due date for furnishing | Date of furnishing, If furnished | Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported | Whether the statement of tax deducted or collected contains information about all transactions which are required to be reported | If not, please furnish list of details/transactions which are not reported\nSHLD05053G | 26Q | 30-Nov-2022 | 11-Oct-2012 | Yes |  | \nScanned with CamScanner"
+}

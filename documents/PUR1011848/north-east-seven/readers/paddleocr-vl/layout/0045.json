@@ -1,0 +1,369 @@
+{
+ "answer_key": "b63a7359a9648af79559cc1d00300e7724ccf29452cac0de03bfbedd9789a9c2",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    97.44,
+    88.56,
+    506.88,
+    135.6
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "8. A State wise list of ESI Dispensaries is available on our website www.esic.nic.in under the link Directories which can be downloaded. It is requested that publicity may be given about the Employees' State Insurance Dispensaries to enable your employees to choose their E.S.I. Dispensaries"
+  },
+  {
+   "bbox": [
+    98.16,
+    139.44,
+    507.36,
+    174.72
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "9. The Corporation officials would be pleased to give all necessary and possible guidance to you in discharging your duties and obligations under the ESI Act, 1948 and I am confident of prompt and timely compliance under the provisions of the ESI Act and Regulations on your part."
+  },
+  {
+   "bbox": [
+    98.88,
+    178.8,
+    413.28,
+    191.52
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "10. All the Branches of State Bank of India are authorized to accept the ESI Contribution."
+  },
+  {
+   "bbox": [
+    98.88,
+    195.84,
+    507.36,
+    230.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "11. The brochures/leaflets containing benefits available under the scheme and obligation of the employer etc are available on our website www.eslc.nic.in under the link Publications which may be downloaded for wide publicity for the smooth functioning of the Scheme."
+  },
+  {
+   "bbox": [
+    98.88,
+    235.68,
+    355.44,
+    246.48
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "12. Please indicate your Code No. on all correspondences to avoid delay"
+  },
+  {
+   "bbox": [
+    99.12,
+    252.24,
+    399.84,
+    264.0
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "13. This is a computer generated letter and does not require any signature."
+  },
+  {
+   "bbox": [
+    411.36,
+    272.88,
+    475.2,
+    284.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Yours faithfully,"
+  },
+  {
+   "bbox": [
+    98.4,
+    303.36,
+    181.92,
+    313.68
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "End : As state above"
+  },
+  {
+   "bbox": [
+    406.08,
+    295.44,
+    480.0,
+    306.24
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Asst./Dy. Director"
+  },
+  {
+   "bbox": [
+    98.88,
+    320.64,
+    263.04,
+    331.44
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Copy for information and necessary action to:"
+  },
+  {
+   "bbox": [
+    110.4,
+    336.0,
+    316.08,
+    347.76
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Name of the principal employer : SINOO BORUAH"
+  },
+  {
+   "bbox": [
+    110.64,
+    360.0,
+    177.36,
+    370.08
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "No. of employees"
+  },
+  {
+   "bbox": [
+    266.4,
+    360.0,
+    278.64,
+    368.16
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "16"
+  },
+  {
+   "bbox": [
+    99.84,
+    382.56,
+    415.44,
+    394.56
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "ESURE - TO INSURE ALL ELIGIBLE WORKERS WITH ESI FOR TOTAL SOCIAL SECURITY"
+  },
+  {
+   "bbox": [
+    279.36,
+    510.96,
+    432.96,
+    553.92
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "North East Seven Sisters Const. Co\nAuthorised Signatory"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "86836bf14b9bd7352e26846f25c82ebf26a35959b7e17d246bfa226a296c3526",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    97.44,
+    88.56,
+    506.88,
+    135.6
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    98.16,
+    139.44,
+    507.36,
+    174.72
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    98.88,
+    178.8,
+    413.28,
+    191.52
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    98.88,
+    195.84,
+    507.36,
+    230.64
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    98.88,
+    235.68,
+    355.44,
+    246.48
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    99.12,
+    252.24,
+    399.84,
+    264.0
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    411.36,
+    272.88,
+    475.2,
+    284.16
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    98.4,
+    303.36,
+    181.92,
+    313.68
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    406.08,
+    295.44,
+    480.0,
+    306.24
+   ],
+   "label": "text",
+   "score": 0.949
+  },
+  {
+   "bbox": [
+    98.88,
+    320.64,
+    263.04,
+    331.44
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    110.4,
+    336.0,
+    316.08,
+    347.76
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    110.64,
+    360.0,
+    177.36,
+    370.08
+   ],
+   "label": "text",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    266.4,
+    360.0,
+    278.64,
+    368.16
+   ],
+   "label": "text",
+   "score": 0.865
+  },
+  {
+   "bbox": [
+    99.84,
+    382.56,
+    415.44,
+    394.56
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    279.36,
+    510.96,
+    432.96,
+    553.92
+   ],
+   "label": "text",
+   "score": 0.951
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 45,
+ "page_id": "0c73f69a697c5f2a-p0045",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "8. A State wise list of ESI Dispensaries is available on our website www.esic.nic.in under the link Directories which can be downloaded. It is requested that publicity may be given about the Employees' State Insurance Dispensaries to enable your employees to choose their E.S.I. Dispensaries\n9. The Corporation officials would be pleased to give all necessary and possible guidance to you in discharging your duties and obligations under the ESI Act, 1948 and I am confident of prompt and timely compliance under the provisions of the ESI Act and Regulations on your part.\n10. All the Branches of State Bank of India are authorized to accept the ESI Contribution.\n11. The brochures/leaflets containing benefits available under the scheme and obligation of the employer etc are available on our website www.eslc.nic.in under the link Publications which may be downloaded for wide publicity for the smooth functioning of the Scheme.\n12. Please indicate your Code No. on all correspondences to avoid delay\n13. This is a computer generated letter and does not require any signature.\nYours faithfully,\nEnd : As state above\nAsst./Dy. Director\nCopy for information and necessary action to:\nName of the principal employer : SINOO BORUAH\nNo. of employees\n16\nESURE - TO INSURE ALL ELIGIBLE WORKERS WITH ESI FOR TOTAL SOCIAL SECURITY\nNorth East Seven Sisters Const. Co\nAuthorised Signatory"
+}

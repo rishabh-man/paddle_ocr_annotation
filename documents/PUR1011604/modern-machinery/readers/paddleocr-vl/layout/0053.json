@@ -1,0 +1,422 @@
+{
+ "answer_key": "4beafd3115ca88200382a74c26814914c5f07e8bbc0731a6a6cb31a669b08c01",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    249.04,
+    95.02,
+    345.24,
+    139.41
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]"
+  },
+  {
+   "bbox": [
+    239.92,
+    160.53,
+    354.36,
+    174.69
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Registration Certificate"
+  },
+  {
+   "bbox": [
+    58.78,
+    193.64,
+    248.08,
+    207.08
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Registration Number : 19AAEFM9702F1Z8"
+  },
+  {
+   "bbox": [
+    34.55,
+    671.87,
+    548.94,
+    685.31
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "This is a system generated digitally signed Registration Certificate issued based on the deemed approval of application on 01/07/2017 ."
+  },
+  {
+   "bbox": [
+    277.83,
+    16.32,
+    314.77,
+    74.15
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    279.27,
+    71.75,
+    314.29,
+    80.14
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "सत्यमेव जयते"
+  },
+  {
+   "bbox": [
+    59.98,
+    219.08,
+    533.82,
+    631.08
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "1. | Legal Name | MODERN MACHINERY MART\n2. | Trade Name, if any | MODERN MACHINERY MART\n3. | Constitution of Business | Partnership\n4. | Address of Principal Place of Business | 3rd floor, 18, NETAJI SUBHAS ROAD, KOLKATA, Kolkata, West Bengal, 700001\n5. | Date of Liability | 01/07/2017\n6. | Period of Validity | From | 01/07/2017 | To | NA\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority | \nSignature\nName | \nDesignation | \nJurisdictional Office | \n9. Date of issue of Certificate | 17/07/2018"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "90ea803628651c0a76d09f39a757eaf3f0e9d6a533620b806d49f60acf5b91a0",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    277.83,
+    16.32,
+    314.77,
+    74.15
+   ],
+   "label": "header_image",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    279.27,
+    71.75,
+    314.29,
+    80.14
+   ],
+   "label": "header",
+   "score": 0.5
+  },
+  {
+   "bbox": [
+    249.04,
+    95.02,
+    345.24,
+    139.41
+   ],
+   "label": "doc_title",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    239.92,
+    160.53,
+    354.36,
+    174.69
+   ],
+   "label": "paragraph_title",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    58.78,
+    193.64,
+    248.08,
+    207.08
+   ],
+   "label": "text",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    59.98,
+    219.08,
+    533.82,
+    631.08
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    400.67,
+    374.81,
+    450.81,
+    426.88
+   ],
+   "label": "image",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    34.55,
+    671.87,
+    548.94,
+    685.31
+   ],
+   "label": "text",
+   "score": 0.756
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 53,
+ "page_id": "7605d34cd44d7082-p0053",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    59.98,
+    219.08,
+    533.82,
+    631.08
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>1.</td><td>Legal Name</td><td colspan=\"4\">MODERN MACHINERY MART</td></tr><tr><td>2.</td><td>Trade Name, if any</td><td colspan=\"4\">MODERN MACHINERY MART</td></tr><tr><td>3.</td><td>Constitution of Business</td><td colspan=\"4\">Partnership</td></tr><tr><td>4.</td><td>Address of Principal Place of Business</td><td colspan=\"4\">3rd floor, 18, NETAJI SUBHAS ROAD, KOLKATA, Kolkata, West Bengal, 700001</td></tr><tr><td>5.</td><td>Date of Liability</td><td colspan=\"4\">01/07/2017</td></tr><tr><td>6.</td><td>Period of Validity</td><td>From</td><td>01/07/2017</td><td>To</td><td>NA</td></tr><tr><td>7.</td><td>Type of Registration</td><td colspan=\"4\">Regular</td></tr><tr><td>8.</td><td>Particulars of Approving Authority</td><td colspan=\"4\"></td></tr><tr><td colspan=\"6\">Signature</td></tr><tr><td colspan=\"2\">Name</td><td colspan=\"4\"></td></tr><tr><td colspan=\"2\">Designation</td><td colspan=\"4\"></td></tr><tr><td colspan=\"2\">Jurisdictional Office</td><td colspan=\"4\"></td></tr><tr><td colspan=\"2\">9. Date of issue of Certificate</td><td colspan=\"4\">17/07/2018</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Legal Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade Name, if any"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution of Business"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Partnership"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address of Principal Place of Business"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "3rd floor, 18, NETAJI SUBHAS ROAD, KOLKATA, Kolkata, West Bengal, 700001"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Liability"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "01/07/2017"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Period of Validity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "From"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01/07/2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Registration"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Regular"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars of Approving Authority"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Signature"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Designation"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Jurisdictional Office"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "9. Date of issue of Certificate"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "17/07/2018"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]\nRegistration Certificate\nRegistration Number : 19AAEFM9702F1Z8\nThis is a system generated digitally signed Registration Certificate issued based on the deemed approval of application on 01/07/2017 .\n\nसत्यमेव जयते\n1. | Legal Name | MODERN MACHINERY MART\n2. | Trade Name, if any | MODERN MACHINERY MART\n3. | Constitution of Business | Partnership\n4. | Address of Principal Place of Business | 3rd floor, 18, NETAJI SUBHAS ROAD, KOLKATA, Kolkata, West Bengal, 700001\n5. | Date of Liability | 01/07/2017\n6. | Period of Validity | From | 01/07/2017 | To | NA\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority | \nSignature\nName | \nDesignation | \nJurisdictional Office | \n9. Date of issue of Certificate | 17/07/2018"
+}

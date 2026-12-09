@@ -1,0 +1,448 @@
+{
+ "answer_key": "93b76b3cf2c3cebcff5f03ab71dd0a7c23172dd7c9fdd9c5e673c4f88a59136d",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    56.4,
+    703.34,
+    115.92,
+    714.62
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "# Attach copy"
+  },
+  {
+   "bbox": [
+    64.08,
+    28.56,
+    387.36,
+    61.43
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604"
+  },
+  {
+   "bbox": [
+    471.6,
+    58.55,
+    532.56,
+    72.23
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 2"
+  },
+  {
+   "bbox": [
+    254.4,
+    71.51,
+    330.24,
+    86.15
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bidder Details"
+  },
+  {
+   "bbox": [
+    59.04,
+    93.59,
+    553.92,
+    702.38
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Name of the Bidder | MODERN MACHINERY MART\nAddress- Registered Office (& website, if available) | 18, Netaji Subhas Road Kolkata PIN: 70000 1\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | -SAME - PIN:\nContact Person for bid | Name & designation: A.K. Damani - Partner S.M. Damani - Partner Email ID: mm_mart@rediffmail.com Mobile: 9831713982 / 9830145540\nNature of Business | Manufacturing\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Partnership\nNRL Vendor Code | (if available)\nPAN | (mandatory #) AAEFM9702F\nGSTN | (if registered #) 19AAEFM9702F128\nCIN | (if available #)\nPF regn. | (if registered #)\nESIC regn. | (if registered #)\nBANK A/C & IFSC | (##) ALREDAY SUBMITTED\nUDYAM (MSME) | No. : (if available #) Micro ☐ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: Partner Date: 23/05/2026 Place: Kolkale"
+  },
+  {
+   "bbox": [
+    55.92,
+    707.66,
+    192.72,
+    728.78
+   ],
+   "id": "p006",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "## Attach copy\n## Attach cancelled cheque copy"
+  },
+  {
+   "bbox": [
+    427.92,
+    786.37,
+    569.76,
+    799.09
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 18 of 76"
+  },
+  {
+   "bbox": [
+    21.12,
+    789.01,
+    60.48,
+    800.77
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "9d1fa4fe5dbfe92a7e1b91741bed3e9cbd171031a2f5216a5e0d448836ab4f15",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    64.8,
+    30.48,
+    109.44,
+    43.19
+   ],
+   "label": "header",
+   "score": 0.428
+  },
+  {
+   "bbox": [
+    135.12,
+    29.04,
+    388.32,
+    44.15
+   ],
+   "label": "header",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    64.08,
+    28.56,
+    387.36,
+    61.43
+   ],
+   "label": "header",
+   "score": 0.715
+  },
+  {
+   "bbox": [
+    64.08,
+    43.91,
+    204.72,
+    58.55
+   ],
+   "label": "header",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    471.6,
+    58.55,
+    532.56,
+    72.23
+   ],
+   "label": "header",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    254.4,
+    71.51,
+    330.24,
+    86.15
+   ],
+   "label": "figure_title",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    59.04,
+    93.59,
+    553.92,
+    702.38
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    426.48,
+    596.08,
+    509.52,
+    672.38
+   ],
+   "label": "image",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    56.4,
+    703.34,
+    115.92,
+    714.62
+   ],
+   "label": "text",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    55.92,
+    707.66,
+    192.72,
+    728.78
+   ],
+   "label": "vision_footnote",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    21.12,
+    789.01,
+    60.48,
+    800.77
+   ],
+   "label": "footer",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    427.92,
+    786.37,
+    569.76,
+    799.09
+   ],
+   "label": "footer",
+   "score": 0.951
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 33,
+ "page_id": "7605d34cd44d7082-p0033",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    59.04,
+    93.59,
+    553.92,
+    702.38
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Name of the Bidder</td><td>MODERN MACHINERY MART</td></tr><tr><td>Address- Registered Office (&amp; website, if available)</td><td>18, Netaji Subhas Road Kolkata PIN: 70000 1</td></tr><tr><td>Address- Place of business (Office from where GST invoice will be raised if different from above)</td><td>-SAME - PIN:</td></tr><tr><td>Contact Person for bid</td><td>Name &amp; designation: A.K. Damani - Partner S.M. Damani - Partner Email ID: mm_mart@rediffmail.com Mobile: 9831713982 / 9830145540</td></tr><tr><td>Nature of Business</td><td>Manufacturing</td></tr><tr><td>Constitution / Legal status</td><td>(Prop. / Co./PSU/Govt etc.) Partnership</td></tr><tr><td>NRL Vendor Code</td><td>(if available)</td></tr><tr><td>PAN</td><td>(mandatory #) AAEFM9702F</td></tr><tr><td>GSTN</td><td>(if registered #) 19AAEFM9702F128</td></tr><tr><td>CIN</td><td>(if available #)</td></tr><tr><td>PF regn.</td><td>(if registered #)</td></tr><tr><td>ESIC regn.</td><td>(if registered #)</td></tr><tr><td>BANK A/C &amp; IFSC</td><td>(##) ALREDAY SUBMITTED</td></tr><tr><td>UDYAM (MSME)</td><td>No. : (if available #) Micro ☐ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐</td></tr><tr><td>Authorised Signatory / Attorney</td><td>Name &amp; designation: Partner Date: 23/05/2026 Place: Kolkale <img src=\"imgs/img_in_image_box_1777_2484_2123_2802.jpg\" alt=\"Image\"\" /></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Bidder"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MODERN MACHINERY MART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Registered Office (& website, if available)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18, Netaji Subhas Road Kolkata PIN: 70000 1"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Place of business (Office from where GST invoice will be raised if different from above)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-SAME - PIN:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person for bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: A.K. Damani - Partner S.M. Damani - Partner Email ID: mm_mart@rediffmail.com Mobile: 9831713982 / 9830145540"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution / Legal status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Prop. / Co./PSU/Govt etc.) Partnership"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL Vendor Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(mandatory #) AAEFM9702F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #) 19AAEFM9702F128"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESIC regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BANK A/C & IFSC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(##) ALREDAY SUBMITTED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM (MSME)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. : (if available #) Micro ☐ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Authorised Signatory / Attorney"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: Partner Date: 23/05/2026 Place: Kolkale"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "# Attach copy\nJob Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1011604\nAnnexure 2\nBidder Details\nName of the Bidder | MODERN MACHINERY MART\nAddress- Registered Office (& website, if available) | 18, Netaji Subhas Road Kolkata PIN: 70000 1\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | -SAME - PIN:\nContact Person for bid | Name & designation: A.K. Damani - Partner S.M. Damani - Partner Email ID: mm_mart@rediffmail.com Mobile: 9831713982 / 9830145540\nNature of Business | Manufacturing\nConstitution / Legal status | (Prop. / Co./PSU/Govt etc.) Partnership\nNRL Vendor Code | (if available)\nPAN | (mandatory #) AAEFM9702F\nGSTN | (if registered #) 19AAEFM9702F128\nCIN | (if available #)\nPF regn. | (if registered #)\nESIC regn. | (if registered #)\nBANK A/C & IFSC | (##) ALREDAY SUBMITTED\nUDYAM (MSME) | No. : (if available #) Micro ☐ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: Partner Date: 23/05/2026 Place: Kolkale\n## Attach copy\n## Attach cancelled cheque copy\nTender: PUR1011604 Page 18 of 76\nSys. Gen."
+}

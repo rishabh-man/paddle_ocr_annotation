@@ -1,0 +1,512 @@
+{
+ "answer_key": "73f1d06d4bf9bea9280d4d6b9d52738cc4ca2a96354128880c08c9448254c35e",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    501.6,
+    85.2,
+    572.64,
+    98.64
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure 1.1"
+  },
+  {
+   "bbox": [
+    234.72,
+    97.92,
+    403.92,
+    111.6
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Checklist For Submission Of Bids"
+  },
+  {
+   "bbox": [
+    37.92,
+    123.36,
+    543.84,
+    164.88
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Following documents should be submitted with bids. Bidders are requested to fill this checklist and also to ensure that the applicable details/ documents as mentioned below have been furnished. Please tick ( ) the box for the documents to be enclosed with the bid."
+  },
+  {
+   "bbox": [
+    19.92,
+    631.2,
+    140.88,
+    657.6
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    20.4,
+    684.72,
+    249.84,
+    745.44
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": ""
+  },
+  {
+   "bbox": [
+    496.32,
+    3.84,
+    578.4,
+    69.36
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.48,
+    26.64,
+    130.32,
+    77.76
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.52,
+    53.28,
+    242.4,
+    78.48
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    35.76,
+    183.36,
+    590.88,
+    605.04
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid. | ✓\n2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable. | ✓ EMD\n3. Full set of the tender document with every page duly filled, sealed & signed. | ✓\n4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC. | ✓\n5. Copy of Audited Trading and profit & loss accounts or certificate from CA as proof of turnover to meet the PQC. | ✓\n6. Other certificates/license/proof as stipulated in the PQC requirements (if any) | ✓\n7. Copy of VALID GST Registration Certificate / Number | ✓\n8. Copy of PAN Card | ✓\n9. Copy of PF Registration Certificate | ✓\n10. Copy of ESI Registration Certificate | ✓\n11. Category of MSE registration (UDYAM registration certificate to be submitted) - if applicable | Not Applicable\n12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any) | ✓\n1. Following documents in your letterhead duly signed sealed by authorized signatory: - • Compliance to Tender (Annexure 11), • GST Indemnity Bond cum Undertaking (Annexure 10) • Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) • Declaration of non-applicability of DMISP Policy (Annexure 5.2) | ✓ Annexure 5.2 Not Applicable.\n14. Integrity Pact Document duly signed & sealed (if applicable) | ✓"
+  },
+  {
+   "bbox": [
+    174.24,
+    638.64,
+    241.92,
+    686.64
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.12,
+    755.28,
+    506.88,
+    777.6
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "84ff53c17d8fcb34b1771e68384b8027432c2b569c1cf5c2fd25a8e020db994c",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.48,
+    26.64,
+    130.32,
+    77.76
+   ],
+   "label": "header",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    155.52,
+    53.28,
+    242.4,
+    78.48
+   ],
+   "label": "header",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    496.32,
+    3.84,
+    578.4,
+    69.36
+   ],
+   "label": "header_image",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    501.6,
+    85.2,
+    572.64,
+    98.64
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    234.72,
+    97.92,
+    403.92,
+    111.6
+   ],
+   "label": "paragraph_title",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    37.92,
+    123.36,
+    543.84,
+    164.88
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    35.76,
+    183.36,
+    590.88,
+    605.04
+   ],
+   "label": "table",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    19.92,
+    631.2,
+    140.88,
+    657.6
+   ],
+   "label": "text",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    174.24,
+    638.64,
+    241.92,
+    686.64
+   ],
+   "label": "image",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    20.64,
+    682.8,
+    121.2,
+    695.76
+   ],
+   "label": "text",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    20.4,
+    684.72,
+    249.84,
+    745.44
+   ],
+   "label": "text",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    20.88,
+    708.72,
+    162.48,
+    721.44
+   ],
+   "label": "text",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    20.88,
+    721.92,
+    175.2,
+    734.88
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    21.12,
+    735.12,
+    108.96,
+    747.36
+   ],
+   "label": "text",
+   "score": 0.546
+  },
+  {
+   "bbox": [
+    45.36,
+    755.28,
+    393.84,
+    765.6
+   ],
+   "label": "footer",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    45.12,
+    755.28,
+    506.88,
+    777.6
+   ],
+   "label": "footer",
+   "score": 0.9
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 207,
+ "page_id": "c5fbca510b61714a-p0207",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    35.76,
+    183.36,
+    590.88,
+    605.04
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid.</td><td>✓</td></tr><tr><td>2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable.</td><td>✓ EMD</td></tr><tr><td>3. Full set of the tender document with every page duly filled, sealed &amp; signed.</td><td>✓</td></tr><tr><td>4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC.</td><td>✓</td></tr><tr><td>5. Copy of Audited Trading and profit &amp; loss accounts or certificate from CA as proof of turnover to meet the PQC.</td><td>✓</td></tr><tr><td>6. Other certificates/license/proof as stipulated in the PQC requirements (if any)</td><td>✓</td></tr><tr><td>7. Copy of VALID GST Registration Certificate / Number</td><td>✓</td></tr><tr><td>8. Copy of PAN Card</td><td>✓</td></tr><tr><td>9. Copy of PF Registration Certificate</td><td>✓</td></tr><tr><td>10. Copy of ESI Registration Certificate</td><td>✓</td></tr><tr><td>11. Category of MSE registration (UDYAM registration certificate to be submitted) - if applicable</td><td>Not Applicable</td></tr><tr><td>12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any)</td><td>✓</td></tr><tr><td>1. Following documents in your letterhead duly signed sealed by authorized signatory: - • Compliance to Tender (Annexure 11), • GST Indemnity Bond cum Undertaking (Annexure 10) • Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) • Declaration of non-applicability of DMISP Policy (Annexure 5.2)</td><td>✓ Annexure 5.2 Not Applicable.</td></tr><tr><td>14. Integrity Pact Document duly signed &amp; sealed (if applicable)</td><td>✓</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓ EMD"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3. Full set of the tender document with every page duly filled, sealed & signed."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5. Copy of Audited Trading and profit & loss accounts or certificate from CA as proof of turnover to meet the PQC."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6. Other certificates/license/proof as stipulated in the PQC requirements (if any)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7. Copy of VALID GST Registration Certificate / Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8. Copy of PAN Card"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9. Copy of PF Registration Certificate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10. Copy of ESI Registration Certificate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11. Category of MSE registration (UDYAM registration certificate to be submitted) - if applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Not Applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1. Following documents in your letterhead duly signed sealed by authorized signatory: - • Compliance to Tender (Annexure 11), • GST Indemnity Bond cum Undertaking (Annexure 10) • Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) • Declaration of non-applicability of DMISP Policy (Annexure 5.2)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓ Annexure 5.2 Not Applicable."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14. Integrity Pact Document duly signed & sealed (if applicable)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "✓"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure 1.1\nChecklist For Submission Of Bids\nFollowing documents should be submitted with bids. Bidders are requested to fill this checklist and also to ensure that the applicable details/ documents as mentioned below have been furnished. Please tick ( ) the box for the documents to be enclosed with the bid.\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\n1. Power of Attorney “or” Proprietorship Certificate/Proof in the name of the signatory of the bid. | ✓\n2. Earnest Money Deposit (EMD) / MSE Certificate, as applicable. | ✓ EMD\n3. Full set of the tender document with every page duly filled, sealed & signed. | ✓\n4. Copy(ies) of work order(s) and corresponding completion certificate(s) or any other relevant documents in support of past experience(s) to clearly meet the PQC. | ✓\n5. Copy of Audited Trading and profit & loss accounts or certificate from CA as proof of turnover to meet the PQC. | ✓\n6. Other certificates/license/proof as stipulated in the PQC requirements (if any) | ✓\n7. Copy of VALID GST Registration Certificate / Number | ✓\n8. Copy of PAN Card | ✓\n9. Copy of PF Registration Certificate | ✓\n10. Copy of ESI Registration Certificate | ✓\n11. Category of MSE registration (UDYAM registration certificate to be submitted) - if applicable | Not Applicable\n12. Any other certificates, licenses, etc. as sought in the PQC or SCC (if any) | ✓\n1. Following documents in your letterhead duly signed sealed by authorized signatory: - • Compliance to Tender (Annexure 11), • GST Indemnity Bond cum Undertaking (Annexure 10) • Certificate of Compliance to policy regarding sharing of land border with India (Annexure 6.1) • Declaration of non-applicability of DMISP Policy (Annexure 5.2) | ✓ Annexure 5.2 Not Applicable.\n14. Integrity Pact Document duly signed & sealed (if applicable) | ✓\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

@@ -1,0 +1,546 @@
+{
+ "answer_key": "265c4b08d7d3ecef19c250b87c22f2ab6c0168332fb68face0eeab42242ed702",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    112.04,
+    67.67,
+    401.86,
+    85.18
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT"
+  },
+  {
+   "bbox": [
+    43.19,
+    33.83,
+    282.15,
+    58.07
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "Acknowledgement Number:272055780261025"
+  },
+  {
+   "bbox": [
+    408.1,
+    42.47,
+    547.26,
+    55.19
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "Date of filing : 26-Oct-2025"
+  },
+  {
+   "bbox": [
+    43.43,
+    73.19,
+    559.25,
+    699.23
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "PAN | AGFPD5109G\nName | DIPAK KUMAR DEKA\nAddress | X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA, GOLAGHAT,GOLAGHAT, 04-Assam, 91-India, 785613\nStatus | Individual | Form Number | ITR-3\nFiled u/s | 139(1)- On or Before due date | e-Filing Acknowledgement Number | 272055780261025\nTaxable Income and Tax Details | Current Year business loss, If any | 1 | 0\nTotal Income | 1A | 69,20,620\nBook Profit under MAT, where applicable | 2 | 0\nAdjusted Total Income under AMT, | 3 | 0\nNet tax payable | 4 | 20,20,517\nInterest and Fee Payable | 5 | 1,12,929\nTotal tax, Interest and Fee payable | 6 | 21,33,446\nTaxes Paid | 7 | 21,33,446\n(+) Tax Payable /(-) Refundable (6 | 8 | 0\nAccreted Income and Tax Detail | Accreted Income as per section 11 | 9 | 0\nAdditional Tax payable u/s 115TD | 10 | 0\nInterest payable u/s 115TE | 11 | 0\nAdditional Tax and interest payable | 12 | 0\nTax and interest paid | 13 | 0\n(+) Tax Payable /(-) Refundable (12-13) | 14 | (+) 0\nIncome Tax Return electronically transmitted on 26-Oct-2025 12:49:59 from IP address 103.206.200.168 and verified by DIPAK KUMAR DEKA having PAN AGFPD5109G on 26-Oct-2025 using paper ITR-Verification Form /Electronic Verification Code EN8185U13I generated through Aadhaar OTP mode\nSystem Generated Barcode/QR Code | AGFPD5109G03272055780261025f0651832f6d375dce35e4b9652a6003b085f096a"
+  },
+  {
+   "bbox": [
+    171.54,
+    698.75,
+    444.57,
+    710.27
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "DO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "7d458f945f8d512413491d52a31e3bfa09e6cfc73c59ba27e1f3c628f9d5f17c",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    43.19,
+    33.83,
+    282.15,
+    58.07
+   ],
+   "label": "header",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    408.1,
+    42.47,
+    547.26,
+    55.19
+   ],
+   "label": "header",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    112.04,
+    67.67,
+    401.86,
+    85.18
+   ],
+   "label": "doc_title",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    43.43,
+    73.19,
+    559.25,
+    699.23
+   ],
+   "label": "table",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    216.89,
+    302.58,
+    391.79,
+    495.75
+   ],
+   "label": "seal",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    208.97,
+    641.64,
+    368.76,
+    676.43
+   ],
+   "label": "image",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    171.54,
+    698.75,
+    444.57,
+    710.27
+   ],
+   "label": "footer",
+   "score": 0.622
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 71,
+ "page_id": "85999b0380b67fee-p0071",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    43.43,
+    73.19,
+    559.25,
+    699.23
+   ],
+   "block": "p004",
+   "html": "<table><tr><td colspan=\"2\">PAN</td><td colspan=\"4\">AGFPD5109G</td></tr><tr><td colspan=\"2\">Name</td><td colspan=\"4\">DIPAK KUMAR DEKA</td></tr><tr><td colspan=\"2\">Address</td><td colspan=\"4\">X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA, GOLAGHAT,GOLAGHAT, 04-Assam, 91-India, 785613</td></tr><tr><td colspan=\"2\">Status</td><td>Individual</td><td colspan=\"2\">Form Number</td><td>ITR-3</td></tr><tr><td colspan=\"2\">Filed u/s</td><td>139(1)- On or Before due date</td><td colspan=\"2\">e-Filing Acknowledgement Number</td><td>272055780261025</td></tr><tr><td rowspan=\"9\">Taxable Income and Tax Details</td><td colspan=\"3\">Current Year business loss, If any</td><td>1</td><td>0</td></tr><tr><td colspan=\"3\">Total Income</td><td>1A</td><td>69,20,620</td></tr><tr><td colspan=\"3\">Book Profit under MAT, where applicable</td><td>2</td><td>0</td></tr><tr><td colspan=\"3\">Adjusted Total Income under AMT,</td><td>3</td><td>0</td></tr><tr><td colspan=\"3\">Net tax payable</td><td>4</td><td>20,20,517</td></tr><tr><td colspan=\"3\">Interest and Fee Payable</td><td>5</td><td>1,12,929</td></tr><tr><td colspan=\"3\">Total tax, Interest and Fee payable</td><td>6</td><td>21,33,446</td></tr><tr><td colspan=\"3\">Taxes Paid</td><td>7</td><td>21,33,446</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (6</td><td>8</td><td>0</td></tr><tr><td rowspan=\"6\">Accreted Income and Tax Detail</td><td colspan=\"3\">Accreted Income as per section 11</td><td>9</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax payable u/s 115TD</td><td>10</td><td>0</td></tr><tr><td colspan=\"3\">Interest payable u/s 115TE</td><td>11</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax and interest payable</td><td>12</td><td>0</td></tr><tr><td colspan=\"3\">Tax and interest paid</td><td>13</td><td>0</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (12-13)</td><td>14</td><td>(+) 0</td></tr><tr><td colspan=\"6\">Income Tax Return electronically transmitted on 26-Oct-2025 12:49:59 from IP address 103.206.200.168 and verified by DIPAK KUMAR DEKA having PAN AGFPD5109G on 26-Oct-2025 using paper ITR-Verification Form /Electronic Verification Code EN8185U13I generated through Aadhaar OTP mode</td></tr><tr><td colspan=\"2\">System Generated Barcode/QR Code</td><td colspan=\"4\"><img src=\"imgs/img_in_image_box_871_2674_1537_2819.jpg\" alt=\"Image\"\" /> AGFPD5109G03272055780261025f0651832f6d375dce35e4b9652a6003b085f096a</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "AGFPD5109G"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "DIPAK KUMAR DEKA"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA, GOLAGHAT,GOLAGHAT, 04-Assam, 91-India, 785613"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Individual"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Form Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR-3"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Filed u/s"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "139(1)- On or Before due date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "e-Filing Acknowledgement Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "272055780261025"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 9,
+      "text": "Taxable Income and Tax Details"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Current Year business loss, If any"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "69,20,620"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Book Profit under MAT, where applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Adjusted Total Income under AMT,"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Net tax payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,20,517"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest and Fee Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,12,929"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total tax, Interest and Fee payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,33,446"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Taxes Paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,33,446"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 6,
+      "text": "Accreted Income and Tax Detail"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Accreted Income as per section 11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax payable u/s 115TD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest payable u/s 115TE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax and interest payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Tax and interest paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (12-13)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(+) 0"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Income Tax Return electronically transmitted on 26-Oct-2025 12:49:59 from IP address 103.206.200.168 and verified by DIPAK KUMAR DEKA having PAN AGFPD5109G on 26-Oct-2025 using paper ITR-Verification Form /Electronic Verification Code EN8185U13I generated through Aadhaar OTP mode"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "System Generated Barcode/QR Code"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "AGFPD5109G03272055780261025f0651832f6d375dce35e4b9652a6003b085f096a"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT\nAcknowledgement Number:272055780261025\nDate of filing : 26-Oct-2025\nPAN | AGFPD5109G\nName | DIPAK KUMAR DEKA\nAddress | X, USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA, GOLAGHAT,GOLAGHAT, 04-Assam, 91-India, 785613\nStatus | Individual | Form Number | ITR-3\nFiled u/s | 139(1)- On or Before due date | e-Filing Acknowledgement Number | 272055780261025\nTaxable Income and Tax Details | Current Year business loss, If any | 1 | 0\nTotal Income | 1A | 69,20,620\nBook Profit under MAT, where applicable | 2 | 0\nAdjusted Total Income under AMT, | 3 | 0\nNet tax payable | 4 | 20,20,517\nInterest and Fee Payable | 5 | 1,12,929\nTotal tax, Interest and Fee payable | 6 | 21,33,446\nTaxes Paid | 7 | 21,33,446\n(+) Tax Payable /(-) Refundable (6 | 8 | 0\nAccreted Income and Tax Detail | Accreted Income as per section 11 | 9 | 0\nAdditional Tax payable u/s 115TD | 10 | 0\nInterest payable u/s 115TE | 11 | 0\nAdditional Tax and interest payable | 12 | 0\nTax and interest paid | 13 | 0\n(+) Tax Payable /(-) Refundable (12-13) | 14 | (+) 0\nIncome Tax Return electronically transmitted on 26-Oct-2025 12:49:59 from IP address 103.206.200.168 and verified by DIPAK KUMAR DEKA having PAN AGFPD5109G on 26-Oct-2025 using paper ITR-Verification Form /Electronic Verification Code EN8185U13I generated through Aadhaar OTP mode\nSystem Generated Barcode/QR Code | AGFPD5109G03272055780261025f0651832f6d375dce35e4b9652a6003b085f096a\nDO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU"
+}

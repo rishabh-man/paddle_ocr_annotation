@@ -1,0 +1,919 @@
+{
+ "answer_key": "914fd9b93c40e2931340985f319be02a9f0e458578effa71be0165abff383009",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    38.88,
+    296.4,
+    129.84,
+    306.72
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "00280 CEL01019XX"
+  },
+  {
+   "bbox": [
+    37.92,
+    305.28,
+    253.44,
+    557.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "LT CABLE END TERMINATION FOR ARMOURED\nPVC INSULATED ALUMINIUM CABLE WITH\nSINGLE COMPRESSION BRASS GLANDING\n(INCLUDING COSTOF GLANDS &\nLUGS) Providing end termination of\npower/control cable including\ncutting, stripping, providing & fixing\nheavy duty type lugs, cable\ninsulation, providing & glanding single\ncompression heavy duty brass cablegland\nconforming to IS-12943 (Dowell's or\napporved equivalent), wherever\nspecified, providing heavy duty type\naluminium lugs forpower cables and\ncopper lugs/connectors for control\ncables, crimping/soldering, as\nnecessary, restoration of\ninsulation/clamping of cable, tagging\nwith aluminium tag, earthing of armour,\nconnection to the equipment terminals\netc. all complete with labour\nand materials as per standard and\ndirection of the Engineer-in-Charge."
+  },
+  {
+   "bbox": [
+    38.88,
+    565.44,
+    249.12,
+    588.24
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "00290 CEL0101940 50.000\n3-1/2 x 50 sqmm"
+  },
+  {
+   "bbox": [
+    39.6,
+    624.72,
+    225.84,
+    641.28
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "KISHORE KUMAR DUTTA"
+  },
+  {
+   "bbox": [
+    54.72,
+    644.64,
+    211.92,
+    676.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "B.E (Civil)\nCHARTERED ENGINEER"
+  },
+  {
+   "bbox": [
+    102.24,
+    681.12,
+    163.2,
+    693.84
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "M-143077-1"
+  },
+  {
+   "bbox": [
+    267.84,
+    564.0,
+    474.0,
+    631.44
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "EA    509.66    25,483.00\nRs.FIVE HUNDRED    Rs.TWENTY-FIVE\nNINE & PAISE    THOUSAND FOUR\nSIXTY-SIX ONLY    HUNDRED\nEIGHTY-THREE\nONLY"
+  },
+  {
+   "bbox": [
+    323.04,
+    650.64,
+    483.6,
+    693.84
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "MISS B.R. CONSTRUCTION\nAgency\nPARTNER\npage 9"
+  },
+  {
+   "bbox": [
+    330.24,
+    17.52,
+    403.68,
+    37.92
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "B.G. M.: 24976719\nDate: 12.01.2017"
+  },
+  {
+   "bbox": [
+    38.88,
+    18.0,
+    169.2,
+    38.16
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Vander No. 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    39.12,
+    79.44,
+    469.68,
+    105.84
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    38.4,
+    132.0,
+    476.4,
+    211.68
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "00260 CEL0107809 | 2.000 | EA | 6,434.67 | 12,869.34\n3 x 240 sqmm |  |  | Rs.SIX THOUSAND | Rs.TWELVE\n |  |  | FOUR HUNDRED | THOUSAND EIGHT\n |  |  | THIRTY-FOUR & | HUNDRED\n |  |  | PAISE | SIXTY-NINE &\n |  |  | SIXTY-SEVEN ONLY | PAISE\n |  |  |  | THIRTY-FOUR ONLY"
+  },
+  {
+   "bbox": [
+    37.92,
+    217.92,
+    476.4,
+    289.2
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "00270 CEL0107810 | 2.000 | EA | 6,507.11 | 13,014.22\n3 x 300 sqmm |  |  | Rs.SIX THOUSAND | Rs.THIRTEEN\n |  |  | FIVE HUNDRED | THOUSAND\n |  |  | SEVEN & PAISE | FOURTEEN &\n |  |  | ELEVEN ONLY | PAISE\n |  |  |  | TWENTY-TWO ONLY"
+  },
+  {
+   "bbox": [
+    91.92,
+    592.8,
+    159.84,
+    619.92
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "ac8819acea5d404c6d47b2929e406fe0a5c8c9684cd2499e1dfb75343836e615",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    39.36,
+    17.76,
+    114.0,
+    27.12
+   ],
+   "label": "header",
+   "score": 0.435
+  },
+  {
+   "bbox": [
+    38.88,
+    18.0,
+    169.2,
+    38.16
+   ],
+   "label": "header",
+   "score": 0.634
+  },
+  {
+   "bbox": [
+    39.6,
+    28.8,
+    168.48,
+    37.92
+   ],
+   "label": "header",
+   "score": 0.406
+  },
+  {
+   "bbox": [
+    331.2,
+    18.0,
+    402.96,
+    26.88
+   ],
+   "label": "header",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    330.24,
+    17.52,
+    403.68,
+    37.92
+   ],
+   "label": "header",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    39.12,
+    79.44,
+    469.68,
+    105.84
+   ],
+   "label": "table",
+   "score": 0.841
+  },
+  {
+   "bbox": [
+    38.4,
+    132.0,
+    476.4,
+    211.68
+   ],
+   "label": "table",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    37.92,
+    217.92,
+    476.4,
+    289.2
+   ],
+   "label": "table",
+   "score": 0.891
+  },
+  {
+   "bbox": [
+    38.88,
+    296.4,
+    129.84,
+    306.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    37.92,
+    305.28,
+    253.44,
+    557.52
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    38.16,
+    482.16,
+    250.56,
+    557.52
+   ],
+   "label": "text",
+   "score": 0.3
+  },
+  {
+   "bbox": [
+    39.36,
+    566.64,
+    128.16,
+    576.96
+   ],
+   "label": "text",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    39.12,
+    566.16,
+    128.64,
+    588.24
+   ],
+   "label": "text",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    38.88,
+    565.44,
+    249.12,
+    588.24
+   ],
+   "label": "text",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    211.44,
+    566.64,
+    247.68,
+    576.96
+   ],
+   "label": "text",
+   "score": 0.638
+  },
+  {
+   "bbox": [
+    91.92,
+    592.8,
+    159.84,
+    619.92
+   ],
+   "label": "image",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    39.6,
+    624.72,
+    225.84,
+    641.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    104.4,
+    644.4,
+    160.32,
+    658.8
+   ],
+   "label": "text",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    54.72,
+    644.64,
+    211.92,
+    676.32
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    102.24,
+    681.12,
+    163.2,
+    693.84
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    268.32,
+    567.6,
+    282.72,
+    576.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.499
+  },
+  {
+   "bbox": [
+    267.84,
+    564.0,
+    474.0,
+    631.44
+   ],
+   "label": "text",
+   "score": 0.604
+  },
+  {
+   "bbox": [
+    383.04,
+    578.64,
+    465.6,
+    630.96
+   ],
+   "label": "text",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    324.24,
+    652.08,
+    413.76,
+    692.88
+   ],
+   "label": "text",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    323.04,
+    650.64,
+    483.6,
+    693.84
+   ],
+   "label": "text",
+   "score": 0.522
+  },
+  {
+   "bbox": [
+    450.96,
+    654.24,
+    480.96,
+    664.8
+   ],
+   "label": "text",
+   "score": 0.646
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 47,
+ "page_id": "8da967d430e3c03d-p0047",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    39.12,
+    79.44,
+    469.68,
+    105.84
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    38.4,
+    132.0,
+    476.4,
+    211.68
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>00260 CEL0107809</td><td>2.000</td><td>EA</td><td>6,434.67</td><td>12,869.34</td></tr><tr><td>3 x 240 sqmm</td><td></td><td></td><td>Rs.SIX THOUSAND</td><td>Rs.TWELVE</td></tr><tr><td></td><td></td><td></td><td>FOUR HUNDRED</td><td>THOUSAND EIGHT</td></tr><tr><td></td><td></td><td></td><td>THIRTY-FOUR &amp;</td><td>HUNDRED</td></tr><tr><td></td><td></td><td></td><td>PAISE</td><td>SIXTY-NINE &amp;</td></tr><tr><td></td><td></td><td></td><td>SIXTY-SEVEN ONLY</td><td>PAISE</td></tr><tr><td></td><td></td><td></td><td></td><td>THIRTY-FOUR ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00260 CEL0107809"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,434.67"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,869.34"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3 x 240 sqmm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SIX THOUSAND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWELVE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FOUR HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THIRTY-FOUR &"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SIXTY-NINE &"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SIXTY-SEVEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THIRTY-FOUR ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.92,
+    217.92,
+    476.4,
+    289.2
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>00270 CEL0107810</td><td>2.000</td><td>EA</td><td>6,507.11</td><td>13,014.22</td></tr><tr><td>3 x 300 sqmm</td><td></td><td></td><td>Rs.SIX THOUSAND</td><td>Rs.THIRTEEN</td></tr><tr><td></td><td></td><td></td><td>FIVE HUNDRED</td><td>THOUSAND</td></tr><tr><td></td><td></td><td></td><td>SEVEN &amp; PAISE</td><td>FOURTEEN &amp;</td></tr><tr><td></td><td></td><td></td><td>ELEVEN ONLY</td><td>PAISE</td></tr><tr><td></td><td></td><td></td><td></td><td>TWENTY-TWO ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00270 CEL0107810"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,507.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,014.22"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3 x 300 sqmm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SIX THOUSAND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THIRTEEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIVE HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SEVEN & PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FOURTEEN &"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ELEVEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-TWO ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "00280 CEL01019XX\nLT CABLE END TERMINATION FOR ARMOURED\nPVC INSULATED ALUMINIUM CABLE WITH\nSINGLE COMPRESSION BRASS GLANDING\n(INCLUDING COSTOF GLANDS &\nLUGS) Providing end termination of\npower/control cable including\ncutting, stripping, providing & fixing\nheavy duty type lugs, cable\ninsulation, providing & glanding single\ncompression heavy duty brass cablegland\nconforming to IS-12943 (Dowell's or\napporved equivalent), wherever\nspecified, providing heavy duty type\naluminium lugs forpower cables and\ncopper lugs/connectors for control\ncables, crimping/soldering, as\nnecessary, restoration of\ninsulation/clamping of cable, tagging\nwith aluminium tag, earthing of armour,\nconnection to the equipment terminals\netc. all complete with labour\nand materials as per standard and\ndirection of the Engineer-in-Charge.\n00290 CEL0101940 50.000\n3-1/2 x 50 sqmm\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-143077-1\nEA    509.66    25,483.00\nRs.FIVE HUNDRED    Rs.TWENTY-FIVE\nNINE & PAISE    THOUSAND FOUR\nSIXTY-SIX ONLY    HUNDRED\nEIGHTY-THREE\nONLY\nMISS B.R. CONSTRUCTION\nAgency\nPARTNER\npage 9\nB.G. M.: 24976719\nDate: 12.01.2017\nVander No. 11106446\nContractor Name: B.R. CONSTRUCTION\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \n00260 CEL0107809 | 2.000 | EA | 6,434.67 | 12,869.34\n3 x 240 sqmm |  |  | Rs.SIX THOUSAND | Rs.TWELVE\n |  |  | FOUR HUNDRED | THOUSAND EIGHT\n |  |  | THIRTY-FOUR & | HUNDRED\n |  |  | PAISE | SIXTY-NINE &\n |  |  | SIXTY-SEVEN ONLY | PAISE\n |  |  |  | THIRTY-FOUR ONLY\n00270 CEL0107810 | 2.000 | EA | 6,507.11 | 13,014.22\n3 x 300 sqmm |  |  | Rs.SIX THOUSAND | Rs.THIRTEEN\n |  |  | FIVE HUNDRED | THOUSAND\n |  |  | SEVEN & PAISE | FOURTEEN &\n |  |  | ELEVEN ONLY | PAISE\n |  |  |  | TWENTY-TWO ONLY\n"
+}

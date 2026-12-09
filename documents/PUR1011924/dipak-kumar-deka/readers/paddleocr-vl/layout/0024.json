@@ -1,0 +1,415 @@
+{
+ "answer_key": "e3df37ae8583accf0c6bd6f243769273fc06fca0b6afb156a3214eac49968156",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    277.59,
+    716.74,
+    355.08,
+    791.85
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "SOILAN\nTANJON\nROCKY\nACCOON"
+  },
+  {
+   "bbox": [
+    67.9,
+    21.84,
+    542.7,
+    780.81
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": " | Name of the Payee | Address of the Payee | PAN of the Payee | Reuniter no.\n |  |  | \nc) | Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year. | \nName of the payee | Address of the payee | PAN of the payee | Aadhaar no. | Amount of the repayment | Maximum amount outstanding in the account at any time during the Previous Year | Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account\nSanku Nag | Golaghat |  |  | 2604000 | 3112364 | Electronic clearing system\nBORNALI PHUKAN DEKA | PARBATIPUR,PURABANGLA,GOLAGHAT,GOLAGHAT,ASSAM,785702 | AUUPD6771D | 926503867204 | 400000 | 18700000 | Electronic clearing system\nd) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year | Nil\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no.\n |  |  | \ne) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year | Nil\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no."
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "d0352f3935e7f0f6d0689e3928a6069aee4da50384455dc20c9a20a3f58b95ed",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    80.13,
+    22.56,
+    536.94,
+    64.79
+   ],
+   "label": "table",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    72.22,
+    88.54,
+    537.66,
+    291.54
+   ],
+   "label": "table",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    67.9,
+    21.84,
+    542.7,
+    780.81
+   ],
+   "label": "table",
+   "score": 0.64
+  },
+  {
+   "bbox": [
+    277.59,
+    716.74,
+    355.08,
+    791.85
+   ],
+   "label": "seal",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    383.39,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.937
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 24,
+ "page_id": "85999b0380b67fee-p0024",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    67.9,
+    21.84,
+    542.7,
+    780.81
+   ],
+   "block": "p002",
+   "html": "<table><tr><td rowspan=\"2\"></td><td>Name of the Payee</td><td colspan=\"2\">Address of the Payee</td><td colspan=\"2\">PAN of the Payee</td><td colspan=\"2\">Reuniter no.</td></tr><tr><td></td><td colspan=\"2\"></td><td colspan=\"2\"></td><td colspan=\"2\"></td></tr><tr><td rowspan=\"4\">c)</td><td colspan=\"4\">Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year.</td><td colspan=\"3\"></td></tr><tr><td>Name of the payee</td><td>Address of the payee</td><td>PAN of the payee</td><td>Aadhaar no.</td><td>Amount of the repayment</td><td>Maximum amount outstanding in the account at any time during the Previous Year</td><td>Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account</td></tr><tr><td>Sanku Nag</td><td>Golaghat</td><td></td><td></td><td>2604000</td><td>3112364</td><td>Electronic clearing system</td></tr><tr><td>BORNALI PHUKAN DEKA</td><td>PARBATIPUR,PURABANGLA,GOLAGHAT,GOLAGHAT,ASSAM,785702</td><td>AUUPD6771D</td><td>926503867204</td><td>400000</td><td>18700000</td><td>Electronic clearing system</td></tr><tr><td rowspan=\"3\">d)</td><td colspan=\"4\">Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year</td><td colspan=\"3\">Nil</td></tr><tr><td>Name of the payer</td><td colspan=\"4\">Address of the payer</td><td>PAN of the payer</td><td>Aadhaar no.</td></tr><tr><td></td><td colspan=\"4\"></td><td></td><td></td></tr><tr><td rowspan=\"2\">e)</td><td colspan=\"4\">Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year</td><td colspan=\"3\">Nil</td></tr><tr><td>Name of the payer</td><td colspan=\"4\">Address of the payer</td><td>PAN of the payer</td><td>Aadhaar no.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Payee"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address of the Payee"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the Payee"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Reuniter no."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "c)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of the repayment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Maximum amount outstanding in the account at any time during the Previous Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sanku Nag"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Golaghat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2604000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3112364"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electronic clearing system"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BORNALI PHUKAN DEKA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARBATIPUR,PURABANGLA,GOLAGHAT,GOLAGHAT,ASSAM,785702"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AUUPD6771D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "926503867204"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18700000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electronic clearing system"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "d)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payer"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Address of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "e)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the payer"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Address of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the payer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "SOILAN\nTANJON\nROCKY\nACCOON\n | Name of the Payee | Address of the Payee | PAN of the Payee | Reuniter no.\n |  |  | \nc) | Particulars of each repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T made during the previous year. | \nName of the payee | Address of the payee | PAN of the payee | Aadhaar no. | Amount of the repayment | Maximum amount outstanding in the account at any time during the Previous Year | Whether the repayment was made by cheque or bank draft or use of electronic clearing system through a bank account\nSanku Nag | Golaghat |  |  | 2604000 | 3112364 | Electronic clearing system\nBORNALI PHUKAN DEKA | PARBATIPUR,PURABANGLA,GOLAGHAT,GOLAGHAT,ASSAM,785702 | AUUPD6771D | 926503867204 | 400000 | 18700000 | Electronic clearing system\nd) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received otherwise than by a cheque or bank draft or use of electronic clearing system through a bank account during the previous year | Nil\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no.\n |  |  | \ne) | Particulars of repayment of loan or deposit or any specified advance in an amount exceeding the limit specified in section 269T received by a cheque or bank draft which is not an account payee cheque or account payee bank draft during the previous year | Nil\nName of the payer | Address of the payer | PAN of the payer | Aadhaar no.\nScanned with CamScanner"
+}

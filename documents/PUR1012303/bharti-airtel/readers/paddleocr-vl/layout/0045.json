@@ -1,0 +1,418 @@
+{
+ "answer_key": "cb6d71629cbf53e9ad1cef7837b51bb2f2d6f5018f5bc9ab51e222ee0fb35a86",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    67.2,
+    267.8,
+    191.04,
+    278.59
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Addresses of the locations:"
+  },
+  {
+   "bbox": [
+    457.44,
+    422.57,
+    557.04,
+    502.48
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "STATE BANK OF INDIA\n(IT-NETWORKING & MAIL SER)"
+  },
+  {
+   "bbox": [
+    265.2,
+    714.12,
+    332.16,
+    766.19
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "Bharri Airtel Ln\nGur"
+  },
+  {
+   "bbox": [
+    463.68,
+    110.62,
+    525.6,
+    121.9
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Annexure I"
+  },
+  {
+   "bbox": [
+    80.88,
+    136.06,
+    511.92,
+    235.88
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "SN | Location | Bandwidth | Interface | Rate for 5 years (in Rs.)\n1. | GITC Belapur | 40 Mbps | RJ45 | \n2. | GITC Belapur | 40 Mbps | RJ45 | \n3. | DC Rabale | 2 Gbps | Multi Mode Fibre | 5,19,00,000/-\n4. | CtrlS Hyderabad | 2 Gbps | Multi Mode Fibre | 5,19,00,000/-\nTotal PO Value for 5 years |  | 11,76,40,000/-"
+  },
+  {
+   "bbox": [
+    67.92,
+    276.91,
+    523.68,
+    411.77
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Location | Address\nGITC Belapur | State Bank of India, GITC, Belapur, Navi Mumbai. Pin-400614\nSifyRabale | Sify Technologies Limited, Reliable Tech space, Plot R-847/1/2, TTC industrial Area, MIDC, Rabale, Navi Mumbai, Thane-400701\nCtrlS, Hyderabad | Ctrl S Datacenters Ltd. State Bank of India, 1st Floor Pioneer Towers, Plot No.16, Software Units Layout, Madhapur (Hitech-city), Hyderabad - 500 081. Andhra Pradesh"
+  },
+  {
+   "bbox": [
+    279.36,
+    738.6,
+    312.24,
+    746.52
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "GUNGLY"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3510,
+  "sha256": "4a780207954b40fbb034f3e4b755ab8763917a1502f5d9366fd984f2169472b7",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    463.68,
+    110.62,
+    525.6,
+    121.9
+   ],
+   "label": "header",
+   "score": 0.836
+  },
+  {
+   "bbox": [
+    80.88,
+    136.06,
+    511.92,
+    235.88
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    67.2,
+    267.8,
+    191.04,
+    278.59
+   ],
+   "label": "paragraph_title",
+   "score": 0.498
+  },
+  {
+   "bbox": [
+    67.92,
+    276.91,
+    523.68,
+    411.77
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    457.44,
+    422.57,
+    557.04,
+    502.48
+   ],
+   "label": "seal",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    265.2,
+    714.12,
+    332.16,
+    766.19
+   ],
+   "label": "seal",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    279.36,
+    738.6,
+    312.24,
+    746.52
+   ],
+   "label": "number",
+   "score": 0.316
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 45,
+ "page_id": "c5fbca510b61714a-p0045",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    80.88,
+    136.06,
+    511.92,
+    235.88
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>SN</td><td>Location</td><td>Bandwidth</td><td>Interface</td><td>Rate for 5 years (in Rs.)</td></tr><tr><td>1.</td><td>GITC Belapur</td><td>40 Mbps</td><td>RJ45</td><td></td></tr><tr><td>2.</td><td>GITC Belapur</td><td>40 Mbps</td><td>RJ45</td><td></td></tr><tr><td>3.</td><td>DC Rabale</td><td>2 Gbps</td><td>Multi Mode Fibre</td><td>5,19,00,000/-</td></tr><tr><td>4.</td><td>CtrlS Hyderabad</td><td>2 Gbps</td><td>Multi Mode Fibre</td><td>5,19,00,000/-</td></tr><tr><td colspan=\"3\">Total PO Value for 5 years</td><td></td><td>11,76,40,000/-</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interface"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate for 5 years (in Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GITC Belapur"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40 Mbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RJ45"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GITC Belapur"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40 Mbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RJ45"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DC Rabale"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Gbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Multi Mode Fibre"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,19,00,000/-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CtrlS Hyderabad"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Gbps"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Multi Mode Fibre"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,19,00,000/-"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total PO Value for 5 years"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,76,40,000/-"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    67.92,
+    276.91,
+    523.68,
+    411.77
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Location</td><td>Address</td></tr><tr><td>GITC Belapur</td><td>State Bank of India, GITC, Belapur, Navi Mumbai. Pin-400614</td></tr><tr><td>SifyRabale</td><td>Sify Technologies Limited, Reliable Tech space, Plot R-847/1/2, TTC industrial Area, MIDC, Rabale, Navi Mumbai, Thane-400701</td></tr><tr><td>CtrlS, Hyderabad</td><td>Ctrl S Datacenters Ltd. State Bank of India, 1st Floor Pioneer Towers, Plot No.16, Software Units Layout, Madhapur (Hitech-city), Hyderabad - 500 081. Andhra Pradesh</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GITC Belapur"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State Bank of India, GITC, Belapur, Navi Mumbai. Pin-400614"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SifyRabale"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sify Technologies Limited, Reliable Tech space, Plot R-847/1/2, TTC industrial Area, MIDC, Rabale, Navi Mumbai, Thane-400701"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CtrlS, Hyderabad"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ctrl S Datacenters Ltd. State Bank of India, 1st Floor Pioneer Towers, Plot No.16, Software Units Layout, Madhapur (Hitech-city), Hyderabad - 500 081. Andhra Pradesh"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Addresses of the locations:\nSTATE BANK OF INDIA\n(IT-NETWORKING & MAIL SER)\nBharri Airtel Ln\nGur\nAnnexure I\nSN | Location | Bandwidth | Interface | Rate for 5 years (in Rs.)\n1. | GITC Belapur | 40 Mbps | RJ45 | \n2. | GITC Belapur | 40 Mbps | RJ45 | \n3. | DC Rabale | 2 Gbps | Multi Mode Fibre | 5,19,00,000/-\n4. | CtrlS Hyderabad | 2 Gbps | Multi Mode Fibre | 5,19,00,000/-\nTotal PO Value for 5 years |  | 11,76,40,000/-\nLocation | Address\nGITC Belapur | State Bank of India, GITC, Belapur, Navi Mumbai. Pin-400614\nSifyRabale | Sify Technologies Limited, Reliable Tech space, Plot R-847/1/2, TTC industrial Area, MIDC, Rabale, Navi Mumbai, Thane-400701\nCtrlS, Hyderabad | Ctrl S Datacenters Ltd. State Bank of India, 1st Floor Pioneer Towers, Plot No.16, Software Units Layout, Madhapur (Hitech-city), Hyderabad - 500 081. Andhra Pradesh\nGUNGLY"
+}

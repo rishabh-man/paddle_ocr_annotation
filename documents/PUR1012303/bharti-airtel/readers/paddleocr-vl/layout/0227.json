@@ -1,0 +1,813 @@
+{
+ "answer_key": "9977edc703a813273f9276bf0511f61bb951e3e4cd03f60247c5283c43ef0bca",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    91.68,
+    84.72,
+    511.44,
+    97.92
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Office no. 502, IRIS Commercial, Gladys Alwares Road, Hiranandani Meadows, Thane- 400610"
+  },
+  {
+   "bbox": [
+    470.64,
+    134.4,
+    541.2,
+    146.4
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Annexure 2.2"
+  },
+  {
+   "bbox": [
+    164.16,
+    146.64,
+    447.12,
+    160.08
+   ],
+   "id": "p003",
+   "label": "doc_title",
+   "order": 3,
+   "text": "Average Annual Turnover of Last Three Financial Years"
+  },
+  {
+   "bbox": [
+    69.84,
+    172.8,
+    89.28,
+    184.8
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "To,"
+  },
+  {
+   "bbox": [
+    70.32,
+    185.76,
+    168.0,
+    198.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "CGM (Commercial)"
+  },
+  {
+   "bbox": [
+    70.32,
+    198.24,
+    220.56,
+    210.96
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Numaligarh Refinery Limited"
+  },
+  {
+   "bbox": [
+    70.32,
+    211.92,
+    173.52,
+    224.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Numaligarh, Assam."
+  },
+  {
+   "bbox": [
+    427.44,
+    226.32,
+    507.84,
+    239.28
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Amount (INR in Cr)"
+  },
+  {
+   "bbox": [
+    76.8,
+    386.88,
+    226.08,
+    399.6
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "UDIN: 26147305ZDIAFM7071"
+  },
+  {
+   "bbox": [
+    76.08,
+    427.2,
+    182.88,
+    439.44
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Date: 08th June 2026"
+  },
+  {
+   "bbox": [
+    76.56,
+    440.64,
+    212.16,
+    452.4
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Place: Thane Maharashtra"
+  },
+  {
+   "bbox": [
+    76.8,
+    454.08,
+    150.96,
+    465.36
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Certificate no."
+  },
+  {
+   "bbox": [
+    335.52,
+    403.68,
+    420.48,
+    412.8
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "For D. V. NIRHALI & CO."
+  },
+  {
+   "bbox": [
+    336.24,
+    412.08,
+    404.4,
+    420.96
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Chartered Accountants"
+  },
+  {
+   "bbox": [
+    339.36,
+    409.44,
+    406.56,
+    444.96
+   ],
+   "id": "p015",
+   "label": "seal",
+   "order": 15,
+   "text": "Chartered Accountants\nM. Michael"
+  },
+  {
+   "bbox": [
+    364.56,
+    414.96,
+    404.88,
+    423.84
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Accountants"
+  },
+  {
+   "bbox": [
+    336.48,
+    432.96,
+    367.92,
+    440.88
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Proprietor"
+  },
+  {
+   "bbox": [
+    335.52,
+    439.68,
+    414.72,
+    447.6
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "CA Dhananjay Vijay Nirhali"
+  },
+  {
+   "bbox": [
+    335.28,
+    447.12,
+    379.68,
+    455.28
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "M. No. 147305"
+  },
+  {
+   "bbox": [
+    420.72,
+    407.76,
+    465.36,
+    452.4
+   ],
+   "id": "p020",
+   "label": "seal",
+   "order": 20,
+   "text": "D. V. NIRHALI & CO., S.L.\nM. No.\n147305\nCHARTERED ACCOUNT"
+  },
+  {
+   "bbox": [
+    153.84,
+    25.44,
+    298.56,
+    71.04
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "D.V. Nirhali & Co.\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    88.56,
+    27.12,
+    146.4,
+    70.8
+   ],
+   "id": "p022",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    436.8,
+    31.92,
+    530.88,
+    67.68
+   ],
+   "id": "p023",
+   "label": "header",
+   "order": null,
+   "text": "cadvnirhali@ncsfin.in\n9619206282/9323226282\nhttps://ncsfin.in/"
+  },
+  {
+   "bbox": [
+    80.88,
+    250.32,
+    531.12,
+    332.16
+   ],
+   "id": "p024",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No | Financial Year | Turnover | UDIN*\n1 | 2023-24 | 94119.80 | 26147305ZDIAFM7071\n2 | 2024-25 | 108943.90\n3 | 2025-26 | 121492.70\nAverage Annual Turnover: | 108185.50"
+  },
+  {
+   "bbox": [
+    101.52,
+    469.92,
+    275.52,
+    486.0
+   ],
+   "id": "p025",
+   "label": "table",
+   "order": null,
+   "text": "E | R | 2 | 6 | 2 | 7 | 0 | 3 | 7"
+  },
+  {
+   "bbox": [
+    286.8,
+    653.04,
+    334.8,
+    688.56
+   ],
+   "id": "p026",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "b646b5d71db669d0204bc4e7804f92fcbb96c6d8a45343f27e454166edc9e723",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    88.56,
+    27.12,
+    146.4,
+    70.8
+   ],
+   "label": "header_image",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    154.56,
+    25.92,
+    287.28,
+    44.88
+   ],
+   "label": "header",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    153.84,
+    25.44,
+    298.56,
+    71.04
+   ],
+   "label": "header",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    154.56,
+    54.0,
+    298.56,
+    70.56
+   ],
+   "label": "header",
+   "score": 0.685
+  },
+  {
+   "bbox": [
+    451.68,
+    31.68,
+    529.68,
+    42.72
+   ],
+   "label": "header",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    436.8,
+    31.92,
+    530.88,
+    67.68
+   ],
+   "label": "header",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    468.72,
+    57.6,
+    530.4,
+    68.16
+   ],
+   "label": "header",
+   "score": 0.587
+  },
+  {
+   "bbox": [
+    91.68,
+    84.72,
+    511.44,
+    97.92
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    470.64,
+    134.4,
+    541.2,
+    146.4
+   ],
+   "label": "text",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    164.16,
+    146.64,
+    447.12,
+    160.08
+   ],
+   "label": "doc_title",
+   "score": 0.893
+  },
+  {
+   "bbox": [
+    69.84,
+    172.8,
+    89.28,
+    184.8
+   ],
+   "label": "text",
+   "score": 0.797
+  },
+  {
+   "bbox": [
+    70.32,
+    185.76,
+    168.0,
+    198.0
+   ],
+   "label": "text",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    70.32,
+    198.24,
+    220.56,
+    210.96
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    70.32,
+    211.92,
+    173.52,
+    224.4
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    427.44,
+    226.32,
+    507.84,
+    239.28
+   ],
+   "label": "text",
+   "score": 0.827
+  },
+  {
+   "bbox": [
+    80.88,
+    250.32,
+    531.12,
+    332.16
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    76.8,
+    386.88,
+    226.08,
+    399.6
+   ],
+   "label": "text",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    76.08,
+    427.2,
+    182.88,
+    439.44
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    76.56,
+    440.64,
+    212.16,
+    452.4
+   ],
+   "label": "text",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    76.8,
+    454.08,
+    150.96,
+    465.36
+   ],
+   "label": "text",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    101.52,
+    469.92,
+    275.52,
+    486.0
+   ],
+   "label": "table",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    335.52,
+    403.68,
+    420.48,
+    412.8
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    336.24,
+    412.08,
+    404.4,
+    420.96
+   ],
+   "label": "text",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    339.36,
+    409.44,
+    406.56,
+    444.96
+   ],
+   "label": "seal",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    364.56,
+    414.96,
+    404.88,
+    423.84
+   ],
+   "label": "text",
+   "score": 0.49
+  },
+  {
+   "bbox": [
+    336.48,
+    432.96,
+    367.92,
+    440.88
+   ],
+   "label": "text",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    335.52,
+    439.68,
+    414.72,
+    447.6
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    335.28,
+    447.12,
+    379.68,
+    455.28
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    420.72,
+    407.76,
+    465.36,
+    452.4
+   ],
+   "label": "seal",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    286.8,
+    653.04,
+    334.8,
+    688.56
+   ],
+   "label": "footer_image",
+   "score": 0.798
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 227,
+ "page_id": "c5fbca510b61714a-p0227",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    80.88,
+    250.32,
+    531.12,
+    332.16
+   ],
+   "block": "p024",
+   "html": "<table><tr><td>Sl. No</td><td>Financial Year</td><td>Turnover</td><td>UDIN*</td></tr><tr><td>1</td><td>2023-24</td><td>94119.80</td><td rowspan=\"4\">26147305ZDIAFM7071</td></tr><tr><td>2</td><td>2024-25</td><td>108943.90</td></tr><tr><td>3</td><td>2025-26</td><td>121492.70</td></tr><tr><td colspan=\"2\">Average Annual Turnover:</td><td>108185.50</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDIN*"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "94119.80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "26147305ZDIAFM7071"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2024-25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "108943.90"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2025-26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "121492.70"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Average Annual Turnover:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "108185.50"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    101.52,
+    469.92,
+    275.52,
+    486.0
+   ],
+   "block": "p025",
+   "html": "<table><tr><td>E</td><td>R</td><td>2</td><td>6</td><td>2</td><td>7</td><td>0</td><td>3</td><td>7</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "R"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Office no. 502, IRIS Commercial, Gladys Alwares Road, Hiranandani Meadows, Thane- 400610\nAnnexure 2.2\nAverage Annual Turnover of Last Three Financial Years\nTo,\nCGM (Commercial)\nNumaligarh Refinery Limited\nNumaligarh, Assam.\nAmount (INR in Cr)\nUDIN: 26147305ZDIAFM7071\nDate: 08th June 2026\nPlace: Thane Maharashtra\nCertificate no.\nFor D. V. NIRHALI & CO.\nChartered Accountants\nChartered Accountants\nM. Michael\nAccountants\nProprietor\nCA Dhananjay Vijay Nirhali\nM. No. 147305\nD. V. NIRHALI & CO., S.L.\nM. No.\n147305\nCHARTERED ACCOUNT\nD.V. Nirhali & Co.\nChartered Accountants\n\ncadvnirhali@ncsfin.in\n9619206282/9323226282\nhttps://ncsfin.in/\nSl. No | Financial Year | Turnover | UDIN*\n1 | 2023-24 | 94119.80 | 26147305ZDIAFM7071\n2 | 2024-25 | 108943.90\n3 | 2025-26 | 121492.70\nAverage Annual Turnover: | 108185.50\nE | R | 2 | 6 | 2 | 7 | 0 | 3 | 7\n"
+}

@@ -1,0 +1,542 @@
+{
+ "answer_key": "6293e94931afbced574a8c29b43cf15c08efbc96b759860e5027d7dce8813d85",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    82.05,
+    341.94,
+    113.24,
+    482.07
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "DIPAK KUMAR DEKA Annexure \"A\""
+  },
+  {
+   "bbox": [
+    125.72,
+    24.24,
+    141.31,
+    805.29
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Particulars of Depreciation allowable as per the Income-Tax Act, 1961 in respect of each asset or block of assets in the following form."
+  },
+  {
+   "bbox": [
+    403.54,
+    249.55,
+    490.64,
+    336.18
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "MAYANK SOMANI & CO\nCHARTERED ACCCUNTNTS\nFHGR\nDERGAS\n(ASSAM)"
+  },
+  {
+   "bbox": [
+    140.35,
+    7.68,
+    358.44,
+    815.84
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Description of asset/block of assets. | Rate of Dep.% | Actual cost or written down values | Adjustment made to the written down value under section 115BAC/115BAD (for assessment year 2021-2022 only) | Adjustment made to written down value of Intangible asset due to excluding value of goodwill of a business or profession | Adjusted written down value | Additions/ded uctions during the year with dates in the case of any addition of an asset, date put to use; including adjustment | Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994 | Change in rate of exchange of currency | Subsidy or grant or reimbursement, by whatever name called | Other Adjustments | Depreciation allowable | Written down value at the end of the year | B/F Add. Dep added in depreciation allowable\nMotor Car | 15% | 43,06,347 | 0 | 0 | 43,06,347 | 0 | 0 | 0 | 0 | 0 | 6,45,952 | 36,60,395 | 0\nComputer | 40% | 23 | 0 | 0 | 23 | 0 | 0 | 0 | 0 | 0 | 9 | 14 | 0\nPlant and Machinery | 15% | 38,87,222 | 0 | 0 | 38,87,222 | 0 | 0 | 0 | 0 | 0 | 5,83,083 | 33,04,139 | 0\nTotal |  | 81,93,592 | 0 | 0 | 81,93,592 | 0 | 0 | 0 | 0 | 0 | 12,29,044 | 69,64,548 | "
+  },
+  {
+   "bbox": [
+    466.4,
+    753.7,
+    565.01,
+    829.52
+   ],
+   "id": "p005",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "d03e0f39b444d8e2a22b663cd7747d38ed7b09a9b0d106c8491d2b76a971fd4b",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    82.05,
+    341.94,
+    113.24,
+    482.07
+   ],
+   "label": "doc_title",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    125.72,
+    24.24,
+    141.31,
+    805.29
+   ],
+   "label": "text",
+   "score": 0.785
+  },
+  {
+   "bbox": [
+    140.35,
+    7.68,
+    358.44,
+    815.84
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    403.54,
+    249.55,
+    490.64,
+    336.18
+   ],
+   "label": "seal",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    469.52,
+    795.93,
+    560.93,
+    827.84
+   ],
+   "label": "aside_text",
+   "score": 0.501
+  },
+  {
+   "bbox": [
+    466.4,
+    753.7,
+    565.01,
+    829.52
+   ],
+   "label": "footer_image",
+   "score": 0.419
+  },
+  {
+   "bbox": [
+    494.95,
+    770.01,
+    563.33,
+    795.21
+   ],
+   "label": "footer_image",
+   "score": 0.34
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 60,
+ "page_id": "85999b0380b67fee-p0060",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    140.35,
+    7.68,
+    358.44,
+    815.84
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Description of asset/block of assets.</td><td>Rate of Dep.%</td><td>Actual cost or written down values</td><td>Adjustment made to the written down value under section 115BAC/115BAD (for assessment year 2021-2022 only)</td><td>Adjustment made to written down value of Intangible asset due to excluding value of goodwill of a business or profession</td><td>Adjusted written down value</td><td>Additions/ded uctions during the year with dates in the case of any addition of an asset, date put to use; including adjustment</td><td>Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994</td><td>Change in rate of exchange of currency</td><td>Subsidy or grant or reimbursement, by whatever name called</td><td>Other Adjustments</td><td>Depreciation allowable</td><td>Written down value at the end of the year</td><td>B/F Add. Dep added in depreciation allowable</td></tr><tr><td>Motor Car</td><td>15%</td><td>43,06,347</td><td>0</td><td>0</td><td>43,06,347</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6,45,952</td><td>36,60,395</td><td>0</td></tr><tr><td>Computer</td><td>40%</td><td>23</td><td>0</td><td>0</td><td>23</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>9</td><td>14</td><td>0</td></tr><tr><td>Plant and Machinery</td><td>15%</td><td>38,87,222</td><td>0</td><td>0</td><td>38,87,222</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5,83,083</td><td>33,04,139</td><td>0</td></tr><tr><td>Total</td><td></td><td>81,93,592</td><td>0</td><td>0</td><td>81,93,592</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>12,29,044</td><td>69,64,548</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of asset/block of assets."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate of Dep.%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Actual cost or written down values"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Adjustment made to the written down value under section 115BAC/115BAD (for assessment year 2021-2022 only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Adjustment made to written down value of Intangible asset due to excluding value of goodwill of a business or profession"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Adjusted written down value"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Additions/ded uctions during the year with dates in the case of any addition of an asset, date put to use; including adjustment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Change in rate of exchange of currency"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Subsidy or grant or reimbursement, by whatever name called"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Adjustments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation allowable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Written down value at the end of the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B/F Add. Dep added in depreciation allowable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Motor Car"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,06,347"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,06,347"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,45,952"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36,60,395"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Computer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Plant and Machinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38,87,222"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38,87,222"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,83,083"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33,04,139"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81,93,592"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81,93,592"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,29,044"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "69,64,548"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "DIPAK KUMAR DEKA Annexure \"A\"\nParticulars of Depreciation allowable as per the Income-Tax Act, 1961 in respect of each asset or block of assets in the following form.\nMAYANK SOMANI & CO\nCHARTERED ACCCUNTNTS\nFHGR\nDERGAS\n(ASSAM)\nDescription of asset/block of assets. | Rate of Dep.% | Actual cost or written down values | Adjustment made to the written down value under section 115BAC/115BAD (for assessment year 2021-2022 only) | Adjustment made to written down value of Intangible asset due to excluding value of goodwill of a business or profession | Adjusted written down value | Additions/ded uctions during the year with dates in the case of any addition of an asset, date put to use; including adjustment | Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994 | Change in rate of exchange of currency | Subsidy or grant or reimbursement, by whatever name called | Other Adjustments | Depreciation allowable | Written down value at the end of the year | B/F Add. Dep added in depreciation allowable\nMotor Car | 15% | 43,06,347 | 0 | 0 | 43,06,347 | 0 | 0 | 0 | 0 | 0 | 6,45,952 | 36,60,395 | 0\nComputer | 40% | 23 | 0 | 0 | 23 | 0 | 0 | 0 | 0 | 0 | 9 | 14 | 0\nPlant and Machinery | 15% | 38,87,222 | 0 | 0 | 38,87,222 | 0 | 0 | 0 | 0 | 0 | 5,83,083 | 33,04,139 | 0\nTotal |  | 81,93,592 | 0 | 0 | 81,93,592 | 0 | 0 | 0 | 0 | 0 | 12,29,044 | 69,64,548 | \n"
+}

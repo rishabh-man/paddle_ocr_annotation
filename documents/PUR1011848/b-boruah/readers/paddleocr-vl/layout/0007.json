@@ -1,0 +1,659 @@
+{
+ "answer_key": "13eb926546da13d784cf2e6e8b439c382152c3461d61d79386c939c51c43b58b",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    17.76,
+    345.12,
+    42.24,
+    353.52
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Notes:"
+  },
+  {
+   "bbox": [
+    17.52,
+    354.24,
+    552.0,
+    379.68
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "1. Form 16A contains the latest transaction reported by the deductor in the TDS / TCS Statement. For further details please view your 26AS for same AY on the website https://www.tdscpc.gov.in\n2. To update the PAN details in Income Tax Department database, apply for 'PAN change request' through NSDL or UTITSL\n3. In items I and II, in column for tax deposited in respect of deductee, furnish total amount of TDS, surcharge (if applicable) and education cess (if applicable)."
+  },
+  {
+   "bbox": [
+    16.08,
+    390.96,
+    105.84,
+    400.56
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "Legend used in Form 16A"
+  },
+  {
+   "bbox": [
+    22.32,
+    410.64,
+    138.24,
+    420.0
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "* Status of matching with OLTAS"
+  },
+  {
+   "bbox": [
+    22.56,
+    543.36,
+    99.12,
+    552.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "** Nature of Payment"
+  },
+  {
+   "bbox": [
+    251.52,
+    645.36,
+    381.6,
+    695.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "B. Boruah Construction\nBail\nProprietor"
+  },
+  {
+   "bbox": [
+    25.92,
+    44.4,
+    111.6,
+    51.84
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "Certificate Number: DKYEMVA"
+  },
+  {
+   "bbox": [
+    155.76,
+    44.4,
+    239.52,
+    52.08
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "TAN of Deductor: SHLN02440E"
+  },
+  {
+   "bbox": [
+    296.64,
+    44.88,
+    381.36,
+    52.56
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "PAN of Deductee: ACQPB2050F"
+  },
+  {
+   "bbox": [
+    433.68,
+    45.36,
+    502.08,
+    53.28
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "Assessment Year: 2024-25"
+  },
+  {
+   "bbox": [
+    16.8,
+    58.32,
+    557.76,
+    333.36
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "II. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)\nSl. No. | Tax deposited in respect of the deductee (Rs.) | Challan Identification Number (CIN)\nBSR Code of the Bank Branch | Date on which tax deposited (dd/mm/yyyy) | Challan Serial Number | Status of matching with OLTAS*\n4 | 37744.00 | 0240020 | 28-10-2023 | 01161 | F\n5 | 7500.00 | 0240020 | 28-10-2023 | 01161 | F\n6 | 2742.00 | 0240020 | 28-10-2023 | 01161 | F\nTotal (Rs.) | 114832.00 | \nVerification\nI, BINOD BORUAH, son / daughter of KESHAB BORUAH working in the capacity of PARTNER (designation) do hereby certify that a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only (in words)] has been deducted and a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only] has been deposited to the credit of the Central Government. I further certify that the information given above is true, complete and correct and is based on the books of account, documents, TDS statements, TDS deposited and other available records.\nPlace | ,GOLAGHAT,GOLAGHAT | (Signature of person responsible for deduction of tax)\nDate | 17-Nov-2023\nDesignation: PARTNER | Full Name: BINOD BORUAH"
+  },
+  {
+   "bbox": [
+    22.8,
+    425.28,
+    558.96,
+    534.72
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Legend | Description | Definition\nU | Unmatched | Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement.\nP | Provisional | Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.\"P\" status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)\nF | Final | In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay & Accounts Officer (PAO)\nO | Overbooked | Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement"
+  },
+  {
+   "bbox": [
+    490.8,
+    797.76,
+    524.16,
+    806.88
+   ],
+   "id": "p013",
+   "label": "number",
+   "order": null,
+   "text": "Page 2 of 3"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3506,
+  "sha256": "2fc74299e34ac6062cc3ff2afeb5486bd360783cd2a619b7df6c1d83e8250fd1",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    18.48,
+    222.0,
+    556.08,
+    270.96
+   ],
+   "label": "text",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    25.92,
+    44.4,
+    111.6,
+    51.84
+   ],
+   "label": "header",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    155.76,
+    44.4,
+    239.52,
+    52.08
+   ],
+   "label": "header",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    296.64,
+    44.88,
+    381.36,
+    52.56
+   ],
+   "label": "header",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    433.68,
+    45.36,
+    502.08,
+    53.28
+   ],
+   "label": "header",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    16.8,
+    58.32,
+    557.76,
+    333.36
+   ],
+   "label": "table",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    17.76,
+    345.12,
+    42.24,
+    353.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    17.52,
+    354.24,
+    552.0,
+    379.68
+   ],
+   "label": "text",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    16.08,
+    390.96,
+    105.84,
+    400.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    22.32,
+    410.64,
+    138.24,
+    420.0
+   ],
+   "label": "paragraph_title",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    22.8,
+    425.28,
+    558.96,
+    534.72
+   ],
+   "label": "table",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    22.56,
+    543.36,
+    99.12,
+    552.96
+   ],
+   "label": "text",
+   "score": 0.677
+  },
+  {
+   "bbox": [
+    251.52,
+    645.36,
+    381.6,
+    695.52
+   ],
+   "label": "text",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    490.8,
+    797.76,
+    524.16,
+    806.88
+   ],
+   "label": "number",
+   "score": 0.931
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 7,
+ "page_id": "ce8bcfc7c4a76e97-p0007",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    16.8,
+    58.32,
+    557.76,
+    333.36
+   ],
+   "block": "p011",
+   "html": "<table><tr><td colspan=\"6\">II. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)</td></tr><tr><td rowspan=\"2\">Sl. No.</td><td rowspan=\"2\">Tax deposited in respect of the deductee (Rs.)</td><td colspan=\"4\">Challan Identification Number (CIN)</td></tr><tr><td>BSR Code of the Bank Branch</td><td>Date on which tax deposited (dd/mm/yyyy)</td><td>Challan Serial Number</td><td>Status of matching with OLTAS*</td></tr><tr><td>4</td><td>37744.00</td><td>0240020</td><td>28-10-2023</td><td>01161</td><td>F</td></tr><tr><td>5</td><td>7500.00</td><td>0240020</td><td>28-10-2023</td><td>01161</td><td>F</td></tr><tr><td>6</td><td>2742.00</td><td>0240020</td><td>28-10-2023</td><td>01161</td><td>F</td></tr><tr><td>Total (Rs.)</td><td>114832.00</td><td colspan=\"4\"></td></tr><tr><td colspan=\"6\">Verification</td></tr><tr><td colspan=\"6\">I, BINOD BORUAH, son / daughter of KESHAB BORUAH working in the capacity of PARTNER (designation) do hereby certify that a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only (in words)] has been deducted and a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only] has been deposited to the credit of the Central Government. I further certify that the information given above is true, complete and correct and is based on the books of account, documents, TDS statements, TDS deposited and other available records.</td></tr><tr><td>Place</td><td colspan=\"2\">,GOLAGHAT,GOLAGHAT</td><td rowspan=\"2\" colspan=\"3\">(Signature of person responsible for deduction of tax)</td></tr><tr><td>Date</td><td colspan=\"2\">17-Nov-2023</td></tr><tr><td colspan=\"3\">Designation: PARTNER</td><td colspan=\"3\">Full Name: BINOD BORUAH</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "II. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Tax deposited in respect of the deductee (Rs.)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Challan Identification Number (CIN)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BSR Code of the Bank Branch"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date on which tax deposited (dd/mm/yyyy)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Challan Serial Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status of matching with OLTAS*"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37744.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0240020"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28-10-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01161"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7500.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0240020"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28-10-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01161"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2742.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0240020"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28-10-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01161"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "114832.00"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Verification"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "I, BINOD BORUAH, son / daughter of KESHAB BORUAH working in the capacity of PARTNER (designation) do hereby certify that a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only (in words)] has been deducted and a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only] has been deposited to the credit of the Central Government. I further certify that the information given above is true, complete and correct and is based on the books of account, documents, TDS statements, TDS deposited and other available records."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Place"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ",GOLAGHAT,GOLAGHAT"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 2,
+      "text": "(Signature of person responsible for deduction of tax)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "17-Nov-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Designation: PARTNER"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Full Name: BINOD BORUAH"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    22.8,
+    425.28,
+    558.96,
+    534.72
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Legend</td><td>Description</td><td>Definition</td></tr><tr><td>U</td><td>Unmatched</td><td>Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement.</td></tr><tr><td>P</td><td>Provisional</td><td>Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.&quot;P&quot; status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)</td></tr><tr><td>F</td><td>Final</td><td>In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay &amp; Accounts Officer (PAO)</td></tr><tr><td>O</td><td>Overbooked</td><td>Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Legend"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Definition"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "U"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unmatched"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisional"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.\"P\" status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Final"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay & Accounts Officer (PAO)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Overbooked"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Notes:\n1. Form 16A contains the latest transaction reported by the deductor in the TDS / TCS Statement. For further details please view your 26AS for same AY on the website https://www.tdscpc.gov.in\n2. To update the PAN details in Income Tax Department database, apply for 'PAN change request' through NSDL or UTITSL\n3. In items I and II, in column for tax deposited in respect of deductee, furnish total amount of TDS, surcharge (if applicable) and education cess (if applicable).\nLegend used in Form 16A\n* Status of matching with OLTAS\n** Nature of Payment\nB. Boruah Construction\nBail\nProprietor\nCertificate Number: DKYEMVA\nTAN of Deductor: SHLN02440E\nPAN of Deductee: ACQPB2050F\nAssessment Year: 2024-25\nII. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)\nSl. No. | Tax deposited in respect of the deductee (Rs.) | Challan Identification Number (CIN)\nBSR Code of the Bank Branch | Date on which tax deposited (dd/mm/yyyy) | Challan Serial Number | Status of matching with OLTAS*\n4 | 37744.00 | 0240020 | 28-10-2023 | 01161 | F\n5 | 7500.00 | 0240020 | 28-10-2023 | 01161 | F\n6 | 2742.00 | 0240020 | 28-10-2023 | 01161 | F\nTotal (Rs.) | 114832.00 | \nVerification\nI, BINOD BORUAH, son / daughter of KESHAB BORUAH working in the capacity of PARTNER (designation) do hereby certify that a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only (in words)] has been deducted and a sum of Rs. 114832.00 [Rs. One Lakh Fourteen Thousand Eight Hundred and Thirty Two Only] has been deposited to the credit of the Central Government. I further certify that the information given above is true, complete and correct and is based on the books of account, documents, TDS statements, TDS deposited and other available records.\nPlace | ,GOLAGHAT,GOLAGHAT | (Signature of person responsible for deduction of tax)\nDate | 17-Nov-2023\nDesignation: PARTNER | Full Name: BINOD BORUAH\nLegend | Description | Definition\nU | Unmatched | Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement.\nP | Provisional | Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.\"P\" status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)\nF | Final | In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay & Accounts Officer (PAO)\nO | Overbooked | Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement\nPage 2 of 3"
+}

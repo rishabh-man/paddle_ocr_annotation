@@ -1,0 +1,391 @@
+{
+ "answer_key": "2802e838b7c1969943f38adf891099b3089241614fbc813c9eea75c7e487bd77",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    226.32,
+    66.72,
+    365.76,
+    112.56
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "12"
+  },
+  {
+   "bbox": [
+    247.68,
+    107.52,
+    285.6,
+    119.04
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Industries"
+  },
+  {
+   "bbox": [
+    59.76,
+    124.32,
+    446.4,
+    158.88
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "8) That the capital of the partners shall be as shown in the books of accounts of the firm and can be altered when so agreed upon by the partners."
+  },
+  {
+   "bbox": [
+    59.04,
+    164.16,
+    444.72,
+    223.68
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "9) That the partners shall be entitled to interest @ 12% (Twelve per cent) per annum on their capital as described in clauses 8 (Eight) here-in-above. If any partner's capital account goes into a debit balance then such partner shall be liable to interest @ 12% (Twelve per cent) per annum."
+  },
+  {
+   "bbox": [
+    60.0,
+    230.64,
+    443.76,
+    286.8
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "10) That the party of the first shall be actively associated with the affairs of the Partnership business and for providing his regular advice, guidance and services, he shall be entitled to remuneration. The remuneration payable to first part shall be maximum of following:"
+  },
+  {
+   "bbox": [
+    132.96,
+    285.36,
+    250.32,
+    299.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "On the first Rs. 300000/-\nRs. 150000/- or at the rate of 90%\nOf book profit whichever is more"
+  },
+  {
+   "bbox": [
+    271.2,
+    286.32,
+    430.08,
+    315.12
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": ""
+  },
+  {
+   "bbox": [
+    131.04,
+    336.96,
+    358.8,
+    353.76
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "On the balance of book profit at the rate of 80%"
+  },
+  {
+   "bbox": [
+    58.08,
+    375.36,
+    441.12,
+    423.84
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "11) That the interest vide clause 9 (Nine) and remuneration vide clause 10 (Ten) above shall be payable as a prior change before quantifying allocable profit or loss."
+  },
+  {
+   "bbox": [
+    57.12,
+    428.4,
+    440.88,
+    540.24
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "12) That the both the partners are Managing partner and shall conduct the business\nof the firm and shall appear and represent the partnership firm before any court,\ncivil or criminal or revenue, Government, Semi-Government and private office or\noffices, enter into any contract, sign and submit papers, tenders, quotations,\ncontracts, bill and other documents draw, accept, endorse and/or otherwise\nnegotiate any Hundi, pay order and other negotiable instrument, receive\npayments and issue valid receipt and do all other deed or deeds as may be\nrequired from time to time in the course of carrying on the partnership business."
+  },
+  {
+   "bbox": [
+    56.64,
+    547.44,
+    440.16,
+    595.68
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "13) That the books of the firm shall ordinarily be closed on 31st day of March every year. Profits and losses shall be ascertained according to the system of accounting adopted."
+  },
+  {
+   "bbox": [
+    54.0,
+    614.64,
+    438.0,
+    660.48
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "14) The firm may open bank accounts in its own name or branch name from time to time. The bank accounts could be operated by any of the partners singly or by a person authorized to operate by the firm."
+  },
+  {
+   "bbox": [
+    52.08,
+    668.88,
+    437.76,
+    724.32
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "15) That the partners shall keep and maintain regular correct and proper books of accounts and enter therein all such transactions and things as are usually entered in books of accounts kept by the person engaged in concerns of similar nature."
+  },
+  {
+   "bbox": [
+    217.44,
+    716.64,
+    329.76,
+    762.96
+   ],
+   "id": "p014",
+   "label": "seal",
+   "order": 14,
+   "text": "PARTNER\nPartnerAgreed"
+  },
+  {
+   "bbox": [
+    104.64,
+    283.2,
+    119.52,
+    302.16
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    103.2,
+    333.12,
+    120.0,
+    351.36
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "d9473f4ce330e3cceb62b46a6d7e5056fc79f174ed4f7745a2add9dd1b9ae53c",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    226.32,
+    66.72,
+    365.76,
+    112.56
+   ],
+   "label": "doc_title",
+   "score": 0.372
+  },
+  {
+   "bbox": [
+    247.68,
+    107.52,
+    285.6,
+    119.04
+   ],
+   "label": "text",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    59.76,
+    124.32,
+    446.4,
+    158.88
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    59.04,
+    164.16,
+    444.72,
+    223.68
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    60.0,
+    230.64,
+    443.76,
+    286.8
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    104.64,
+    283.2,
+    119.52,
+    302.16
+   ],
+   "label": "image",
+   "score": 0.366
+  },
+  {
+   "bbox": [
+    132.96,
+    285.36,
+    250.32,
+    299.52
+   ],
+   "label": "text",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    271.2,
+    286.32,
+    430.08,
+    315.12
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    103.2,
+    333.12,
+    120.0,
+    351.36
+   ],
+   "label": "image",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    131.04,
+    336.96,
+    358.8,
+    353.76
+   ],
+   "label": "text",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    58.08,
+    375.36,
+    441.12,
+    423.84
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    57.12,
+    428.4,
+    440.88,
+    540.24
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    56.64,
+    547.44,
+    440.16,
+    595.68
+   ],
+   "label": "text",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    54.0,
+    614.64,
+    438.0,
+    660.48
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    52.08,
+    668.88,
+    437.76,
+    724.32
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    217.44,
+    716.64,
+    329.76,
+    762.96
+   ],
+   "label": "seal",
+   "score": 0.507
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 11,
+ "page_id": "8da967d430e3c03d-p0011",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "12\nIndustries\n8) That the capital of the partners shall be as shown in the books of accounts of the firm and can be altered when so agreed upon by the partners.\n9) That the partners shall be entitled to interest @ 12% (Twelve per cent) per annum on their capital as described in clauses 8 (Eight) here-in-above. If any partner's capital account goes into a debit balance then such partner shall be liable to interest @ 12% (Twelve per cent) per annum.\n10) That the party of the first shall be actively associated with the affairs of the Partnership business and for providing his regular advice, guidance and services, he shall be entitled to remuneration. The remuneration payable to first part shall be maximum of following:\nOn the first Rs. 300000/-\nRs. 150000/- or at the rate of 90%\nOf book profit whichever is more\n\nOn the balance of book profit at the rate of 80%\n11) That the interest vide clause 9 (Nine) and remuneration vide clause 10 (Ten) above shall be payable as a prior change before quantifying allocable profit or loss.\n12) That the both the partners are Managing partner and shall conduct the business\nof the firm and shall appear and represent the partnership firm before any court,\ncivil or criminal or revenue, Government, Semi-Government and private office or\noffices, enter into any contract, sign and submit papers, tenders, quotations,\ncontracts, bill and other documents draw, accept, endorse and/or otherwise\nnegotiate any Hundi, pay order and other negotiable instrument, receive\npayments and issue valid receipt and do all other deed or deeds as may be\nrequired from time to time in the course of carrying on the partnership business.\n13) That the books of the firm shall ordinarily be closed on 31st day of March every year. Profits and losses shall be ascertained according to the system of accounting adopted.\n14) The firm may open bank accounts in its own name or branch name from time to time. The bank accounts could be operated by any of the partners singly or by a person authorized to operate by the firm.\n15) That the partners shall keep and maintain regular correct and proper books of accounts and enter therein all such transactions and things as are usually entered in books of accounts kept by the person engaged in concerns of similar nature.\nPARTNER\nPartnerAgreed\n\n"
+}

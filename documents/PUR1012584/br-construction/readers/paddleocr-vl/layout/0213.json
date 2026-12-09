@@ -1,0 +1,563 @@
+{
+ "answer_key": "7d10a89a3b9ed9da318dd40475bdcc5a22ccc213b8b92d074ce2876d324b776a",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    26.16,
+    160.56,
+    304.32,
+    175.68
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "3. This issues with the approval of Hon'ble Minister. P&NG."
+  },
+  {
+   "bbox": [
+    453.12,
+    182.88,
+    550.08,
+    201.12
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Yours faithfully"
+  },
+  {
+   "bbox": [
+    464.16,
+    200.64,
+    548.16,
+    243.12
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "add"
+  },
+  {
+   "bbox": [
+    459.6,
+    242.88,
+    549.6,
+    261.36
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "(Kapil Kumar)"
+  },
+  {
+   "bbox": [
+    330.72,
+    261.12,
+    550.8,
+    299.28
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Under Secretary to the Govt. of India\nTel.:011-23383074"
+  },
+  {
+   "bbox": [
+    61.92,
+    326.64,
+    112.08,
+    341.76
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Copy to,"
+  },
+  {
+   "bbox": [
+    78.72,
+    349.2,
+    243.12,
+    362.64
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "a. PS to Hon'ble Minister, P&NG"
+  },
+  {
+   "bbox": [
+    78.96,
+    361.92,
+    228.72,
+    375.36
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "b. PS to Hon'ble MoS, P&NG"
+  },
+  {
+   "bbox": [
+    78.72,
+    375.36,
+    231.12,
+    388.56
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "c. PPS/PS to Secretary, P&NG"
+  },
+  {
+   "bbox": [
+    79.2,
+    387.6,
+    250.8,
+    401.04
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "d. PPS/PS to AS&FA/ AS, MoPNG"
+  },
+  {
+   "bbox": [
+    79.44,
+    400.32,
+    453.6,
+    414.48
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "e. PPS/PS to JS(E&BR)/ JS (M&OR)/ JS (IC)/ JS (G)/ JS (lFD)/ DDG, MoPNG"
+  },
+  {
+   "bbox": [
+    79.68,
+    414.24,
+    452.4,
+    428.16
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "f. Technical Director, NIC: with request to upload the letter on MoPNG website"
+  },
+  {
+   "bbox": [
+    62.16,
+    450.48,
+    200.4,
+    464.88
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Copy for information to,"
+  },
+  {
+   "bbox": [
+    95.76,
+    472.8,
+    179.28,
+    486.72
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Secretary, DPIIT"
+  },
+  {
+   "bbox": [
+    28.56,
+    60.48,
+    526.32,
+    139.44
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "Estimated cost |  | 2023-24 | 2024-26 | 2026 onwards\nBetween USD 100 Millions to USD 150 Millions | MLC | 30% | 35% | 50%\nPP | 10%\nMore than USD 150 Millions | MLC | 30% | 30% | 35%\nPP | 10%"
+  },
+  {
+   "bbox": [
+    433.68,
+    716.4,
+    508.32,
+    752.4
+   ],
+   "id": "p016",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    447.36,
+    770.64,
+    600.96,
+    782.64
+   ],
+   "id": "p017",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012584 Page 53 of 160"
+  },
+  {
+   "bbox": [
+    10.56,
+    770.88,
+    49.92,
+    782.88
+   ],
+   "id": "p018",
+   "label": "number",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "ef81aeff0aa0ffe5c9f083ccb852e5ef678745c28fb545492077a38ebf788cb6",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    28.56,
+    60.48,
+    526.32,
+    139.44
+   ],
+   "label": "table",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    26.16,
+    160.56,
+    304.32,
+    175.68
+   ],
+   "label": "text",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    453.12,
+    182.88,
+    550.08,
+    201.12
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    464.16,
+    200.64,
+    548.16,
+    243.12
+   ],
+   "label": "text",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    459.6,
+    242.88,
+    549.6,
+    261.36
+   ],
+   "label": "text",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    330.72,
+    261.12,
+    550.8,
+    299.28
+   ],
+   "label": "text",
+   "score": 0.636
+  },
+  {
+   "bbox": [
+    433.92,
+    281.28,
+    550.8,
+    298.56
+   ],
+   "label": "text",
+   "score": 0.409
+  },
+  {
+   "bbox": [
+    61.92,
+    326.64,
+    112.08,
+    341.76
+   ],
+   "label": "text",
+   "score": 0.862
+  },
+  {
+   "bbox": [
+    78.72,
+    349.2,
+    243.12,
+    362.64
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    78.96,
+    361.92,
+    228.72,
+    375.36
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    78.72,
+    375.36,
+    231.12,
+    388.56
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    79.2,
+    387.6,
+    250.8,
+    401.04
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    79.44,
+    400.32,
+    453.6,
+    414.48
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    79.68,
+    414.24,
+    452.4,
+    428.16
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    62.16,
+    450.48,
+    200.4,
+    464.88
+   ],
+   "label": "text",
+   "score": 0.841
+  },
+  {
+   "bbox": [
+    95.76,
+    472.8,
+    179.28,
+    486.72
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    433.68,
+    716.4,
+    508.32,
+    752.4
+   ],
+   "label": "footer_image",
+   "score": 0.553
+  },
+  {
+   "bbox": [
+    10.56,
+    770.88,
+    49.92,
+    782.88
+   ],
+   "label": "number",
+   "score": 0.634
+  },
+  {
+   "bbox": [
+    447.36,
+    770.64,
+    600.96,
+    782.64
+   ],
+   "label": "footer",
+   "score": 0.889
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 213,
+ "page_id": "8da967d430e3c03d-p0213",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    28.56,
+    60.48,
+    526.32,
+    139.44
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>Estimated cost</td><td></td><td>2023-24</td><td>2024-26</td><td>2026 onwards</td></tr><tr><td rowspan=\"2\">Between USD 100 Millions to USD 150 Millions</td><td>MLC</td><td>30%</td><td>35%</td><td>50%</td></tr><tr><td>PP</td><td colspan=\"3\">10%</td></tr><tr><td rowspan=\"2\">More than USD 150 Millions</td><td>MLC</td><td>30%</td><td>30%</td><td>35%</td></tr><tr><td>PP</td><td colspan=\"3\">10%</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Estimated cost"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2024-26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2026 onwards"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Between USD 100 Millions to USD 150 Millions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MLC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PP"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "10%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "More than USD 150 Millions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MLC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PP"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "10%"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "3. This issues with the approval of Hon'ble Minister. P&NG.\nYours faithfully\nadd\n(Kapil Kumar)\nUnder Secretary to the Govt. of India\nTel.:011-23383074\nCopy to,\na. PS to Hon'ble Minister, P&NG\nb. PS to Hon'ble MoS, P&NG\nc. PPS/PS to Secretary, P&NG\nd. PPS/PS to AS&FA/ AS, MoPNG\ne. PPS/PS to JS(E&BR)/ JS (M&OR)/ JS (IC)/ JS (G)/ JS (lFD)/ DDG, MoPNG\nf. Technical Director, NIC: with request to upload the letter on MoPNG website\nCopy for information to,\nSecretary, DPIIT\nEstimated cost |  | 2023-24 | 2024-26 | 2026 onwards\nBetween USD 100 Millions to USD 150 Millions | MLC | 30% | 35% | 50%\nPP | 10%\nMore than USD 150 Millions | MLC | 30% | 30% | 35%\nPP | 10%\n\nTender: PUR1012584 Page 53 of 160\nSys. Gen."
+}

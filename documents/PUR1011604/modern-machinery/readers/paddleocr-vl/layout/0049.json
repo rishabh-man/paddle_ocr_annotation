@@ -1,0 +1,237 @@
+{
+ "answer_key": "4eb4a975e85b364b60d36d90f8840b852ddb3428bff18f911b92a99dd815fda6",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    82.08,
+    83.03,
+    241.44,
+    96.95
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Corrigendum-1 dated 18-05-2026"
+  },
+  {
+   "bbox": [
+    82.32,
+    104.39,
+    329.76,
+    119.98
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Kindly quote as per dimension & description provided."
+  },
+  {
+   "bbox": [
+    82.32,
+    126.46,
+    511.2,
+    155.98
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Note: Below shown diagram is just a representation of the wheel keys. Exact Specification are marked in texts. All the wheel keys should be of rounded handle as shown"
+  },
+  {
+   "bbox": [
+    187.2,
+    188.61,
+    424.8,
+    209.73
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Forged Wheel Key size-18 inch"
+  },
+  {
+   "bbox": [
+    99.6,
+    245.96,
+    268.56,
+    501.05
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    318.96,
+    246.2,
+    560.88,
+    685.34
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    158.16,
+    487.13,
+    208.8,
+    502.25
+   ],
+   "id": "p007",
+   "label": "figure_title",
+   "order": null,
+   "text": "3.5 inch"
+  },
+  {
+   "bbox": [
+    465.6,
+    695.9,
+    544.32,
+    772.45
+   ],
+   "id": "p008",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    79.92,
+    721.58,
+    299.52,
+    736.7
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Diameter of the wheel key and handle: 20 mm"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "6470530697f2a1648cee8b9152149b89355fbba70b77ffe0e190293bf699bf27",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    82.08,
+    83.03,
+    241.44,
+    96.95
+   ],
+   "label": "paragraph_title",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    82.32,
+    104.39,
+    329.76,
+    119.98
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    82.32,
+    126.46,
+    511.2,
+    155.98
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    187.2,
+    188.61,
+    424.8,
+    209.73
+   ],
+   "label": "text",
+   "score": 0.766
+  },
+  {
+   "bbox": [
+    99.6,
+    245.96,
+    268.56,
+    501.05
+   ],
+   "label": "image",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    158.16,
+    487.13,
+    208.8,
+    502.25
+   ],
+   "label": "figure_title",
+   "score": 0.506
+  },
+  {
+   "bbox": [
+    318.96,
+    246.2,
+    560.88,
+    685.34
+   ],
+   "label": "image",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    79.92,
+    721.58,
+    299.52,
+    736.7
+   ],
+   "label": "footer",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    465.6,
+    695.9,
+    544.32,
+    772.45
+   ],
+   "label": "footer_image",
+   "score": 0.902
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 49,
+ "page_id": "7605d34cd44d7082-p0049",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "Corrigendum-1 dated 18-05-2026\nKindly quote as per dimension & description provided.\nNote: Below shown diagram is just a representation of the wheel keys. Exact Specification are marked in texts. All the wheel keys should be of rounded handle as shown\nForged Wheel Key size-18 inch\n\n\n3.5 inch\n\nDiameter of the wheel key and handle: 20 mm"
+}

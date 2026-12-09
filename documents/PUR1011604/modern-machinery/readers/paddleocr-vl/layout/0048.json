@@ -1,0 +1,902 @@
+{
+ "answer_key": "335b4be456a7f88f26de520c86680d81c489d7017600c90125153d8d2717dfe8",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    176.88,
+    21.84,
+    554.4,
+    77.75
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "राष्ट्रीय लघु उद्योग निगम लिमिटेड\nTHE NATIONAL SMALL INDUSTRIES CORPORATION LIMITED"
+  },
+  {
+   "bbox": [
+    233.52,
+    77.51,
+    416.4,
+    94.79
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "(A Government of India Enterprise)"
+  },
+  {
+   "bbox": [
+    495.84,
+    89.51,
+    589.68,
+    102.95
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "S.No. KOL-0007803"
+  },
+  {
+   "bbox": [
+    98.16,
+    106.54,
+    500.88,
+    123.58
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Sr. No\nBranch Office : 20-B, Abdul Hamid Street (7th floor), Kolkata-700069 (West Bengal)"
+  },
+  {
+   "bbox": [
+    473.52,
+    101.03,
+    508.08,
+    113.02
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Sr. No."
+  },
+  {
+   "bbox": [
+    175.68,
+    123.82,
+    264.96,
+    137.98
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Ph : 03322487358"
+  },
+  {
+   "bbox": [
+    324.48,
+    122.62,
+    419.28,
+    136.78
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Fax : 03322487359"
+  },
+  {
+   "bbox": [
+    512.88,
+    107.74,
+    579.36,
+    127.9
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "190653"
+  },
+  {
+   "bbox": [
+    175.44,
+    139.9,
+    301.92,
+    155.02
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Email : bocal@nsic.co.in\nWebsite : www.nsic.co.in"
+  },
+  {
+   "bbox": [
+    324.48,
+    140.38,
+    466.8,
+    154.3
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": ""
+  },
+  {
+   "bbox": [
+    157.2,
+    156.46,
+    470.64,
+    181.17
+   ],
+   "id": "p011",
+   "label": "doc_title",
+   "order": 11,
+   "text": "STORE DETAILS CERTIFICATE"
+  },
+  {
+   "bbox": [
+    73.44,
+    200.37,
+    342.48,
+    215.25
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Renewal Certificate (Valid From 15/01/2023 to 14/01/2025)"
+  },
+  {
+   "bbox": [
+    34.08,
+    215.49,
+    382.32,
+    232.05
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "ANNEXURE TO GOVERNMENT PURCHASES ENLISTMENT CERTIFICATE"
+  },
+  {
+   "bbox": [
+    36.24,
+    235.17,
+    273.36,
+    250.28
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "NO. NSIC/GP/KOL/2014/0009983 D.T. 30/12/2022"
+  },
+  {
+   "bbox": [
+    36.96,
+    251.0,
+    313.92,
+    267.08
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "ISSUED TO M/S. Modern Machinery Mart,, WEST BENGAL"
+  },
+  {
+   "bbox": [
+    35.52,
+    287.0,
+    395.04,
+    303.56
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "172/1, Madhusudhan Paulchowdhury Lane,, HOWRAH, WEST BENGAL-711101"
+  },
+  {
+   "bbox": [
+    36.72,
+    621.99,
+    117.6,
+    634.23
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Comments / Note"
+  },
+  {
+   "bbox": [
+    36.24,
+    628.95,
+    599.76,
+    669.98
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Comments / Note\n(Optional): (1) This Certificate supersedes the previous certificate issued vide even no. dated 31.12.2020 (2) This Certificate is issued based on the Technical Inspection Report of , Kolkata vide No.6742(2)/R-3(1)/M-146/Mech/NSIC/14-15/Pt.16-17 dated\n24.01.2017."
+  },
+  {
+   "bbox": [
+    36.96,
+    675.98,
+    598.56,
+    705.26
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "Disclaimer:- \"MSEs engaged in Re-packaging, Re-Calibration, Re-sizing, Re-Assembling may need vendor assessment for GeM registration as per their policy.\""
+  },
+  {
+   "bbox": [
+    447.36,
+    685.82,
+    538.56,
+    770.05
+   ],
+   "id": "p020",
+   "label": "seal",
+   "order": 20,
+   "text": "NSIC\nH"
+  },
+  {
+   "bbox": [
+    45.6,
+    757.33,
+    176.88,
+    771.01
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "M/s. Modern Machinery Mart,"
+  },
+  {
+   "bbox": [
+    504.72,
+    753.97,
+    599.28,
+    766.69
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    65.76,
+    756.85,
+    119.04,
+    810.84
+   ],
+   "id": "p023",
+   "label": "seal",
+   "order": 23,
+   "text": "TUV N\nTUV N\nR\nTh"
+  },
+  {
+   "bbox": [
+    80.4,
+    769.57,
+    551.04,
+    789.01
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "TUV NIS\nAuthenticity of the certificate can be checked through the web portal: www.nsicspronline.com\"\nTiv India Private Ltd"
+  },
+  {
+   "bbox": [
+    144.48,
+    790.21,
+    178.8,
+    808.44
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "एनएसआईसी\nNSIC"
+  },
+  {
+   "bbox": [
+    79.2,
+    24.72,
+    123.6,
+    88.79
+   ],
+   "id": "p026",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    37.2,
+    308.84,
+    589.44,
+    615.51
+   ],
+   "id": "p027",
+   "label": "table",
+   "order": null,
+   "text": "Sno | Store(s)/ Service(s) Name | Specification(s) | Qualitative Capacity | Quantitative Capacity PM | Remarks\n1 | Belt jointing wire spindle | MMM/SPINDLE/01 | Upto 1200 mm | 9600 Nos. OR | \n2 | Stud/Bolt (Machined) | MMMM/STUD/02 & MMM/BOLT/03 | Upto M 10 to M 48 Length 25-450 mm | 3200 Nos. OR | \n3 | B D LID | MMM/BD LID/04 | Closer ID-175 mm Crimping Age Height-7.5 mm | 80000 Nos. OR | \n4 | Shaft | NPM/FB/1555,NPM/PM/2276,GCM/ELECT/39,SAO-M25-SMAIKO-0159,CPM/321/A2-M572,SBO M02 SMA3F 2800,REP/MM(078,REP/MM/077,REP/MM/062,REP/MM/079 & REP/MM/080 | Dia-200 mm Length-1500 mm | 160 Nos. OR | \n5 | Spur Gear | SMOMO2SMA3F4620,GDK/AWS.RD I/I/679,HCM-MH-06,NPM-CFB-2426,MM/5257/01,NPM-CFB-789,S3 S5A/B S13,S6,CPM/421/A3-M 3704,MM/01/2007,MM/02/2007 | PCD-143 No. of teeth-45 DP-8 | 160 Nos. OR | \n6 | Control Valve Gear Sector | HWPM/IP-98 | Size Dia-106 mm No. of teeth-21 Width-81 mm | 160 Nos. | "
+  },
+  {
+   "bbox": [
+    217.2,
+    806.29,
+    380.88,
+    821.4
+   ],
+   "id": "p028",
+   "label": "footer",
+   "order": null,
+   "text": "CIN : U74140DL1955GOI002481"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "55a631d188cc94891363bdc096be7cf3bd03d67adf810b2361f12a1e66fbde96",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    79.2,
+    24.72,
+    123.6,
+    88.79
+   ],
+   "label": "header_image",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    79.44,
+    68.63,
+    122.64,
+    88.79
+   ],
+   "label": "header",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    176.88,
+    21.84,
+    554.4,
+    77.75
+   ],
+   "label": "doc_title",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    233.52,
+    77.51,
+    416.4,
+    94.79
+   ],
+   "label": "text",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    495.84,
+    89.51,
+    589.68,
+    102.95
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    98.16,
+    106.54,
+    500.88,
+    123.58
+   ],
+   "label": "text",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    473.52,
+    101.03,
+    508.08,
+    113.02
+   ],
+   "label": "text",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    175.68,
+    123.82,
+    264.96,
+    137.98
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    324.48,
+    122.62,
+    419.28,
+    136.78
+   ],
+   "label": "text",
+   "score": 0.814
+  },
+  {
+   "bbox": [
+    512.88,
+    107.74,
+    579.36,
+    127.9
+   ],
+   "label": "text",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    175.44,
+    139.9,
+    301.92,
+    155.02
+   ],
+   "label": "text",
+   "score": 0.898
+  },
+  {
+   "bbox": [
+    324.48,
+    140.38,
+    466.8,
+    154.3
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    157.2,
+    156.46,
+    470.64,
+    181.17
+   ],
+   "label": "doc_title",
+   "score": 0.667
+  },
+  {
+   "bbox": [
+    73.44,
+    200.37,
+    342.48,
+    215.25
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    34.08,
+    215.49,
+    382.32,
+    232.05
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    36.24,
+    235.17,
+    273.36,
+    250.28
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    36.96,
+    251.0,
+    313.92,
+    267.08
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    35.52,
+    287.0,
+    395.04,
+    303.56
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    37.2,
+    308.84,
+    589.44,
+    615.51
+   ],
+   "label": "table",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    36.72,
+    621.99,
+    117.6,
+    634.23
+   ],
+   "label": "text",
+   "score": 0.511
+  },
+  {
+   "bbox": [
+    36.24,
+    628.95,
+    599.76,
+    669.98
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    36.96,
+    675.98,
+    598.56,
+    705.26
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    447.36,
+    685.82,
+    538.56,
+    770.05
+   ],
+   "label": "seal",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    45.6,
+    757.33,
+    176.88,
+    771.01
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    504.72,
+    753.97,
+    599.28,
+    766.69
+   ],
+   "label": "text",
+   "score": 0.886
+  },
+  {
+   "bbox": [
+    65.76,
+    756.85,
+    119.04,
+    810.84
+   ],
+   "label": "seal",
+   "score": 0.794
+  },
+  {
+   "bbox": [
+    80.4,
+    769.57,
+    551.04,
+    789.01
+   ],
+   "label": "text",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    144.48,
+    790.21,
+    178.8,
+    808.44
+   ],
+   "label": "text",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    217.2,
+    806.29,
+    380.88,
+    821.4
+   ],
+   "label": "footer",
+   "score": 0.898
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 48,
+ "page_id": "7605d34cd44d7082-p0048",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    37.2,
+    308.84,
+    589.44,
+    615.51
+   ],
+   "block": "p027",
+   "html": "<table><tr><td>Sno</td><td>Store(s)/ Service(s) Name</td><td>Specification(s)</td><td>Qualitative Capacity</td><td>Quantitative Capacity PM</td><td>Remarks</td></tr><tr><td>1</td><td>Belt jointing wire spindle</td><td>MMM/SPINDLE/01</td><td>Upto 1200 mm</td><td>9600 Nos. OR</td><td></td></tr><tr><td>2</td><td>Stud/Bolt (Machined)</td><td>MMMM/STUD/02 &amp; MMM/BOLT/03</td><td>Upto M 10 to M 48 Length 25-450 mm</td><td>3200 Nos. OR</td><td></td></tr><tr><td>3</td><td>B D LID</td><td>MMM/BD LID/04</td><td>Closer ID-175 mm Crimping Age Height-7.5 mm</td><td>80000 Nos. OR</td><td></td></tr><tr><td>4</td><td>Shaft</td><td>NPM/FB/1555,NPM/PM/2276,GCM/ELECT/39,SAO-M25-SMAIKO-0159,CPM/321/A2-M572,SBO M02 SMA3F 2800,REP/MM(078,REP/MM/077,REP/MM/062,REP/MM/079 &amp; REP/MM/080</td><td>Dia-200 mm Length-1500 mm</td><td>160 Nos. OR</td><td></td></tr><tr><td>5</td><td>Spur Gear</td><td>SMOMO2SMA3F4620,GDK/AWS.RD I/I/679,HCM-MH-06,NPM-CFB-2426,MM/5257/01,NPM-CFB-789,S3 S5A/B S13,S6,CPM/421/A3-M 3704,MM/01/2007,MM/02/2007</td><td>PCD-143 No. of teeth-45 DP-8</td><td>160 Nos. OR</td><td></td></tr><tr><td>6</td><td>Control Valve Gear Sector</td><td>HWPM/IP-98</td><td>Size Dia-106 mm No. of teeth-21 Width-81 mm</td><td>160 Nos.</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sno"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Store(s)/ Service(s) Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Specification(s)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Qualitative Capacity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantitative Capacity PM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Belt jointing wire spindle"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MMM/SPINDLE/01"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Upto 1200 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9600 Nos. OR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Stud/Bolt (Machined)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MMMM/STUD/02 & MMM/BOLT/03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Upto M 10 to M 48 Length 25-450 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3200 Nos. OR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B D LID"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MMM/BD LID/04"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Closer ID-175 mm Crimping Age Height-7.5 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80000 Nos. OR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Shaft"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NPM/FB/1555,NPM/PM/2276,GCM/ELECT/39,SAO-M25-SMAIKO-0159,CPM/321/A2-M572,SBO M02 SMA3F 2800,REP/MM(078,REP/MM/077,REP/MM/062,REP/MM/079 & REP/MM/080"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dia-200 mm Length-1500 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "160 Nos. OR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Spur Gear"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SMOMO2SMA3F4620,GDK/AWS.RD I/I/679,HCM-MH-06,NPM-CFB-2426,MM/5257/01,NPM-CFB-789,S3 S5A/B S13,S6,CPM/421/A3-M 3704,MM/01/2007,MM/02/2007"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PCD-143 No. of teeth-45 DP-8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "160 Nos. OR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Control Valve Gear Sector"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HWPM/IP-98"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Size Dia-106 mm No. of teeth-21 Width-81 mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "160 Nos."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "राष्ट्रीय लघु उद्योग निगम लिमिटेड\nTHE NATIONAL SMALL INDUSTRIES CORPORATION LIMITED\n(A Government of India Enterprise)\nS.No. KOL-0007803\nSr. No\nBranch Office : 20-B, Abdul Hamid Street (7th floor), Kolkata-700069 (West Bengal)\nSr. No.\nPh : 03322487358\nFax : 03322487359\n190653\nEmail : bocal@nsic.co.in\nWebsite : www.nsic.co.in\n\nSTORE DETAILS CERTIFICATE\nRenewal Certificate (Valid From 15/01/2023 to 14/01/2025)\nANNEXURE TO GOVERNMENT PURCHASES ENLISTMENT CERTIFICATE\nNO. NSIC/GP/KOL/2014/0009983 D.T. 30/12/2022\nISSUED TO M/S. Modern Machinery Mart,, WEST BENGAL\n172/1, Madhusudhan Paulchowdhury Lane,, HOWRAH, WEST BENGAL-711101\nComments / Note\nComments / Note\n(Optional): (1) This Certificate supersedes the previous certificate issued vide even no. dated 31.12.2020 (2) This Certificate is issued based on the Technical Inspection Report of , Kolkata vide No.6742(2)/R-3(1)/M-146/Mech/NSIC/14-15/Pt.16-17 dated\n24.01.2017.\nDisclaimer:- \"MSEs engaged in Re-packaging, Re-Calibration, Re-sizing, Re-Assembling may need vendor assessment for GeM registration as per their policy.\"\nNSIC\nH\nM/s. Modern Machinery Mart,\nAuthorised Signatory\nTUV N\nTUV N\nR\nTh\nTUV NIS\nAuthenticity of the certificate can be checked through the web portal: www.nsicspronline.com\"\nTiv India Private Ltd\nएनएसआईसी\nNSIC\n\nSno | Store(s)/ Service(s) Name | Specification(s) | Qualitative Capacity | Quantitative Capacity PM | Remarks\n1 | Belt jointing wire spindle | MMM/SPINDLE/01 | Upto 1200 mm | 9600 Nos. OR | \n2 | Stud/Bolt (Machined) | MMMM/STUD/02 & MMM/BOLT/03 | Upto M 10 to M 48 Length 25-450 mm | 3200 Nos. OR | \n3 | B D LID | MMM/BD LID/04 | Closer ID-175 mm Crimping Age Height-7.5 mm | 80000 Nos. OR | \n4 | Shaft | NPM/FB/1555,NPM/PM/2276,GCM/ELECT/39,SAO-M25-SMAIKO-0159,CPM/321/A2-M572,SBO M02 SMA3F 2800,REP/MM(078,REP/MM/077,REP/MM/062,REP/MM/079 & REP/MM/080 | Dia-200 mm Length-1500 mm | 160 Nos. OR | \n5 | Spur Gear | SMOMO2SMA3F4620,GDK/AWS.RD I/I/679,HCM-MH-06,NPM-CFB-2426,MM/5257/01,NPM-CFB-789,S3 S5A/B S13,S6,CPM/421/A3-M 3704,MM/01/2007,MM/02/2007 | PCD-143 No. of teeth-45 DP-8 | 160 Nos. OR | \n6 | Control Valve Gear Sector | HWPM/IP-98 | Size Dia-106 mm No. of teeth-21 Width-81 mm | 160 Nos. | \nCIN : U74140DL1955GOI002481"
+}

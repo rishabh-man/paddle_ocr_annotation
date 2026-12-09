@@ -1,0 +1,495 @@
+{
+ "answer_key": "3a98622a2a44379963dac941a07dc31c98ae7cce22e374dbe65b03d869d61bfe",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    111.1,
+    268.76,
+    484.7,
+    291.56
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "OEM AUTHORIZATION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    37.43,
+    306.2,
+    562.21,
+    446.1
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "To whomsoever it may concern We, M/S BALAJI SPORTS CO. having our office at E-42/1, IInd Floor, Pocket-D, Okhla Phase-II, Okhla Industrial Estate, New Delhi – 110020, do hereby authorize Guwahati Industrial Art, having its registered office at Ground,G N B RoadGauhati Club, Assam 781003, to participate in the tender having Bid No. ('PUR1011207') in Assam. We confirm that we would supply acrylic sports surfacing materials to the said dealer upon winning this tender."
+  },
+  {
+   "bbox": [
+    37.43,
+    557.68,
+    394.0,
+    591.04
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "This is a verified Pacecourt OEM certificate. Please scan this on the OEM"
+  },
+  {
+   "bbox": [
+    37.43,
+    592.24,
+    380.56,
+    627.51
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "website to verify. For any discrepancy contact-917878 365 365\nThis is based on Paceverify technology."
+  },
+  {
+   "bbox": [
+    434.07,
+    627.75,
+    556.93,
+    676.7
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Deepak Verma\nManager -Sales\nBALAJI SPORTS CO."
+  },
+  {
+   "bbox": [
+    37.43,
+    677.42,
+    379.12,
+    693.98
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Note: Certificates without the QR code will be considered invalid."
+  },
+  {
+   "bbox": [
+    349.13,
+    706.7,
+    475.34,
+    759.25
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    529.81,
+    0.0,
+    570.61,
+    34.8
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    41.99,
+    57.59,
+    172.05,
+    115.66
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    371.45,
+    83.51,
+    564.85,
+    119.02
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "BALAJI SPORTS CO.\nFACILITATING EXCELLENCE"
+  },
+  {
+   "bbox": [
+    469.11,
+    152.62,
+    531.25,
+    214.77
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    388.72,
+    219.81,
+    545.17,
+    256.04
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "OEM Certificate issued on :May 27, 2026\nTo verify this scan this QR code at :\nhttps://www.pacecourt.info/"
+  },
+  {
+   "bbox": [
+    199.4,
+    483.05,
+    268.99,
+    550.0
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    35.03,
+    504.89,
+    180.44,
+    546.64
+   ],
+   "id": "p014",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    444.15,
+    551.44,
+    518.3,
+    602.07
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    393.52,
+    681.26,
+    473.9,
+    717.26
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    127.65,
+    700.7,
+    218.84,
+    753.49
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    34.07,
+    771.01,
+    420.16,
+    797.65
+   ],
+   "id": "p018",
+   "label": "footer",
+   "order": null,
+   "text": "+91 7878 365 365 info@pacecourt.com www.pacecourt.com\n§ 282; Greater Kailash Part-1, New Delhi-110048, India"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3488,
+  "sha256": "b054efa2bb4d14a77ea7b79f7cc9ebadd9424ab20111e588a8fe8f235415b6ba",
+  "variant": "original",
+  "width_px": 2493
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    529.81,
+    0.0,
+    570.61,
+    34.8
+   ],
+   "label": "header_image",
+   "score": 0.685
+  },
+  {
+   "bbox": [
+    41.99,
+    57.59,
+    172.05,
+    115.66
+   ],
+   "label": "header_image",
+   "score": 0.516
+  },
+  {
+   "bbox": [
+    371.45,
+    83.51,
+    564.85,
+    119.02
+   ],
+   "label": "header",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    469.11,
+    152.62,
+    531.25,
+    214.77
+   ],
+   "label": "image",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    388.72,
+    219.81,
+    545.17,
+    256.04
+   ],
+   "label": "header",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    111.1,
+    268.76,
+    484.7,
+    291.56
+   ],
+   "label": "doc_title",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    37.43,
+    306.2,
+    562.21,
+    446.1
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    35.03,
+    504.89,
+    180.44,
+    546.64
+   ],
+   "label": "image",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    199.4,
+    483.05,
+    268.99,
+    550.0
+   ],
+   "label": "image",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    37.43,
+    557.68,
+    394.0,
+    591.04
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    37.43,
+    592.24,
+    380.56,
+    627.51
+   ],
+   "label": "text",
+   "score": 0.772
+  },
+  {
+   "bbox": [
+    38.39,
+    611.19,
+    260.35,
+    627.51
+   ],
+   "label": "text",
+   "score": 0.515
+  },
+  {
+   "bbox": [
+    444.15,
+    551.44,
+    518.3,
+    602.07
+   ],
+   "label": "image",
+   "score": 0.791
+  },
+  {
+   "bbox": [
+    434.07,
+    627.75,
+    556.93,
+    676.7
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    37.43,
+    677.42,
+    379.12,
+    693.98
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    127.65,
+    700.7,
+    218.84,
+    753.49
+   ],
+   "label": "image",
+   "score": 0.784
+  },
+  {
+   "bbox": [
+    393.52,
+    681.26,
+    473.9,
+    717.26
+   ],
+   "label": "image",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    349.13,
+    706.7,
+    475.34,
+    759.25
+   ],
+   "label": "text",
+   "score": 0.813
+  },
+  {
+   "bbox": [
+    30.23,
+    769.57,
+    47.03,
+    786.37
+   ],
+   "label": "footer_image",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    47.27,
+    771.73,
+    133.17,
+    784.21
+   ],
+   "label": "footer",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    160.53,
+    771.49,
+    278.82,
+    784.21
+   ],
+   "label": "footer",
+   "score": 0.617
+  },
+  {
+   "bbox": [
+    34.07,
+    771.01,
+    420.16,
+    797.65
+   ],
+   "label": "footer",
+   "score": 0.384
+  },
+  {
+   "bbox": [
+    310.5,
+    771.73,
+    418.48,
+    783.49
+   ],
+   "label": "footer",
+   "score": 0.576
+  },
+  {
+   "bbox": [
+    88.3,
+    784.69,
+    362.81,
+    797.17
+   ],
+   "label": "footer",
+   "score": 0.611
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 52,
+ "page_id": "54a05e0e1699993a-p0052",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "OEM AUTHORIZATION CERTIFICATE\nTo whomsoever it may concern We, M/S BALAJI SPORTS CO. having our office at E-42/1, IInd Floor, Pocket-D, Okhla Phase-II, Okhla Industrial Estate, New Delhi – 110020, do hereby authorize Guwahati Industrial Art, having its registered office at Ground,G N B RoadGauhati Club, Assam 781003, to participate in the tender having Bid No. ('PUR1011207') in Assam. We confirm that we would supply acrylic sports surfacing materials to the said dealer upon winning this tender.\nThis is a verified Pacecourt OEM certificate. Please scan this on the OEM\nwebsite to verify. For any discrepancy contact-917878 365 365\nThis is based on Paceverify technology.\nDeepak Verma\nManager -Sales\nBALAJI SPORTS CO.\nNote: Certificates without the QR code will be considered invalid.\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\n\nBALAJI SPORTS CO.\nFACILITATING EXCELLENCE\n\nOEM Certificate issued on :May 27, 2026\nTo verify this scan this QR code at :\nhttps://www.pacecourt.info/\n\n\n\n\n\n+91 7878 365 365 info@pacecourt.com www.pacecourt.com\n§ 282; Greater Kailash Part-1, New Delhi-110048, India"
+}

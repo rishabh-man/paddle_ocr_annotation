@@ -1,0 +1,806 @@
+{
+ "answer_key": "3652a28f54fa9261194560f9e74011066a4e342b4cfaed99f8edb4f0dc5d7708",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    527.1,
+    6.0,
+    595.0,
+    61.43
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "following form."
+  },
+  {
+   "bbox": [
+    217.85,
+    539.66,
+    304.7,
+    627.72
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "MAYANK SOMANI & CO\nPHGROAD\nCERGAON715614\n(ASSAM)\nCHARTERED ACCOUNTANTS"
+  },
+  {
+   "bbox": [
+    345.0,
+    512.06,
+    480.56,
+    551.18
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "For MAYANK SOMANI AND CO Chartered Accountants (Firm Regn No.: 0328645E)"
+  },
+  {
+   "bbox": [
+    354.36,
+    551.42,
+    475.28,
+    632.76
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "28/09/2024"
+  },
+  {
+   "bbox": [
+    357.96,
+    644.52,
+    463.52,
+    682.67
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "(MAYANK SOMANI)\nPROPRIETOR\nMembership No: 066959"
+  },
+  {
+   "bbox": [
+    26.87,
+    648.84,
+    161.23,
+    690.35
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Place : DERGAON\nDate : 25/09/2024\nUDIN : 24066959BKCPHR9114"
+  },
+  {
+   "bbox": [
+    227.2,
+    736.42,
+    313.33,
+    820.64
+   ],
+   "id": "p007",
+   "label": "seal",
+   "order": 7,
+   "text": "CHINA A.C."
+  },
+  {
+   "bbox": [
+    12.24,
+    11.52,
+    567.89,
+    509.18
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "41 | Please furnish the details of demand raised or refund issued during the previous year under any tax laws other than Income-tax Act, 1961 and Wealth tax Act, 1957 along with details of relevant proceedings. | Nil\n | Financial year to which demand/refund relates to | Name of other Tax law | State | Other | Type (Demand raised/Refund issued) | Date of demand raised/refund issued | Amount | Remarks\n |  |  |  |  |  |  |  | \n42 | a | Whether the assesse is required to furnish statement in Form No.61 or Form 61A or Form No 61B | NA\n | Income tax Department Reporting Entity Identification Number | Type of Form | Due date of furnishing | Date of furnishing, if furnished | Whether the form contains information about all details/transactions which are required to be reported | if not, please furnish the list of details/transaction on which are not reported | Remarks if any:\n |  |  |  |  |  |  | \n43 | a | Whether the assessee or its parent entity or alternate reporting entity is liable to furnish the report as referred to in sub section 2 of section 286 | Yes\n | Whether report has been furnished by the assessee or its parent entity or an alternate reporting entity | Name of parent entity | Name of the Alternative reporting entity(if Applicable) | Date of Furnishing the Report | Expected Date | Remarks if any:\n |  |  |  |  |  | \n44 | Break-up of total expenditure of entities registered or not registered under the GST (This Clause is kept in abeyance till 31st March,2022) | Yes\n | Total Amount of expenditure incurred during the year | Expenditure in respect of entities registered under the GST | Expenditure relating to entities not registered under GST\nRelating to the goods or services exempt from GST | Relating to the entities falling under composition scheme | Relating to the other registered entities | Total Payment to Registered entities\n35137570 | 1581564 |  | 31834767 | 33416331 | 1721239"
+  },
+  {
+   "bbox": [
+    470.96,
+    768.09,
+    564.05,
+    828.8
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "ee77690f7f04f57105608405db700715de8667b7ef047763292db6fe50155a1d",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    527.1,
+    6.0,
+    595.0,
+    61.43
+   ],
+   "label": "text",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    21.83,
+    10.56,
+    572.69,
+    150.45
+   ],
+   "label": "table",
+   "score": 0.623
+  },
+  {
+   "bbox": [
+    17.27,
+    146.85,
+    569.33,
+    275.23
+   ],
+   "label": "table",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    12.24,
+    11.52,
+    567.89,
+    509.18
+   ],
+   "label": "table",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    8.88,
+    274.99,
+    567.65,
+    504.38
+   ],
+   "label": "table",
+   "score": 0.547
+  },
+  {
+   "bbox": [
+    217.85,
+    539.66,
+    304.7,
+    627.72
+   ],
+   "label": "seal",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    345.0,
+    510.62,
+    482.0,
+    523.82
+   ],
+   "label": "text",
+   "score": 0.554
+  },
+  {
+   "bbox": [
+    362.04,
+    525.5,
+    463.76,
+    537.5
+   ],
+   "label": "text",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    345.0,
+    512.06,
+    480.56,
+    551.18
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    355.32,
+    538.46,
+    474.56,
+    550.94
+   ],
+   "label": "text",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    354.36,
+    551.42,
+    475.28,
+    632.76
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    27.83,
+    649.32,
+    105.8,
+    662.51
+   ],
+   "label": "text",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    27.59,
+    662.51,
+    103.89,
+    675.71
+   ],
+   "label": "text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    367.8,
+    644.52,
+    455.37,
+    658.19
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    357.96,
+    644.52,
+    463.52,
+    682.67
+   ],
+   "label": "text",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    379.79,
+    658.43,
+    442.65,
+    670.19
+   ],
+   "label": "text",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    357.0,
+    670.91,
+    464.0,
+    683.63
+   ],
+   "label": "text",
+   "score": 0.569
+  },
+  {
+   "bbox": [
+    26.87,
+    648.84,
+    161.23,
+    690.35
+   ],
+   "label": "text",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    27.35,
+    675.23,
+    160.27,
+    690.35
+   ],
+   "label": "text",
+   "score": 0.686
+  },
+  {
+   "bbox": [
+    227.2,
+    736.42,
+    313.33,
+    820.64
+   ],
+   "label": "seal",
+   "score": 0.763
+  },
+  {
+   "bbox": [
+    497.11,
+    770.01,
+    563.81,
+    793.05
+   ],
+   "label": "footer_image",
+   "score": 0.727
+  },
+  {
+   "bbox": [
+    470.96,
+    768.09,
+    564.05,
+    828.8
+   ],
+   "label": "footer_image",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    498.79,
+    795.45,
+    534.06,
+    804.33
+   ],
+   "label": "footer",
+   "score": 0.436
+  },
+  {
+   "bbox": [
+    471.68,
+    795.93,
+    558.05,
+    827.84
+   ],
+   "label": "footer",
+   "score": 0.871
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 59,
+ "page_id": "85999b0380b67fee-p0059",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    12.24,
+    11.52,
+    567.89,
+    509.18
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>41</td><td colspan=\"5\">Please furnish the details of demand raised or refund issued during the previous year under any tax laws other than Income-tax Act, 1961 and Wealth tax Act, 1957 along with details of relevant proceedings.</td><td colspan=\"3\">Nil</td></tr><tr><td></td><td>Financial year to which demand/refund relates to</td><td>Name of other Tax law</td><td>State</td><td>Other</td><td>Type (Demand raised/Refund issued)</td><td>Date of demand raised/refund issued</td><td>Amount</td><td>Remarks</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>42</td><td>a</td><td colspan=\"4\">Whether the assesse is required to furnish statement in Form No.61 or Form 61A or Form No 61B</td><td colspan=\"3\">NA</td></tr><tr><td></td><td>Income tax Department Reporting Entity Identification Number</td><td>Type of Form</td><td>Due date of furnishing</td><td>Date of furnishing, if furnished</td><td>Whether the form contains information about all details/transactions which are required to be reported</td><td>if not, please furnish the list of details/transaction on which are not reported</td><td colspan=\"2\">Remarks if any:</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td></tr><tr><td>43</td><td>a</td><td colspan=\"4\">Whether the assessee or its parent entity or alternate reporting entity is liable to furnish the report as referred to in sub section 2 of section 286</td><td colspan=\"3\">Yes</td></tr><tr><td></td><td>Whether report has been furnished by the assessee or its parent entity or an alternate reporting entity</td><td colspan=\"2\">Name of parent entity</td><td>Name of the Alternative reporting entity(if Applicable)</td><td>Date of Furnishing the Report</td><td>Expected Date</td><td colspan=\"2\">Remarks if any:</td></tr><tr><td></td><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td colspan=\"2\"></td></tr><tr><td>44</td><td colspan=\"5\">Break-up of total expenditure of entities registered or not registered under the GST (This Clause is kept in abeyance till 31st March,2022)</td><td colspan=\"3\">Yes</td></tr><tr><td rowspan=\"3\"></td><td rowspan=\"2\">Total Amount of expenditure incurred during the year</td><td colspan=\"5\">Expenditure in respect of entities registered under the GST</td><td rowspan=\"2\" colspan=\"2\">Expenditure relating to entities not registered under GST</td></tr><tr><td>Relating to the goods or services exempt from GST</td><td>Relating to the entities falling under composition scheme</td><td>Relating to the other registered entities</td><td colspan=\"2\">Total Payment to Registered entities</td></tr><tr><td>35137570</td><td>1581564</td><td></td><td>31834767</td><td colspan=\"2\">33416331</td><td colspan=\"2\">1721239</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Please furnish the details of demand raised or refund issued during the previous year under any tax laws other than Income-tax Act, 1961 and Wealth tax Act, 1957 along with details of relevant proceedings."
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial year to which demand/refund relates to"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of other Tax law"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type (Demand raised/Refund issued)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of demand raised/refund issued"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Whether the assesse is required to furnish statement in Form No.61 or Form 61A or Form No 61B"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income tax Department Reporting Entity Identification Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Form"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Due date of furnishing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of furnishing, if furnished"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the form contains information about all details/transactions which are required to be reported"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "if not, please furnish the list of details/transaction on which are not reported"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Whether the assessee or its parent entity or alternate reporting entity is liable to furnish the report as referred to in sub section 2 of section 286"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether report has been furnished by the assessee or its parent entity or an alternate reporting entity"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of parent entity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Alternative reporting entity(if Applicable)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Furnishing the Report"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Expected Date"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Break-up of total expenditure of entities registered or not registered under the GST (This Clause is kept in abeyance till 31st March,2022)"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Total Amount of expenditure incurred during the year"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Expenditure in respect of entities registered under the GST"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 2,
+      "text": "Expenditure relating to entities not registered under GST"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Relating to the goods or services exempt from GST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Relating to the entities falling under composition scheme"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Relating to the other registered entities"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Total Payment to Registered entities"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35137570"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1581564"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31834767"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "33416331"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "1721239"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "following form.\nMAYANK SOMANI & CO\nPHGROAD\nCERGAON715614\n(ASSAM)\nCHARTERED ACCOUNTANTS\nFor MAYANK SOMANI AND CO Chartered Accountants (Firm Regn No.: 0328645E)\n28/09/2024\n(MAYANK SOMANI)\nPROPRIETOR\nMembership No: 066959\nPlace : DERGAON\nDate : 25/09/2024\nUDIN : 24066959BKCPHR9114\nCHINA A.C.\n41 | Please furnish the details of demand raised or refund issued during the previous year under any tax laws other than Income-tax Act, 1961 and Wealth tax Act, 1957 along with details of relevant proceedings. | Nil\n | Financial year to which demand/refund relates to | Name of other Tax law | State | Other | Type (Demand raised/Refund issued) | Date of demand raised/refund issued | Amount | Remarks\n |  |  |  |  |  |  |  | \n42 | a | Whether the assesse is required to furnish statement in Form No.61 or Form 61A or Form No 61B | NA\n | Income tax Department Reporting Entity Identification Number | Type of Form | Due date of furnishing | Date of furnishing, if furnished | Whether the form contains information about all details/transactions which are required to be reported | if not, please furnish the list of details/transaction on which are not reported | Remarks if any:\n |  |  |  |  |  |  | \n43 | a | Whether the assessee or its parent entity or alternate reporting entity is liable to furnish the report as referred to in sub section 2 of section 286 | Yes\n | Whether report has been furnished by the assessee or its parent entity or an alternate reporting entity | Name of parent entity | Name of the Alternative reporting entity(if Applicable) | Date of Furnishing the Report | Expected Date | Remarks if any:\n |  |  |  |  |  | \n44 | Break-up of total expenditure of entities registered or not registered under the GST (This Clause is kept in abeyance till 31st March,2022) | Yes\n | Total Amount of expenditure incurred during the year | Expenditure in respect of entities registered under the GST | Expenditure relating to entities not registered under GST\nRelating to the goods or services exempt from GST | Relating to the entities falling under composition scheme | Relating to the other registered entities | Total Payment to Registered entities\n35137570 | 1581564 |  | 31834767 | 33416331 | 1721239\n"
+}

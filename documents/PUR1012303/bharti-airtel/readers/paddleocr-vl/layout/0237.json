@@ -1,0 +1,549 @@
+{
+ "answer_key": "ed5d67a679af4d13ad20613f1199573bf64b03881360d6bb0c880338eb97099a",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    510.72,
+    99.36,
+    573.12,
+    110.88
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure 8"
+  },
+  {
+   "bbox": [
+    123.6,
+    110.88,
+    514.8,
+    125.28
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "Self-Declaration Of Debarment / Blacklisting / Holiday Listing & Allied Firms"
+  },
+  {
+   "bbox": [
+    82.56,
+    136.8,
+    477.12,
+    150.96
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "(1) SELF DECLARATION OF DEBARMENT / BLACKLISTING / HOLIDAY LISTING"
+  },
+  {
+   "bbox": [
+    64.08,
+    172.8,
+    573.36,
+    213.6
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "I/We hereby declare that I am / we are currently not serving any holiday listing/blacklisting/debarment orders issued by Numaligarh Refinery Limited (NRL) or Ministry of Petroleum & Natural Gas (MoPNG) debarring me/us from participation in tendering or carrying on business dealings with NRL/MoPNG."
+  },
+  {
+   "bbox": [
+    64.32,
+    224.4,
+    571.92,
+    238.32
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "1/We understand that bids from the bidders who are on holiday list by NRL or MoPNG will not be considered."
+  },
+  {
+   "bbox": [
+    64.08,
+    249.84,
+    568.8,
+    289.68
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "It is understood that any wrong declaration in this context shall make me / my agency / company liable for action under Holiday Listing procedure of NRL."
+  },
+  {
+   "bbox": [
+    64.08,
+    301.44,
+    561.84,
+    329.28
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Note: “Ministry of Petroleum & Natural Gas (MoPNG)” is the Administrative Ministry of NRL and the term in this context shall mean the ministry itself and not the other PSUs or Departments under it."
+  },
+  {
+   "bbox": [
+    64.56,
+    340.08,
+    328.56,
+    353.28
+   ],
+   "id": "p008",
+   "label": "paragraph_title",
+   "order": 8,
+   "text": "2) DECLARATION OF ALLIED FIRMS OF THE BIDDER"
+  },
+  {
+   "bbox": [
+    64.56,
+    353.28,
+    554.16,
+    380.88
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "I/We hereby declare that following are my/our allied firm(s) (as defined in NRL's holiday listing policy):- Name(s), PAN and GST number(s) of our allied firms are as follows:-"
+  },
+  {
+   "bbox": [
+    64.56,
+    450.48,
+    555.84,
+    478.08
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "It is understood that in case of debarment of me / my agency / company by NRL, the debarment shall be automatically extended to my/our allied firms."
+  },
+  {
+   "bbox": [
+    64.8,
+    528.48,
+    185.76,
+    554.64
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Yours sincerely,\nFor Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    64.8,
+    605.52,
+    294.24,
+    671.76
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Name: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026"
+  },
+  {
+   "bbox": [
+    494.4,
+    3.36,
+    578.4,
+    69.36
+   ],
+   "id": "p013",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    36.0,
+    26.16,
+    130.56,
+    78.0
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India"
+  },
+  {
+   "bbox": [
+    155.28,
+    53.04,
+    242.64,
+    79.2
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "www.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252"
+  },
+  {
+   "bbox": [
+    66.24,
+    403.92,
+    579.36,
+    437.52
+   ],
+   "id": "p016",
+   "label": "table",
+   "order": null,
+   "text": "Sl. No. | Name of Allied Firm | PAN | GSTN\nNOT APPLICABLE"
+  },
+  {
+   "bbox": [
+    211.68,
+    547.2,
+    279.84,
+    595.92
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.84,
+    756.0,
+    394.08,
+    765.84
+   ],
+   "id": "p018",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India"
+  },
+  {
+   "bbox": [
+    46.08,
+    766.32,
+    507.36,
+    776.88
+   ],
+   "id": "p019",
+   "label": "footer",
+   "order": null,
+   "text": "Tel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "1008d78f68e0fb6995994d2f5141678775ddfd6637cef29b00eb613c8254e34f",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.0,
+    26.16,
+    130.56,
+    78.0
+   ],
+   "label": "header",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    155.28,
+    53.04,
+    242.64,
+    79.2
+   ],
+   "label": "header",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    494.4,
+    3.36,
+    578.4,
+    69.36
+   ],
+   "label": "header_image",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    510.72,
+    99.36,
+    573.12,
+    110.88
+   ],
+   "label": "text",
+   "score": 0.784
+  },
+  {
+   "bbox": [
+    123.6,
+    110.88,
+    514.8,
+    125.28
+   ],
+   "label": "doc_title",
+   "score": 0.864
+  },
+  {
+   "bbox": [
+    82.56,
+    136.8,
+    477.12,
+    150.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    64.08,
+    172.8,
+    573.36,
+    213.6
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    64.32,
+    224.4,
+    571.92,
+    238.32
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    64.08,
+    249.84,
+    568.8,
+    289.68
+   ],
+   "label": "text",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    64.08,
+    301.44,
+    561.84,
+    329.28
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    64.56,
+    340.08,
+    328.56,
+    353.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    64.56,
+    353.28,
+    554.16,
+    380.88
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    66.24,
+    403.92,
+    579.36,
+    437.52
+   ],
+   "label": "table",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    269.28,
+    422.16,
+    358.32,
+    434.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    64.56,
+    450.48,
+    555.84,
+    478.08
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    64.8,
+    528.48,
+    185.76,
+    554.64
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    211.68,
+    547.2,
+    279.84,
+    595.92
+   ],
+   "label": "image",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    65.52,
+    605.52,
+    166.8,
+    618.96
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    64.8,
+    605.52,
+    294.24,
+    671.76
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    65.04,
+    631.44,
+    207.6,
+    644.88
+   ],
+   "label": "text",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    65.28,
+    645.12,
+    218.88,
+    657.36
+   ],
+   "label": "text",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    66.0,
+    657.6,
+    156.72,
+    670.32
+   ],
+   "label": "text",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    45.84,
+    756.0,
+    394.08,
+    765.84
+   ],
+   "label": "footer",
+   "score": 0.695
+  },
+  {
+   "bbox": [
+    46.08,
+    766.32,
+    507.36,
+    776.88
+   ],
+   "label": "footer",
+   "score": 0.762
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 237,
+ "page_id": "c5fbca510b61714a-p0237",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    66.24,
+    403.92,
+    579.36,
+    437.52
+   ],
+   "block": "p016",
+   "html": "<table><tr><td>Sl. No.</td><td>Name of Allied Firm</td><td>PAN</td><td>GSTN</td></tr><tr><td colspan=\"4\">NOT APPLICABLE</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Allied Firm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "NOT APPLICABLE"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure 8\nSelf-Declaration Of Debarment / Blacklisting / Holiday Listing & Allied Firms\n(1) SELF DECLARATION OF DEBARMENT / BLACKLISTING / HOLIDAY LISTING\nI/We hereby declare that I am / we are currently not serving any holiday listing/blacklisting/debarment orders issued by Numaligarh Refinery Limited (NRL) or Ministry of Petroleum & Natural Gas (MoPNG) debarring me/us from participation in tendering or carrying on business dealings with NRL/MoPNG.\n1/We understand that bids from the bidders who are on holiday list by NRL or MoPNG will not be considered.\nIt is understood that any wrong declaration in this context shall make me / my agency / company liable for action under Holiday Listing procedure of NRL.\nNote: “Ministry of Petroleum & Natural Gas (MoPNG)” is the Administrative Ministry of NRL and the term in this context shall mean the ministry itself and not the other PSUs or Departments under it.\n2) DECLARATION OF ALLIED FIRMS OF THE BIDDER\nI/We hereby declare that following are my/our allied firm(s) (as defined in NRL's holiday listing policy):- Name(s), PAN and GST number(s) of our allied firms are as follows:-\nIt is understood that in case of debarment of me / my agency / company by NRL, the debarment shall be automatically extended to my/our allied firms.\nYours sincerely,\nFor Bharti Airtel Limited\nName: Vipanchy Das\nDesignation: Senior Manager, Government Sales\nContact No.: +917099964617\nEmail:  $ \\underline{\\text{vipanchy.das@airtel.com}} $\nDate: 08 Jun 2026\n\nBharti Airtel Ltd.\nIndia & South Asia\nAirtel Center, Plot No. 16,\nUdyog Vihar, Phase - IV,\nGurugram - 122 015\nHaryana, India\nwww.airtel.in\nCall +91 124 4222222\nFax +91 124 4243252\nSl. No. | Name of Allied Firm | PAN | GSTN\nNOT APPLICABLE\n\nRegd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase - IV, Gurugram - 122 015, Haryana, India\nTel: +91-124-422 2222 Fax: +91-124-424 3252 E-mail: 121@in.airtel.com Corporate Identity Number: L74899HR1995PLC095967"
+}

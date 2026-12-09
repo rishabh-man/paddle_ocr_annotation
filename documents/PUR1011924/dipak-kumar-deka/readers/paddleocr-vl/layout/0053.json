@@ -1,0 +1,211 @@
+{
+ "answer_key": "516565bbc8f8d223a1fe05b4049c29629691ab698dcef8bc58cf9310be087279",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    277.59,
+    0.48,
+    336.85,
+    10.56
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": " $ a_{1}=1,a_{2}=2 $"
+  },
+  {
+   "bbox": [
+    552.29,
+    25.44,
+    595.0,
+    132.93
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "State whc\nexcise"
+  },
+  {
+   "bbox": [
+    200.81,
+    777.21,
+    288.38,
+    840.8
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "00000"
+  },
+  {
+   "bbox": [
+    306.62,
+    730.42,
+    391.31,
+    810.57
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "NHK SU\nPHO\nN\nCAGO\nDECAO\nASSAM"
+  },
+  {
+   "bbox": [
+    12.24,
+    11.76,
+    582.04,
+    795.69
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": " | D | Disallowance/deemed income under section 40A(3):"
+  },
+  {
+   "bbox": [
+    471.2,
+    796.65,
+    558.05,
+    826.4
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nMrs Dipak Kumar Daka\nPurabangla, Lekubujan\nSolaghat Assam, 7544"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "701c3bc0bcdf140963e24b0fc18975a1a9a4a5db68d1599aae6efb908a1ed4c0",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    277.59,
+    0.48,
+    336.85,
+    10.56
+   ],
+   "label": "text",
+   "score": 0.354
+  },
+  {
+   "bbox": [
+    12.24,
+    11.76,
+    582.04,
+    795.69
+   ],
+   "label": "table",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    552.29,
+    25.44,
+    595.0,
+    132.93
+   ],
+   "label": "seal",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    200.81,
+    777.21,
+    288.38,
+    840.8
+   ],
+   "label": "seal",
+   "score": 0.64
+  },
+  {
+   "bbox": [
+    306.62,
+    730.42,
+    391.31,
+    810.57
+   ],
+   "label": "seal",
+   "score": 0.88
+  },
+  {
+   "bbox": [
+    476.24,
+    785.37,
+    508.63,
+    794.73
+   ],
+   "label": "text",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    471.2,
+    796.65,
+    558.05,
+    826.4
+   ],
+   "label": "footer",
+   "score": 0.791
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 53,
+ "page_id": "85999b0380b67fee-p0053",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    12.24,
+    11.76,
+    582.04,
+    795.69
+   ],
+   "block": "p005",
+   "html": "<table><tr><td></td><td>D</td><td colspan=\"2\">Disallowance/deemed income under section 40A(3):</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "D"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Disallowance/deemed income under section 40A(3):"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": " $ a_{1}=1,a_{2}=2 $\nState whc\nexcise\n00000\nNHK SU\nPHO\nN\nCAGO\nDECAO\nASSAM\n | D | Disallowance/deemed income under section 40A(3):\nProprietor\nMrs Dipak Kumar Daka\nPurabangla, Lekubujan\nSolaghat Assam, 7544"
+}

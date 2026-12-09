@@ -1,0 +1,103 @@
+{
+ "answer_key": "71dc8f01dc917c14c939a91dad3684baa10675f7978b01a857ebd2d9d944a12b",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    140.83,
+    632.28,
+    311.42,
+    679.55
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "A/c no: 910020018869015\nIFS Code : UTIB0000830"
+  },
+  {
+   "bbox": [
+    0.0,
+    268.51,
+    593.32,
+    574.21
+   ],
+   "id": "p002",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "46cd1ed9c84a8c7ea286b676a8c958dfaa561e3c0a5800ab8528e8844375ede8",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    0.0,
+    268.51,
+    593.32,
+    574.21
+   ],
+   "label": "image",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    142.27,
+    633.0,
+    311.66,
+    650.28
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    140.83,
+    632.28,
+    311.42,
+    679.55
+   ],
+   "label": "text",
+   "score": 0.499
+  },
+  {
+   "bbox": [
+    142.51,
+    661.31,
+    308.54,
+    678.35
+   ],
+   "label": "text",
+   "score": 0.498
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 73,
+ "page_id": "0c73f69a697c5f2a-p0073",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "A/c no: 910020018869015\nIFS Code : UTIB0000830\n"
+}

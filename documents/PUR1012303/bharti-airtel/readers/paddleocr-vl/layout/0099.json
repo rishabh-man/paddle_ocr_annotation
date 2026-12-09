@@ -1,0 +1,419 @@
+{
+ "answer_key": "670eec9940644f86d191403c727bf5a7277cbf74747214009849d597c6ca6444",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    70.8,
+    63.12,
+    537.36,
+    97.68
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "8. During the quarter ended March 31, 2025, the Company has received favorable orders with respect to tax losses and consequently, the tax expense / (credit) includes a tax benefit of Rs. 58,251 million arising from the recognition of unrecognized deferred tax assets on these tax losses."
+  },
+  {
+   "bbox": [
+    71.04,
+    106.08,
+    537.84,
+    140.88
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "9. The Board of Directors has recommended a final dividend of Rs. 16 per fully paid-up equity share of face value of Rs. 5 each and Rs. 4 per partly paid-up equity share of face value of Rs. 5 each (paid-up Rs. 1.25 per equity share) for the financial year 2024-25 and the same is subject to Shareholders' approval."
+  },
+  {
+   "bbox": [
+    71.52,
+    149.28,
+    537.36,
+    184.32
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "10. The Company publishes these Audited Standalone Financial Results along with the Audited Consolidated Financial Results. In accordance with Ind AS 108, 'Operating Segments', the Company has disclosed the segment information in the Audited Consolidated Financial Results."
+  },
+  {
+   "bbox": [
+    71.28,
+    193.2,
+    537.36,
+    216.72
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "11. All the amounts included in the Audited Standalone Financial Results are rounded off to the nearest million, except per share data and unless stated otherwise. Further due to rounding off, certain amounts are appearing as '0'."
+  },
+  {
+   "bbox": [
+    67.68,
+    265.92,
+    157.44,
+    276.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    68.16,
+    276.48,
+    164.88,
+    287.04
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Gopal\nDigitally signed by\nGopal Vittal"
+  },
+  {
+   "bbox": [
+    68.16,
+    289.92,
+    160.08,
+    301.68
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Vittal\nDate: 2025.05.13\n17:05:03 +05'30'"
+  },
+  {
+   "bbox": [
+    68.16,
+    303.36,
+    114.24,
+    312.96
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Gopal Vittal"
+  },
+  {
+   "bbox": [
+    67.68,
+    306.48,
+    202.8,
+    332.88
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Gopal Vittal\nVice Chairman & Managing Director\nDIN: 02291778"
+  },
+  {
+   "bbox": [
+    67.68,
+    350.4,
+    148.56,
+    369.6
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Coonoor, Tamil Nadu May 13, 2025"
+  },
+  {
+   "bbox": [
+    227.52,
+    240.72,
+    299.76,
+    311.28
+   ],
+   "id": "p011",
+   "label": "seal",
+   "order": 11,
+   "text": "Bharti Airtel Limited\nairtel"
+  },
+  {
+   "bbox": [
+    413.28,
+    264.96,
+    492.48,
+    342.48
+   ],
+   "id": "p012",
+   "label": "seal",
+   "order": 12,
+   "text": "Deloitte Haskins & Sells LLP\nChartered\nAccountants"
+  },
+  {
+   "bbox": [
+    68.16,
+    388.08,
+    96.96,
+    396.72
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Notes:"
+  },
+  {
+   "bbox": [
+    68.16,
+    393.6,
+    451.92,
+    415.92
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "a) ‘Bharti Airtel’ or ‘Company’ stands for Bharti Airtel Limited.\nb) For more details on the Audited Standalone Financial Results, please visit our website ‘www.airtel.in’."
+  },
+  {
+   "bbox": [
+    264.96,
+    681.12,
+    353.04,
+    749.76
+   ],
+   "id": "p015",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "a187b9361870895b8cce7b65392d20ed9f11bd51fcdc361376a0de8dc3b64c37",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    70.8,
+    63.12,
+    537.36,
+    97.68
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    71.04,
+    106.08,
+    537.84,
+    140.88
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    71.52,
+    149.28,
+    537.36,
+    184.32
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    71.28,
+    193.2,
+    537.36,
+    216.72
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    67.68,
+    265.92,
+    157.44,
+    276.0
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    68.16,
+    276.48,
+    164.88,
+    287.04
+   ],
+   "label": "text",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    68.88,
+    280.32,
+    150.72,
+    289.2
+   ],
+   "label": "text",
+   "score": 0.369
+  },
+  {
+   "bbox": [
+    68.16,
+    289.92,
+    160.08,
+    301.68
+   ],
+   "label": "text",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    68.16,
+    303.36,
+    114.24,
+    312.96
+   ],
+   "label": "text",
+   "score": 0.547
+  },
+  {
+   "bbox": [
+    67.68,
+    306.48,
+    202.8,
+    332.88
+   ],
+   "label": "text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    68.16,
+    350.4,
+    148.56,
+    359.76
+   ],
+   "label": "text",
+   "score": 0.526
+  },
+  {
+   "bbox": [
+    67.68,
+    350.4,
+    148.56,
+    369.6
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    68.16,
+    360.0,
+    121.44,
+    369.36
+   ],
+   "label": "text",
+   "score": 0.565
+  },
+  {
+   "bbox": [
+    227.52,
+    240.72,
+    299.76,
+    311.28
+   ],
+   "label": "seal",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    413.28,
+    264.96,
+    492.48,
+    342.48
+   ],
+   "label": "seal",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    68.16,
+    388.08,
+    96.96,
+    396.72
+   ],
+   "label": "text",
+   "score": 0.78
+  },
+  {
+   "bbox": [
+    68.4,
+    395.52,
+    296.88,
+    406.08
+   ],
+   "label": "text",
+   "score": 0.722
+  },
+  {
+   "bbox": [
+    68.16,
+    393.6,
+    451.92,
+    415.92
+   ],
+   "label": "text",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    69.12,
+    405.12,
+    452.16,
+    415.92
+   ],
+   "label": "text",
+   "score": 0.545
+  },
+  {
+   "bbox": [
+    264.96,
+    681.12,
+    353.04,
+    749.76
+   ],
+   "label": "footer_image",
+   "score": 0.414
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 99,
+ "page_id": "c5fbca510b61714a-p0099",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "8. During the quarter ended March 31, 2025, the Company has received favorable orders with respect to tax losses and consequently, the tax expense / (credit) includes a tax benefit of Rs. 58,251 million arising from the recognition of unrecognized deferred tax assets on these tax losses.\n9. The Board of Directors has recommended a final dividend of Rs. 16 per fully paid-up equity share of face value of Rs. 5 each and Rs. 4 per partly paid-up equity share of face value of Rs. 5 each (paid-up Rs. 1.25 per equity share) for the financial year 2024-25 and the same is subject to Shareholders' approval.\n10. The Company publishes these Audited Standalone Financial Results along with the Audited Consolidated Financial Results. In accordance with Ind AS 108, 'Operating Segments', the Company has disclosed the segment information in the Audited Consolidated Financial Results.\n11. All the amounts included in the Audited Standalone Financial Results are rounded off to the nearest million, except per share data and unless stated otherwise. Further due to rounding off, certain amounts are appearing as '0'.\nFor Bharti Airtel Limited\nGopal\nDigitally signed by\nGopal Vittal\nVittal\nDate: 2025.05.13\n17:05:03 +05'30'\nGopal Vittal\nGopal Vittal\nVice Chairman & Managing Director\nDIN: 02291778\nCoonoor, Tamil Nadu May 13, 2025\nBharti Airtel Limited\nairtel\nDeloitte Haskins & Sells LLP\nChartered\nAccountants\nNotes:\na) ‘Bharti Airtel’ or ‘Company’ stands for Bharti Airtel Limited.\nb) For more details on the Audited Standalone Financial Results, please visit our website ‘www.airtel.in’.\n"
+}

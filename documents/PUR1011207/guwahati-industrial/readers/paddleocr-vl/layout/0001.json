@@ -1,0 +1,391 @@
+{
+ "answer_key": "57c05762f1d4b7a0898e39c666672e7b5c74b52defb07bd704044919672769af",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    215.0,
+    185.04,
+    365.69,
+    201.6
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(Domestic Open Tender)"
+  },
+  {
+   "bbox": [
+    215.48,
+    215.52,
+    365.45,
+    247.68
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "TENDER DOCUMENT\nFOR"
+  },
+  {
+   "bbox": [
+    50.87,
+    262.56,
+    529.09,
+    297.6
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township."
+  },
+  {
+   "bbox": [
+    224.11,
+    312.96,
+    357.05,
+    329.04
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "[PUR-PRJNUM-1011207]"
+  },
+  {
+   "bbox": [
+    213.08,
+    345.12,
+    367.85,
+    362.4
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Tender No: PUR1011207"
+  },
+  {
+   "bbox": [
+    200.6,
+    393.6,
+    380.08,
+    410.64
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Tender Type: Works Contract"
+  },
+  {
+   "bbox": [
+    161.97,
+    424.56,
+    417.52,
+    443.04
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Location of Execution: Numaligarh, Assam"
+  },
+  {
+   "bbox": [
+    62.63,
+    476.64,
+    349.37,
+    496.32
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Bidder's offer ref: GIA/NRL/2026-27/001\nDtd. 26.05.2026"
+  },
+  {
+   "bbox": [
+    407.2,
+    478.08,
+    517.34,
+    496.32
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": ""
+  },
+  {
+   "bbox": [
+    179.48,
+    532.08,
+    397.84,
+    557.52
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "PART-I: UNPRICED BID"
+  },
+  {
+   "bbox": [
+    190.52,
+    611.76,
+    388.72,
+    630.48
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "PREPARED & ISSUED BY"
+  },
+  {
+   "bbox": [
+    148.53,
+    666.24,
+    429.75,
+    706.08
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "NUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)"
+  },
+  {
+   "bbox": [
+    502.46,
+    19.92,
+    532.69,
+    47.52
+   ],
+   "id": "p013",
+   "label": "number",
+   "order": null,
+   "text": "①"
+  },
+  {
+   "bbox": [
+    152.85,
+    73.2,
+    324.89,
+    167.28
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA ENTERPRISE"
+  },
+  {
+   "bbox": [
+    334.97,
+    75.36,
+    437.67,
+    166.8
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    265.87,
+    784.08,
+    317.46,
+    822.0
+   ],
+   "id": "p016",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3470,
+  "sha256": "e29f4a4ae0f05ecc6c62642a1c8265ee8d6dcb773960af9472b6ec5be8a3b019",
+  "variant": "original",
+  "width_px": 2483
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    502.46,
+    19.92,
+    532.69,
+    47.52
+   ],
+   "label": "number",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    152.85,
+    73.2,
+    324.89,
+    167.28
+   ],
+   "label": "header",
+   "score": 0.506
+  },
+  {
+   "bbox": [
+    334.97,
+    75.36,
+    437.67,
+    166.8
+   ],
+   "label": "image",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    215.0,
+    185.04,
+    365.69,
+    201.6
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    215.48,
+    215.52,
+    365.45,
+    247.68
+   ],
+   "label": "text",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    50.87,
+    262.56,
+    529.09,
+    297.6
+   ],
+   "label": "text",
+   "score": 0.716
+  },
+  {
+   "bbox": [
+    224.11,
+    312.96,
+    357.05,
+    329.04
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    213.08,
+    345.12,
+    367.85,
+    362.4
+   ],
+   "label": "text",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    200.6,
+    393.6,
+    380.08,
+    410.64
+   ],
+   "label": "text",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    161.97,
+    424.56,
+    417.52,
+    443.04
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    62.63,
+    476.64,
+    349.37,
+    496.32
+   ],
+   "label": "text",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    407.2,
+    478.08,
+    517.34,
+    496.32
+   ],
+   "label": "text",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    179.48,
+    532.08,
+    397.84,
+    557.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.765
+  },
+  {
+   "bbox": [
+    190.52,
+    611.76,
+    388.72,
+    630.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    148.53,
+    666.24,
+    429.75,
+    706.08
+   ],
+   "label": "text",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    265.87,
+    784.08,
+    317.46,
+    822.0
+   ],
+   "label": "footer_image",
+   "score": 0.327
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 1,
+ "page_id": "54a05e0e1699993a-p0001",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "(Domestic Open Tender)\nTENDER DOCUMENT\nFOR\nSupply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\n[PUR-PRJNUM-1011207]\nTender No: PUR1011207\nTender Type: Works Contract\nLocation of Execution: Numaligarh, Assam\nBidder's offer ref: GIA/NRL/2026-27/001\nDtd. 26.05.2026\n\nPART-I: UNPRICED BID\nPREPARED & ISSUED BY\nNUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)\n①\nNUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA ENTERPRISE\n\n"
+}

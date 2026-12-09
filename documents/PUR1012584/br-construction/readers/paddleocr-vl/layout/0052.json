@@ -1,0 +1,1208 @@
+{
+ "answer_key": "574e8891036f3cea4701e9cc5dc32202d08501a9fcf6f5b1d59d12efea159c11",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    64.32,
+    178.32,
+    263.76,
+    222.0
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "all excess/unused cement to Owner's Storage point after completion of work.-Crshed Stone chips 20 mm and down gauge."
+  },
+  {
+   "bbox": [
+    65.76,
+    231.12,
+    149.52,
+    241.92
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "00500 CCL03017XX"
+  },
+  {
+   "bbox": [
+    64.56,
+    240.0,
+    249.6,
+    298.08
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Steel reinforcement for R.C.C work\nincluding straightening.\ncutting, bending, placing in position\nand binding all complete upto plinth\nlevel as well as above plinth level."
+  },
+  {
+   "bbox": [
+    65.04,
+    361.2,
+    149.28,
+    372.24
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "00520 CCL02003XX"
+  },
+  {
+   "bbox": [
+    65.28,
+    371.52,
+    264.24,
+    406.08
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Centring and shuttering including\nshuttering, propping etc. and removal\nformwork for:"
+  },
+  {
+   "bbox": [
+    65.28,
+    414.96,
+    150.24,
+    425.76
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "00530 CCL0200301"
+  },
+  {
+   "bbox": [
+    64.56,
+    418.56,
+    263.52,
+    439.92
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "00530 CCL0200301    40.000\nFoundations, footings, bases of Columns"
+  },
+  {
+   "bbox": [
+    64.8,
+    479.52,
+    257.52,
+    491.52
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "00540 CCL0902500          100.000"
+  },
+  {
+   "bbox": [
+    64.32,
+    489.84,
+    258.24,
+    525.36
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Providing and fixing mild steel round\nholding down bolts with nuts and washer\nplates complete."
+  },
+  {
+   "bbox": [
+    64.32,
+    548.16,
+    175.2,
+    568.08
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "PCC FOR MISCELLENEOUS"
+  },
+  {
+   "bbox": [
+    65.04,
+    577.2,
+    149.76,
+    588.72
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "00560 CCL02001XX"
+  },
+  {
+   "bbox": [
+    64.56,
+    588.0,
+    265.2,
+    633.6
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Providing and laying in position cement concrete of specified grade excluding the cost of centring and shuttering-All work up to plinth level."
+  },
+  {
+   "bbox": [
+    64.8,
+    642.24,
+    149.28,
+    653.28
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "00570 CCL0200105"
+  },
+  {
+   "bbox": [
+    225.12,
+    642.48,
+    257.76,
+    652.56
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "10.000"
+  },
+  {
+   "bbox": [
+    65.04,
+    653.52,
+    247.2,
+    686.88
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "1:3:6 (1 cement : 3 coarse sand: 6\ngraded stoneaggregate 20 mm nominal\nsize)"
+  },
+  {
+   "bbox": [
+    90.72,
+    733.44,
+    264.24,
+    763.2
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "KISHORE KUMAR DUTTA\nR. E. (Chai)"
+  },
+  {
+   "bbox": [
+    277.44,
+    642.96,
+    290.4,
+    652.56
+   ],
+   "id": "p017",
+   "label": "paragraph_title",
+   "order": 17,
+   "text": "H3"
+  },
+  {
+   "bbox": [
+    339.84,
+    705.36,
+    417.6,
+    716.88
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "WIS B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    337.2,
+    709.2,
+    419.04,
+    748.56
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "PAGE 14"
+  },
+  {
+   "bbox": [
+    442.08,
+    708.24,
+    473.52,
+    720.0
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": ""
+  },
+  {
+   "bbox": [
+    62.4,
+    67.2,
+    441.6,
+    94.8
+   ],
+   "id": "p021",
+   "label": "table",
+   "order": null,
+   "text": "Vendor No. 11106446 | No. No. 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017"
+  },
+  {
+   "bbox": [
+    64.08,
+    131.04,
+    463.92,
+    158.16
+   ],
+   "id": "p022",
+   "label": "table",
+   "order": null,
+   "text": "O.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | "
+  },
+  {
+   "bbox": [
+    277.2,
+    305.52,
+    471.36,
+    350.16
+   ],
+   "id": "p023",
+   "label": "table",
+   "order": null,
+   "text": "KG | 68.10 | 34,050.00\nRs.SIXTY-EIGHT | Rs.THIRTY-FOUR | \n& PAISE TEN ONLY | THOUSAND FIFTY | \n |  | ONLY"
+  },
+  {
+   "bbox": [
+    65.28,
+    306.48,
+    258.48,
+    330.0
+   ],
+   "id": "p024",
+   "label": "table",
+   "order": null,
+   "text": "00510 CCL0301706 | 500.000\nThermo-mechanically treated bars"
+  },
+  {
+   "bbox": [
+    277.44,
+    414.24,
+    469.2,
+    472.08
+   ],
+   "id": "p025",
+   "label": "table",
+   "order": null,
+   "text": "M2 | 196.45 | 7,858.00\nRs.ONE HUNDRED | Rs.SEVEN\nNINETY-SIX 6 | THOUSAND EIGHT\nPAISE | HUNDRED\nFURTY-FIVE ONLY | FIFTY-EIGHT ONLY"
+  },
+  {
+   "bbox": [
+    278.88,
+    479.52,
+    470.64,
+    534.24
+   ],
+   "id": "p026",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    283.68,
+    644.88,
+    469.68,
+    698.88
+   ],
+   "id": "p027",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    139.2,
+    700.56,
+    203.28,
+    727.44
+   ],
+   "id": "p028",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "4919036e733a19870d33e3073fbd7942c02db54af122e8fbb0e51c06ce33d1bb",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    63.6,
+    70.8,
+    134.88,
+    80.4
+   ],
+   "label": "header",
+   "score": 0.3
+  },
+  {
+   "bbox": [
+    63.36,
+    68.64,
+    186.24,
+    91.68
+   ],
+   "label": "header",
+   "score": 0.506
+  },
+  {
+   "bbox": [
+    62.4,
+    67.2,
+    441.6,
+    94.8
+   ],
+   "label": "table",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    333.12,
+    69.12,
+    407.28,
+    92.4
+   ],
+   "label": "table",
+   "score": 0.377
+  },
+  {
+   "bbox": [
+    332.64,
+    66.48,
+    443.52,
+    95.52
+   ],
+   "label": "table",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    64.08,
+    131.04,
+    463.92,
+    158.16
+   ],
+   "label": "table",
+   "score": 0.766
+  },
+  {
+   "bbox": [
+    428.4,
+    134.4,
+    462.48,
+    145.44
+   ],
+   "label": "text",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    65.52,
+    177.6,
+    245.28,
+    188.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.54
+  },
+  {
+   "bbox": [
+    64.32,
+    178.32,
+    263.76,
+    222.0
+   ],
+   "label": "text",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    66.0,
+    211.68,
+    97.68,
+    222.24
+   ],
+   "label": "text",
+   "score": 0.411
+  },
+  {
+   "bbox": [
+    65.76,
+    231.12,
+    149.52,
+    241.92
+   ],
+   "label": "paragraph_title",
+   "score": 0.806
+  },
+  {
+   "bbox": [
+    64.56,
+    240.0,
+    249.6,
+    298.08
+   ],
+   "label": "text",
+   "score": 0.908
+  },
+  {
+   "bbox": [
+    65.76,
+    306.72,
+    150.48,
+    318.24
+   ],
+   "label": "paragraph_title",
+   "score": 0.401
+  },
+  {
+   "bbox": [
+    219.6,
+    306.96,
+    258.0,
+    317.28
+   ],
+   "label": "text",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    65.28,
+    306.48,
+    258.48,
+    330.0
+   ],
+   "label": "table",
+   "score": 0.597
+  },
+  {
+   "bbox": [
+    66.0,
+    318.24,
+    229.92,
+    329.52
+   ],
+   "label": "text",
+   "score": 0.462
+  },
+  {
+   "bbox": [
+    277.2,
+    307.44,
+    291.12,
+    317.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    277.2,
+    305.52,
+    471.36,
+    350.16
+   ],
+   "label": "table",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    65.04,
+    361.2,
+    149.28,
+    372.24
+   ],
+   "label": "paragraph_title",
+   "score": 0.772
+  },
+  {
+   "bbox": [
+    65.28,
+    371.52,
+    264.24,
+    406.08
+   ],
+   "label": "text",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    65.28,
+    414.96,
+    150.24,
+    425.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.575
+  },
+  {
+   "bbox": [
+    225.36,
+    415.92,
+    258.24,
+    425.52
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    64.56,
+    418.56,
+    263.52,
+    439.92
+   ],
+   "label": "text",
+   "score": 0.521
+  },
+  {
+   "bbox": [
+    64.56,
+    480.24,
+    150.72,
+    491.04
+   ],
+   "label": "paragraph_title",
+   "score": 0.436
+  },
+  {
+   "bbox": [
+    64.8,
+    479.52,
+    257.52,
+    491.52
+   ],
+   "label": "text",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    219.36,
+    480.72,
+    258.0,
+    490.56
+   ],
+   "label": "text",
+   "score": 0.455
+  },
+  {
+   "bbox": [
+    64.32,
+    489.84,
+    258.24,
+    525.36
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    276.96,
+    415.92,
+    290.64,
+    425.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    277.44,
+    414.24,
+    469.2,
+    472.08
+   ],
+   "label": "table",
+   "score": 0.858
+  },
+  {
+   "bbox": [
+    277.92,
+    481.2,
+    291.36,
+    490.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    278.88,
+    479.52,
+    470.64,
+    534.24
+   ],
+   "label": "table",
+   "score": 0.781
+  },
+  {
+   "bbox": [
+    64.8,
+    545.28,
+    95.76,
+    555.84
+   ],
+   "label": "paragraph_title",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    64.32,
+    548.16,
+    175.2,
+    568.08
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    65.04,
+    577.2,
+    149.76,
+    588.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.763
+  },
+  {
+   "bbox": [
+    64.56,
+    588.0,
+    265.2,
+    633.6
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    64.8,
+    642.24,
+    149.28,
+    653.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.561
+  },
+  {
+   "bbox": [
+    225.12,
+    642.48,
+    257.76,
+    652.56
+   ],
+   "label": "text",
+   "score": 0.553
+  },
+  {
+   "bbox": [
+    65.04,
+    653.52,
+    247.2,
+    686.88
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    139.2,
+    700.56,
+    203.28,
+    727.44
+   ],
+   "label": "image",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    91.44,
+    733.68,
+    263.52,
+    749.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.366
+  },
+  {
+   "bbox": [
+    90.72,
+    733.44,
+    264.24,
+    763.2
+   ],
+   "label": "text",
+   "score": 0.717
+  },
+  {
+   "bbox": [
+    151.68,
+    752.4,
+    203.52,
+    762.48
+   ],
+   "label": "text",
+   "score": 0.456
+  },
+  {
+   "bbox": [
+    277.44,
+    642.96,
+    290.4,
+    652.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.425
+  },
+  {
+   "bbox": [
+    341.04,
+    642.72,
+    384.72,
+    653.04
+   ],
+   "label": "text",
+   "score": 0.429
+  },
+  {
+   "bbox": [
+    420.0,
+    642.48,
+    468.0,
+    653.04
+   ],
+   "label": "text",
+   "score": 0.423
+  },
+  {
+   "bbox": [
+    290.16,
+    654.48,
+    367.44,
+    696.96
+   ],
+   "label": "text",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    283.68,
+    644.88,
+    469.68,
+    698.88
+   ],
+   "label": "table",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    378.24,
+    653.76,
+    458.88,
+    695.04
+   ],
+   "label": "text",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    339.84,
+    705.36,
+    417.6,
+    716.88
+   ],
+   "label": "text",
+   "score": 0.376
+  },
+  {
+   "bbox": [
+    337.2,
+    709.2,
+    419.04,
+    748.56
+   ],
+   "label": "text",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    442.08,
+    708.24,
+    473.52,
+    720.0
+   ],
+   "label": "text",
+   "score": 0.629
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 52,
+ "page_id": "8da967d430e3c03d-p0052",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    62.4,
+    67.2,
+    441.6,
+    94.8
+   ],
+   "block": "p021",
+   "html": "<table><tr><td>Vendor No. 11106446</td><td>No. No. 24976719</td></tr><tr><td>Contractor Name: B.R. CONSTRUCTION</td><td>Date: 12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vendor No. 11106446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. No. 24976719"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contractor Name: B.R. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date: 12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    64.08,
+    131.04,
+    463.92,
+    158.16
+   ],
+   "block": "p022",
+   "html": "<table><tr><td>O.Lev.</td><td>Item No</td><td>Quantity</td><td>Unit</td><td>Rate</td><td>Amount</td></tr><tr><td>Sr.No.</td><td>Item Description</td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O.Lev."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sr.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    277.2,
+    305.52,
+    471.36,
+    350.16
+   ],
+   "block": "p023",
+   "html": "<table><tr><td>KG</td><td>68.10</td><td>34,050.00</td></tr><tr><td>Rs.SIXTY-EIGHT</td><td>Rs.THIRTY-FOUR</td><td></td></tr><tr><td>&amp; PAISE TEN ONLY</td><td>THOUSAND FIFTY</td><td></td></tr><tr><td></td><td></td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KG"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68.10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34,050.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SIXTY-EIGHT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.THIRTY-FOUR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "& PAISE TEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND FIFTY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    65.28,
+    306.48,
+    258.48,
+    330.0
+   ],
+   "block": "p024",
+   "html": "<table><tr><td>00510 CCL0301706</td><td>500.000</td></tr><tr><td colspan=\"2\">Thermo-mechanically treated bars</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00510 CCL0301706"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "500.000"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Thermo-mechanically treated bars"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    277.44,
+    414.24,
+    469.2,
+    472.08
+   ],
+   "block": "p025",
+   "html": "<table><tr><td>M2</td><td>196.45</td><td>7,858.00</td></tr><tr><td colspan=\"2\">Rs.ONE HUNDRED</td><td>Rs.SEVEN</td></tr><tr><td colspan=\"2\">NINETY-SIX 6</td><td>THOUSAND EIGHT</td></tr><tr><td colspan=\"2\">PAISE</td><td>HUNDRED</td></tr><tr><td colspan=\"2\">FURTY-FIVE ONLY</td><td>FIFTY-EIGHT ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "196.45"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,858.00"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Rs.ONE HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.SEVEN"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "NINETY-SIX 6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "FURTY-FIVE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIFTY-EIGHT ONLY"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    278.88,
+    479.52,
+    470.64,
+    534.24
+   ],
+   "block": "p026",
+   "html": "KG 73.95 7,395.00\nRs.SEVENTY-THREE Rs.SEVEN\n& PAISE THOUSAND THREE\nNINETY-FIVE ONLY HUNDRED\nNINETY-FIVE ONLY<nl>",
+   "rows": []
+  },
+  {
+   "bbox": [
+    283.68,
+    644.88,
+    469.68,
+    698.88
+   ],
+   "block": "p027",
+   "html": "4,834.30 48,343.00\nRs.FOUR Rs.FORTY-EIGHT\nTHOUSAND EIGHT THOUSAND THREE\nHUNDRED HUNDRED\nTHIRTY-FOUR & FORTY-THREE ONLY<nl>",
+   "rows": []
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "all excess/unused cement to Owner's Storage point after completion of work.-Crshed Stone chips 20 mm and down gauge.\n00500 CCL03017XX\nSteel reinforcement for R.C.C work\nincluding straightening.\ncutting, bending, placing in position\nand binding all complete upto plinth\nlevel as well as above plinth level.\n00520 CCL02003XX\nCentring and shuttering including\nshuttering, propping etc. and removal\nformwork for:\n00530 CCL0200301\n00530 CCL0200301    40.000\nFoundations, footings, bases of Columns\n00540 CCL0902500          100.000\nProviding and fixing mild steel round\nholding down bolts with nuts and washer\nplates complete.\nPCC FOR MISCELLENEOUS\n00560 CCL02001XX\nProviding and laying in position cement concrete of specified grade excluding the cost of centring and shuttering-All work up to plinth level.\n00570 CCL0200105\n10.000\n1:3:6 (1 cement : 3 coarse sand: 6\ngraded stoneaggregate 20 mm nominal\nsize)\nKISHORE KUMAR DUTTA\nR. E. (Chai)\nH3\nWIS B.R. CONSTRUCTION\nPAGE 14\n\nVendor No. 11106446 | No. No. 24976719\nContractor Name: B.R. CONSTRUCTION | Date: 12.01.2017\nO.Lev. | Item No | Quantity | Unit | Rate | Amount\nSr.No. | Item Description |  |  |  | \nKG | 68.10 | 34,050.00\nRs.SIXTY-EIGHT | Rs.THIRTY-FOUR | \n& PAISE TEN ONLY | THOUSAND FIFTY | \n |  | ONLY\n00510 CCL0301706 | 500.000\nThermo-mechanically treated bars\nM2 | 196.45 | 7,858.00\nRs.ONE HUNDRED | Rs.SEVEN\nNINETY-SIX 6 | THOUSAND EIGHT\nPAISE | HUNDRED\nFURTY-FIVE ONLY | FIFTY-EIGHT ONLY\n\n\n"
+}

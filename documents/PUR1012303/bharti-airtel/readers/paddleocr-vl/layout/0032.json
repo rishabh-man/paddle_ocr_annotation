@@ -1,0 +1,847 @@
+{
+ "answer_key": "04d5cb25376358a0e19640d89c020f34a2932fdbf73b05c610dcc41b750e20a5",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    73.18,
+    71.27,
+    437.85,
+    99.1
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Allahabad Bank Cage, 2nd floor, B Wing, TTC Industrial Area, South Central Road, MIDC Mahape, Thane, Navi Mumbai – 400710"
+  },
+  {
+   "bbox": [
+    73.9,
+    112.3,
+    139.15,
+    124.06
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "5. Payment"
+  },
+  {
+   "bbox": [
+    72.94,
+    124.78,
+    536.46,
+    164.61
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "The payments will be made quarterly in arrears after deducting applicable penalties and TDS (if any) upon submission of following documents at Indian Bank Head Office (7th floor, 66, Rajaji Salai, Opposite to beach railway station, Chennai – 600 001)"
+  },
+  {
+   "bbox": [
+    73.9,
+    166.29,
+    195.53,
+    178.29
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "1. Original copy of Invoice."
+  },
+  {
+   "bbox": [
+    73.42,
+    179.73,
+    294.62,
+    191.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "2. Monthly uptime/Downtime report with proof."
+  },
+  {
+   "bbox": [
+    73.18,
+    193.88,
+    234.4,
+    205.64
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "3. DDOS Mitigation services report."
+  },
+  {
+   "bbox": [
+    72.7,
+    219.8,
+    496.63,
+    232.52
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "The invoice should not contain any conditions which are contrary to the terms of the contract."
+  },
+  {
+   "bbox": [
+    72.46,
+    233.0,
+    491.83,
+    246.67
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "The payment will be released subject to deductions on account of liquidated damages, if any"
+  },
+  {
+   "bbox": [
+    72.46,
+    260.59,
+    111.8,
+    271.63
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "6. SLA"
+  },
+  {
+   "bbox": [
+    89.01,
+    273.79,
+    422.98,
+    286.27
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "i) For non-functioning of links - Uptime is calculated on monthly basis."
+  },
+  {
+   "bbox": [
+    89.97,
+    288.19,
+    331.81,
+    300.18
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Uptime greater than or equal to 99.50% - No penalty"
+  },
+  {
+   "bbox": [
+    90.45,
+    300.9,
+    428.02,
+    313.14
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Uptime greater than or equal to 99.00% but less than 99.50% - Rs.20,000/-"
+  },
+  {
+   "bbox": [
+    90.21,
+    314.58,
+    428.74,
+    326.82
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Uptime greater than or equal to 98.50% but less than 99.00% - Rs.40,000/-"
+  },
+  {
+   "bbox": [
+    90.21,
+    328.02,
+    428.98,
+    340.26
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Uptime greater than or equal to 98.00% but less than 98.50% - Rs.60,000/-"
+  },
+  {
+   "bbox": [
+    89.97,
+    341.22,
+    428.98,
+    353.93
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Uptime greater than or equal to 97.50% but less than 98.00% - Rs.80,000/-"
+  },
+  {
+   "bbox": [
+    89.73,
+    354.65,
+    435.69,
+    367.37
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Uptime greater than or equal to 97.00% but less than 97.50% - Rs.1,00,000/-"
+  },
+  {
+   "bbox": [
+    89.97,
+    368.09,
+    269.43,
+    380.57
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Uptime less than 97.00% - No Payment"
+  },
+  {
+   "bbox": [
+    89.49,
+    381.53,
+    492.79,
+    394.49
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Uptime less than 97.000% (for more than 2 months in a year) – Bank reserves the right to"
+  },
+  {
+   "bbox": [
+    89.73,
+    395.92,
+    198.89,
+    407.68
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "terminate the contract."
+  },
+  {
+   "bbox": [
+    88.77,
+    422.08,
+    351.48,
+    435.28
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "The penalty will be deducted from subsequent payments."
+  },
+  {
+   "bbox": [
+    88.29,
+    448.95,
+    535.5,
+    489.03
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "After commissioning of links, when the link has become non-functional due to infrastructure related issues at service provider end, the service provider has to make all the necessary arrangements immediately to restore the link."
+  },
+  {
+   "bbox": [
+    87.81,
+    502.46,
+    535.98,
+    570.13
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Whenever the links are not functioning due to reasons attributable to Bank like earthing, UPS power, problems in Bank's equipment's etc., the penalty for downtime will not be levied. The provider has to record the above reasons and communicate to Corporate Office then and there. The copy of this communication should be produced along with the invoice for claiming exemption in penalty."
+  },
+  {
+   "bbox": [
+    88.29,
+    583.33,
+    309.02,
+    595.81
+   ],
+   "id": "p023",
+   "label": "paragraph_title",
+   "order": 23,
+   "text": "ii) For DDOS Detection and Mitigation Services:"
+  },
+  {
+   "bbox": [
+    88.29,
+    597.01,
+    425.14,
+    609.24
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "a) There must be 24-hour x 7 days week days per year provision of service."
+  },
+  {
+   "bbox": [
+    88.05,
+    609.72,
+    534.06,
+    636.6
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "b) There shall be a service level of a maximum 15 minutes response to any calls for DDOS Protection services with an expected unprotected time of not more than 30 minutes or less."
+  },
+  {
+   "bbox": [
+    87.81,
+    636.84,
+    533.82,
+    663.23
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "c) There shall be continuous protection from the time the protection services are initiated, constituting the whole time encompassing the DDOS attack on the internet connectivity."
+  },
+  {
+   "bbox": [
+    87.57,
+    663.71,
+    534.78,
+    702.83
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "d) If DDOS attack has happened and the service provider has not detected the attack and the attack is notified by the bank to service provider, Rs. 10,000/- per attack will be charged as penalty."
+  },
+  {
+   "bbox": [
+    87.33,
+    704.03,
+    534.78,
+    743.14
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": "e) If DDOS attack has happened and the service provider fails to mitigate the attack, Rs. 10,000/- will be charged for attack period of every 12 minutes are part thereof from the time bank informs to mitigate the attack in writing."
+  },
+  {
+   "bbox": [
+    30.71,
+    725.38,
+    111.08,
+    807.69
+   ],
+   "id": "p029",
+   "label": "seal",
+   "order": 29,
+   "text": "को.का/C.O.\nआईटीडी/ITD\nE"
+  },
+  {
+   "bbox": [
+    344.52,
+    24.48,
+    535.5,
+    50.63
+   ],
+   "id": "p030",
+   "label": "header",
+   "order": null,
+   "text": "HO: Information Technology Department\nDate :- 03.03.2023"
+  },
+  {
+   "bbox": [
+    75.09,
+    26.39,
+    236.8,
+    58.79
+   ],
+   "id": "p031",
+   "label": "header",
+   "order": null,
+   "text": "इंडियन बैंक Indian Bank\nइनाहाबाद ALLAMARAD\nCO/ITD/CNW/PO/1883/PO1/2022-23"
+  },
+  {
+   "bbox": [
+    264.63,
+    712.66,
+    328.93,
+    769.29
+   ],
+   "id": "p032",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    65.74,
+    784.89,
+    126.92,
+    807.45
+   ],
+   "id": "p033",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    278.07,
+    798.33,
+    325.81,
+    809.61
+   ],
+   "id": "p034",
+   "label": "number",
+   "order": null,
+   "text": "Page 5 of 9"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "354e211fd57cd64557c996f09103c9faab68d5f79192dbf02cd60dea744d9763",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    75.81,
+    27.11,
+    159.07,
+    43.43
+   ],
+   "label": "header_image",
+   "score": 0.528
+  },
+  {
+   "bbox": [
+    75.09,
+    26.39,
+    236.8,
+    58.79
+   ],
+   "label": "header",
+   "score": 0.458
+  },
+  {
+   "bbox": [
+    74.61,
+    46.55,
+    236.56,
+    59.03
+   ],
+   "label": "header",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    344.52,
+    24.48,
+    535.5,
+    50.63
+   ],
+   "label": "header",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    449.37,
+    38.63,
+    535.5,
+    50.15
+   ],
+   "label": "header",
+   "score": 0.316
+  },
+  {
+   "bbox": [
+    72.94,
+    71.03,
+    438.09,
+    84.46
+   ],
+   "label": "text",
+   "score": 0.634
+  },
+  {
+   "bbox": [
+    73.18,
+    71.27,
+    437.85,
+    99.1
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    73.42,
+    85.42,
+    285.26,
+    97.66
+   ],
+   "label": "text",
+   "score": 0.712
+  },
+  {
+   "bbox": [
+    73.9,
+    112.3,
+    139.15,
+    124.06
+   ],
+   "label": "paragraph_title",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    72.94,
+    124.78,
+    536.46,
+    164.61
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    73.9,
+    166.29,
+    195.53,
+    178.29
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    73.42,
+    179.73,
+    294.62,
+    191.96
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    73.18,
+    193.88,
+    234.4,
+    205.64
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    72.7,
+    219.8,
+    496.63,
+    232.52
+   ],
+   "label": "text",
+   "score": 0.88
+  },
+  {
+   "bbox": [
+    72.46,
+    233.0,
+    491.83,
+    246.67
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    72.46,
+    260.59,
+    111.8,
+    271.63
+   ],
+   "label": "paragraph_title",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    89.01,
+    273.79,
+    422.98,
+    286.27
+   ],
+   "label": "paragraph_title",
+   "score": 0.622
+  },
+  {
+   "bbox": [
+    89.97,
+    288.19,
+    331.81,
+    300.18
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    90.45,
+    300.9,
+    428.02,
+    313.14
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    90.21,
+    314.58,
+    428.74,
+    326.82
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    90.21,
+    328.02,
+    428.98,
+    340.26
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    89.97,
+    341.22,
+    428.98,
+    353.93
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    89.73,
+    354.65,
+    435.69,
+    367.37
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    89.97,
+    368.09,
+    269.43,
+    380.57
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    89.49,
+    381.53,
+    492.79,
+    394.49
+   ],
+   "label": "text",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    89.73,
+    395.92,
+    198.89,
+    407.68
+   ],
+   "label": "text",
+   "score": 0.4
+  },
+  {
+   "bbox": [
+    88.77,
+    422.08,
+    351.48,
+    435.28
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    88.29,
+    448.95,
+    535.5,
+    489.03
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    87.81,
+    502.46,
+    535.98,
+    570.13
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    88.29,
+    583.33,
+    309.02,
+    595.81
+   ],
+   "label": "paragraph_title",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    88.29,
+    597.01,
+    425.14,
+    609.24
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    88.05,
+    609.72,
+    534.06,
+    636.6
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    87.81,
+    636.84,
+    533.82,
+    663.23
+   ],
+   "label": "text",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    87.57,
+    663.71,
+    534.78,
+    702.83
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    87.33,
+    704.03,
+    534.78,
+    743.14
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    88.05,
+    731.38,
+    236.08,
+    743.86
+   ],
+   "label": "text",
+   "score": 0.333
+  },
+  {
+   "bbox": [
+    264.63,
+    712.66,
+    328.93,
+    769.29
+   ],
+   "label": "image",
+   "score": 0.34
+  },
+  {
+   "bbox": [
+    30.71,
+    725.38,
+    111.08,
+    807.69
+   ],
+   "label": "seal",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    65.74,
+    784.89,
+    126.92,
+    807.45
+   ],
+   "label": "footer_image",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    278.07,
+    798.33,
+    325.81,
+    809.61
+   ],
+   "label": "number",
+   "score": 0.959
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 32,
+ "page_id": "c5fbca510b61714a-p0032",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Allahabad Bank Cage, 2nd floor, B Wing, TTC Industrial Area, South Central Road, MIDC Mahape, Thane, Navi Mumbai – 400710\n5. Payment\nThe payments will be made quarterly in arrears after deducting applicable penalties and TDS (if any) upon submission of following documents at Indian Bank Head Office (7th floor, 66, Rajaji Salai, Opposite to beach railway station, Chennai – 600 001)\n1. Original copy of Invoice.\n2. Monthly uptime/Downtime report with proof.\n3. DDOS Mitigation services report.\nThe invoice should not contain any conditions which are contrary to the terms of the contract.\nThe payment will be released subject to deductions on account of liquidated damages, if any\n6. SLA\ni) For non-functioning of links - Uptime is calculated on monthly basis.\nUptime greater than or equal to 99.50% - No penalty\nUptime greater than or equal to 99.00% but less than 99.50% - Rs.20,000/-\nUptime greater than or equal to 98.50% but less than 99.00% - Rs.40,000/-\nUptime greater than or equal to 98.00% but less than 98.50% - Rs.60,000/-\nUptime greater than or equal to 97.50% but less than 98.00% - Rs.80,000/-\nUptime greater than or equal to 97.00% but less than 97.50% - Rs.1,00,000/-\nUptime less than 97.00% - No Payment\nUptime less than 97.000% (for more than 2 months in a year) – Bank reserves the right to\nterminate the contract.\nThe penalty will be deducted from subsequent payments.\nAfter commissioning of links, when the link has become non-functional due to infrastructure related issues at service provider end, the service provider has to make all the necessary arrangements immediately to restore the link.\nWhenever the links are not functioning due to reasons attributable to Bank like earthing, UPS power, problems in Bank's equipment's etc., the penalty for downtime will not be levied. The provider has to record the above reasons and communicate to Corporate Office then and there. The copy of this communication should be produced along with the invoice for claiming exemption in penalty.\nii) For DDOS Detection and Mitigation Services:\na) There must be 24-hour x 7 days week days per year provision of service.\nb) There shall be a service level of a maximum 15 minutes response to any calls for DDOS Protection services with an expected unprotected time of not more than 30 minutes or less.\nc) There shall be continuous protection from the time the protection services are initiated, constituting the whole time encompassing the DDOS attack on the internet connectivity.\nd) If DDOS attack has happened and the service provider has not detected the attack and the attack is notified by the bank to service provider, Rs. 10,000/- per attack will be charged as penalty.\ne) If DDOS attack has happened and the service provider fails to mitigate the attack, Rs. 10,000/- will be charged for attack period of every 12 minutes are part thereof from the time bank informs to mitigate the attack in writing.\nको.का/C.O.\nआईटीडी/ITD\nE\nHO: Information Technology Department\nDate :- 03.03.2023\nइंडियन बैंक Indian Bank\nइनाहाबाद ALLAMARAD\nCO/ITD/CNW/PO/1883/PO1/2022-23\n\n\nPage 5 of 9"
+}

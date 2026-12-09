@@ -1,0 +1,387 @@
+{
+ "answer_key": "4dc41977818ea6e71936cf3d2c7656daf0260098d27259cb725c5ad48dc089df",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    83.28,
+    176.16,
+    244.08,
+    213.84
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Vendor Code-11106446\nB.R. CONSTRUCTION\nA/C NO 342-0-503907-3 SCB GUNAHATI\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    82.08,
+    220.8,
+    273.6,
+    258.48
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "HOSPITAL ROAD P.P. BOKAGHAT ,GO - GOLAGHAT\nTel.:919864918012\nFax :\nEmail:"
+  },
+  {
+   "bbox": [
+    81.12,
+    265.44,
+    432.0,
+    290.4
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "We are pleased to forward here with a document for your reference and action\nFor any further clarifications please use following contact information:"
+  },
+  {
+   "bbox": [
+    81.36,
+    303.12,
+    295.44,
+    318.96
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Purchasing Document Number: BN16AD170/24976712\nDocument Date: 12/01/2017"
+  },
+  {
+   "bbox": [
+    79.92,
+    311.04,
+    312.96,
+    361.92
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Document Date : 12.01.2017\nName & Designation :\nEMAIL : SharmaSK4@indianoil.in\nFH : 03664-241028\nFAX : 03664-241027"
+  },
+  {
+   "bbox": [
+    79.92,
+    366.24,
+    450.0,
+    400.32
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Corporate Website: http://www.iocl.com/\nCorporate Tenders Site: https://locletenders.gov.in/ for e-tenders and for other\ntenders http://eprocure.gov.in/epublish/"
+  },
+  {
+   "bbox": [
+    326.16,
+    558.48,
+    439.92,
+    635.52
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "ATTESTED\nBohai\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokhath\nRegd. No: BKT-01\nBokhath Dist. Colchath (Assam)"
+  },
+  {
+   "bbox": [
+    27.12,
+    49.68,
+    91.92,
+    140.4
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    379.2,
+    74.88,
+    430.08,
+    123.36
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    201.84,
+    78.24,
+    330.0,
+    125.52
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "BONGAIGAON REFINERY & PETRO\nCHEMICALS LTD\nDhaligaon\n(Dist) Bongaigaon\nBONGAIGAON PIN-783385"
+  },
+  {
+   "bbox": [
+    378.72,
+    121.44,
+    430.08,
+    134.64
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "IndianOil"
+  },
+  {
+   "bbox": [
+    370.08,
+    143.76,
+    471.6,
+    153.84
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "C1W - L23201MW1959001011388"
+  },
+  {
+   "bbox": [
+    77.52,
+    505.2,
+    384.0,
+    519.84
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Regd. Office: G-9. Ali Yavar Jung Marg, Bandra(E), Mumbai-51,India"
+  },
+  {
+   "bbox": [
+    64.08,
+    717.6,
+    163.44,
+    772.32
+   ],
+   "id": "p014",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "64957414aafb8c201b149c68c38e27c8cc60f370358df2af01adac902a9ebe8b",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    27.12,
+    49.68,
+    91.92,
+    140.4
+   ],
+   "label": "header_image",
+   "score": 0.555
+  },
+  {
+   "bbox": [
+    201.84,
+    78.24,
+    330.0,
+    125.52
+   ],
+   "label": "header",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    379.2,
+    74.88,
+    430.08,
+    123.36
+   ],
+   "label": "header_image",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    378.72,
+    121.44,
+    430.08,
+    134.64
+   ],
+   "label": "header",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    370.08,
+    143.76,
+    471.6,
+    153.84
+   ],
+   "label": "header",
+   "score": 0.906
+  },
+  {
+   "bbox": [
+    83.28,
+    176.16,
+    244.08,
+    213.84
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    82.08,
+    220.8,
+    273.6,
+    258.48
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    81.12,
+    265.44,
+    432.0,
+    290.4
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    81.36,
+    303.12,
+    295.44,
+    318.96
+   ],
+   "label": "text",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    80.64,
+    312.72,
+    169.92,
+    360.0
+   ],
+   "label": "text",
+   "score": 0.794
+  },
+  {
+   "bbox": [
+    79.92,
+    311.04,
+    312.96,
+    361.92
+   ],
+   "label": "text",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    202.32,
+    326.16,
+    312.96,
+    361.68
+   ],
+   "label": "text",
+   "score": 0.717
+  },
+  {
+   "bbox": [
+    81.12,
+    366.72,
+    262.8,
+    379.44
+   ],
+   "label": "text",
+   "score": 0.363
+  },
+  {
+   "bbox": [
+    79.92,
+    366.24,
+    450.0,
+    400.32
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    77.52,
+    505.2,
+    384.0,
+    519.84
+   ],
+   "label": "footer",
+   "score": 0.633
+  },
+  {
+   "bbox": [
+    326.16,
+    558.48,
+    439.92,
+    635.52
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    67.2,
+    720.96,
+    159.84,
+    736.56
+   ],
+   "label": "footer",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    64.08,
+    717.6,
+    163.44,
+    772.32
+   ],
+   "label": "footer_image",
+   "score": 0.55
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 29,
+ "page_id": "8da967d430e3c03d-p0029",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "Vendor Code-11106446\nB.R. CONSTRUCTION\nA/C NO 342-0-503907-3 SCB GUNAHATI\nGOLAGHAT\nHOSPITAL ROAD P.P. BOKAGHAT ,GO - GOLAGHAT\nTel.:919864918012\nFax :\nEmail:\nWe are pleased to forward here with a document for your reference and action\nFor any further clarifications please use following contact information:\nPurchasing Document Number: BN16AD170/24976712\nDocument Date: 12/01/2017\nDocument Date : 12.01.2017\nName & Designation :\nEMAIL : SharmaSK4@indianoil.in\nFH : 03664-241028\nFAX : 03664-241027\nCorporate Website: http://www.iocl.com/\nCorporate Tenders Site: https://locletenders.gov.in/ for e-tenders and for other\ntenders http://eprocure.gov.in/epublish/\nATTESTED\nBohai\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokhath\nRegd. No: BKT-01\nBokhath Dist. Colchath (Assam)\n\n\nBONGAIGAON REFINERY & PETRO\nCHEMICALS LTD\nDhaligaon\n(Dist) Bongaigaon\nBONGAIGAON PIN-783385\nIndianOil\nC1W - L23201MW1959001011388\nRegd. Office: G-9. Ali Yavar Jung Marg, Bandra(E), Mumbai-51,India\n"
+}

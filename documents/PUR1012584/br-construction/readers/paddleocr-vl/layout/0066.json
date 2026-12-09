@@ -1,0 +1,839 @@
+{
+ "answer_key": "f9b3b9cda45f271a9bb0bc5e446dbe91e6b90c76e2043e311c2c422c500d57aa",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    79.92,
+    105.6,
+    203.76,
+    123.12
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "NRL/T&E/ELECT/2023/08"
+  },
+  {
+   "bbox": [
+    300.48,
+    58.32,
+    396.48,
+    170.64
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "NOTARY\nRAIPPAKASH\nJASWAL\nM.C.M.L.I.E\nArea\nReg.\nCERTIFICATE"
+  },
+  {
+   "bbox": [
+    306.96,
+    99.84,
+    485.28,
+    140.4
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "RAJ PESAKI\nJASWAL\nM.C.M. LIE\nArea: 1103/2023\nDate: 11/03/2023\nR.K.T."
+  },
+  {
+   "bbox": [
+    210.72,
+    146.16,
+    387.12,
+    165.6
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "COMPLETION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    78.48,
+    177.84,
+    190.8,
+    195.84
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Name of the Department"
+  },
+  {
+   "bbox": [
+    255.6,
+    183.84,
+    345.36,
+    199.2
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ": Township & Estate"
+  },
+  {
+   "bbox": [
+    78.48,
+    203.52,
+    506.16,
+    248.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Name of work : Supply installation Testing Commissioning of area lightin and Landscape Lighting in various location(s) under T&E Department."
+  },
+  {
+   "bbox": [
+    78.96,
+    251.52,
+    390.24,
+    270.48
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Work Order No : 4300067356-SKD/13.08.2021"
+  },
+  {
+   "bbox": [
+    77.76,
+    276.24,
+    311.28,
+    294.48
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Date of Commencement : 01/10/2021"
+  },
+  {
+   "bbox": [
+    78.24,
+    300.72,
+    310.8,
+    324.72
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Schedule Date of completion : 30/09/2022"
+  },
+  {
+   "bbox": [
+    77.04,
+    325.44,
+    311.52,
+    342.48
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "*Actual Date of Completion : 30/09/2022"
+  },
+  {
+   "bbox": [
+    76.8,
+    347.52,
+    283.44,
+    367.2
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Extension Granted, if any : N/A"
+  },
+  {
+   "bbox": [
+    75.36,
+    374.88,
+    343.68,
+    393.12
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Name of Contractor : B. R. Construction"
+  },
+  {
+   "bbox": [
+    76.56,
+    399.36,
+    344.16,
+    419.76
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Original Contract Value : Rs 1,22,73,275.00"
+  },
+  {
+   "bbox": [
+    75.6,
+    424.08,
+    344.4,
+    442.8
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Final Executed Value : Rs. 1,21,94,775.00"
+  },
+  {
+   "bbox": [
+    72.96,
+    461.04,
+    489.12,
+    493.2
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Certified that the work has been completed as per specifications, drawings & instruction of the Engineer in Charge."
+  },
+  {
+   "bbox": [
+    73.2,
+    552.96,
+    151.68,
+    582.96
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "(U.N.Handique)\nCM (T&E)"
+  },
+  {
+   "bbox": [
+    247.92,
+    587.52,
+    355.92,
+    681.6
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "ATTESTED\n08/124\n\nATTESTED\nRAIPRAKASH (AISI)\nNOTARY PUBLIC, Booklet\nRegd. No: BKT-01\nA.R.A.R.A.at. Dist. Golaphal (Aeg"
+  },
+  {
+   "bbox": [
+    48.48,
+    729.36,
+    144.72,
+    772.08
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "M/S B.R. CONSTRUCTION\nGOUTEV AGENT\nPARTNER"
+  },
+  {
+   "bbox": [
+    75.6,
+    33.84,
+    114.72,
+    66.96
+   ],
+   "id": "p020",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    23.52,
+    41.04,
+    45.6,
+    77.52
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "1."
+  },
+  {
+   "bbox": [
+    133.2,
+    43.2,
+    281.76,
+    71.28
+   ],
+   "id": "p022",
+   "label": "header",
+   "order": null,
+   "text": "Numaligarh Refinery Limited\nTownship & Estate Department"
+  },
+  {
+   "bbox": [
+    31.44,
+    501.84,
+    63.12,
+    595.92
+   ],
+   "id": "p023",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    281.52,
+    607.92,
+    342.72,
+    632.64
+   ],
+   "id": "p024",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    304.56,
+    702.24,
+    313.2,
+    716.64
+   ],
+   "id": "p025",
+   "label": "number",
+   "order": null,
+   "text": "3"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "4e10c7d0a53b97ef8919b1daa4da90c15bc4ab6db51790761867e69348a13fbb",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    23.52,
+    41.04,
+    45.6,
+    77.52
+   ],
+   "label": "header",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    75.6,
+    33.84,
+    114.72,
+    66.96
+   ],
+   "label": "header_image",
+   "score": 0.873
+  },
+  {
+   "bbox": [
+    133.2,
+    43.2,
+    281.76,
+    71.28
+   ],
+   "label": "header",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    79.92,
+    105.6,
+    203.76,
+    123.12
+   ],
+   "label": "text",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    300.48,
+    58.32,
+    396.48,
+    170.64
+   ],
+   "label": "seal",
+   "score": 0.927
+  },
+  {
+   "bbox": [
+    306.96,
+    99.84,
+    485.28,
+    140.4
+   ],
+   "label": "text",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    317.28,
+    110.64,
+    486.0,
+    131.52
+   ],
+   "label": "text",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    410.16,
+    114.48,
+    486.24,
+    128.88
+   ],
+   "label": "text",
+   "score": 0.456
+  },
+  {
+   "bbox": [
+    210.72,
+    146.16,
+    387.12,
+    165.6
+   ],
+   "label": "text",
+   "score": 0.535
+  },
+  {
+   "bbox": [
+    78.48,
+    177.84,
+    190.8,
+    195.84
+   ],
+   "label": "text",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    255.6,
+    183.84,
+    345.36,
+    199.2
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    78.96,
+    202.56,
+    145.44,
+    218.16
+   ],
+   "label": "text",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    78.48,
+    203.52,
+    506.16,
+    248.4
+   ],
+   "label": "text",
+   "score": 0.344
+  },
+  {
+   "bbox": [
+    253.68,
+    207.36,
+    507.6,
+    246.72
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    79.2,
+    251.52,
+    150.48,
+    264.96
+   ],
+   "label": "text",
+   "score": 0.674
+  },
+  {
+   "bbox": [
+    78.96,
+    251.52,
+    390.24,
+    270.48
+   ],
+   "label": "text",
+   "score": 0.6
+  },
+  {
+   "bbox": [
+    254.64,
+    254.64,
+    390.96,
+    269.76
+   ],
+   "label": "text",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    77.76,
+    275.76,
+    188.4,
+    292.08
+   ],
+   "label": "text",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    77.76,
+    276.24,
+    311.28,
+    294.48
+   ],
+   "label": "text",
+   "score": 0.744
+  },
+  {
+   "bbox": [
+    257.04,
+    278.64,
+    311.52,
+    293.52
+   ],
+   "label": "text",
+   "score": 0.423
+  },
+  {
+   "bbox": [
+    78.24,
+    300.24,
+    207.12,
+    324.72
+   ],
+   "label": "text",
+   "score": 0.472
+  },
+  {
+   "bbox": [
+    78.24,
+    300.72,
+    310.8,
+    324.72
+   ],
+   "label": "text",
+   "score": 0.788
+  },
+  {
+   "bbox": [
+    255.36,
+    302.88,
+    312.24,
+    319.92
+   ],
+   "label": "text",
+   "score": 0.382
+  },
+  {
+   "bbox": [
+    77.04,
+    324.96,
+    201.36,
+    341.52
+   ],
+   "label": "text",
+   "score": 0.474
+  },
+  {
+   "bbox": [
+    77.04,
+    325.44,
+    311.52,
+    342.48
+   ],
+   "label": "text",
+   "score": 0.785
+  },
+  {
+   "bbox": [
+    256.32,
+    327.84,
+    312.0,
+    342.48
+   ],
+   "label": "text",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    76.8,
+    350.16,
+    192.72,
+    366.24
+   ],
+   "label": "text",
+   "score": 0.325
+  },
+  {
+   "bbox": [
+    76.8,
+    347.52,
+    283.44,
+    367.2
+   ],
+   "label": "text",
+   "score": 0.912
+  },
+  {
+   "bbox": [
+    258.96,
+    352.08,
+    282.0,
+    366.72
+   ],
+   "label": "text",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    75.6,
+    375.84,
+    169.44,
+    390.72
+   ],
+   "label": "text",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    75.36,
+    374.88,
+    343.68,
+    393.12
+   ],
+   "label": "text",
+   "score": 0.809
+  },
+  {
+   "bbox": [
+    258.0,
+    376.08,
+    343.92,
+    391.92
+   ],
+   "label": "text",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    76.8,
+    400.56,
+    186.72,
+    416.16
+   ],
+   "label": "text",
+   "score": 0.483
+  },
+  {
+   "bbox": [
+    76.56,
+    399.36,
+    344.16,
+    419.76
+   ],
+   "label": "text",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    258.24,
+    399.84,
+    344.16,
+    418.32
+   ],
+   "label": "text",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    75.84,
+    425.28,
+    176.4,
+    441.12
+   ],
+   "label": "text",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    75.6,
+    424.08,
+    344.4,
+    442.8
+   ],
+   "label": "text",
+   "score": 0.716
+  },
+  {
+   "bbox": [
+    257.04,
+    424.56,
+    344.64,
+    441.12
+   ],
+   "label": "text",
+   "score": 0.406
+  },
+  {
+   "bbox": [
+    72.96,
+    461.04,
+    489.12,
+    493.2
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    31.44,
+    501.84,
+    63.12,
+    595.92
+   ],
+   "label": "image",
+   "score": 0.407
+  },
+  {
+   "bbox": [
+    73.2,
+    552.96,
+    151.68,
+    582.96
+   ],
+   "label": "text",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    259.68,
+    590.88,
+    330.0,
+    608.4
+   ],
+   "label": "text",
+   "score": 0.514
+  },
+  {
+   "bbox": [
+    281.52,
+    607.92,
+    342.72,
+    632.64
+   ],
+   "label": "image",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    247.92,
+    587.52,
+    355.92,
+    681.6
+   ],
+   "label": "text",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    247.2,
+    628.32,
+    356.88,
+    680.4
+   ],
+   "label": "text",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    245.76,
+    664.08,
+    354.96,
+    680.16
+   ],
+   "label": "text",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    50.88,
+    729.84,
+    142.56,
+    743.52
+   ],
+   "label": "footer",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    48.48,
+    729.36,
+    144.72,
+    772.08
+   ],
+   "label": "text",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    304.56,
+    702.24,
+    313.2,
+    716.64
+   ],
+   "label": "number",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    109.44,
+    756.96,
+    145.44,
+    766.32
+   ],
+   "label": "footer",
+   "score": 0.401
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 66,
+ "page_id": "8da967d430e3c03d-p0066",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "NRL/T&E/ELECT/2023/08\nNOTARY\nRAIPPAKASH\nJASWAL\nM.C.M.L.I.E\nArea\nReg.\nCERTIFICATE\nRAJ PESAKI\nJASWAL\nM.C.M. LIE\nArea: 1103/2023\nDate: 11/03/2023\nR.K.T.\nCOMPLETION CERTIFICATE\nName of the Department\n: Township & Estate\nName of work : Supply installation Testing Commissioning of area lightin and Landscape Lighting in various location(s) under T&E Department.\nWork Order No : 4300067356-SKD/13.08.2021\nDate of Commencement : 01/10/2021\nSchedule Date of completion : 30/09/2022\n*Actual Date of Completion : 30/09/2022\nExtension Granted, if any : N/A\nName of Contractor : B. R. Construction\nOriginal Contract Value : Rs 1,22,73,275.00\nFinal Executed Value : Rs. 1,21,94,775.00\nCertified that the work has been completed as per specifications, drawings & instruction of the Engineer in Charge.\n(U.N.Handique)\nCM (T&E)\nATTESTED\n08/124\n\nATTESTED\nRAIPRAKASH (AISI)\nNOTARY PUBLIC, Booklet\nRegd. No: BKT-01\nA.R.A.R.A.at. Dist. Golaphal (Aeg\nM/S B.R. CONSTRUCTION\nGOUTEV AGENT\nPARTNER\n\n1.\nNumaligarh Refinery Limited\nTownship & Estate Department\n\n\n3"
+}

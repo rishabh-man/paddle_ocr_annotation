@@ -1,0 +1,663 @@
+{
+ "answer_key": "eef9b45eca7e28329856ecf0ebb72ca73368438dcb877257a36c4d362eb0061b",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    372.24,
+    96.48,
+    486.48,
+    213.84
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "RAI PRAKSH\nJAIRAL\nM.Com.LLB\nArea Bokshai\nRegd.No.BKT-01\ncombs the balance\nnotes to the financial\nT.OF ASSAM"
+  },
+  {
+   "bbox": [
+    48.96,
+    111.36,
+    106.08,
+    124.56
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "ANNEXURE-C"
+  },
+  {
+   "bbox": [
+    154.56,
+    106.56,
+    323.52,
+    120.72
+   ],
+   "id": "p003",
+   "label": "doc_title",
+   "order": 3,
+   "text": "INDEPENDENT AUDITOR'S REPORT"
+  },
+  {
+   "bbox": [
+    49.44,
+    129.36,
+    68.88,
+    139.92
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "TO,"
+  },
+  {
+   "bbox": [
+    49.2,
+    131.76,
+    168.96,
+    162.24
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "TO,\nTHE PARTNERS\nM/s B.R. CONSTRUCTIONS"
+  },
+  {
+   "bbox": [
+    50.16,
+    171.6,
+    87.12,
+    182.64
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "Opinion"
+  },
+  {
+   "bbox": [
+    48.48,
+    174.72,
+    452.64,
+    215.76
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "We have audited the financial statements of M/s B. R. CONSTRUCTIONS, which comprise the balance sheet as at March 31, 2023, and the profit and loss account, for the year then ended, and notes to the financial statements, including a summary of significant accounting policies."
+  },
+  {
+   "bbox": [
+    49.68,
+    215.28,
+    450.24,
+    255.12
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "In our opinion, the accompanying financial statements gives a true and fair view of the financial position of the entity as at March 31, 2023, and of its financial performance for the year then ended in accordance with the Accounting Standards issued by the Institute of Chartered Accountants of India (ICAI)."
+  },
+  {
+   "bbox": [
+    50.64,
+    260.64,
+    125.28,
+    272.88
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "Basis for Opinion"
+  },
+  {
+   "bbox": [
+    49.44,
+    265.68,
+    451.44,
+    338.64
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "We conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are independent of the entity in accordance with the Code of Ethics issued by ICAI and we have fulfilled our other ethical responsibilities in accordance with the Code of Ethics. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion."
+  },
+  {
+   "bbox": [
+    50.4,
+    339.36,
+    405.84,
+    358.8
+   ],
+   "id": "p011",
+   "label": "paragraph_title",
+   "order": 11,
+   "text": "Responsibilities of Management and Those Charged with Governance for the Financial"
+  },
+  {
+   "bbox": [
+    51.12,
+    356.64,
+    100.56,
+    367.68
+   ],
+   "id": "p012",
+   "label": "paragraph_title",
+   "order": 12,
+   "text": "Statements"
+  },
+  {
+   "bbox": [
+    50.16,
+    360.0,
+    452.16,
+    421.92
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Management is responsible for the preparation of these financial statements that gives a true and fair view of the state of affairs, results of operations of the entity in accordance with the accounting principles generally accepted in India. This responsibility includes the design, implementation and maintenance of internal control relevant to the preparation and presentation of the financial statements that gives a true and fair view and is free from material misstatement, whether due to fraud or error."
+  },
+  {
+   "bbox": [
+    50.16,
+    420.72,
+    452.64,
+    484.08
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "In preparing the financial statements, management is responsible for assessing the entity's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so. Those charged with governance are responsible for overseeing the entity's financial reporting process."
+  },
+  {
+   "bbox": [
+    51.84,
+    484.8,
+    327.6,
+    501.12
+   ],
+   "id": "p015",
+   "label": "paragraph_title",
+   "order": 15,
+   "text": "Auditor's Responsibilities for the Audit of the Financial Statements"
+  },
+  {
+   "bbox": [
+    50.88,
+    493.68,
+    454.08,
+    567.6
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements."
+  },
+  {
+   "bbox": [
+    287.04,
+    563.76,
+    458.4,
+    600.96
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Chartered Accountants\n(Firm Reg. No.:329255E)"
+  },
+  {
+   "bbox": [
+    52.08,
+    600.0,
+    183.6,
+    636.48
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "PLACE : JORHAT\nDATE : 24.09.2023\nUDIN : 23538404BGYHTO4776"
+  },
+  {
+   "bbox": [
+    63.12,
+    662.64,
+    171.12,
+    707.28
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    244.8,
+    607.2,
+    321.6,
+    638.16
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    224.4,
+    661.2,
+    356.88,
+    729.36
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "RAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokakhat\nRegd. No: BKT-01\nBokakhat, Dist. Gdenhat (Assosim)"
+  },
+  {
+   "bbox": [
+    408.24,
+    604.8,
+    427.68,
+    616.56
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "Sd/-"
+  },
+  {
+   "bbox": [
+    378.0,
+    623.04,
+    459.12,
+    656.88
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "CA AKHAL AGARWAL)\nPROPRIETOR\nMem. No.:538404"
+  },
+  {
+   "bbox": [
+    292.08,
+    48.0,
+    461.76,
+    88.8
+   ],
+   "id": "p024",
+   "label": "header",
+   "order": null,
+   "text": "1st FLOOR ANSARI PLAZA, BABU PATTY ROAD, JORHAT, ASSAM 785001\nPh. 9706710975\ne-mail: caakhilagarwal@hotmail.com"
+  },
+  {
+   "bbox": [
+    38.64,
+    54.24,
+    224.64,
+    89.52
+   ],
+   "id": "p025",
+   "label": "header",
+   "order": null,
+   "text": "AKHIL AGARWAL AND ASSOCIATES\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    230.88,
+    55.44,
+    285.84,
+    93.84
+   ],
+   "id": "p026",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    258.96,
+    629.76,
+    324.48,
+    670.08
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "93f278c0089dbc01a0e94f275c16f83e00bdbfc79d4e785d4678e31493a62d3c",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    372.24,
+    96.48,
+    486.48,
+    213.84
+   ],
+   "label": "seal",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    38.64,
+    54.24,
+    224.64,
+    89.52
+   ],
+   "label": "header",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    230.88,
+    55.44,
+    285.84,
+    93.84
+   ],
+   "label": "header_image",
+   "score": 0.858
+  },
+  {
+   "bbox": [
+    292.08,
+    48.0,
+    461.76,
+    88.8
+   ],
+   "label": "header",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    336.72,
+    74.4,
+    461.04,
+    87.36
+   ],
+   "label": "header",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    48.96,
+    111.36,
+    106.08,
+    124.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    154.56,
+    106.56,
+    323.52,
+    120.72
+   ],
+   "label": "doc_title",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    49.44,
+    129.36,
+    68.88,
+    139.92
+   ],
+   "label": "text",
+   "score": 0.611
+  },
+  {
+   "bbox": [
+    49.92,
+    138.96,
+    123.6,
+    150.48
+   ],
+   "label": "text",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    49.2,
+    131.76,
+    168.96,
+    162.24
+   ],
+   "label": "text",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    50.16,
+    171.6,
+    87.12,
+    182.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    48.48,
+    174.72,
+    452.64,
+    215.76
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    49.68,
+    215.28,
+    450.24,
+    255.12
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    50.64,
+    260.64,
+    125.28,
+    272.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    49.44,
+    265.68,
+    451.44,
+    338.64
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    50.4,
+    339.36,
+    405.84,
+    358.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    51.12,
+    356.64,
+    100.56,
+    367.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.75
+  },
+  {
+   "bbox": [
+    50.16,
+    360.0,
+    452.16,
+    421.92
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    50.16,
+    420.72,
+    452.64,
+    484.08
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    51.84,
+    484.8,
+    327.6,
+    501.12
+   ],
+   "label": "paragraph_title",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    50.88,
+    493.68,
+    454.08,
+    567.6
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    287.04,
+    563.76,
+    458.4,
+    600.96
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    52.32,
+    600.96,
+    125.76,
+    614.64
+   ],
+   "label": "text",
+   "score": 0.429
+  },
+  {
+   "bbox": [
+    52.08,
+    600.0,
+    183.6,
+    636.48
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    63.12,
+    662.64,
+    171.12,
+    707.28
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    244.8,
+    607.2,
+    321.6,
+    638.16
+   ],
+   "label": "text",
+   "score": 0.598
+  },
+  {
+   "bbox": [
+    258.96,
+    629.76,
+    324.48,
+    670.08
+   ],
+   "label": "image",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    224.4,
+    661.2,
+    356.88,
+    729.36
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    408.24,
+    604.8,
+    427.68,
+    616.56
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    378.0,
+    623.04,
+    459.12,
+    656.88
+   ],
+   "label": "text",
+   "score": 0.961
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 114,
+ "page_id": "8da967d430e3c03d-p0114",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "RAI PRAKSH\nJAIRAL\nM.Com.LLB\nArea Bokshai\nRegd.No.BKT-01\ncombs the balance\nnotes to the financial\nT.OF ASSAM\nANNEXURE-C\nINDEPENDENT AUDITOR'S REPORT\nTO,\nTO,\nTHE PARTNERS\nM/s B.R. CONSTRUCTIONS\nOpinion\nWe have audited the financial statements of M/s B. R. CONSTRUCTIONS, which comprise the balance sheet as at March 31, 2023, and the profit and loss account, for the year then ended, and notes to the financial statements, including a summary of significant accounting policies.\nIn our opinion, the accompanying financial statements gives a true and fair view of the financial position of the entity as at March 31, 2023, and of its financial performance for the year then ended in accordance with the Accounting Standards issued by the Institute of Chartered Accountants of India (ICAI).\nBasis for Opinion\nWe conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are independent of the entity in accordance with the Code of Ethics issued by ICAI and we have fulfilled our other ethical responsibilities in accordance with the Code of Ethics. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion.\nResponsibilities of Management and Those Charged with Governance for the Financial\nStatements\nManagement is responsible for the preparation of these financial statements that gives a true and fair view of the state of affairs, results of operations of the entity in accordance with the accounting principles generally accepted in India. This responsibility includes the design, implementation and maintenance of internal control relevant to the preparation and presentation of the financial statements that gives a true and fair view and is free from material misstatement, whether due to fraud or error.\nIn preparing the financial statements, management is responsible for assessing the entity's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting unless management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so. Those charged with governance are responsible for overseeing the entity's financial reporting process.\nAuditor's Responsibilities for the Audit of the Financial Statements\nOur objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements.\nChartered Accountants\n(Firm Reg. No.:329255E)\nPLACE : JORHAT\nDATE : 24.09.2023\nUDIN : 23538404BGYHTO4776\nPARTNER\nATTESTED\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokakhat\nRegd. No: BKT-01\nBokakhat, Dist. Gdenhat (Assosim)\nSd/-\nCA AKHAL AGARWAL)\nPROPRIETOR\nMem. No.:538404\n1st FLOOR ANSARI PLAZA, BABU PATTY ROAD, JORHAT, ASSAM 785001\nPh. 9706710975\ne-mail: caakhilagarwal@hotmail.com\nAKHIL AGARWAL AND ASSOCIATES\nChartered Accountants\n\n"
+}

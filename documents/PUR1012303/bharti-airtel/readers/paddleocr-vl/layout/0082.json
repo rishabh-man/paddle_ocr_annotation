@@ -1,0 +1,83 @@
+{
+ "answer_key": "aed165ba5cd689e7d0769e9a159b02c9064292ebcd266338d76e6860f5eac9d1",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    166.8,
+    373.44,
+    439.68,
+    393.36
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Ind AS Standalone Financial Statements"
+  },
+  {
+   "bbox": [
+    256.08,
+    704.88,
+    351.12,
+    770.4
+   ],
+   "id": "p002",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "faee321191f7883cee52c0ceca643ad38cc78c9304e6102375da7c1fb25d56e3",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    166.8,
+    373.44,
+    439.68,
+    393.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.71
+  },
+  {
+   "bbox": [
+    256.08,
+    704.88,
+    351.12,
+    770.4
+   ],
+   "label": "image",
+   "score": 0.495
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 82,
+ "page_id": "c5fbca510b61714a-p0082",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Ind AS Standalone Financial Statements\n"
+}

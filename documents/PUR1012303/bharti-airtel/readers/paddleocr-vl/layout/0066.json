@@ -1,0 +1,105 @@
+{
+ "answer_key": "6c4b98a5b6b5bf88ef982fe6d5dcc0fac7867212c40717196f06eb147f9d4826",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    520.32,
+    47.52,
+    576.0,
+    108.48
+   ],
+   "id": "p001",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    30.72,
+    168.96,
+    237.12,
+    265.68
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "AIRTEL BUSINESS FOR NRL"
+  },
+  {
+   "bbox": [
+    522.48,
+    737.04,
+    569.04,
+    774.96
+   ],
+   "id": "p003",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "615a039df54c698e612751492f61bf9647bdc997abe3a6647c321d6561b0ef7a",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    520.32,
+    47.52,
+    576.0,
+    108.48
+   ],
+   "label": "header_image",
+   "score": 0.827
+  },
+  {
+   "bbox": [
+    30.72,
+    168.96,
+    237.12,
+    265.68
+   ],
+   "label": "header",
+   "score": 0.54
+  },
+  {
+   "bbox": [
+    522.48,
+    737.04,
+    569.04,
+    774.96
+   ],
+   "label": "footer_image",
+   "score": 0.627
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 66,
+ "page_id": "c5fbca510b61714a-p0066",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "\nAIRTEL BUSINESS FOR NRL\n"
+}

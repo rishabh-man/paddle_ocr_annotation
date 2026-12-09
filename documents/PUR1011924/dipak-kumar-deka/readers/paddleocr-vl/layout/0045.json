@@ -1,0 +1,604 @@
+{
+ "answer_key": "801d6fdfcb72a00cf2a81930890efc8805e09b22f74c15e8ec853bec88d2db5b",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    399.23,
+    241.39,
+    523.98,
+    273.79
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Signature\n(DIPAK KUMAR DEKA)"
+  },
+  {
+   "bbox": [
+    53.98,
+    10.8,
+    538.62,
+    37.19
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "E OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2024-2025    PAN : AGFPD5109G    Code : DIPAKDE"
+  },
+  {
+   "bbox": [
+    29.51,
+    43.43,
+    576.77,
+    197.96
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "GST purchases |  |  | 48789251 | 1478906\nGST turnover | 28934476 |  |  | \nInterest from deposit | 54020092 |  |  | \nInterest from savings bank | 382597 | Interest on FDR | 382597 | NIL\n | 27743 | Interest from saving bank a/c | 27503 | 240\nMiscellaneous payment | 1577834 |  |  | \nPurchase of time deposits | 3925621 |  |  | \nRent received | - | Rent Receivable | 546000 | 546000\nInterest from income tax refund | - | Interest from IT Refund | 1638 | 1638\nReceipts from life insurance policy | - | Sum received under a life insurance policy including bonus | 85000 | 85000"
+  },
+  {
+   "bbox": [
+    496.87,
+    769.29,
+    565.01,
+    794.97
+   ],
+   "id": "p004",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    545.82,
+    793.53,
+    581.56,
+    805.29
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Page 6"
+  },
+  {
+   "bbox": [
+    466.88,
+    794.25,
+    575.81,
+    829.04
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor Page\nMrs Dipak Kumar Dara Purabangla, Lekublan Golaghat, Assam, 72541"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "b3485be6cc1647dbbf5bdaa90ae2f3e89aace9eb127050f9ad7c1f953675c8ec",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    28.79,
+    9.84,
+    44.39,
+    151.17
+   ],
+   "label": "aside_text",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    53.98,
+    10.8,
+    538.62,
+    37.19
+   ],
+   "label": "header",
+   "score": 0.719
+  },
+  {
+   "bbox": [
+    49.42,
+    52.31,
+    112.04,
+    65.27
+   ],
+   "label": "text",
+   "score": 0.438
+  },
+  {
+   "bbox": [
+    33.11,
+    51.11,
+    153.55,
+    105.34
+   ],
+   "label": "text",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    29.51,
+    43.43,
+    576.77,
+    197.96
+   ],
+   "label": "table",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    48.46,
+    65.99,
+    103.89,
+    77.75
+   ],
+   "label": "text",
+   "score": 0.456
+  },
+  {
+   "bbox": [
+    37.19,
+    77.99,
+    132.68,
+    90.7
+   ],
+   "label": "text",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    33.59,
+    91.42,
+    154.27,
+    105.1
+   ],
+   "label": "text",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    32.63,
+    113.74,
+    145.15,
+    126.22
+   ],
+   "label": "text",
+   "score": 0.732
+  },
+  {
+   "bbox": [
+    32.87,
+    127.18,
+    153.07,
+    139.65
+   ],
+   "label": "text",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    32.39,
+    122.14,
+    184.5,
+    179.73
+   ],
+   "label": "text",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    47.5,
+    140.13,
+    108.2,
+    149.73
+   ],
+   "label": "text",
+   "score": 0.395
+  },
+  {
+   "bbox": [
+    49.9,
+    151.89,
+    175.86,
+    164.61
+   ],
+   "label": "text",
+   "score": 0.454
+  },
+  {
+   "bbox": [
+    49.42,
+    164.61,
+    185.46,
+    178.29
+   ],
+   "label": "text",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    287.66,
+    49.91,
+    575.09,
+    200.84
+   ],
+   "label": "table",
+   "score": 0.691
+  },
+  {
+   "bbox": [
+    320.05,
+    141.09,
+    574.13,
+    201.32
+   ],
+   "label": "text",
+   "score": 0.352
+  },
+  {
+   "bbox": [
+    399.23,
+    241.39,
+    523.98,
+    273.79
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    496.87,
+    769.29,
+    565.01,
+    794.97
+   ],
+   "label": "footer_image",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    545.82,
+    793.53,
+    581.56,
+    805.29
+   ],
+   "label": "footer",
+   "score": 0.457
+  },
+  {
+   "bbox": [
+    466.88,
+    794.25,
+    575.81,
+    829.04
+   ],
+   "label": "footer",
+   "score": 0.814
+  },
+  {
+   "bbox": [
+    574.37,
+    794.73,
+    582.52,
+    804.57
+   ],
+   "label": "number",
+   "score": 0.563
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 45,
+ "page_id": "85999b0380b67fee-p0045",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    29.51,
+    43.43,
+    576.77,
+    197.96
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>GST purchases</td><td></td><td></td><td>48789251</td><td>1478906</td></tr><tr><td>GST turnover</td><td>28934476</td><td></td><td></td><td></td></tr><tr><td>Interest from deposit</td><td>54020092</td><td></td><td></td><td></td></tr><tr><td>Interest from savings bank</td><td>382597</td><td>Interest on FDR</td><td>382597</td><td>NIL</td></tr><tr><td></td><td>27743</td><td>Interest from saving bank a/c</td><td>27503</td><td>240</td></tr><tr><td>Miscellaneous payment</td><td>1577834</td><td></td><td></td><td></td></tr><tr><td>Purchase of time deposits</td><td>3925621</td><td></td><td></td><td></td></tr><tr><td>Rent received</td><td>-</td><td>Rent Receivable</td><td>546000</td><td>546000</td></tr><tr><td>Interest from income tax refund</td><td>-</td><td>Interest from IT Refund</td><td>1638</td><td>1638</td></tr><tr><td>Receipts from life insurance policy</td><td>-</td><td>Sum received under a life insurance policy including bonus</td><td>85000</td><td>85000</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST purchases"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48789251"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1478906"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST turnover"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28934476"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from deposit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54020092"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from savings bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "382597"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on FDR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "382597"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27743"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from saving bank a/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27503"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "240"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Miscellaneous payment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1577834"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Purchase of time deposits"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3925621"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent received"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rent Receivable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "546000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "546000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from income tax refund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest from IT Refund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1638"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1638"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Receipts from life insurance policy"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sum received under a life insurance policy including bonus"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85000"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Signature\n(DIPAK KUMAR DEKA)\nE OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2024-2025    PAN : AGFPD5109G    Code : DIPAKDE\nGST purchases |  |  | 48789251 | 1478906\nGST turnover | 28934476 |  |  | \nInterest from deposit | 54020092 |  |  | \nInterest from savings bank | 382597 | Interest on FDR | 382597 | NIL\n | 27743 | Interest from saving bank a/c | 27503 | 240\nMiscellaneous payment | 1577834 |  |  | \nPurchase of time deposits | 3925621 |  |  | \nRent received | - | Rent Receivable | 546000 | 546000\nInterest from income tax refund | - | Interest from IT Refund | 1638 | 1638\nReceipts from life insurance policy | - | Sum received under a life insurance policy including bonus | 85000 | 85000\n\nPage 6\nProprietor Page\nMrs Dipak Kumar Dara Purabangla, Lekublan Golaghat, Assam, 72541"
+}

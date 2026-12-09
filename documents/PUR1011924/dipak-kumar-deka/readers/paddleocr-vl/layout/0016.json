@@ -1,0 +1,758 @@
+{
+ "answer_key": "cfb91675e809c739da3fc13ee343e8b877c0d34cd54b2854ca8d4a64bcc557b4",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    320.77,
+    735.22,
+    390.59,
+    803.13
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "NMPA"
+  },
+  {
+   "bbox": [
+    77.73,
+    11.52,
+    566.21,
+    793.53
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": " | c) | List of books of account and nature of relevant documents examined. | Cash Book, Bank Book, Ledger, Purchases, Register, Sales Register, Journal\n12 | Whether the profit and loss account includes any profits and gains asessable on presumptive basis, if yes, indicate the amount andthe relevant section (44AD, 44ADA, 44AE, 44AF, 44B, 44BB,44BBA, 44BBB, Chapter XII-G, First Schedule or any otherrelevant section.) | No\nSection | Amount | Remarks if any:\n |  | \n13 | a) | Method of accounting employed in the previous year | Mercantile system\n | b) | Whether there had been any change in the method ofaccounting employed vis-a-vis the method employed in theimmediately preceding previous year. | No\nc) | If answer to (b) above is in the affirmative, give details of suchchange, and the effect thereof on the profit or loss. | \n | Particulars | Increase in profit (Rs.) | Decrease in profit(Rs.) | Remarks if any:\nd) | Whether any adjustment is required to be made to the profitsor loss for complying with the provisions of incomecomputation and disclosure standards notified under section145(2) | No\ne) | If answer to (d) above is in the affirmative, give details of suchadjustments | \n | Particulars | Increase in profit (Rs.) | Decrease in profit(Rs.) | Net Effect(Rs.)\nf) | Disclosure as per ICDS | \n | ICDS | Disclosure\nICDS I - Accounting Policies | As per accounting policies & notes to financial statements\nICDS II - Valuation of Inventories | As per accounting policies & notes to financial statements\nICDS III - Construction Contracts | As per accounting policies & notes to financial statements\nICDS IV - Revenue Recognition | As per accounting policies & notes to financial statements\nICDS VII - Governments Grants | NA\nICDS IX - Borrowing Costs | As per accounting policies & notes to financial statements\nICDS X - Provisions, Contingent Liabilitiesand Contingent Assets Total | Provision, Contingent Liabilities and Assets have been disclosed by way ofnotes in the notes on accounts, if required.\nICDS VI - Changes in Foreign ExchangeRates | NA\nICDS VII - Securities | NA\n14 | a) | Method of valuation of closing stock employed in the previousyear. | Finished Goods :- Cost or NRV Whichever islower\n | b) | In case of deviation from the method of valuation prescribedunder section 145A, and the effect thereof on the profit or loss,please furnish: | No\nParticulars | Increase in profit (Rs.) | Decrease in profit(Rs.) | Remarks if any:\n |  |  | \n15 | Give the following particulars of the capital asset converted intostock-in-trade:- | NA\nDescription ofCapital Assets | Date ofAcquisition | Cost ofAcquisition | Amount atwhichcapitalassetsconvertedinto stock | Remarks if any:\n |  |  |  | \n16 | Amounts not credited to the profit and loss account, being, - | \na) | the items falling within the scope of section 28: | Nil\n | Description | Amount | Remarks if any:\nb) | the proforma credits, drawbacks, refunds of city of customs,orGoods & Service Tax, where such crews, drawbacks orrefunds are admitted as due by the authorities considered. | \n | Description |  | Remarks if any:"
+  },
+  {
+   "bbox": [
+    129.8,
+    764.97,
+    216.89,
+    808.65
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    383.39,
+    820.16,
+    479.36,
+    830.0
+   ],
+   "id": "p004",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "e5047b17072a7bb023f412684c82f0fa9f7e1ae718e818c2ada0bf38386afc84",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    77.73,
+    11.52,
+    566.21,
+    793.53
+   ],
+   "label": "table",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    129.8,
+    764.97,
+    216.89,
+    808.65
+   ],
+   "label": "image",
+   "score": 0.606
+  },
+  {
+   "bbox": [
+    320.77,
+    735.22,
+    390.59,
+    803.13
+   ],
+   "label": "seal",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    383.39,
+    820.16,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.959
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 16,
+ "page_id": "85999b0380b67fee-p0016",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    77.73,
+    11.52,
+    566.21,
+    793.53
+   ],
+   "block": "p002",
+   "html": "<table><tr><td></td><td>c)</td><td colspan=\"4\">List of books of account and nature of relevant documents examined.</td><td colspan=\"2\">Cash Book, Bank Book, Ledger, Purchases, Register, Sales Register, Journal</td></tr><tr><td rowspan=\"3\">12</td><td colspan=\"5\">Whether the profit and loss account includes any profits and gains asessable on presumptive basis, if yes, indicate the amount andthe relevant section (44AD, 44ADA, 44AE, 44AF, 44B, 44BB,44BBA, 44BBB, Chapter XII-G, First Schedule or any otherrelevant section.)</td><td colspan=\"2\">No</td></tr><tr><td>Section</td><td colspan=\"2\">Amount</td><td colspan=\"4\">Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td colspan=\"4\"></td></tr><tr><td>13</td><td>a)</td><td colspan=\"4\">Method of accounting employed in the previous year</td><td colspan=\"2\">Mercantile system</td></tr><tr><td rowspan=\"17\"></td><td>b)</td><td colspan=\"4\">Whether there had been any change in the method ofaccounting employed vis-a-vis the method employed in theimmediately preceding previous year.</td><td colspan=\"2\">No</td></tr><tr><td>c)</td><td colspan=\"4\">If answer to (b) above is in the affirmative, give details of suchchange, and the effect thereof on the profit or loss.</td><td colspan=\"2\"></td></tr><tr><td></td><td colspan=\"2\">Particulars</td><td colspan=\"2\">Increase in profit (Rs.)</td><td>Decrease in profit(Rs.)</td><td>Remarks if any:</td></tr><tr><td>d)</td><td colspan=\"4\">Whether any adjustment is required to be made to the profitsor loss for complying with the provisions of incomecomputation and disclosure standards notified under section145(2)</td><td colspan=\"2\">No</td></tr><tr><td>e)</td><td colspan=\"4\">If answer to (d) above is in the affirmative, give details of suchadjustments</td><td colspan=\"2\"></td></tr><tr><td></td><td colspan=\"2\">Particulars</td><td colspan=\"2\">Increase in profit (Rs.)</td><td>Decrease in profit(Rs.)</td><td>Net Effect(Rs.)</td></tr><tr><td>f)</td><td colspan=\"4\">Disclosure as per ICDS</td><td colspan=\"2\"></td></tr><tr><td rowspan=\"10\"></td><td colspan=\"3\">ICDS</td><td colspan=\"3\">Disclosure</td></tr><tr><td colspan=\"3\">ICDS I - Accounting Policies</td><td colspan=\"3\">As per accounting policies &amp; notes to financial statements</td></tr><tr><td colspan=\"3\">ICDS II - Valuation of Inventories</td><td colspan=\"3\">As per accounting policies &amp; notes to financial statements</td></tr><tr><td colspan=\"3\">ICDS III - Construction Contracts</td><td colspan=\"3\">As per accounting policies &amp; notes to financial statements</td></tr><tr><td colspan=\"3\">ICDS IV - Revenue Recognition</td><td colspan=\"3\">As per accounting policies &amp; notes to financial statements</td></tr><tr><td colspan=\"3\">ICDS VII - Governments Grants</td><td colspan=\"3\">NA</td></tr><tr><td colspan=\"3\">ICDS IX - Borrowing Costs</td><td colspan=\"3\">As per accounting policies &amp; notes to financial statements</td></tr><tr><td colspan=\"3\">ICDS X - Provisions, Contingent Liabilitiesand Contingent Assets Total</td><td colspan=\"3\">Provision, Contingent Liabilities and Assets have been disclosed by way ofnotes in the notes on accounts, if required.</td></tr><tr><td colspan=\"3\">ICDS VI - Changes in Foreign ExchangeRates</td><td colspan=\"3\">NA</td></tr><tr><td colspan=\"3\">ICDS VII - Securities</td><td colspan=\"3\">NA</td></tr><tr><td>14</td><td>a)</td><td colspan=\"4\">Method of valuation of closing stock employed in the previousyear.</td><td colspan=\"2\">Finished Goods :- Cost or NRV Whichever islower</td></tr><tr><td rowspan=\"3\"></td><td rowspan=\"3\">b)</td><td colspan=\"4\">In case of deviation from the method of valuation prescribedunder section 145A, and the effect thereof on the profit or loss,please furnish:</td><td colspan=\"2\">No</td></tr><tr><td colspan=\"2\">Particulars</td><td colspan=\"2\">Increase in profit (Rs.)</td><td>Decrease in profit(Rs.)</td><td>Remarks if any:</td></tr><tr><td colspan=\"2\"></td><td colspan=\"2\"></td><td></td><td></td></tr><tr><td rowspan=\"3\">15</td><td colspan=\"5\">Give the following particulars of the capital asset converted intostock-in-trade:-</td><td colspan=\"2\">NA</td></tr><tr><td colspan=\"2\">Description ofCapital Assets</td><td>Date ofAcquisition</td><td>Cost ofAcquisition</td><td>Amount atwhichcapitalassetsconvertedinto stock</td><td colspan=\"2\">Remarks if any:</td></tr><tr><td colspan=\"2\"></td><td></td><td></td><td></td><td colspan=\"2\"></td></tr><tr><td rowspan=\"5\">16</td><td colspan=\"5\">Amounts not credited to the profit and loss account, being, -</td><td colspan=\"2\"></td></tr><tr><td>a)</td><td colspan=\"4\">the items falling within the scope of section 28:</td><td colspan=\"2\">Nil</td></tr><tr><td></td><td colspan=\"2\">Description</td><td colspan=\"2\">Amount</td><td colspan=\"2\">Remarks if any:</td></tr><tr><td>b)</td><td colspan=\"4\">the proforma credits, drawbacks, refunds of city of customs,orGoods &amp; Service Tax, where such crews, drawbacks orrefunds are admitted as due by the authorities considered.</td><td colspan=\"2\"></td></tr><tr><td></td><td colspan=\"2\">Description</td><td colspan=\"2\"></td><td colspan=\"2\">Remarks if any:</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "List of books of account and nature of relevant documents examined."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Cash Book, Bank Book, Ledger, Purchases, Register, Sales Register, Journal"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "12"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether the profit and loss account includes any profits and gains asessable on presumptive basis, if yes, indicate the amount andthe relevant section (44AD, 44ADA, 44AE, 44AF, 44B, 44BB,44BBA, 44BBB, Chapter XII-G, First Schedule or any otherrelevant section.)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Method of accounting employed in the previous year"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Mercantile system"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 17,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Whether there had been any change in the method ofaccounting employed vis-a-vis the method employed in theimmediately preceding previous year."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "If answer to (b) above is in the affirmative, give details of suchchange, and the effect thereof on the profit or loss."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Increase in profit (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Decrease in profit(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "d)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Whether any adjustment is required to be made to the profitsor loss for complying with the provisions of incomecomputation and disclosure standards notified under section145(2)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "e)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "If answer to (d) above is in the affirmative, give details of suchadjustments"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Increase in profit (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Decrease in profit(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Effect(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "f)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Disclosure as per ICDS"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 10,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Disclosure"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS I - Accounting Policies"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "As per accounting policies & notes to financial statements"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS II - Valuation of Inventories"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "As per accounting policies & notes to financial statements"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS III - Construction Contracts"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "As per accounting policies & notes to financial statements"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS IV - Revenue Recognition"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "As per accounting policies & notes to financial statements"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS VII - Governments Grants"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS IX - Borrowing Costs"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "As per accounting policies & notes to financial statements"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS X - Provisions, Contingent Liabilitiesand Contingent Assets Total"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Provision, Contingent Liabilities and Assets have been disclosed by way ofnotes in the notes on accounts, if required."
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS VI - Changes in Foreign ExchangeRates"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ICDS VII - Securities"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Method of valuation of closing stock employed in the previousyear."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Finished Goods :- Cost or NRV Whichever islower"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "b)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "In case of deviation from the method of valuation prescribedunder section 145A, and the effect thereof on the profit or loss,please furnish:"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Increase in profit (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Decrease in profit(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "15"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Give the following particulars of the capital asset converted intostock-in-trade:-"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Description ofCapital Assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date ofAcquisition"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cost ofAcquisition"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount atwhichcapitalassetsconvertedinto stock"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "16"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Amounts not credited to the profit and loss account, being, -"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "the items falling within the scope of section 28:"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "the proforma credits, drawbacks, refunds of city of customs,orGoods & Service Tax, where such crews, drawbacks orrefunds are admitted as due by the authorities considered."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "NMPA\n | c) | List of books of account and nature of relevant documents examined. | Cash Book, Bank Book, Ledger, Purchases, Register, Sales Register, Journal\n12 | Whether the profit and loss account includes any profits and gains asessable on presumptive basis, if yes, indicate the amount andthe relevant section (44AD, 44ADA, 44AE, 44AF, 44B, 44BB,44BBA, 44BBB, Chapter XII-G, First Schedule or any otherrelevant section.) | No\nSection | Amount | Remarks if any:\n |  | \n13 | a) | Method of accounting employed in the previous year | Mercantile system\n | b) | Whether there had been any change in the method ofaccounting employed vis-a-vis the method employed in theimmediately preceding previous year. | No\nc) | If answer to (b) above is in the affirmative, give details of suchchange, and the effect thereof on the profit or loss. | \n | Particulars | Increase in profit (Rs.) | Decrease in profit(Rs.) | Remarks if any:\nd) | Whether any adjustment is required to be made to the profitsor loss for complying with the provisions of incomecomputation and disclosure standards notified under section145(2) | No\ne) | If answer to (d) above is in the affirmative, give details of suchadjustments | \n | Particulars | Increase in profit (Rs.) | Decrease in profit(Rs.) | Net Effect(Rs.)\nf) | Disclosure as per ICDS | \n | ICDS | Disclosure\nICDS I - Accounting Policies | As per accounting policies & notes to financial statements\nICDS II - Valuation of Inventories | As per accounting policies & notes to financial statements\nICDS III - Construction Contracts | As per accounting policies & notes to financial statements\nICDS IV - Revenue Recognition | As per accounting policies & notes to financial statements\nICDS VII - Governments Grants | NA\nICDS IX - Borrowing Costs | As per accounting policies & notes to financial statements\nICDS X - Provisions, Contingent Liabilitiesand Contingent Assets Total | Provision, Contingent Liabilities and Assets have been disclosed by way ofnotes in the notes on accounts, if required.\nICDS VI - Changes in Foreign ExchangeRates | NA\nICDS VII - Securities | NA\n14 | a) | Method of valuation of closing stock employed in the previousyear. | Finished Goods :- Cost or NRV Whichever islower\n | b) | In case of deviation from the method of valuation prescribedunder section 145A, and the effect thereof on the profit or loss,please furnish: | No\nParticulars | Increase in profit (Rs.) | Decrease in profit(Rs.) | Remarks if any:\n |  |  | \n15 | Give the following particulars of the capital asset converted intostock-in-trade:- | NA\nDescription ofCapital Assets | Date ofAcquisition | Cost ofAcquisition | Amount atwhichcapitalassetsconvertedinto stock | Remarks if any:\n |  |  |  | \n16 | Amounts not credited to the profit and loss account, being, - | \na) | the items falling within the scope of section 28: | Nil\n | Description | Amount | Remarks if any:\nb) | the proforma credits, drawbacks, refunds of city of customs,orGoods & Service Tax, where such crews, drawbacks orrefunds are admitted as due by the authorities considered. | \n | Description |  | Remarks if any:\n\nScanned with CamScanner"
+}

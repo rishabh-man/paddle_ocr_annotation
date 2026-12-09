@@ -1,0 +1,668 @@
+{
+ "answer_key": "928c5911d425649c30acda87e6abd96d0d6be4629c7edcd62106a7eec8fe6b95",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    60.48,
+    563.44,
+    527.76,
+    592.96
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Tax Amount (in words) : Indian Rupees Twenty Five Thousand Five Hundred Fifty Six and Twenty Four paise Only"
+  },
+  {
+   "bbox": [
+    61.44,
+    654.15,
+    237.12,
+    666.63
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Company's PAN : AAEFM 9702F"
+  },
+  {
+   "bbox": [
+    61.2,
+    677.18,
+    290.88,
+    710.78
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "We declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details"
+  },
+  {
+   "bbox": [
+    305.04,
+    613.11,
+    405.6,
+    624.15
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": ""
+  },
+  {
+   "bbox": [
+    305.52,
+    623.43,
+    496.08,
+    634.71
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "A/c Holder's Name : Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    305.28,
+    634.71,
+    477.36,
+    644.79
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Bank Name : State Bank of India"
+  },
+  {
+   "bbox": [
+    305.28,
+    645.51,
+    450.72,
+    655.83
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "A/c No. : 30057174127"
+  },
+  {
+   "bbox": [
+    306.0,
+    655.35,
+    499.44,
+    666.87
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Branch & IFS Code : CHETLA & SBIN0003691"
+  },
+  {
+   "bbox": [
+    438.0,
+    667.35,
+    547.44,
+    677.66
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "for Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    457.2,
+    662.07,
+    547.68,
+    722.78
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "K0114MRT\nAuthorised Signatory"
+  },
+  {
+   "bbox": [
+    466.08,
+    699.02,
+    546.96,
+    709.1
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    408.72,
+    20.4,
+    537.12,
+    34.08
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "(TRIPLICATE FOR SUPPLIER)"
+  },
+  {
+   "bbox": [
+    260.88,
+    24.48,
+    328.32,
+    38.39
+   ],
+   "id": "p013",
+   "label": "figure_title",
+   "order": null,
+   "text": "Tax Invoice"
+  },
+  {
+   "bbox": [
+    54.0,
+    45.35,
+    545.52,
+    564.88
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "Modern Machinery Mart 18,Netaji Subhas Road GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com | Invoice No. MM/111/2024-25 Delivery Note 233604512 Reference No. & Date. | Dated 18-Sep-24 Mode/Terms of Payment Other References\nConsignee (Ship to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09 | Buyer's Order No. GEMC-511687775189304 Dispatch Doc No. 233604512 Dispatched through TCI FREIGHT FREIGHT PAID CC ATTACHED | Dated 19-Jun-24 Delivery Note Date 19-Sep-23 Destination MATHURA REFINERY STORES\nBuyer (Bill to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09 Place of Supply : Uttar Pradesh | Terms of Delivery FREE DELIVERY AT SITE\nDescription of Goods | HSN/SAC | Quantity | Rate | per | Amount\nVALVE KEY TYPE S 6INCH | 8487 | 397 NOS | 357.63 | NOS | 1,41,979.11\nIGST SALES Rounded Off |  |  | 18 | % | 25,556.24 (-)0.35\nTotal |  | 397 NOS |  |  | ₹ 1,67,535.00\nAmount Chargeable (in words) | E. & O.E\nIndian Rupees One Lakh Sixty Seven Thousand Five Hundred Thirty Five Only\n | Taxable Value | IGST | Total Tax Amount\nRate | Amount\n | 1,41,979.11 | 18% | 25,556.24 | 25,556.24\nTotal: 1,41,979.11 |  | 25,556.24 | 25,556.24"
+  },
+  {
+   "bbox": [
+    224.88,
+    715.34,
+    378.0,
+    726.38
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": "This is a Computer Generated Invoice"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "1dc62b2e7253774b9a34304ec54bff306fd09cbf22fb3c20d781f1f19251de4d",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    55.92,
+    290.84,
+    544.32,
+    523.13
+   ],
+   "label": "table",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    260.88,
+    24.48,
+    328.32,
+    38.39
+   ],
+   "label": "figure_title",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    408.72,
+    20.4,
+    537.12,
+    34.08
+   ],
+   "label": "header",
+   "score": 0.625
+  },
+  {
+   "bbox": [
+    54.0,
+    45.35,
+    545.52,
+    564.88
+   ],
+   "label": "table",
+   "score": 0.767
+  },
+  {
+   "bbox": [
+    60.48,
+    563.44,
+    527.76,
+    592.96
+   ],
+   "label": "text",
+   "score": 0.387
+  },
+  {
+   "bbox": [
+    61.44,
+    654.15,
+    237.12,
+    666.63
+   ],
+   "label": "text",
+   "score": 0.323
+  },
+  {
+   "bbox": [
+    61.2,
+    677.18,
+    290.88,
+    710.78
+   ],
+   "label": "text",
+   "score": 0.374
+  },
+  {
+   "bbox": [
+    305.04,
+    613.11,
+    405.6,
+    624.15
+   ],
+   "label": "text",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    305.52,
+    623.43,
+    496.08,
+    634.71
+   ],
+   "label": "text",
+   "score": 0.676
+  },
+  {
+   "bbox": [
+    305.28,
+    634.71,
+    477.36,
+    644.79
+   ],
+   "label": "text",
+   "score": 0.628
+  },
+  {
+   "bbox": [
+    305.28,
+    645.51,
+    450.72,
+    655.83
+   ],
+   "label": "text",
+   "score": 0.597
+  },
+  {
+   "bbox": [
+    306.0,
+    655.35,
+    499.44,
+    666.87
+   ],
+   "label": "text",
+   "score": 0.605
+  },
+  {
+   "bbox": [
+    438.0,
+    667.35,
+    547.44,
+    677.66
+   ],
+   "label": "text",
+   "score": 0.616
+  },
+  {
+   "bbox": [
+    457.2,
+    662.07,
+    547.68,
+    722.78
+   ],
+   "label": "seal",
+   "score": 0.831
+  },
+  {
+   "bbox": [
+    466.08,
+    699.02,
+    546.96,
+    709.1
+   ],
+   "label": "text",
+   "score": 0.46
+  },
+  {
+   "bbox": [
+    224.88,
+    715.34,
+    378.0,
+    726.38
+   ],
+   "label": "footer",
+   "score": 0.874
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 18,
+ "page_id": "7605d34cd44d7082-p0018",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    54.0,
+    45.35,
+    545.52,
+    564.88
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>Modern Machinery Mart 18,Netaji Subhas Road GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com</td><td>Invoice No. MM/111/2024-25 Delivery Note 233604512 Reference No. &amp; Date.</td><td colspan=\"4\">Dated 18-Sep-24 Mode/Terms of Payment Other References</td></tr><tr><td>Consignee (Ship to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09</td><td>Buyer&#x27;s Order No. GEMC-511687775189304 Dispatch Doc No. 233604512 Dispatched through TCI FREIGHT FREIGHT PAID CC ATTACHED</td><td colspan=\"4\">Dated 19-Jun-24 Delivery Note Date 19-Sep-23 Destination MATHURA REFINERY STORES</td></tr><tr><td>Buyer (Bill to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09 Place of Supply : Uttar Pradesh</td><td colspan=\"5\">Terms of Delivery FREE DELIVERY AT SITE</td></tr><tr><td>Description of Goods</td><td>HSN/SAC</td><td>Quantity</td><td>Rate</td><td>per</td><td>Amount</td></tr><tr><td>VALVE KEY TYPE S 6INCH</td><td>8487</td><td>397 NOS</td><td>357.63</td><td>NOS</td><td>1,41,979.11</td></tr><tr><td>IGST SALES Rounded Off</td><td></td><td></td><td>18</td><td>%</td><td>25,556.24 (-)0.35</td></tr><tr><td>Total</td><td></td><td>397 NOS</td><td></td><td></td><td>₹ 1,67,535.00</td></tr><tr><td colspan=\"5\">Amount Chargeable (in words)</td><td>E. &amp; O.E</td></tr><tr><td colspan=\"6\">Indian Rupees One Lakh Sixty Seven Thousand Five Hundred Thirty Five Only</td></tr><tr><td rowspan=\"2\"></td><td rowspan=\"2\">Taxable Value</td><td colspan=\"3\">IGST</td><td rowspan=\"2\">Total Tax Amount</td></tr><tr><td>Rate</td><td colspan=\"2\">Amount</td></tr><tr><td></td><td>1,41,979.11</td><td>18%</td><td colspan=\"2\">25,556.24</td><td>25,556.24</td></tr><tr><td colspan=\"2\">Total: 1,41,979.11</td><td></td><td colspan=\"2\">25,556.24</td><td>25,556.24</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Modern Machinery Mart 18,Netaji Subhas Road GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Invoice No. MM/111/2024-25 Delivery Note 233604512 Reference No. & Date."
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Dated 18-Sep-24 Mode/Terms of Payment Other References"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Consignee (Ship to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Buyer's Order No. GEMC-511687775189304 Dispatch Doc No. 233604512 Dispatched through TCI FREIGHT FREIGHT PAID CC ATTACHED"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Dated 19-Jun-24 Delivery Note Date 19-Sep-23 Destination MATHURA REFINERY STORES"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Buyer (Bill to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09 Place of Supply : Uttar Pradesh"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Terms of Delivery FREE DELIVERY AT SITE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of Goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HSN/SAC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "per"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "VALVE KEY TYPE S 6INCH"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "397 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "357.63"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,41,979.11"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IGST SALES Rounded Off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,556.24 (-)0.35"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "397 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "₹ 1,67,535.00"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Amount Chargeable (in words)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E. & O.E"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Indian Rupees One Lakh Sixty Seven Thousand Five Hundred Thirty Five Only"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Taxable Value"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "IGST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Total Tax Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,41,979.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18%"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "25,556.24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,556.24"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Total: 1,41,979.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "25,556.24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,556.24"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Tax Amount (in words) : Indian Rupees Twenty Five Thousand Five Hundred Fifty Six and Twenty Four paise Only\nCompany's PAN : AAEFM 9702F\nWe declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details\n\nA/c Holder's Name : Modern Machinery Mart\nBank Name : State Bank of India\nA/c No. : 30057174127\nBranch & IFS Code : CHETLA & SBIN0003691\nfor Modern Machinery Mart\nK0114MRT\nAuthorised Signatory\nAuthorised Signatory\n(TRIPLICATE FOR SUPPLIER)\nTax Invoice\nModern Machinery Mart 18,Netaji Subhas Road GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com | Invoice No. MM/111/2024-25 Delivery Note 233604512 Reference No. & Date. | Dated 18-Sep-24 Mode/Terms of Payment Other References\nConsignee (Ship to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09 | Buyer's Order No. GEMC-511687775189304 Dispatch Doc No. 233604512 Dispatched through TCI FREIGHT FREIGHT PAID CC ATTACHED | Dated 19-Jun-24 Delivery Note Date 19-Sep-23 Destination MATHURA REFINERY STORES\nBuyer (Bill to) INDIAN OIL CORPORATION LTD (MATHURA REFINERY) MATHURA REFINERY, P.O.MATHURA OIL REFINERY, UP 281005 GSTIN/UIN : 09AAACI1681G1ZN State Name : Uttar Pradesh, Code : 09 Place of Supply : Uttar Pradesh | Terms of Delivery FREE DELIVERY AT SITE\nDescription of Goods | HSN/SAC | Quantity | Rate | per | Amount\nVALVE KEY TYPE S 6INCH | 8487 | 397 NOS | 357.63 | NOS | 1,41,979.11\nIGST SALES Rounded Off |  |  | 18 | % | 25,556.24 (-)0.35\nTotal |  | 397 NOS |  |  | ₹ 1,67,535.00\nAmount Chargeable (in words) | E. & O.E\nIndian Rupees One Lakh Sixty Seven Thousand Five Hundred Thirty Five Only\n | Taxable Value | IGST | Total Tax Amount\nRate | Amount\n | 1,41,979.11 | 18% | 25,556.24 | 25,556.24\nTotal: 1,41,979.11 |  | 25,556.24 | 25,556.24\nThis is a Computer Generated Invoice"
+}

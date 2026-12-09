@@ -1,0 +1,325 @@
+{
+ "answer_key": "e09c7c84abf66344dbe95ffd4b33f93f65350a36caa353d0879fad706106b907",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    71.03,
+    69.12,
+    478.03,
+    83.99
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "V(a) Additionally, following aspects should be taken into account for consultancy services."
+  },
+  {
+   "bbox": [
+    99.59,
+    90.47,
+    303.81,
+    104.39
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Conflict of Interest in case of Consultants:-"
+  },
+  {
+   "bbox": [
+    109.43,
+    110.63,
+    459.79,
+    167.03
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "a. The consultant is required to provide professional, objective, and impartial advice, at all times holding the Procuring Entity's interests paramount, strictly avoiding conflicts with other assignments or his/its own corporate interests and acting without any consideration for future work."
+  },
+  {
+   "bbox": [
+    109.43,
+    180.23,
+    469.15,
+    249.34
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "b. The consultant has an obligation to disclose to the Procuring Entity any situation of actual or potential conflict that impacts its/his capacity to serve the best interest of its client/Procuring Entity. Failure to disclose such situations may lead to the disqualification of the consultant or termination of its/his contract during execution of the assignment."
+  },
+  {
+   "bbox": [
+    109.19,
+    263.02,
+    468.19,
+    305.26
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "c. Without limitation on the generality of the foregoing, and unless stated otherwise in the data sheet for the RfP document, the consultant (i.e., private entities) shall not be hired under the circumstances set forth below:"
+  },
+  {
+   "bbox": [
+    130.31,
+    311.74,
+    468.67,
+    447.33
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "a) Conflicting activities: a firm that has been engaged by the client to provide goods, works, or non-consultancy services for a project, or any of its affiliates, shall be disqualified from providing Consultancy service resulting from or directly related to those goods, works, or non Consultancy services for the same project. Conversely, a firm hired to provide consultancy services for the preparation or implementation of a project, or any of its affiliates, shall be disqualified from subsequently providing goods or works or non-consultancy services resulting from or directly related to the consultancy services for such preparation or implementation for the same project;"
+  },
+  {
+   "bbox": [
+    128.87,
+    453.09,
+    467.71,
+    509.0
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "b) Conflicting assignments: Consultants (including its experts and sub-consultants) or any of their affiliates shall not be hired for any assignment that, by its nature, may be in conflict with another assignment of the consultant for the same Procuring Entity."
+  },
+  {
+   "bbox": [
+    70.79,
+    522.2,
+    470.83,
+    619.4
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "vi) \"Obstructive practice\": materially impede the procuring entity's investigation into allegations of one or more of the above mentioned prohibited practices either by deliberately destroying, falsifying, altering; or by concealing of evidence material to the investigation; or by making false statements to investigators and/or by threatening, harassing or intimidating any party to prevent it from disclosing its knowledge of matters relevant to the investigation or from pursuing the investigation; or by impeding the procuring entity's rights of audit or access to information;"
+  },
+  {
+   "bbox": [
+    41.76,
+    640.99,
+    263.49,
+    657.79
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "3 Obligations for Proactive Disclosures"
+  },
+  {
+   "bbox": [
+    72.47,
+    672.67,
+    470.35,
+    741.07
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "i) Procuring authorities as well as bidders, suppliers, contractors and consultants, are obliged under Code of Integrity for Public Procurement to suo-moto proactively declare any conflicts of interest (coming under the definition mentioned above – pre-existing or as and as soon as these arise at any stage) in any procurement process or execution of contract. Failure to do so would amount to violation of this code of integrity."
+  },
+  {
+   "bbox": [
+    538.27,
+    4.32,
+    568.5,
+    46.08
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    484.75,
+    726.19,
+    538.75,
+    759.55
+   ],
+   "id": "p012",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    444.44,
+    754.99,
+    568.26,
+    803.46
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3474,
+  "sha256": "5c837b07c391954dfc2a91ee31aef5c0403666bf0f2fad92f9a7b66b8b650ac7",
+  "variant": "original",
+  "width_px": 2484
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    538.27,
+    4.32,
+    568.5,
+    46.08
+   ],
+   "label": "header_image",
+   "score": 0.532
+  },
+  {
+   "bbox": [
+    71.03,
+    69.12,
+    478.03,
+    83.99
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    99.59,
+    90.47,
+    303.81,
+    104.39
+   ],
+   "label": "paragraph_title",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    109.43,
+    110.63,
+    459.79,
+    167.03
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    109.43,
+    180.23,
+    469.15,
+    249.34
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    109.19,
+    263.02,
+    468.19,
+    305.26
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    130.31,
+    311.74,
+    468.67,
+    447.33
+   ],
+   "label": "text",
+   "score": 0.996
+  },
+  {
+   "bbox": [
+    128.87,
+    453.09,
+    467.71,
+    509.0
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    70.79,
+    522.2,
+    470.83,
+    619.4
+   ],
+   "label": "text",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    41.76,
+    640.99,
+    263.49,
+    657.79
+   ],
+   "label": "paragraph_title",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    72.47,
+    672.67,
+    470.35,
+    741.07
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    484.75,
+    726.19,
+    538.75,
+    759.55
+   ],
+   "label": "footer_image",
+   "score": 0.624
+  },
+  {
+   "bbox": [
+    444.44,
+    754.99,
+    568.26,
+    803.46
+   ],
+   "label": "footer",
+   "score": 0.874
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 16,
+ "page_id": "54a05e0e1699993a-p0016",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "V(a) Additionally, following aspects should be taken into account for consultancy services.\nConflict of Interest in case of Consultants:-\na. The consultant is required to provide professional, objective, and impartial advice, at all times holding the Procuring Entity's interests paramount, strictly avoiding conflicts with other assignments or his/its own corporate interests and acting without any consideration for future work.\nb. The consultant has an obligation to disclose to the Procuring Entity any situation of actual or potential conflict that impacts its/his capacity to serve the best interest of its client/Procuring Entity. Failure to disclose such situations may lead to the disqualification of the consultant or termination of its/his contract during execution of the assignment.\nc. Without limitation on the generality of the foregoing, and unless stated otherwise in the data sheet for the RfP document, the consultant (i.e., private entities) shall not be hired under the circumstances set forth below:\na) Conflicting activities: a firm that has been engaged by the client to provide goods, works, or non-consultancy services for a project, or any of its affiliates, shall be disqualified from providing Consultancy service resulting from or directly related to those goods, works, or non Consultancy services for the same project. Conversely, a firm hired to provide consultancy services for the preparation or implementation of a project, or any of its affiliates, shall be disqualified from subsequently providing goods or works or non-consultancy services resulting from or directly related to the consultancy services for such preparation or implementation for the same project;\nb) Conflicting assignments: Consultants (including its experts and sub-consultants) or any of their affiliates shall not be hired for any assignment that, by its nature, may be in conflict with another assignment of the consultant for the same Procuring Entity.\nvi) \"Obstructive practice\": materially impede the procuring entity's investigation into allegations of one or more of the above mentioned prohibited practices either by deliberately destroying, falsifying, altering; or by concealing of evidence material to the investigation; or by making false statements to investigators and/or by threatening, harassing or intimidating any party to prevent it from disclosing its knowledge of matters relevant to the investigation or from pursuing the investigation; or by impeding the procuring entity's rights of audit or access to information;\n3 Obligations for Proactive Disclosures\ni) Procuring authorities as well as bidders, suppliers, contractors and consultants, are obliged under Code of Integrity for Public Procurement to suo-moto proactively declare any conflicts of interest (coming under the definition mentioned above – pre-existing or as and as soon as these arise at any stage) in any procurement process or execution of contract. Failure to do so would amount to violation of this code of integrity.\n\n\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+}

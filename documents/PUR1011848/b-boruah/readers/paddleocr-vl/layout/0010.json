@@ -1,0 +1,829 @@
+{
+ "answer_key": "42f88ced9d15e234dae67ae325305cf12380d7ec76c1ba19de2cc18163310519",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    267.12,
+    719.52,
+    312.48,
+    730.56
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Verification"
+  },
+  {
+   "bbox": [
+    11.52,
+    739.44,
+    567.36,
+    781.44
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "I, BINOD BORUAH, son / daughter of KESHAB BORUAH working in the capacity of PARTNER (designation) do hereby certify that a sum of Rs. 12720.00 [Rs. Twelve\nThousand Seven Hundred and Twenty Only (in words)] has been deducted and a sum of Rs. 12720.00 [Rs. Twelve Thousand Seven Hundred and Twenty Only] has\nbeen deposited to the credit of the Central Government. I further certify that the information given above is true, complete and correct and is based on the books of"
+  },
+  {
+   "bbox": [
+    11.28,
+    12.24,
+    146.64,
+    60.72
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    505.44,
+    19.92,
+    526.8,
+    53.52
+   ],
+   "id": "p004",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    159.6,
+    28.32,
+    239.04,
+    47.28
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "TRACES"
+  },
+  {
+   "bbox": [
+    159.36,
+    49.68,
+    391.68,
+    61.92
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "TDS Reconciliation Analysis and Correction Enabling System"
+  },
+  {
+   "bbox": [
+    474.24,
+    54.96,
+    556.8,
+    69.12
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "Government of India\nIncome Tax Department"
+  },
+  {
+   "bbox": [
+    10.56,
+    73.68,
+    571.44,
+    727.68
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "FORM NO. 16A\n[See rule 31(1)(b)]\nCertificate under section 203 of the Income-tax Act, 1961 for tax deducted at source\nCertificate No. FWIHWHD | Last updated on 01-Jun-2023\nName and address of the deductor | Name and address of the deductee\nNORTH EAST SEVEN SISTERS CONSTRUCTIO CO TELGARAM GOLAGHAT, GOLAGHAT - 785699 Assam pvargolaghat@gmail.com | BINOD BORUAH PANKA PATHAR, KANAIGHAT, GOLAGHAT - 777777 Assam\nPAN of the deductor | TAN of the deductor | PAN of the deductee\nAAHFN5480F | SHI.N02440F | ACQPB2050F\nCIT (TDS) | Assessment Year | Period\nThe Commissioner of Income Tax (TDS) Saikia Commercial Complex, Shillong Road Guwahati - 731005 | 2023-24 | From 01-Jan-2023 To 31-Mar-2023\nSummary of payment\nSl. No. | Amount paid/ credited | Nature of payment $^{**}$ | Deductee Reference No. provided by the Deductor (if any) | Date of payment/ credit (dd/mm/yyyy)\n1 | 1272000.00 | 194C | 8520000000 | 20-03-2023\nTotal (Rs.) | 1272000.00 | \nSummary of tax deducted at source in respect of Deductee\nQuarter | Receipt Numbers of Original Quarterly Statements of TDS Under sub-section (3) of Section 200 | Amount of Tax Deducted in respect of Deductee | Amount of Tax Deposited / Remitted in respect of Deductee\nQ4 | QVIINVVD | 12720.00 | 12720.00\nI. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH BOOK ADJUSTMENT (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)\nSl. No. | Tax deposited in respect of deductee (Rs.) | Book Identification Number (BIN)\nReceipt Numbers of Form No. 24G | DDO serial number in Form No. 24G | Date of Transfer voucher (dd/mm/yyyy) | Status of Matching with Form No. 24G\nTotal (Rs.) |  | \nII. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)\nSl. No. | Tax deposited in respect of the deductee (Rs.) | Challan Identification Number (CIN)\nBSR Code of the Bank Branch | Date on which tax deposited (dd/mm/yyyy) | Challan Serial Number | Status of matching with OLTAS $^{*}$\n1 | 12720.00 | 0240129 | 26-04-2023 | 02074 | F\nTotal (Rs.) | 12720.00 | \nVerification"
+  },
+  {
+   "bbox": [
+    237.36,
+    791.04,
+    370.8,
+    836.88
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3506,
+  "sha256": "4d641d82c153897236fe747a8d1fe4412e46961820364ff48c98997093ee5732",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    11.28,
+    12.24,
+    146.64,
+    60.72
+   ],
+   "label": "header_image",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    65.28,
+    49.92,
+    150.96,
+    60.48
+   ],
+   "label": "header",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    159.6,
+    28.32,
+    239.04,
+    47.28
+   ],
+   "label": "header",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    159.36,
+    49.68,
+    391.68,
+    61.92
+   ],
+   "label": "header",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    505.44,
+    19.92,
+    526.8,
+    53.52
+   ],
+   "label": "header_image",
+   "score": 0.884
+  },
+  {
+   "bbox": [
+    474.24,
+    54.96,
+    556.8,
+    69.12
+   ],
+   "label": "header",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    246.24,
+    72.72,
+    334.56,
+    85.92
+   ],
+   "label": "paragraph_title",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    12.0,
+    70.08,
+    567.36,
+    126.48
+   ],
+   "label": "table",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    258.48,
+    91.92,
+    321.84,
+    103.44
+   ],
+   "label": "text",
+   "score": 0.315
+  },
+  {
+   "bbox": [
+    144.72,
+    111.6,
+    436.08,
+    124.08
+   ],
+   "label": "text",
+   "score": 0.304
+  },
+  {
+   "bbox": [
+    14.4,
+    132.0,
+    110.64,
+    143.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    432.0,
+    134.4,
+    549.84,
+    145.92
+   ],
+   "label": "text",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    91.44,
+    152.16,
+    215.04,
+    164.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.373
+  },
+  {
+   "bbox": [
+    29.04,
+    172.08,
+    216.48,
+    182.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.368
+  },
+  {
+   "bbox": [
+    29.04,
+    172.56,
+    216.0,
+    214.56
+   ],
+   "label": "text",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    309.84,
+    188.16,
+    432.96,
+    220.32
+   ],
+   "label": "text",
+   "score": 0.43
+  },
+  {
+   "bbox": [
+    29.52,
+    222.48,
+    117.6,
+    234.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    10.56,
+    73.68,
+    571.44,
+    727.68
+   ],
+   "label": "table",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    267.12,
+    719.52,
+    312.48,
+    730.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.537
+  },
+  {
+   "bbox": [
+    11.52,
+    739.44,
+    567.36,
+    781.44
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    238.08,
+    793.68,
+    364.32,
+    812.4
+   ],
+   "label": "text",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    237.36,
+    791.04,
+    370.8,
+    836.88
+   ],
+   "label": "footer_image",
+   "score": 0.532
+  },
+  {
+   "bbox": [
+    50.64,
+    306.0,
+    264.0,
+    330.96
+   ],
+   "label": "text",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    16.08,
+    354.0,
+    566.88,
+    423.84
+   ],
+   "label": "table",
+   "score": 0.458
+  },
+  {
+   "bbox": [
+    59.52,
+    444.24,
+    567.6,
+    511.68
+   ],
+   "label": "table",
+   "score": 0.402
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 10,
+ "page_id": "ce8bcfc7c4a76e97-p0010",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    10.56,
+    73.68,
+    571.44,
+    727.68
+   ],
+   "block": "p008",
+   "html": "<table><tr><td colspan=\"7\">FORM NO. 16A</td></tr><tr><td colspan=\"7\">[See rule 31(1)(b)]</td></tr><tr><td colspan=\"7\">Certificate under section 203 of the Income-tax Act, 1961 for tax deducted at source</td></tr><tr><td colspan=\"4\">Certificate No. FWIHWHD</td><td colspan=\"3\">Last updated on 01-Jun-2023</td></tr><tr><td colspan=\"4\">Name and address of the deductor</td><td colspan=\"3\">Name and address of the deductee</td></tr><tr><td colspan=\"4\">NORTH EAST SEVEN SISTERS CONSTRUCTIO CO TELGARAM GOLAGHAT, GOLAGHAT - 785699 Assam pvargolaghat@gmail.com</td><td colspan=\"3\">BINOD BORUAH PANKA PATHAR, KANAIGHAT, GOLAGHAT - 777777 Assam</td></tr><tr><td colspan=\"3\">PAN of the deductor</td><td colspan=\"2\">TAN of the deductor</td><td colspan=\"2\">PAN of the deductee</td></tr><tr><td colspan=\"3\">AAHFN5480F</td><td colspan=\"2\">SHI.N02440F</td><td colspan=\"2\">ACQPB2050F</td></tr><tr><td colspan=\"4\">CIT (TDS)</td><td colspan=\"2\">Assessment Year</td><td>Period</td></tr><tr><td colspan=\"4\">The Commissioner of Income Tax (TDS) Saikia Commercial Complex, Shillong Road Guwahati - 731005</td><td colspan=\"2\">2023-24</td><td>From 01-Jan-2023 To 31-Mar-2023</td></tr><tr><td colspan=\"7\">Summary of payment</td></tr><tr><td>Sl. No.</td><td colspan=\"2\">Amount paid/ credited</td><td>Nature of payment $^{**}$</td><td colspan=\"2\">Deductee Reference No. provided by the Deductor (if any)</td><td>Date of payment/ credit (dd/mm/yyyy)</td></tr><tr><td>1</td><td colspan=\"2\">1272000.00</td><td>194C</td><td colspan=\"2\">8520000000</td><td>20-03-2023</td></tr><tr><td>Total (Rs.)</td><td colspan=\"2\">1272000.00</td><td colspan=\"4\"></td></tr><tr><td colspan=\"7\">Summary of tax deducted at source in respect of Deductee</td></tr><tr><td colspan=\"2\">Quarter</td><td colspan=\"2\">Receipt Numbers of Original Quarterly Statements of TDS Under sub-section (3) of Section 200</td><td colspan=\"2\">Amount of Tax Deducted in respect of Deductee</td><td>Amount of Tax Deposited / Remitted in respect of Deductee</td></tr><tr><td colspan=\"2\">Q4</td><td colspan=\"2\">QVIINVVD</td><td colspan=\"2\">12720.00</td><td>12720.00</td></tr><tr><td colspan=\"7\">I. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH BOOK ADJUSTMENT (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)</td></tr><tr><td rowspan=\"2\">Sl. No.</td><td rowspan=\"2\">Tax deposited in respect of deductee (Rs.)</td><td colspan=\"5\">Book Identification Number (BIN)</td></tr><tr><td>Receipt Numbers of Form No. 24G</td><td colspan=\"2\">DDO serial number in Form No. 24G</td><td>Date of Transfer voucher (dd/mm/yyyy)</td><td>Status of Matching with Form No. 24G</td></tr><tr><td>Total (Rs.)</td><td></td><td colspan=\"5\"></td></tr><tr><td colspan=\"7\">II. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)</td></tr><tr><td rowspan=\"2\">Sl. No.</td><td rowspan=\"2\">Tax deposited in respect of the deductee (Rs.)</td><td colspan=\"5\">Challan Identification Number (CIN)</td></tr><tr><td>BSR Code of the Bank Branch</td><td colspan=\"2\">Date on which tax deposited (dd/mm/yyyy)</td><td>Challan Serial Number</td><td>Status of matching with OLTAS $^{*}$</td></tr><tr><td>1</td><td>12720.00</td><td>0240129</td><td colspan=\"2\">26-04-2023</td><td>02074</td><td>F</td></tr><tr><td>Total (Rs.)</td><td>12720.00</td><td colspan=\"5\"></td></tr><tr><td colspan=\"7\">Verification</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "FORM NO. 16A"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "[See rule 31(1)(b)]"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Certificate under section 203 of the Income-tax Act, 1961 for tax deducted at source"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Certificate No. FWIHWHD"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Last updated on 01-Jun-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Name and address of the deductor"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Name and address of the deductee"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "NORTH EAST SEVEN SISTERS CONSTRUCTIO CO TELGARAM GOLAGHAT, GOLAGHAT - 785699 Assam pvargolaghat@gmail.com"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "BINOD BORUAH PANKA PATHAR, KANAIGHAT, GOLAGHAT - 777777 Assam"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "PAN of the deductor"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "TAN of the deductor"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the deductee"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "AAHFN5480F"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "SHI.N02440F"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "ACQPB2050F"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "CIT (TDS)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Assessment Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Period"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "The Commissioner of Income Tax (TDS) Saikia Commercial Complex, Shillong Road Guwahati - 731005"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "2023-24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "From 01-Jan-2023 To 31-Mar-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Summary of payment"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount paid/ credited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of payment $^{**}$"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Deductee Reference No. provided by the Deductor (if any)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of payment/ credit (dd/mm/yyyy)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "1272000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "8520000000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20-03-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (Rs.)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "1272000.00"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Summary of tax deducted at source in respect of Deductee"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Quarter"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Receipt Numbers of Original Quarterly Statements of TDS Under sub-section (3) of Section 200"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount of Tax Deducted in respect of Deductee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of Tax Deposited / Remitted in respect of Deductee"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Q4"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "QVIINVVD"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "12720.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12720.00"
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "I. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH BOOK ADJUSTMENT (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Tax deposited in respect of deductee (Rs.)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Book Identification Number (BIN)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Receipt Numbers of Form No. 24G"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "DDO serial number in Form No. 24G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Transfer voucher (dd/mm/yyyy)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status of Matching with Form No. 24G"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "II. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Sl. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Tax deposited in respect of the deductee (Rs.)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Challan Identification Number (CIN)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BSR Code of the Bank Branch"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Date on which tax deposited (dd/mm/yyyy)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Challan Serial Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status of matching with OLTAS $^{*}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12720.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0240129"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "26-04-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "02074"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12720.00"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 7,
+      "rowspan": 1,
+      "text": "Verification"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Verification\nI, BINOD BORUAH, son / daughter of KESHAB BORUAH working in the capacity of PARTNER (designation) do hereby certify that a sum of Rs. 12720.00 [Rs. Twelve\nThousand Seven Hundred and Twenty Only (in words)] has been deducted and a sum of Rs. 12720.00 [Rs. Twelve Thousand Seven Hundred and Twenty Only] has\nbeen deposited to the credit of the Central Government. I further certify that the information given above is true, complete and correct and is based on the books of\n\n\nTRACES\nTDS Reconciliation Analysis and Correction Enabling System\nGovernment of India\nIncome Tax Department\nFORM NO. 16A\n[See rule 31(1)(b)]\nCertificate under section 203 of the Income-tax Act, 1961 for tax deducted at source\nCertificate No. FWIHWHD | Last updated on 01-Jun-2023\nName and address of the deductor | Name and address of the deductee\nNORTH EAST SEVEN SISTERS CONSTRUCTIO CO TELGARAM GOLAGHAT, GOLAGHAT - 785699 Assam pvargolaghat@gmail.com | BINOD BORUAH PANKA PATHAR, KANAIGHAT, GOLAGHAT - 777777 Assam\nPAN of the deductor | TAN of the deductor | PAN of the deductee\nAAHFN5480F | SHI.N02440F | ACQPB2050F\nCIT (TDS) | Assessment Year | Period\nThe Commissioner of Income Tax (TDS) Saikia Commercial Complex, Shillong Road Guwahati - 731005 | 2023-24 | From 01-Jan-2023 To 31-Mar-2023\nSummary of payment\nSl. No. | Amount paid/ credited | Nature of payment $^{**}$ | Deductee Reference No. provided by the Deductor (if any) | Date of payment/ credit (dd/mm/yyyy)\n1 | 1272000.00 | 194C | 8520000000 | 20-03-2023\nTotal (Rs.) | 1272000.00 | \nSummary of tax deducted at source in respect of Deductee\nQuarter | Receipt Numbers of Original Quarterly Statements of TDS Under sub-section (3) of Section 200 | Amount of Tax Deducted in respect of Deductee | Amount of Tax Deposited / Remitted in respect of Deductee\nQ4 | QVIINVVD | 12720.00 | 12720.00\nI. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH BOOK ADJUSTMENT (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)\nSl. No. | Tax deposited in respect of deductee (Rs.) | Book Identification Number (BIN)\nReceipt Numbers of Form No. 24G | DDO serial number in Form No. 24G | Date of Transfer voucher (dd/mm/yyyy) | Status of Matching with Form No. 24G\nTotal (Rs.) |  | \nII. DETAILS OF TAX DEDUCTED AND DEPOSITED IN THE CENTRAL GOVERNMENT ACCOUNT THROUGH CHALLAN (The deductor to provide payment-wise details of tax deducted and deposited with respect to the deductee)\nSl. No. | Tax deposited in respect of the deductee (Rs.) | Challan Identification Number (CIN)\nBSR Code of the Bank Branch | Date on which tax deposited (dd/mm/yyyy) | Challan Serial Number | Status of matching with OLTAS $^{*}$\n1 | 12720.00 | 0240129 | 26-04-2023 | 02074 | F\nTotal (Rs.) | 12720.00 | \nVerification\n"
+}

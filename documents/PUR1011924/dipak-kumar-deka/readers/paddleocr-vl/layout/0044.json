@@ -1,0 +1,1426 @@
+{
+ "answer_key": "e68ec57273bbf6c6ba180edf1519b125cd5acef519352d47c140f9c72ab49eda",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    470.96,
+    797.85,
+    563.81,
+    826.88
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": ""
+  },
+  {
+   "bbox": [
+    50.14,
+    14.4,
+    538.86,
+    49.19
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "E OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2024-2025    PAN : AGFPD5109G    Code : DIPAKDE"
+  },
+  {
+   "bbox": [
+    23.27,
+    38.87,
+    563.81,
+    314.58
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1614 | 1614 | 194C\n | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2854 | 2854 | 194C\n70 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17025 | 17025 | 194C\n71 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1396 | 1396 | 194C\n72 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 4036 | 4036 | 194C\n73 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1595 | 1595 | 194C\n74 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2820 | 2820 | 194C\n75 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 5942 | 5942 | 194C\n76 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 28028 | 28028 | 194C\n77 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17486 | 17486 | 194C\n78 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1573 | 1573 | 194C\n79 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3633 | 3633 | 194C\n80 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1600 | 1600 | 194C\n81 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17059 | 17059 | 194C\n82 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2947 | 2947 | 194C\n83 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 308 | 308 | 194C\n84 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 8878 | 8878 | 194C\n85 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 14270 | 14270 | 194C\n86 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1574 | 1574 | 194C\n87 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 13977 | 13977 | 194C\n | TOTAL |  |  | 540937 | "
+  },
+  {
+   "bbox": [
+    27.35,
+    319.62,
+    276.63,
+    336.66
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Head wise Summary on Income and TDS thereon"
+  },
+  {
+   "bbox": [
+    27.11,
+    332.82,
+    550.61,
+    495.03
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Head | Section | Amount Paid/Credited As per 26AS | As per Computation | Location of Income for Comparison | TDS\nBusiness | 194C | 50268162 | 48789251 | (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit & Loss A/c :48789251 | \nOther Sources | 194A | 382597 | 411738 | Interest Income:411738 | 38259\nTotal |  | 50650759 | 49200989 |  | 540937"
+  },
+  {
+   "bbox": [
+    31.43,
+    499.83,
+    254.31,
+    512.3
+   ],
+   "id": "p006",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of T.C.S.(26 AS Import Date:29 Jun 2024)"
+  },
+  {
+   "bbox": [
+    28.79,
+    512.54,
+    571.01,
+    617.88
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "S.No | Name of the Collector | Tax Deduction and Tax Collection Account Number of the Collector | Total tax collected | Amount out of (4) claimed during the year\n1 | RAMESH HARDWARE STORES | SHLR03968G | 336 | 336\n2 | RAMESH HARDWARE STORES | SHLR03968G | 1084 | 1084\n3 | RAMESH HARDWARE STORES | SHLR03968G | 945 | 945\n4 | RAMESH HARDWARE STORES | SHLR03968G | 902 | 902\n5 | RAMESH HARDWARE STORES | SHLR03968G | 1094 | 1094\n | TOTAL |  |  | 4361"
+  },
+  {
+   "bbox": [
+    31.43,
+    627.24,
+    219.05,
+    638.76
+   ],
+   "id": "p008",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of Taxpayer Information Summary (TIS)"
+  },
+  {
+   "bbox": [
+    28.31,
+    638.52,
+    569.57,
+    801.69
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "S.NO | INFORMATION CATEGORY | DERIVED VALUE(Rs.) | As Per Computation | Difference\n1 | Business expenses | 4361222 |  | \n2 | Business receipts | 50268157 | Trading Account->Sales/Gross receipts of businessTrading Account->Gross receipts from ProfessionProfit and LossAccount->Other incomeTurnover from speculative activityNo account case gross receipts business/profession | 48242615546636"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "8dae94a5957a7e63cb48d1e0b7ee4f6f43228d84dd5625aceda655aaf47ccfcc",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    50.14,
+    14.4,
+    538.86,
+    49.19
+   ],
+   "label": "header",
+   "score": 0.636
+  },
+  {
+   "bbox": [
+    23.27,
+    38.87,
+    563.81,
+    314.58
+   ],
+   "label": "table",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    27.35,
+    319.62,
+    276.63,
+    336.66
+   ],
+   "label": "figure_title",
+   "score": 0.723
+  },
+  {
+   "bbox": [
+    27.11,
+    332.82,
+    550.61,
+    495.03
+   ],
+   "label": "table",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    31.43,
+    499.83,
+    254.31,
+    512.3
+   ],
+   "label": "figure_title",
+   "score": 0.855
+  },
+  {
+   "bbox": [
+    28.79,
+    512.54,
+    571.01,
+    617.88
+   ],
+   "label": "table",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    31.43,
+    627.24,
+    219.05,
+    638.76
+   ],
+   "label": "figure_title",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    30.71,
+    637.8,
+    564.05,
+    662.27
+   ],
+   "label": "table",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    30.95,
+    639.48,
+    564.53,
+    685.31
+   ],
+   "label": "table",
+   "score": 0.477
+  },
+  {
+   "bbox": [
+    28.31,
+    638.52,
+    569.57,
+    801.69
+   ],
+   "label": "table",
+   "score": 0.596
+  },
+  {
+   "bbox": [
+    533.34,
+    791.37,
+    566.45,
+    802.65
+   ],
+   "label": "footer",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    498.31,
+    793.05,
+    566.45,
+    804.33
+   ],
+   "label": "footer",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    470.96,
+    797.85,
+    563.81,
+    826.88
+   ],
+   "label": "text",
+   "score": 0.404
+  },
+  {
+   "bbox": [
+    475.52,
+    805.05,
+    556.37,
+    814.17
+   ],
+   "label": "footer",
+   "score": 0.464
+  },
+  {
+   "bbox": [
+    475.76,
+    811.05,
+    556.61,
+    818.96
+   ],
+   "label": "text",
+   "score": 0.378
+  },
+  {
+   "bbox": [
+    469.04,
+    816.56,
+    559.97,
+    827.12
+   ],
+   "label": "footer",
+   "score": 0.371
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 44,
+ "page_id": "85999b0380b67fee-p0044",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    23.27,
+    38.87,
+    563.81,
+    314.58
+   ],
+   "block": "p003",
+   "html": "<table><tr><td></td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1614</td><td>1614</td><td>194C</td></tr><tr><td></td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2854</td><td>2854</td><td>194C</td></tr><tr><td>70</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>17025</td><td>17025</td><td>194C</td></tr><tr><td>71</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1396</td><td>1396</td><td>194C</td></tr><tr><td>72</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>4036</td><td>4036</td><td>194C</td></tr><tr><td>73</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1595</td><td>1595</td><td>194C</td></tr><tr><td>74</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2820</td><td>2820</td><td>194C</td></tr><tr><td>75</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>5942</td><td>5942</td><td>194C</td></tr><tr><td>76</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>28028</td><td>28028</td><td>194C</td></tr><tr><td>77</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>17486</td><td>17486</td><td>194C</td></tr><tr><td>78</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1573</td><td>1573</td><td>194C</td></tr><tr><td>79</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>3633</td><td>3633</td><td>194C</td></tr><tr><td>80</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1600</td><td>1600</td><td>194C</td></tr><tr><td>81</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>17059</td><td>17059</td><td>194C</td></tr><tr><td>82</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>2947</td><td>2947</td><td>194C</td></tr><tr><td>83</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>308</td><td>308</td><td>194C</td></tr><tr><td>84</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>8878</td><td>8878</td><td>194C</td></tr><tr><td>85</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>14270</td><td>14270</td><td>194C</td></tr><tr><td>86</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>1574</td><td>1574</td><td>194C</td></tr><tr><td>87</td><td>NUMALIGARH REFINERY LIMITED</td><td>SHLN00422C</td><td>13977</td><td>13977</td><td>194C</td></tr><tr><td></td><td>TOTAL</td><td></td><td></td><td>540937</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1614"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1614"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2854"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2854"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "71"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1396"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1396"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "72"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4036"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4036"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "73"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1595"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1595"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "74"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2820"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2820"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "75"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5942"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5942"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "76"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28028"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28028"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "77"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17486"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17486"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "78"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1573"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1573"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3633"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3633"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "80"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1600"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1600"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17059"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17059"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "82"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2947"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2947"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "83"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "308"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "308"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "84"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8878"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8878"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14270"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14270"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "86"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1574"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1574"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "87"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NUMALIGARH REFINERY LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLN00422C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13977"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13977"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "540937"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    27.11,
+    332.82,
+    550.61,
+    495.03
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Head</td><td>Section</td><td>Amount Paid/Credited As per 26AS</td><td>As per Computation</td><td>Location of Income for Comparison</td><td>TDS</td></tr><tr><td>Business</td><td>194C</td><td>50268162</td><td>48789251</td><td>(Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit &amp; Loss A/c :48789251</td><td></td></tr><tr><td>Other Sources</td><td>194A</td><td>382597</td><td>411738</td><td>Interest Income:411738</td><td>38259</td></tr><tr><td>Total</td><td></td><td>50650759</td><td>49200989</td><td></td><td>540937</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Head"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Section"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount Paid/Credited As per 26AS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per Computation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Location of Income for Comparison"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50268162"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48789251"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit & Loss A/c :48789251"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Sources"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "382597"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "411738"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest Income:411738"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38259"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50650759"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49200989"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "540937"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    28.79,
+    512.54,
+    571.01,
+    617.88
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>S.No</td><td>Name of the Collector</td><td>Tax Deduction and Tax Collection Account Number of the Collector</td><td>Total tax collected</td><td>Amount out of (4) claimed during the year</td></tr><tr><td>1</td><td>RAMESH HARDWARE STORES</td><td>SHLR03968G</td><td>336</td><td>336</td></tr><tr><td>2</td><td>RAMESH HARDWARE STORES</td><td>SHLR03968G</td><td>1084</td><td>1084</td></tr><tr><td>3</td><td>RAMESH HARDWARE STORES</td><td>SHLR03968G</td><td>945</td><td>945</td></tr><tr><td>4</td><td>RAMESH HARDWARE STORES</td><td>SHLR03968G</td><td>902</td><td>902</td></tr><tr><td>5</td><td>RAMESH HARDWARE STORES</td><td>SHLR03968G</td><td>1094</td><td>1094</td></tr><tr><td></td><td>TOTAL</td><td></td><td></td><td>4361</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Collector"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Deduction and Tax Collection Account Number of the Collector"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total tax collected"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount out of (4) claimed during the year"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAMESH HARDWARE STORES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLR03968G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "336"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "336"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAMESH HARDWARE STORES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLR03968G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1084"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1084"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAMESH HARDWARE STORES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLR03968G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "945"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "945"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAMESH HARDWARE STORES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLR03968G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "902"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "902"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAMESH HARDWARE STORES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SHLR03968G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1094"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1094"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4361"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    28.31,
+    638.52,
+    569.57,
+    801.69
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>S.NO</td><td>INFORMATION CATEGORY</td><td>DERIVED VALUE(Rs.)</td><td>As Per Computation</td><td>Difference</td></tr><tr><td>1</td><td>Business expenses</td><td>4361222</td><td></td><td></td></tr><tr><td>2</td><td>Business receipts</td><td>50268157</td><td>Trading Account-&gt;Sales/Gross receipts of businessTrading Account-&gt;Gross receipts from ProfessionProfit and LossAccount-&gt;Other incomeTurnover from speculative activityNo account case gross receipts business/profession</td><td>48242615546636</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "INFORMATION CATEGORY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DERIVED VALUE(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As Per Computation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Difference"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4361222"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Business receipts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50268157"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trading Account->Sales/Gross receipts of businessTrading Account->Gross receipts from ProfessionProfit and LossAccount->Other incomeTurnover from speculative activityNo account case gross receipts business/profession"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48242615546636"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "\nE OF ASSESSEE : DIPAK KUMAR DEKA    A.Y. 2024-2025    PAN : AGFPD5109G    Code : DIPAKDE\n | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1614 | 1614 | 194C\n | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2854 | 2854 | 194C\n70 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17025 | 17025 | 194C\n71 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1396 | 1396 | 194C\n72 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 4036 | 4036 | 194C\n73 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1595 | 1595 | 194C\n74 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2820 | 2820 | 194C\n75 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 5942 | 5942 | 194C\n76 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 28028 | 28028 | 194C\n77 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17486 | 17486 | 194C\n78 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1573 | 1573 | 194C\n79 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 3633 | 3633 | 194C\n80 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1600 | 1600 | 194C\n81 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 17059 | 17059 | 194C\n82 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 2947 | 2947 | 194C\n83 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 308 | 308 | 194C\n84 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 8878 | 8878 | 194C\n85 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 14270 | 14270 | 194C\n86 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 1574 | 1574 | 194C\n87 | NUMALIGARH REFINERY LIMITED | SHLN00422C | 13977 | 13977 | 194C\n | TOTAL |  |  | 540937 | \nHead wise Summary on Income and TDS thereon\nHead | Section | Amount Paid/Credited As per 26AS | As per Computation | Location of Income for Comparison | TDS\nBusiness | 194C | 50268162 | 48789251 | (Total of Sales/ Gross receipts of business and Gross receipts from Profession in Trading Account + Total of other income) in profit & Loss A/c :48789251 | \nOther Sources | 194A | 382597 | 411738 | Interest Income:411738 | 38259\nTotal |  | 50650759 | 49200989 |  | 540937\nDetails of T.C.S.(26 AS Import Date:29 Jun 2024)\nS.No | Name of the Collector | Tax Deduction and Tax Collection Account Number of the Collector | Total tax collected | Amount out of (4) claimed during the year\n1 | RAMESH HARDWARE STORES | SHLR03968G | 336 | 336\n2 | RAMESH HARDWARE STORES | SHLR03968G | 1084 | 1084\n3 | RAMESH HARDWARE STORES | SHLR03968G | 945 | 945\n4 | RAMESH HARDWARE STORES | SHLR03968G | 902 | 902\n5 | RAMESH HARDWARE STORES | SHLR03968G | 1094 | 1094\n | TOTAL |  |  | 4361\nDetails of Taxpayer Information Summary (TIS)\nS.NO | INFORMATION CATEGORY | DERIVED VALUE(Rs.) | As Per Computation | Difference\n1 | Business expenses | 4361222 |  | \n2 | Business receipts | 50268157 | Trading Account->Sales/Gross receipts of businessTrading Account->Gross receipts from ProfessionProfit and LossAccount->Other incomeTurnover from speculative activityNo account case gross receipts business/profession | 48242615546636"
+}

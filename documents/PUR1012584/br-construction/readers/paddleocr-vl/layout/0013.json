@@ -1,0 +1,259 @@
+{
+ "answer_key": "b713e0c6f09cff5b85680c599bb5838cf1ff46f37922247500d4bd71efbb843f",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    24.72,
+    76.08,
+    444.0,
+    121.68
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "23) In the event of Reconstitution of the firm the existing facilities with the banks shall continue as that of reconstituted firm without the interference and it shall be operated by any of the partners or a nominee of the firm."
+  },
+  {
+   "bbox": [
+    24.48,
+    132.72,
+    444.96,
+    192.72
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "24) That in case of dissolution of the partnership any of the parties hereto shall be entitled to take over the assets, liabilities, properties and business of the partnership on payment to the other parties, the credit balance standing in the name of the parties along with the profits till the date of dissolution."
+  },
+  {
+   "bbox": [
+    24.72,
+    202.32,
+    446.16,
+    446.16
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "25) That in case if none of the parties hereto are willing to take over the business of the firm on dissolution of the partnership. In between the parties hereto a full and general account shall be taken of all the assets, credits, debts and liabilities of the firm and all the transactions and dealings thereof and with all convenient speed such assets and credits shall be sold and realized and the proceeds applied in paying and discharging such debts and liabilities and the expenses incidental to the winding up of the affairs of the firm and subject hereto in paying to each party any unpaid profits which may be due to his/her and his/her share of capital and the balance, if any, of such proceeds shall be divided between them in the proportion in which they are entitled to the profits of the firm. In case the sale proceeds of the assets and credits are not sufficient to pay off the debts and liabilities, the deficiency shall be contributed by the parties hereto in the ratio in which the losses are to be borne. And on determination of the partnership between the legal representatives of the parties hereto they shall acquire the assets and be liable for the debts of the partnership business in the manner they are entitled under the law of inheritance they are governed at the time of such determination."
+  },
+  {
+   "bbox": [
+    25.92,
+    444.24,
+    444.96,
+    474.0
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "26) That any dispute arising out of this deed or out of the partnership business shall be settled by arbitration and shall not ordinarily be dragged to court of law."
+  },
+  {
+   "bbox": [
+    24.96,
+    486.0,
+    445.2,
+    530.64
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "27) That any of the above terms and conditions may be altered varied or added to by mutual consent of the partners to be either expressed in writing or implied from the conduct."
+  },
+  {
+   "bbox": [
+    105.84,
+    547.2,
+    204.96,
+    558.72
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "M/S B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    99.36,
+    544.8,
+    214.56,
+    594.48
+   ],
+   "id": "p007",
+   "label": "seal",
+   "order": 7,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    106.56,
+    559.68,
+    200.4,
+    570.96
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Agrivel"
+  },
+  {
+   "bbox": [
+    104.88,
+    568.32,
+    206.4,
+    581.28
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    444.0,
+    107.04,
+    494.64,
+    279.12
+   ],
+   "id": "p010",
+   "label": "aside_text",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "fd4bad57861ee3af1d6e9cf76de1151574b42410985fa1ed2ad2fddfe5d27b0b",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    24.72,
+    76.08,
+    444.0,
+    121.68
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    24.48,
+    132.72,
+    444.96,
+    192.72
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    24.72,
+    202.32,
+    446.16,
+    446.16
+   ],
+   "label": "text",
+   "score": 0.995
+  },
+  {
+   "bbox": [
+    25.92,
+    444.24,
+    444.96,
+    474.0
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    24.96,
+    486.0,
+    445.2,
+    530.64
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    105.84,
+    547.2,
+    204.96,
+    558.72
+   ],
+   "label": "text",
+   "score": 0.521
+  },
+  {
+   "bbox": [
+    99.36,
+    544.8,
+    214.56,
+    594.48
+   ],
+   "label": "seal",
+   "score": 0.514
+  },
+  {
+   "bbox": [
+    106.56,
+    559.68,
+    200.4,
+    570.96
+   ],
+   "label": "text",
+   "score": 0.435
+  },
+  {
+   "bbox": [
+    104.88,
+    568.32,
+    206.4,
+    581.28
+   ],
+   "label": "text",
+   "score": 0.501
+  },
+  {
+   "bbox": [
+    444.0,
+    107.04,
+    494.64,
+    279.12
+   ],
+   "label": "aside_text",
+   "score": 0.441
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 13,
+ "page_id": "8da967d430e3c03d-p0013",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "23) In the event of Reconstitution of the firm the existing facilities with the banks shall continue as that of reconstituted firm without the interference and it shall be operated by any of the partners or a nominee of the firm.\n24) That in case of dissolution of the partnership any of the parties hereto shall be entitled to take over the assets, liabilities, properties and business of the partnership on payment to the other parties, the credit balance standing in the name of the parties along with the profits till the date of dissolution.\n25) That in case if none of the parties hereto are willing to take over the business of the firm on dissolution of the partnership. In between the parties hereto a full and general account shall be taken of all the assets, credits, debts and liabilities of the firm and all the transactions and dealings thereof and with all convenient speed such assets and credits shall be sold and realized and the proceeds applied in paying and discharging such debts and liabilities and the expenses incidental to the winding up of the affairs of the firm and subject hereto in paying to each party any unpaid profits which may be due to his/her and his/her share of capital and the balance, if any, of such proceeds shall be divided between them in the proportion in which they are entitled to the profits of the firm. In case the sale proceeds of the assets and credits are not sufficient to pay off the debts and liabilities, the deficiency shall be contributed by the parties hereto in the ratio in which the losses are to be borne. And on determination of the partnership between the legal representatives of the parties hereto they shall acquire the assets and be liable for the debts of the partnership business in the manner they are entitled under the law of inheritance they are governed at the time of such determination.\n26) That any dispute arising out of this deed or out of the partnership business shall be settled by arbitration and shall not ordinarily be dragged to court of law.\n27) That any of the above terms and conditions may be altered varied or added to by mutual consent of the partners to be either expressed in writing or implied from the conduct.\nM/S B.R. CONSTRUCTION\nPARTNER\nAgrivel\nPARTNER\n"
+}

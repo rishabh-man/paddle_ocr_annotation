@@ -1,0 +1,374 @@
+{
+ "answer_key": "51bb9735b998111b865ecdf833998f70d037ec7fae7cdfa51ab96d864f136a60",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    165.3,
+    173.97,
+    427.78,
+    213.08
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM\nGolaghat :: Assam"
+  },
+  {
+   "bbox": [
+    61.66,
+    219.32,
+    299.42,
+    236.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "ANNEXURE TO AND FORMING PART OF FORM 3CD"
+  },
+  {
+   "bbox": [
+    60.7,
+    242.83,
+    402.34,
+    262.51
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "ANNEXURE : \"I\" Particulars of payment made to person specified U/s 40A(2)(B)"
+  },
+  {
+   "bbox": [
+    134.35,
+    461.67,
+    244.96,
+    568.93
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "NORTH EAST SISTERS CONST. CO.\nTELGARAM"
+  },
+  {
+   "bbox": [
+    143.47,
+    501.98,
+    229.6,
+    524.78
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "AS"
+  },
+  {
+   "bbox": [
+    346.2,
+    471.27,
+    467.6,
+    573.73
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "PVAR ASSOCIATES\nChartered\nAccountants\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    340.21,
+    511.82,
+    453.21,
+    538.94
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Chartered Accountants"
+  },
+  {
+   "bbox": [
+    434.49,
+    576.37,
+    548.46,
+    687.47
+   ],
+   "id": "p008",
+   "label": "seal",
+   "order": 8,
+   "text": ""
+  },
+  {
+   "bbox": [
+    56.14,
+    266.35,
+    530.7,
+    408.16
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "SL. NO. | NAME OF THE PERSONS | NATURE OF PAYMENT | AMOUNT\n01 | Binod Baruah | Interest | 33,102.00\nSalary | 54,000.00\n02 | Naitik Borgohain | Interest | 33,102.00\nSalary | 54,000.00\n03 | Nandeswar Bora | Interest | 33,102.00\nSalary | 54,000.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "9fe55988dcf5e26d7cae46b63025fe32a786aafbc3126beb60720acb151ddc15",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    165.3,
+    173.97,
+    427.78,
+    213.08
+   ],
+   "label": "doc_title",
+   "score": 0.913
+  },
+  {
+   "bbox": [
+    61.66,
+    219.32,
+    299.42,
+    236.36
+   ],
+   "label": "text",
+   "score": 0.896
+  },
+  {
+   "bbox": [
+    60.7,
+    242.83,
+    402.34,
+    262.51
+   ],
+   "label": "text",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    56.14,
+    266.35,
+    530.7,
+    408.16
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    134.35,
+    461.67,
+    244.96,
+    568.93
+   ],
+   "label": "seal",
+   "score": 0.707
+  },
+  {
+   "bbox": [
+    143.47,
+    501.98,
+    229.6,
+    524.78
+   ],
+   "label": "text",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    346.2,
+    471.27,
+    467.6,
+    573.73
+   ],
+   "label": "seal",
+   "score": 0.822
+  },
+  {
+   "bbox": [
+    340.21,
+    511.82,
+    453.21,
+    538.94
+   ],
+   "label": "text",
+   "score": 0.731
+  },
+  {
+   "bbox": [
+    434.49,
+    576.37,
+    548.46,
+    687.47
+   ],
+   "label": "seal",
+   "score": 0.937
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 15,
+ "page_id": "0c73f69a697c5f2a-p0015",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    56.14,
+    266.35,
+    530.7,
+    408.16
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>SL. NO.</td><td>NAME OF THE PERSONS</td><td>NATURE OF PAYMENT</td><td>AMOUNT</td></tr><tr><td rowspan=\"2\">01</td><td rowspan=\"2\">Binod Baruah</td><td>Interest</td><td>33,102.00</td></tr><tr><td>Salary</td><td>54,000.00</td></tr><tr><td rowspan=\"2\">02</td><td rowspan=\"2\">Naitik Borgohain</td><td>Interest</td><td>33,102.00</td></tr><tr><td>Salary</td><td>54,000.00</td></tr><tr><td rowspan=\"2\">03</td><td rowspan=\"2\">Nandeswar Bora</td><td>Interest</td><td>33,102.00</td></tr><tr><td>Salary</td><td>54,000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SL. NO."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF THE PERSONS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NATURE OF PAYMENT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "01"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Binod Baruah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33,102.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "02"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Naitik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33,102.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Nandeswar Bora"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33,102.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54,000.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM\nGolaghat :: Assam\nANNEXURE TO AND FORMING PART OF FORM 3CD\nANNEXURE : \"I\" Particulars of payment made to person specified U/s 40A(2)(B)\nNORTH EAST SISTERS CONST. CO.\nTELGARAM\nAS\nPVAR ASSOCIATES\nChartered\nAccountants\nGOLAGHAT\nChartered Accountants\n\nSL. NO. | NAME OF THE PERSONS | NATURE OF PAYMENT | AMOUNT\n01 | Binod Baruah | Interest | 33,102.00\nSalary | 54,000.00\n02 | Naitik Borgohain | Interest | 33,102.00\nSalary | 54,000.00\n03 | Nandeswar Bora | Interest | 33,102.00\nSalary | 54,000.00"
+}

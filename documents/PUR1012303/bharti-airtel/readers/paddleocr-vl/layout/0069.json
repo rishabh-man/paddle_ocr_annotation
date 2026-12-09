@@ -1,0 +1,281 @@
+{
+ "answer_key": "0bf86504299f69bdb00d92588bebb53d187f0d88dcc8e39ac825b163c6e480b6",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    33.6,
+    102.0,
+    259.44,
+    119.76
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Introduction to Bharti Airtel"
+  },
+  {
+   "bbox": [
+    31.2,
+    145.68,
+    579.12,
+    240.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Bharti Airtel Ltd is a leading global telecommunications company with operations in 18 countries across Asia and Africa. The company offers mobile voice & data services, fixed line, high speed broadband, IPTV, DTH, turnkey telecom solutions for enterprises and national & international long distance services to carriers. Bharti Airtel Ltd has been ranked among the six best performing technology companies in the world by business week. Bharti Airtel Ltd has more than 200 million customers across its operations. It has been offering a complete telecommunications solution to its customers on its own state-of-the-art network."
+  },
+  {
+   "bbox": [
+    31.68,
+    276.24,
+    577.2,
+    290.88
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Airtel Business is the telecommunications solutions group of Bharti Airtel Ltd. Airtel Business has been created especially to provide platinum service to enterprise customers like you. Airtel Business provides you customized telecommunications solutions, which give your organization an edge in business. We harness the power of alliances and leading edge technology, combined with the ownership of a world-class network infrastructure, to create business-enabling end-to-end solutions. We are the single point of contact for all your data and telecommunication needs. We, at Airtel Business, adopt a unique partnership model to engage closely with customers in order to understand their specific needs, thereby creating a high impact & high value solution to address their unique requirements."
+  },
+  {
+   "bbox": [
+    31.92,
+    293.28,
+    340.32,
+    482.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": ""
+  },
+  {
+   "bbox": [
+    31.92,
+    493.2,
+    340.08,
+    506.88
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Our solutions, apart from being unique to customer's requirements, are also flexible, scalable and robust. That is why Airtel Business is the preferred partner for over 1000 large Enterprises, meeting their entire telecom needs- Mobile, Fixed Line, Data, Internet and VSAT across India. Airtel Business offers an end-to-end telecommunications solutions portfolio comprising of Voice Services, Mobile Services, Satellite Services, Managed Data & Internet Services, Managed e-Business Services and Managed Customized Integrated Solutions. It boasts of a strong management team and domain expertise. With a robust 24X7 customer support, it ensures that your business never stops."
+  },
+  {
+   "bbox": [
+    31.92,
+    509.28,
+    579.36,
+    603.84
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    31.44,
+    613.44,
+    578.64,
+    660.72
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Airtel Business brings the benefit of industry verticals to its customers. Focus on vertical segments brings the full benefit of our vertical domain knowledge and consequent design of customized vertical telecom solutions to our customers."
+  },
+  {
+   "bbox": [
+    30.72,
+    670.8,
+    578.88,
+    744.72
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "We at Airtel Business see ourselves as your service partners rather than vendors. We are acutely conscious of just how critical our services are, to your business. Therefore, we have created strong, empowered teams at the regional level to take care of service provisioning as well as for the resolution of issues or faults, should you have any. This skilled manpower in the field is dedicated to making your relationship with us a smooth and efficient one."
+  },
+  {
+   "bbox": [
+    479.76,
+    54.72,
+    559.44,
+    90.24
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    356.4,
+    292.56,
+    573.12,
+    499.92
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    533.28,
+    742.08,
+    580.08,
+    773.76
+   ],
+   "id": "p011",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "aeffb0d39016556164363d6b69fde239564bd6c3f42fc832e1c32aeffe4cda79",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    479.76,
+    54.72,
+    559.44,
+    90.24
+   ],
+   "label": "header_image",
+   "score": 0.833
+  },
+  {
+   "bbox": [
+    33.6,
+    102.0,
+    259.44,
+    119.76
+   ],
+   "label": "paragraph_title",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    31.2,
+    145.68,
+    579.12,
+    240.0
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    31.68,
+    276.24,
+    577.2,
+    290.88
+   ],
+   "label": "text",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    31.92,
+    293.28,
+    340.32,
+    482.88
+   ],
+   "label": "text",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    356.4,
+    292.56,
+    573.12,
+    499.92
+   ],
+   "label": "image",
+   "score": 0.59
+  },
+  {
+   "bbox": [
+    31.92,
+    493.2,
+    340.08,
+    506.88
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    31.92,
+    509.28,
+    579.36,
+    603.84
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    31.44,
+    613.44,
+    578.64,
+    660.72
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    30.72,
+    670.8,
+    578.88,
+    744.72
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    533.28,
+    742.08,
+    580.08,
+    773.76
+   ],
+   "label": "footer_image",
+   "score": 0.839
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 69,
+ "page_id": "c5fbca510b61714a-p0069",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Introduction to Bharti Airtel\nBharti Airtel Ltd is a leading global telecommunications company with operations in 18 countries across Asia and Africa. The company offers mobile voice & data services, fixed line, high speed broadband, IPTV, DTH, turnkey telecom solutions for enterprises and national & international long distance services to carriers. Bharti Airtel Ltd has been ranked among the six best performing technology companies in the world by business week. Bharti Airtel Ltd has more than 200 million customers across its operations. It has been offering a complete telecommunications solution to its customers on its own state-of-the-art network.\nAirtel Business is the telecommunications solutions group of Bharti Airtel Ltd. Airtel Business has been created especially to provide platinum service to enterprise customers like you. Airtel Business provides you customized telecommunications solutions, which give your organization an edge in business. We harness the power of alliances and leading edge technology, combined with the ownership of a world-class network infrastructure, to create business-enabling end-to-end solutions. We are the single point of contact for all your data and telecommunication needs. We, at Airtel Business, adopt a unique partnership model to engage closely with customers in order to understand their specific needs, thereby creating a high impact & high value solution to address their unique requirements.\n\nOur solutions, apart from being unique to customer's requirements, are also flexible, scalable and robust. That is why Airtel Business is the preferred partner for over 1000 large Enterprises, meeting their entire telecom needs- Mobile, Fixed Line, Data, Internet and VSAT across India. Airtel Business offers an end-to-end telecommunications solutions portfolio comprising of Voice Services, Mobile Services, Satellite Services, Managed Data & Internet Services, Managed e-Business Services and Managed Customized Integrated Solutions. It boasts of a strong management team and domain expertise. With a robust 24X7 customer support, it ensures that your business never stops.\n\nAirtel Business brings the benefit of industry verticals to its customers. Focus on vertical segments brings the full benefit of our vertical domain knowledge and consequent design of customized vertical telecom solutions to our customers.\nWe at Airtel Business see ourselves as your service partners rather than vendors. We are acutely conscious of just how critical our services are, to your business. Therefore, we have created strong, empowered teams at the regional level to take care of service provisioning as well as for the resolution of issues or faults, should you have any. This skilled manpower in the field is dedicated to making your relationship with us a smooth and efficient one.\n\n\n"
+}

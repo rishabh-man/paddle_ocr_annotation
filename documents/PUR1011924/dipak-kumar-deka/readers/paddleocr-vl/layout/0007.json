@@ -1,0 +1,665 @@
+{
+ "answer_key": "7242552485ea898b07b78ecf67bdbdb6e72ef1857e618aab30e2f1975c35d975",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    114.68,
+    103.66,
+    413.38,
+    121.18
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT"
+  },
+  {
+   "bbox": [
+    53.5,
+    116.14,
+    473.36,
+    150.93
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "[Where the data of the Return of Income in Form (TR-1(SAHA)), TR-2, TR-3, TR-4(SUGAM), TR-5, TR-6, TR-7 filed and verified]\n(Please see Rule 12 of the Income-tax Rules, 1962)\nAssessment\nYear\n2023-24"
+  },
+  {
+   "bbox": [
+    490.16,
+    111.58,
+    551.81,
+    149.97
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    53.02,
+    154.29,
+    192.9,
+    171.09
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "PAN\nAGFPD5109G"
+  },
+  {
+   "bbox": [
+    52.54,
+    177.57,
+    215.69,
+    194.36
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Name: DIPAK KUMAR DEKA\nAddress: X. USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA, GOLAGHAT, GOLAGHAT, 04-Assam, 91-INDIA, 785613"
+  },
+  {
+   "bbox": [
+    52.3,
+    195.8,
+    552.77,
+    228.92
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    56.38,
+    607.56,
+    538.38,
+    657.48
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Income Tax Return submitted electronically on 25-Sep-2023 16:10:46 from IP address 43.251.212.42\nand verified by DIPAK KUMAR DEKA having PAN AGFPO5109G on 25-Sep-2023\nusing paper ITR-Verification Form /Electronic Verification Code generated through mode"
+  },
+  {
+   "bbox": [
+    71.5,
+    660.11,
+    143.71,
+    673.55
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "System Generated"
+  },
+  {
+   "bbox": [
+    71.98,
+    677.63,
+    138.67,
+    689.87
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Barcode/QR Code"
+  },
+  {
+   "bbox": [
+    191.7,
+    690.35,
+    533.58,
+    710.27
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "AGFPD5109C 3300965451250923ba74d7631f69f3154dd6650281c50669ecf49db1"
+  },
+  {
+   "bbox": [
+    161.71,
+    707.63,
+    424.18,
+    725.38
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "DO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU"
+  },
+  {
+   "bbox": [
+    47.74,
+    74.87,
+    288.62,
+    91.18
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "Acknowledgement Number:300965451250923"
+  },
+  {
+   "bbox": [
+    415.06,
+    80.14,
+    564.05,
+    94.78
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "Date of filling : 25-Sep-2023"
+  },
+  {
+   "bbox": [
+    52.3,
+    218.12,
+    555.17,
+    619.56
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "Status | Individual | Form Number | ITR-3\nFiled u/s | 139(1)- On or Before due date | e-Filing Acknowledgement Number | 300965451250923\nTaxable Income and Tax Details | Current Year business loss, if any | 1 0\nTotal Income | 2 18,70,850\nBook Profit under MAT, where applicable | 3 0\nAdjusted Total Income under AMT, where applicable | 4 18,70,850\nNet tax payable | 5 3,67,644\nInterest and Fee Payable | 6 0\nTotal tax, Interest and Fee payable | 7 3,67,644\nTaxes Paid | 8 4,14,376\n(+) Tax Payable /(-) Refundable (7-8) | 9 (-) 46,730\nAccreted Income as per section 115TD | 10 0\nAdditional Tax payable u/s 115TD | 11 0\nInterest payable u/s 115TE | 12 0\nAdditional Tax and interest payable | 13 0\nTax and interest paid | 14 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 (+) 0"
+  },
+  {
+   "bbox": [
+    199.13,
+    658.19,
+    355.8,
+    692.51
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    245.92,
+    741.94,
+    344.76,
+    781.53
+   ],
+   "id": "p016",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nThe Disaster Killer\nFor the\nGlasgow"
+  },
+  {
+   "bbox": [
+    383.15,
+    820.4,
+    479.6,
+    830.48
+   ],
+   "id": "p017",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "f647db68d54a1cf08dc5c44249351f79ddbab02d6d6477926dddec2aff754c0a",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    47.74,
+    74.87,
+    288.62,
+    91.18
+   ],
+   "label": "header",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    415.06,
+    80.14,
+    564.05,
+    94.78
+   ],
+   "label": "header",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    114.68,
+    103.66,
+    413.38,
+    121.18
+   ],
+   "label": "doc_title",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    53.5,
+    116.14,
+    473.36,
+    150.93
+   ],
+   "label": "text",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    490.16,
+    111.58,
+    551.81,
+    149.97
+   ],
+   "label": "text",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    53.02,
+    154.29,
+    192.9,
+    171.09
+   ],
+   "label": "text",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    52.54,
+    177.57,
+    215.69,
+    194.36
+   ],
+   "label": "text",
+   "score": 0.341
+  },
+  {
+   "bbox": [
+    52.3,
+    195.8,
+    552.77,
+    228.92
+   ],
+   "label": "text",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    53.26,
+    221.96,
+    556.61,
+    269.95
+   ],
+   "label": "table",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    52.3,
+    218.12,
+    555.17,
+    619.56
+   ],
+   "label": "table",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    56.38,
+    607.56,
+    538.38,
+    657.48
+   ],
+   "label": "text",
+   "score": 0.646
+  },
+  {
+   "bbox": [
+    71.5,
+    660.11,
+    143.71,
+    673.55
+   ],
+   "label": "text",
+   "score": 0.829
+  },
+  {
+   "bbox": [
+    71.98,
+    677.63,
+    138.67,
+    689.87
+   ],
+   "label": "text",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    199.13,
+    658.19,
+    355.8,
+    692.51
+   ],
+   "label": "image",
+   "score": 0.87
+  },
+  {
+   "bbox": [
+    191.7,
+    690.35,
+    533.58,
+    710.27
+   ],
+   "label": "text",
+   "score": 0.788
+  },
+  {
+   "bbox": [
+    161.71,
+    707.63,
+    424.18,
+    725.38
+   ],
+   "label": "text",
+   "score": 0.644
+  },
+  {
+   "bbox": [
+    245.92,
+    741.94,
+    344.76,
+    781.53
+   ],
+   "label": "footer",
+   "score": 0.837
+  },
+  {
+   "bbox": [
+    383.15,
+    820.4,
+    479.6,
+    830.48
+   ],
+   "label": "footer",
+   "score": 0.88
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 7,
+ "page_id": "85999b0380b67fee-p0007",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    52.3,
+    218.12,
+    555.17,
+    619.56
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>Status</td><td>Individual</td><td>Form Number</td><td>ITR-3</td></tr><tr><td>Filed u/s</td><td>139(1)- On or Before due date</td><td>e-Filing Acknowledgement Number</td><td>300965451250923</td></tr><tr><td rowspan=\"15\">Taxable Income and Tax Details</td><td colspan=\"2\">Current Year business loss, if any</td><td>1 0</td></tr><tr><td colspan=\"2\">Total Income</td><td>2 18,70,850</td></tr><tr><td colspan=\"2\">Book Profit under MAT, where applicable</td><td>3 0</td></tr><tr><td colspan=\"2\">Adjusted Total Income under AMT, where applicable</td><td>4 18,70,850</td></tr><tr><td colspan=\"2\">Net tax payable</td><td>5 3,67,644</td></tr><tr><td colspan=\"2\">Interest and Fee Payable</td><td>6 0</td></tr><tr><td colspan=\"2\">Total tax, Interest and Fee payable</td><td>7 3,67,644</td></tr><tr><td colspan=\"2\">Taxes Paid</td><td>8 4,14,376</td></tr><tr><td colspan=\"2\">(+) Tax Payable /(-) Refundable (7-8)</td><td>9 (-) 46,730</td></tr><tr><td colspan=\"2\">Accreted Income as per section 115TD</td><td>10 0</td></tr><tr><td colspan=\"2\">Additional Tax payable u/s 115TD</td><td>11 0</td></tr><tr><td colspan=\"2\">Interest payable u/s 115TE</td><td>12 0</td></tr><tr><td colspan=\"2\">Additional Tax and interest payable</td><td>13 0</td></tr><tr><td colspan=\"2\">Tax and interest paid</td><td>14 0</td></tr><tr><td colspan=\"2\">(+) Tax Payable /(-) Refundable (13-14)</td><td>15 (+) 0</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Individual"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR-3"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Filed u/s"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "139(1)- On or Before due date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "e-Filing Acknowledgement Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "300965451250923"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 15,
+      "text": "Taxable Income and Tax Details"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Current Year business loss, if any"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 18,70,850"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Book Profit under MAT, where applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Adjusted Total Income under AMT, where applicable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4 18,70,850"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Net tax payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5 3,67,644"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Interest and Fee Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Total tax, Interest and Fee payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7 3,67,644"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Taxes Paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8 4,14,376"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (7-8)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9 (-) 46,730"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Accreted Income as per section 115TD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Additional Tax payable u/s 115TD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Interest payable u/s 115TE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Additional Tax and interest payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Tax and interest paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14 0"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (13-14)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15 (+) 0"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT\n[Where the data of the Return of Income in Form (TR-1(SAHA)), TR-2, TR-3, TR-4(SUGAM), TR-5, TR-6, TR-7 filed and verified]\n(Please see Rule 12 of the Income-tax Rules, 1962)\nAssessment\nYear\n2023-24\n\nPAN\nAGFPD5109G\nName: DIPAK KUMAR DEKA\nAddress: X. USHA AMRIT COMPLEX, LETEKUJAN, PURA BANGLA, GOLAGHAT, GOLAGHAT, 04-Assam, 91-INDIA, 785613\n\nIncome Tax Return submitted electronically on 25-Sep-2023 16:10:46 from IP address 43.251.212.42\nand verified by DIPAK KUMAR DEKA having PAN AGFPO5109G on 25-Sep-2023\nusing paper ITR-Verification Form /Electronic Verification Code generated through mode\nSystem Generated\nBarcode/QR Code\nAGFPD5109C 3300965451250923ba74d7631f69f3154dd6650281c50669ecf49db1\nDO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU\nAcknowledgement Number:300965451250923\nDate of filling : 25-Sep-2023\nStatus | Individual | Form Number | ITR-3\nFiled u/s | 139(1)- On or Before due date | e-Filing Acknowledgement Number | 300965451250923\nTaxable Income and Tax Details | Current Year business loss, if any | 1 0\nTotal Income | 2 18,70,850\nBook Profit under MAT, where applicable | 3 0\nAdjusted Total Income under AMT, where applicable | 4 18,70,850\nNet tax payable | 5 3,67,644\nInterest and Fee Payable | 6 0\nTotal tax, Interest and Fee payable | 7 3,67,644\nTaxes Paid | 8 4,14,376\n(+) Tax Payable /(-) Refundable (7-8) | 9 (-) 46,730\nAccreted Income as per section 115TD | 10 0\nAdditional Tax payable u/s 115TD | 11 0\nInterest payable u/s 115TE | 12 0\nAdditional Tax and interest payable | 13 0\nTax and interest paid | 14 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 (+) 0\n\nProprietor\nThe Disaster Killer\nFor the\nGlasgow\nScanned with CamScanner"
+}

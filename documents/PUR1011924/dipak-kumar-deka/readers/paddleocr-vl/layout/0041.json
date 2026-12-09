@@ -1,0 +1,812 @@
+{
+ "answer_key": "a941eb0169de83dce3619fa9376f4d60f5a9ea4eb18b08ffec8d60661b302dc0",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    23.99,
+    426.16,
+    301.82,
+    446.56
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Tax calculation on Normal income of Rs 23,29,580/-"
+  },
+  {
+   "bbox": [
+    23.51,
+    436.72,
+    333.73,
+    549.98
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Exemption Limit :3,00,000\nTax on (6,00,000 -3,00,000) = 3,00,000 @5% = 15,000\nTax on 6,00,001 To 9,00,000 = 3,00,000 @10% = 30,000\nTax on 9,00,001 To 12,00,000 = 3,00,000 @15% = 45,000\nTax on 12,00,001 To 15,00,000 = 3,00,000 @20% = 60,000\nTax on 15,00,001 to 23,29,580 = 8,29,580 @30% = 2,48,874\nTotal Tax = 3,98,874"
+  },
+  {
+   "bbox": [
+    32.87,
+    17.52,
+    573.89,
+    89.74
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "AE OF ASSESSEE : DIPAK KUMAR DEKA | A.Y. 2024-2025 | PAN : AGFPD5109G | Code : DIPAKDE\nncome from Other Sources (Chapter IV F) | 4,11,738"
+  },
+  {
+   "bbox": [
+    27.35,
+    83.26,
+    570.77,
+    290.58
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Interest From Saving Bank A/c(as per Annexure) | 27,503 | \nInterest on F.D.R.(as per Annexure) | 3,82,597 | \nInterest From IT Refund | 1,638 | \n | 4,11,738 | \nGross Total Income |  | 23,29,583\nLess: Deductions (Chapter VI-A) |  | \nTotal Income |  | 0\nRound off u/s 288 A |  | 23,29,583\nIncome Exempt u/s 10 |  | 23,29,580\n |  | 85,000"
+  },
+  {
+   "bbox": [
+    28.07,
+    275.71,
+    524.7,
+    302.82
+   ],
+   "id": "p005",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Deduction u/s 10AA,35AD, 80H to 80RRB (except sec.80P) not claimed hence AMT not applicable."
+  },
+  {
+   "bbox": [
+    24.71,
+    318.9,
+    459.69,
+    418.72
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Tax Due (Exemption Limit Rs. 300000) | 3,98,874\nHealth & Education Cess (HEC) @ 4.00% | 15,955\n | 4,14,829\nT.D.S./T.C.S | 5,45,298\n | -1,30,469\nRefundable (Round off u/s 288B) | 1,30,470"
+  },
+  {
+   "bbox": [
+    20.63,
+    579.01,
+    270.87,
+    628.92
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "T.D.S./T.C.S. From | \nNon-Salary (as per Annexure) | 5,40,937\nT.C.S. (as per Annexure) | 4,361"
+  },
+  {
+   "bbox": [
+    19.67,
+    664.43,
+    483.2,
+    714.34
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "S.No. | Particulars | Amount\n1 | 10(10D)-Sum received under a life insurance policy | 85000\n | Total | 85000\nDue Date for filing of Return October 31, 2024"
+  },
+  {
+   "bbox": [
+    17.99,
+    728.26,
+    226.48,
+    745.54
+   ],
+   "id": "p009",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Details of Depreciation Dipak Kumar Deka"
+  },
+  {
+   "bbox": [
+    496.39,
+    769.77,
+    553.49,
+    795.93
+   ],
+   "id": "p010",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    466.88,
+    795.21,
+    558.05,
+    828.56
+   ],
+   "id": "p011",
+   "label": "footer",
+   "order": null,
+   "text": "Proprietor\nMa Dipak Kumar Daka\nPurabangla, Lehrkulan\nGolaghat, Asam, 7244"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "2b50e8ec8713070453caa4264f68a9f77c7a7b6489a841eb31c3cbb915cbbe19",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    49.18,
+    16.8,
+    533.1,
+    46.31
+   ],
+   "label": "header",
+   "score": 0.602
+  },
+  {
+   "bbox": [
+    32.87,
+    17.52,
+    573.89,
+    89.74
+   ],
+   "label": "table",
+   "score": 0.308
+  },
+  {
+   "bbox": [
+    31.91,
+    59.03,
+    572.69,
+    92.14
+   ],
+   "label": "table",
+   "score": 0.58
+  },
+  {
+   "bbox": [
+    26.39,
+    92.62,
+    488.72,
+    166.77
+   ],
+   "label": "table",
+   "score": 0.45
+  },
+  {
+   "bbox": [
+    27.11,
+    89.5,
+    575.57,
+    199.4
+   ],
+   "label": "table",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    27.35,
+    83.26,
+    570.77,
+    290.58
+   ],
+   "label": "table",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    26.15,
+    227.24,
+    568.61,
+    294.9
+   ],
+   "label": "table",
+   "score": 0.366
+  },
+  {
+   "bbox": [
+    28.07,
+    275.71,
+    524.7,
+    302.82
+   ],
+   "label": "vision_footnote",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    24.71,
+    318.9,
+    459.69,
+    418.72
+   ],
+   "label": "table",
+   "score": 0.861
+  },
+  {
+   "bbox": [
+    23.99,
+    426.16,
+    301.82,
+    446.56
+   ],
+   "label": "text",
+   "score": 0.474
+  },
+  {
+   "bbox": [
+    24.23,
+    441.76,
+    161.47,
+    457.35
+   ],
+   "label": "text",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    23.51,
+    436.72,
+    333.73,
+    549.98
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    23.03,
+    532.94,
+    134.83,
+    549.02
+   ],
+   "label": "text",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    20.87,
+    578.05,
+    127.64,
+    593.65
+   ],
+   "label": "paragraph_title",
+   "score": 0.318
+  },
+  {
+   "bbox": [
+    20.63,
+    579.01,
+    270.87,
+    628.92
+   ],
+   "label": "table",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    19.67,
+    664.43,
+    483.2,
+    714.34
+   ],
+   "label": "table",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    20.87,
+    699.95,
+    254.79,
+    717.46
+   ],
+   "label": "vision_footnote",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    17.99,
+    728.26,
+    226.48,
+    745.54
+   ],
+   "label": "vision_footnote",
+   "score": 0.682
+  },
+  {
+   "bbox": [
+    496.39,
+    769.77,
+    553.49,
+    795.93
+   ],
+   "label": "footer_image",
+   "score": 0.79
+  },
+  {
+   "bbox": [
+    537.66,
+    784.17,
+    552.77,
+    794.97
+   ],
+   "label": "number",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    466.88,
+    795.21,
+    558.05,
+    828.56
+   ],
+   "label": "footer",
+   "score": 0.893
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 41,
+ "page_id": "85999b0380b67fee-p0041",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    32.87,
+    17.52,
+    573.89,
+    89.74
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>AE OF ASSESSEE : DIPAK KUMAR DEKA</td><td>A.Y. 2024-2025</td><td>PAN : AGFPD5109G</td><td>Code : DIPAKDE</td></tr><tr><td colspan=\"3\">ncome from Other Sources (Chapter IV F)</td><td>4,11,738</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AE OF ASSESSEE : DIPAK KUMAR DEKA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "A.Y. 2024-2025"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN : AGFPD5109G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Code : DIPAKDE"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "ncome from Other Sources (Chapter IV F)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,11,738"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    27.35,
+    83.26,
+    570.77,
+    290.58
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Interest From Saving Bank A/c(as per Annexure)</td><td>27,503</td><td></td></tr><tr><td>Interest on F.D.R.(as per Annexure)</td><td>3,82,597</td><td></td></tr><tr><td>Interest From IT Refund</td><td>1,638</td><td></td></tr><tr><td></td><td>4,11,738</td><td></td></tr><tr><td>Gross Total Income</td><td></td><td>23,29,583</td></tr><tr><td>Less: Deductions (Chapter VI-A)</td><td></td><td></td></tr><tr><td>Total Income</td><td></td><td>0</td></tr><tr><td>Round off u/s 288 A</td><td></td><td>23,29,583</td></tr><tr><td>Income Exempt u/s 10</td><td></td><td>23,29,580</td></tr><tr><td></td><td></td><td>85,000</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest From Saving Bank A/c(as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27,503"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on F.D.R.(as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,82,597"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest From IT Refund"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,638"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,11,738"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,29,583"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less: Deductions (Chapter VI-A)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Round off u/s 288 A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,29,583"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income Exempt u/s 10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23,29,580"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85,000"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    24.71,
+    318.9,
+    459.69,
+    418.72
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Tax Due (Exemption Limit Rs. 300000)</td><td>3,98,874</td></tr><tr><td>Health &amp; Education Cess (HEC) @ 4.00%</td><td>15,955</td></tr><tr><td></td><td>4,14,829</td></tr><tr><td>T.D.S./T.C.S</td><td>5,45,298</td></tr><tr><td></td><td>-1,30,469</td></tr><tr><td>Refundable (Round off u/s 288B)</td><td>1,30,470</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Due (Exemption Limit Rs. 300000)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,98,874"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Health & Education Cess (HEC) @ 4.00%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,955"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,14,829"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.D.S./T.C.S"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,45,298"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-1,30,469"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Refundable (Round off u/s 288B)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,30,470"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    20.63,
+    579.01,
+    270.87,
+    628.92
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>T.D.S./T.C.S. From</td><td></td></tr><tr><td>Non-Salary (as per Annexure)</td><td>5,40,937</td></tr><tr><td>T.C.S. (as per Annexure)</td><td>4,361</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.D.S./T.C.S. From"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-Salary (as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,40,937"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.C.S. (as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,361"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    19.67,
+    664.43,
+    483.2,
+    714.34
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>S.No.</td><td>Particulars</td><td>Amount</td></tr><tr><td>1</td><td>10(10D)-Sum received under a life insurance policy</td><td>85000</td></tr><tr><td></td><td>Total</td><td>85000</td></tr><tr><td colspan=\"3\">Due Date for filing of Return October 31, 2024</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10(10D)-Sum received under a life insurance policy"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85000"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85000"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Due Date for filing of Return October 31, 2024"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Tax calculation on Normal income of Rs 23,29,580/-\nExemption Limit :3,00,000\nTax on (6,00,000 -3,00,000) = 3,00,000 @5% = 15,000\nTax on 6,00,001 To 9,00,000 = 3,00,000 @10% = 30,000\nTax on 9,00,001 To 12,00,000 = 3,00,000 @15% = 45,000\nTax on 12,00,001 To 15,00,000 = 3,00,000 @20% = 60,000\nTax on 15,00,001 to 23,29,580 = 8,29,580 @30% = 2,48,874\nTotal Tax = 3,98,874\nAE OF ASSESSEE : DIPAK KUMAR DEKA | A.Y. 2024-2025 | PAN : AGFPD5109G | Code : DIPAKDE\nncome from Other Sources (Chapter IV F) | 4,11,738\nInterest From Saving Bank A/c(as per Annexure) | 27,503 | \nInterest on F.D.R.(as per Annexure) | 3,82,597 | \nInterest From IT Refund | 1,638 | \n | 4,11,738 | \nGross Total Income |  | 23,29,583\nLess: Deductions (Chapter VI-A) |  | \nTotal Income |  | 0\nRound off u/s 288 A |  | 23,29,583\nIncome Exempt u/s 10 |  | 23,29,580\n |  | 85,000\nDeduction u/s 10AA,35AD, 80H to 80RRB (except sec.80P) not claimed hence AMT not applicable.\nTax Due (Exemption Limit Rs. 300000) | 3,98,874\nHealth & Education Cess (HEC) @ 4.00% | 15,955\n | 4,14,829\nT.D.S./T.C.S | 5,45,298\n | -1,30,469\nRefundable (Round off u/s 288B) | 1,30,470\nT.D.S./T.C.S. From | \nNon-Salary (as per Annexure) | 5,40,937\nT.C.S. (as per Annexure) | 4,361\nS.No. | Particulars | Amount\n1 | 10(10D)-Sum received under a life insurance policy | 85000\n | Total | 85000\nDue Date for filing of Return October 31, 2024\nDetails of Depreciation Dipak Kumar Deka\n\nProprietor\nMa Dipak Kumar Daka\nPurabangla, Lehrkulan\nGolaghat, Asam, 7244"
+}

@@ -1,0 +1,773 @@
+{
+ "answer_key": "70151ec570bac35041b7f7038363dfcdd5a1c9b267abed38f0f166867998e001",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    148.32,
+    21.12,
+    425.76,
+    76.8
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "GUWAHATI INDUSTRIAL ART\nG.N.B. ROAD, NEAR GUWAHATI CLUB, GUWAHATI-781003 (ASSAM)\nPHONE Nos. +91 70021 07177, +91 98643 58658\ne-mail : gyindart@gmail.com"
+  },
+  {
+   "bbox": [
+    49.2,
+    100.08,
+    568.08,
+    121.68
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Job Name: Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL\nTownship"
+  },
+  {
+   "bbox": [
+    49.44,
+    124.8,
+    180.96,
+    137.52
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "NRL Tender No.:PUR1011207"
+  },
+  {
+   "bbox": [
+    420.24,
+    158.16,
+    495.36,
+    170.88
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Annexure 14.1"
+  },
+  {
+   "bbox": [
+    171.12,
+    175.2,
+    384.48,
+    190.56
+   ],
+   "id": "p005",
+   "label": "doc_title",
+   "order": 5,
+   "text": "BID SECURITY DECLARATION"
+  },
+  {
+   "bbox": [
+    14.64,
+    208.08,
+    30.96,
+    219.36
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "To,"
+  },
+  {
+   "bbox": [
+    14.64,
+    219.84,
+    99.84,
+    232.08
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "CGM (Commercial)"
+  },
+  {
+   "bbox": [
+    15.12,
+    232.56,
+    139.68,
+    245.04
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Numaligarh Refinery Limited"
+  },
+  {
+   "bbox": [
+    14.16,
+    246.24,
+    98.64,
+    258.0
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Numaligarh, Assam"
+  },
+  {
+   "bbox": [
+    188.16,
+    271.2,
+    366.72,
+    284.88
+   ],
+   "id": "p010",
+   "label": "paragraph_title",
+   "order": 10,
+   "text": "Subject: Bid Security Declaration"
+  },
+  {
+   "bbox": [
+    13.68,
+    311.04,
+    106.32,
+    324.24
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Dear Sir / Madam,"
+  },
+  {
+   "bbox": [
+    13.68,
+    324.72,
+    537.84,
+    378.72
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "After examining / reviewing provisions of above referred tender documents (including all corrigendum/Addenda), we M/s GUWAHATI INDUSTRIAL ART have submitted our Offer/ Bid no:GIA/NRL/2026-27/001\nWe, M/s GUWAHATI INDUSTRIAL ART hereby understand that, according to your conditions, we are submitting this Bid Security Declaration."
+  },
+  {
+   "bbox": [
+    13.92,
+    379.68,
+    537.6,
+    406.56
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "We understand that we will be put on holiday/ banning list (as per Holiday Listing Policy of Numaligarh Refinery Limited in this regard), if we are in breach of our obligation(s) as per following:"
+  },
+  {
+   "bbox": [
+    31.2,
+    407.04,
+    507.6,
+    419.76
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "1. We withdraw or amend our tender suo-moto after opening of bid & within the period of bid validity; or"
+  },
+  {
+   "bbox": [
+    30.96,
+    419.76,
+    485.52,
+    432.0
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "2. We impair or derogate from the tender in any respect within the period of validity of the tender; or"
+  },
+  {
+   "bbox": [
+    30.96,
+    432.0,
+    527.04,
+    457.2
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "3. We do not accept the 'arithmetical corrections' of our bid price during evaluation, as per provision of tender document; or"
+  },
+  {
+   "bbox": [
+    31.68,
+    457.2,
+    434.64,
+    470.16
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "4. We become successful bidder and fail to sign / accept the contract, if awarded to us; or"
+  },
+  {
+   "bbox": [
+    31.68,
+    470.4,
+    529.92,
+    494.88
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "5. We refuse or fail to furnish Contract Performance Security within the stipulated time as per tender / LOA or within the extended time allowed by NRL (if any); or"
+  },
+  {
+   "bbox": [
+    31.68,
+    495.12,
+    349.68,
+    507.6
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "6. We are found to have neglected / abandoned the LOA / contract; or"
+  },
+  {
+   "bbox": [
+    31.92,
+    507.12,
+    493.92,
+    520.32
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "7. We refuse or fail to execute the awarded Contract as per the terms and conditions of the Contract; or"
+  },
+  {
+   "bbox": [
+    32.4,
+    520.08,
+    546.72,
+    546.96
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "8. We are found to be having indulged in corrupt/fraudulent /collusive/coercive practice as per procedure; or"
+  },
+  {
+   "bbox": [
+    30.96,
+    547.2,
+    420.48,
+    561.12
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "9. We commit any breach of tender conditions during execution of the contract."
+  },
+  {
+   "bbox": [
+    12.72,
+    570.48,
+    534.48,
+    598.08
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "This declaration is valid till the validity of our offer and shall extend automatically if the bid validity date is extended from our side."
+  },
+  {
+   "bbox": [
+    12.96,
+    610.8,
+    304.32,
+    625.68
+   ],
+   "id": "p024",
+   "label": "paragraph_title",
+   "order": 24,
+   "text": "For & on behalf of M/s GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    15.12,
+    687.84,
+    185.76,
+    701.28
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "SURAJIT MAHANTA,PROPREITOR"
+  },
+  {
+   "bbox": [
+    13.68,
+    710.16,
+    186.0,
+    723.84
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    391.92,
+    662.16,
+    516.96,
+    676.8
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    415.92,
+    675.84,
+    494.16,
+    687.6
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": "G. N. B. Road"
+  },
+  {
+   "bbox": [
+    398.4,
+    686.88,
+    509.28,
+    709.92
+   ],
+   "id": "p029",
+   "label": "text",
+   "order": 29,
+   "text": "Near Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    300.72,
+    711.12,
+    550.8,
+    725.52
+   ],
+   "id": "p030",
+   "label": "text",
+   "order": 30,
+   "text": "(Signature of the authorised signatory stamp, date & place)"
+  },
+  {
+   "bbox": [
+    511.2,
+    31.68,
+    550.32,
+    80.64
+   ],
+   "id": "p031",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    438.48,
+    630.0,
+    485.52,
+    662.16
+   ],
+   "id": "p032",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3465,
+  "sha256": "19e584dbb70a97c50ddcd59b3e1b4b9c8a8d2e60e963b364f813ad18419aa8c8",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    148.32,
+    21.12,
+    425.76,
+    76.8
+   ],
+   "label": "doc_title",
+   "score": 0.379
+  },
+  {
+   "bbox": [
+    511.2,
+    31.68,
+    550.32,
+    80.64
+   ],
+   "label": "header_image",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    49.92,
+    100.32,
+    99.36,
+    112.32
+   ],
+   "label": "text",
+   "score": 0.363
+  },
+  {
+   "bbox": [
+    49.2,
+    100.08,
+    568.08,
+    121.68
+   ],
+   "label": "text",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    49.44,
+    124.8,
+    180.96,
+    137.52
+   ],
+   "label": "text",
+   "score": 0.858
+  },
+  {
+   "bbox": [
+    420.24,
+    158.16,
+    495.36,
+    170.88
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    171.12,
+    175.2,
+    384.48,
+    190.56
+   ],
+   "label": "doc_title",
+   "score": 0.788
+  },
+  {
+   "bbox": [
+    14.64,
+    208.08,
+    30.96,
+    219.36
+   ],
+   "label": "text",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    14.64,
+    219.84,
+    99.84,
+    232.08
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    15.12,
+    232.56,
+    139.68,
+    245.04
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    14.16,
+    246.24,
+    98.64,
+    258.0
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    188.16,
+    271.2,
+    366.72,
+    284.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    13.68,
+    311.04,
+    106.32,
+    324.24
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    13.68,
+    324.72,
+    537.84,
+    378.72
+   ],
+   "label": "text",
+   "score": 0.97
+  },
+  {
+   "bbox": [
+    13.92,
+    379.68,
+    537.6,
+    406.56
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    31.2,
+    407.04,
+    507.6,
+    419.76
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    30.96,
+    419.76,
+    485.52,
+    432.0
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    30.96,
+    432.0,
+    527.04,
+    457.2
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    31.68,
+    457.2,
+    434.64,
+    470.16
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    31.68,
+    470.4,
+    529.92,
+    494.88
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    31.68,
+    495.12,
+    349.68,
+    507.6
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    31.92,
+    507.12,
+    493.92,
+    520.32
+   ],
+   "label": "text",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    32.4,
+    520.08,
+    546.72,
+    546.96
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    30.96,
+    547.2,
+    420.48,
+    561.12
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    12.72,
+    570.48,
+    534.48,
+    598.08
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    12.96,
+    610.8,
+    304.32,
+    625.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    15.12,
+    687.84,
+    185.76,
+    701.28
+   ],
+   "label": "text",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    13.68,
+    710.16,
+    186.0,
+    723.84
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    438.48,
+    630.0,
+    485.52,
+    662.16
+   ],
+   "label": "image",
+   "score": 0.619
+  },
+  {
+   "bbox": [
+    391.92,
+    662.16,
+    516.96,
+    676.8
+   ],
+   "label": "text",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    415.92,
+    675.84,
+    494.16,
+    687.6
+   ],
+   "label": "text",
+   "score": 0.496
+  },
+  {
+   "bbox": [
+    398.88,
+    687.36,
+    509.28,
+    699.36
+   ],
+   "label": "text",
+   "score": 0.44
+  },
+  {
+   "bbox": [
+    398.4,
+    686.88,
+    509.28,
+    709.92
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    403.2,
+    698.4,
+    504.72,
+    710.4
+   ],
+   "label": "text",
+   "score": 0.492
+  },
+  {
+   "bbox": [
+    300.72,
+    711.12,
+    550.8,
+    725.52
+   ],
+   "label": "text",
+   "score": 0.812
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 27,
+ "page_id": "54a05e0e1699993a-p0027",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "GUWAHATI INDUSTRIAL ART\nG.N.B. ROAD, NEAR GUWAHATI CLUB, GUWAHATI-781003 (ASSAM)\nPHONE Nos. +91 70021 07177, +91 98643 58658\ne-mail : gyindart@gmail.com\nJob Name: Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL\nTownship\nNRL Tender No.:PUR1011207\nAnnexure 14.1\nBID SECURITY DECLARATION\nTo,\nCGM (Commercial)\nNumaligarh Refinery Limited\nNumaligarh, Assam\nSubject: Bid Security Declaration\nDear Sir / Madam,\nAfter examining / reviewing provisions of above referred tender documents (including all corrigendum/Addenda), we M/s GUWAHATI INDUSTRIAL ART have submitted our Offer/ Bid no:GIA/NRL/2026-27/001\nWe, M/s GUWAHATI INDUSTRIAL ART hereby understand that, according to your conditions, we are submitting this Bid Security Declaration.\nWe understand that we will be put on holiday/ banning list (as per Holiday Listing Policy of Numaligarh Refinery Limited in this regard), if we are in breach of our obligation(s) as per following:\n1. We withdraw or amend our tender suo-moto after opening of bid & within the period of bid validity; or\n2. We impair or derogate from the tender in any respect within the period of validity of the tender; or\n3. We do not accept the 'arithmetical corrections' of our bid price during evaluation, as per provision of tender document; or\n4. We become successful bidder and fail to sign / accept the contract, if awarded to us; or\n5. We refuse or fail to furnish Contract Performance Security within the stipulated time as per tender / LOA or within the extended time allowed by NRL (if any); or\n6. We are found to have neglected / abandoned the LOA / contract; or\n7. We refuse or fail to execute the awarded Contract as per the terms and conditions of the Contract; or\n8. We are found to be having indulged in corrupt/fraudulent /collusive/coercive practice as per procedure; or\n9. We commit any breach of tender conditions during execution of the contract.\nThis declaration is valid till the validity of our offer and shall extend automatically if the bid validity date is extended from our side.\nFor & on behalf of M/s GUWAHATI INDUSTRIAL ART\nSURAJIT MAHANTA,PROPREITOR\nM/S- GUWAHATI INDUSTRIAL ART\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n(Signature of the authorised signatory stamp, date & place)\n\n"
+}

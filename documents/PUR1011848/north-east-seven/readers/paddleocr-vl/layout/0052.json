@@ -1,0 +1,193 @@
+{
+ "answer_key": "23d7359be75585563d8860dc4a6fa6f871f4cdbcda674b05c4e0f4806029e8d4",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    296.78,
+    287.71,
+    325.33,
+    303.3
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(P/4)"
+  },
+  {
+   "bbox": [
+    369.24,
+    127.9,
+    495.43,
+    306.42
+   ],
+   "id": "p002",
+   "label": "display_formula",
+   "order": 2,
+   "text": " $$ \"\" $$ "
+  },
+  {
+   "bbox": [
+    158.11,
+    294.66,
+    478.16,
+    548.06
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "4. The party hereto covenant with each other that the Continuing Partner shall pay and satisfy or cause to be paid and satisfied all debts and liabilities of the Partnership on the date of the retirement of the Retiring Partner and the Retiring Partner shall have no responsibility and liability of paying and satisfying the Liabilities of any sort of the Partnership Business on the day of their retirement except that the payment of Income Tax by the Retiring partner on account of any Income accruing to them respectively from the Partnership till the date of their retirement shall be paid and discharged by the Retiring Partner only to whomever it may belong and the Continuing Partner shall not be responsible for the same."
+  },
+  {
+   "bbox": [
+    146.59,
+    537.74,
+    467.36,
+    668.51
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "5. That, the Retiring Partner verbally retired on 31.07.2023 and the Retiring Partner will be not held responsible for any dues or disputes or any sort of correspondence or communication happens within the said firm or with the vendor or contractors or labour or any issues or cause from or the said firm or remaining continuing partners."
+  },
+  {
+   "bbox": [
+    143.71,
+    658.67,
+    463.52,
+    747.22
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "6. The Retiring Partner hereby agrees and undertaken to sign, execute and do all such things as the Continuing Partner shall reasonably require for completely and effectively carrying out this Deed of Retirement."
+  },
+  {
+   "bbox": [
+    507.91,
+    37.43,
+    543.42,
+    53.75
+   ],
+   "id": "p006",
+   "label": "number",
+   "order": null,
+   "text": "125"
+  },
+  {
+   "bbox": [
+    401.86,
+    750.34,
+    458.49,
+    767.37
+   ],
+   "id": "p007",
+   "label": "footer",
+   "order": null,
+   "text": "Contd...P/5"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "77eb4bac3f80e572052caa3b80796582a483de85ea0353d6a5dc90eba9ee01b1",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    507.91,
+    37.43,
+    543.42,
+    53.75
+   ],
+   "label": "number",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    296.78,
+    287.71,
+    325.33,
+    303.3
+   ],
+   "label": "text",
+   "score": 0.493
+  },
+  {
+   "bbox": [
+    369.24,
+    127.9,
+    495.43,
+    306.42
+   ],
+   "label": "display_formula",
+   "score": 0.68
+  },
+  {
+   "bbox": [
+    158.11,
+    294.66,
+    478.16,
+    548.06
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    146.59,
+    537.74,
+    467.36,
+    668.51
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    143.71,
+    658.67,
+    463.52,
+    747.22
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    401.86,
+    750.34,
+    458.49,
+    767.37
+   ],
+   "label": "footer",
+   "score": 0.875
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 52,
+ "page_id": "0c73f69a697c5f2a-p0052",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "(P/4)\n $$ \"\" $$ \n4. The party hereto covenant with each other that the Continuing Partner shall pay and satisfy or cause to be paid and satisfied all debts and liabilities of the Partnership on the date of the retirement of the Retiring Partner and the Retiring Partner shall have no responsibility and liability of paying and satisfying the Liabilities of any sort of the Partnership Business on the day of their retirement except that the payment of Income Tax by the Retiring partner on account of any Income accruing to them respectively from the Partnership till the date of their retirement shall be paid and discharged by the Retiring Partner only to whomever it may belong and the Continuing Partner shall not be responsible for the same.\n5. That, the Retiring Partner verbally retired on 31.07.2023 and the Retiring Partner will be not held responsible for any dues or disputes or any sort of correspondence or communication happens within the said firm or with the vendor or contractors or labour or any issues or cause from or the said firm or remaining continuing partners.\n6. The Retiring Partner hereby agrees and undertaken to sign, execute and do all such things as the Continuing Partner shall reasonably require for completely and effectively carrying out this Deed of Retirement.\n125\nContd...P/5"
+}

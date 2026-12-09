@@ -1,0 +1,1584 @@
+{
+ "answer_key": "089383ab4cf7003aecd6950b568505afe0df8c9c6ab5fce12dee2af9e23fa4fb",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    70.3,
+    47.51,
+    100.29,
+    59.75
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Total"
+  },
+  {
+   "bbox": [
+    40.07,
+    59.99,
+    264.39,
+    77.51
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Due Date for filing of Return October 31, 2023"
+  },
+  {
+   "bbox": [
+    42.23,
+    21.84,
+    515.59,
+    43.19
+   ],
+   "id": "p003",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G Code : DIPAKDE"
+  },
+  {
+   "bbox": [
+    38.39,
+    88.3,
+    237.52,
+    102.22
+   ],
+   "id": "p004",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of Depreciation Dipak Kumar Deka"
+  },
+  {
+   "bbox": [
+    35.51,
+    101.26,
+    557.33,
+    189.08
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Rate | Opening | More Than 180 Days | Less Than 180 Days | Total | Sales | Sales Less Than 180 days | Balance | Depreciation (Short Gain) | WDV Closing\nMOTOR CAR | 15% | 91972 | 0 | 1875000 | 1966972 | 0 | 0 | 1966972 | 154421 | 1812551\nComputer | 40% | 39 | 0 | 0 | 39 | 0 | 0 | 39 | 16 | 23\nPLANT AND MACHINARY | 15% | 4573203 | 2933877 | 0 | 7507080 | 0 | 0 | 7507080 | 1125062 | 6381018\nTotal |  | 4685214 | 2933877 | 1875000 | 9474091 | 0 | 0 | 9474091 | 1280499 | 8193592"
+  },
+  {
+   "bbox": [
+    37.67,
+    227.96,
+    145.39,
+    240.19
+   ],
+   "id": "p006",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bank Account Detail"
+  },
+  {
+   "bbox": [
+    35.27,
+    240.19,
+    557.57,
+    334.26
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "S. No. | Bank | Address | Account No | MICR NO | IFSC Code | Type\n1 | HDFC Bank Ltd |  | 1646202000199 |  | HDFC0001646 | Current\n2 | HDFC Bank Ltd |  | 16461000015854 |  | HDFC0001646 | Saving\n3 | HDFC Bank Ltd |  | 50100026974078 |  | HDFC0001646 | Saving\n4 | HDFC Bank Ltd |  | 50100237764982 |  | HDFC0001646 | Saving\n5 | State Bank of India |  | 11288856369 |  | SBIN0005377 | Saving(Primary)\n6 | United Bank of India |  | 21010834724 |  | UTBIOGLG329 | Saving\n7 | HDFC Bank Ltd |  | 50200004074592 |  | HDFC0001646 | Cash Credit"
+  },
+  {
+   "bbox": [
+    38.87,
+    348.89,
+    145.63,
+    360.41
+   ],
+   "id": "p008",
+   "label": "figure_title",
+   "order": null,
+   "text": "GST Turnover Detail"
+  },
+  {
+   "bbox": [
+    38.15,
+    359.93,
+    487.04,
+    409.6
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "S.NO. | GSTIN | Turnover\n1 | 18AGFPD5109G2ZP | 32565415\n | TOTAL | 32565415"
+  },
+  {
+   "bbox": [
+    38.87,
+    423.28,
+    192.42,
+    436.0
+   ],
+   "id": "p010",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of Interest From Bank"
+  },
+  {
+   "bbox": [
+    38.15,
+    438.4,
+    490.16,
+    524.54
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "S.NO. | PARTICULARS | AMOUNT\n1 | PUNJAB NATIONAL BANK | 12971\n2 | STATE BANK OF INDIA | 6577\n3 | HDFC BANK LIMITED | 2680\n | TOTAL | 22228"
+  },
+  {
+   "bbox": [
+    39.35,
+    526.7,
+    183.54,
+    539.18
+   ],
+   "id": "p012",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of Interest on F.D.R."
+  },
+  {
+   "bbox": [
+    40.31,
+    542.78,
+    491.59,
+    589.81
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "S.NO. | PARTICULARS | AMOUNT\n1 | HDFC BANK LIMITED | 615239\n | TOTAL | 615239"
+  },
+  {
+   "bbox": [
+    39.35,
+    598.69,
+    307.82,
+    612.12
+   ],
+   "id": "p014",
+   "label": "figure_title",
+   "order": null,
+   "text": "Details of T.D.S. on Non-Salary(26 AS Import Date:30 Jun 2023)"
+  },
+  {
+   "bbox": [
+    33.35,
+    609.48,
+    567.17,
+    761.14
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "S.No | Name of the Deductor | Tax deduction A/C No. of the deductor | Total Tax deducted | Amount out of (4) claimed for this year | Section\n1 | HDFC BANK LIMITED | MUMH03189E | 4362 | 4362 | 194A\n2 | HDFC BANK LIMITED | MUMH03189E | 3302 | 3302 | 194A\n3 | HDFC BANK LIMITED | MUMH03189E | 5193 | 5193 | 194A\n4 | HDFC BANK LIMITED | MUMH03189E | 2349 | 2349 | 194A\n5 | HDFC BANK LIMITED | MUMH03189E | 2797 | 2797 | 194A\n6 | HDFC BANK LIMITED | MUMH03189E | 5127 | 5127 | 194A\n7 | HDFC BANK LIMITED | MUMH03189E | 1007 | 1007 | 194A\n8 | HDFC BANK LIMITED | MUMH03189E | 4000 | 4000 | 194NF\n9 | HDFC BANK LIMITED | MUMH03189E | 3444 | 3444 | 194A\n10 | HDFC BANK LIMITED | MUMH03189E | 1986 | 1986 | 194A"
+  },
+  {
+   "bbox": [
+    383.63,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "id": "p016",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "9f8ad57daed151a17f763f720a0598da031adae2ab45200ef1d6cab49b349aac",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    42.23,
+    21.84,
+    515.59,
+    43.19
+   ],
+   "label": "header",
+   "score": 0.653
+  },
+  {
+   "bbox": [
+    70.3,
+    47.51,
+    100.29,
+    59.75
+   ],
+   "label": "paragraph_title",
+   "score": 0.811
+  },
+  {
+   "bbox": [
+    40.07,
+    59.99,
+    264.39,
+    77.51
+   ],
+   "label": "text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    38.39,
+    88.3,
+    237.52,
+    102.22
+   ],
+   "label": "figure_title",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    35.51,
+    101.26,
+    557.33,
+    189.08
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    37.67,
+    227.96,
+    145.39,
+    240.19
+   ],
+   "label": "figure_title",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    35.27,
+    240.19,
+    557.57,
+    334.26
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    38.87,
+    348.89,
+    145.63,
+    360.41
+   ],
+   "label": "figure_title",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    38.15,
+    359.93,
+    487.04,
+    409.6
+   ],
+   "label": "table",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    38.87,
+    423.28,
+    192.42,
+    436.0
+   ],
+   "label": "figure_title",
+   "score": 0.814
+  },
+  {
+   "bbox": [
+    38.15,
+    438.4,
+    490.16,
+    524.54
+   ],
+   "label": "table",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    39.35,
+    526.7,
+    183.54,
+    539.18
+   ],
+   "label": "figure_title",
+   "score": 0.7
+  },
+  {
+   "bbox": [
+    40.31,
+    542.78,
+    491.59,
+    589.81
+   ],
+   "label": "table",
+   "score": 0.789
+  },
+  {
+   "bbox": [
+    39.35,
+    598.69,
+    307.82,
+    612.12
+   ],
+   "label": "figure_title",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    33.35,
+    609.48,
+    567.17,
+    761.14
+   ],
+   "label": "table",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    383.63,
+    820.64,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.8
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 10,
+ "page_id": "85999b0380b67fee-p0010",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    35.51,
+    101.26,
+    557.33,
+    189.08
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Particulars</td><td>Rate</td><td>Opening</td><td>More Than 180 Days</td><td>Less Than 180 Days</td><td>Total</td><td>Sales</td><td>Sales Less Than 180 days</td><td>Balance</td><td>Depreciation (Short Gain)</td><td>WDV Closing</td></tr><tr><td>MOTOR CAR</td><td>15%</td><td>91972</td><td>0</td><td>1875000</td><td>1966972</td><td>0</td><td>0</td><td>1966972</td><td>154421</td><td>1812551</td></tr><tr><td>Computer</td><td>40%</td><td>39</td><td>0</td><td>0</td><td>39</td><td>0</td><td>0</td><td>39</td><td>16</td><td>23</td></tr><tr><td>PLANT AND MACHINARY</td><td>15%</td><td>4573203</td><td>2933877</td><td>0</td><td>7507080</td><td>0</td><td>0</td><td>7507080</td><td>1125062</td><td>6381018</td></tr><tr><td>Total</td><td></td><td>4685214</td><td>2933877</td><td>1875000</td><td>9474091</td><td>0</td><td>0</td><td>9474091</td><td>1280499</td><td>8193592</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Opening"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "More Than 180 Days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less Than 180 Days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sales"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sales Less Than 180 days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Balance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation (Short Gain)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WDV Closing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MOTOR CAR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "91972"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1875000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1966972"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1966972"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "154421"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1812551"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Computer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PLANT AND MACHINARY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4573203"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2933877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7507080"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7507080"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1125062"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6381018"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4685214"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2933877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1875000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9474091"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9474091"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1280499"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8193592"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    35.27,
+    240.19,
+    557.57,
+    334.26
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>S. No.</td><td>Bank</td><td>Address</td><td>Account No</td><td>MICR NO</td><td>IFSC Code</td><td>Type</td></tr><tr><td>1</td><td>HDFC Bank Ltd</td><td></td><td>1646202000199</td><td></td><td>HDFC0001646</td><td>Current</td></tr><tr><td>2</td><td>HDFC Bank Ltd</td><td></td><td>16461000015854</td><td></td><td>HDFC0001646</td><td>Saving</td></tr><tr><td>3</td><td>HDFC Bank Ltd</td><td></td><td>50100026974078</td><td></td><td>HDFC0001646</td><td>Saving</td></tr><tr><td>4</td><td>HDFC Bank Ltd</td><td></td><td>50100237764982</td><td></td><td>HDFC0001646</td><td>Saving</td></tr><tr><td>5</td><td>State Bank of India</td><td></td><td>11288856369</td><td></td><td>SBIN0005377</td><td>Saving(Primary)</td></tr><tr><td>6</td><td>United Bank of India</td><td></td><td>21010834724</td><td></td><td>UTBIOGLG329</td><td>Saving</td></tr><tr><td>7</td><td>HDFC Bank Ltd</td><td></td><td>50200004074592</td><td></td><td>HDFC0001646</td><td>Cash Credit</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Account No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MICR NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IFSC Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1646202000199"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Current"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16461000015854"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50100026974078"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50100237764982"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State Bank of India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11288856369"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBIN0005377"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving(Primary)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "United Bank of India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21010834724"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UTBIOGLG329"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Saving"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC Bank Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50200004074592"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC0001646"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash Credit"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    38.15,
+    359.93,
+    487.04,
+    409.6
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>S.NO.</td><td>GSTIN</td><td>Turnover</td></tr><tr><td>1</td><td>18AGFPD5109G2ZP</td><td>32565415</td></tr><tr><td></td><td>TOTAL</td><td>32565415</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.NO."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Turnover"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18AGFPD5109G2ZP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32565415"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32565415"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    38.15,
+    438.4,
+    490.16,
+    524.54
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>S.NO.</td><td>PARTICULARS</td><td>AMOUNT</td></tr><tr><td>1</td><td>PUNJAB NATIONAL BANK</td><td>12971</td></tr><tr><td>2</td><td>STATE BANK OF INDIA</td><td>6577</td></tr><tr><td>3</td><td>HDFC BANK LIMITED</td><td>2680</td></tr><tr><td></td><td>TOTAL</td><td>22228</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.NO."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PUNJAB NATIONAL BANK"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12971"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "STATE BANK OF INDIA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6577"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2680"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22228"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    40.31,
+    542.78,
+    491.59,
+    589.81
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>S.NO.</td><td>PARTICULARS</td><td>AMOUNT</td></tr><tr><td>1</td><td>HDFC BANK LIMITED</td><td>615239</td></tr><tr><td></td><td>TOTAL</td><td>615239</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.NO."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "615239"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "615239"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    33.35,
+    609.48,
+    567.17,
+    761.14
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>S.No</td><td>Name of the Deductor</td><td>Tax deduction A/C No. of the deductor</td><td>Total Tax deducted</td><td>Amount out of (4) claimed for this year</td><td>Section</td></tr><tr><td>1</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>4362</td><td>4362</td><td>194A</td></tr><tr><td>2</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>3302</td><td>3302</td><td>194A</td></tr><tr><td>3</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>5193</td><td>5193</td><td>194A</td></tr><tr><td>4</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>2349</td><td>2349</td><td>194A</td></tr><tr><td>5</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>2797</td><td>2797</td><td>194A</td></tr><tr><td>6</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>5127</td><td>5127</td><td>194A</td></tr><tr><td>7</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>1007</td><td>1007</td><td>194A</td></tr><tr><td>8</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>4000</td><td>4000</td><td>194NF</td></tr><tr><td>9</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>3444</td><td>3444</td><td>194A</td></tr><tr><td>10</td><td>HDFC BANK LIMITED</td><td>MUMH03189E</td><td>1986</td><td>1986</td><td>194A</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Deductor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax deduction A/C No. of the deductor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Tax deducted"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount out of (4) claimed for this year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Section"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4362"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4362"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3302"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3302"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5193"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5193"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2349"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2349"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2797"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2797"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5127"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5127"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1007"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1007"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194NF"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3444"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3444"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC BANK LIMITED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MUMH03189E"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1986"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1986"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "194A"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Total\nDue Date for filing of Return October 31, 2023\nNAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G Code : DIPAKDE\nDetails of Depreciation Dipak Kumar Deka\nParticulars | Rate | Opening | More Than 180 Days | Less Than 180 Days | Total | Sales | Sales Less Than 180 days | Balance | Depreciation (Short Gain) | WDV Closing\nMOTOR CAR | 15% | 91972 | 0 | 1875000 | 1966972 | 0 | 0 | 1966972 | 154421 | 1812551\nComputer | 40% | 39 | 0 | 0 | 39 | 0 | 0 | 39 | 16 | 23\nPLANT AND MACHINARY | 15% | 4573203 | 2933877 | 0 | 7507080 | 0 | 0 | 7507080 | 1125062 | 6381018\nTotal |  | 4685214 | 2933877 | 1875000 | 9474091 | 0 | 0 | 9474091 | 1280499 | 8193592\nBank Account Detail\nS. No. | Bank | Address | Account No | MICR NO | IFSC Code | Type\n1 | HDFC Bank Ltd |  | 1646202000199 |  | HDFC0001646 | Current\n2 | HDFC Bank Ltd |  | 16461000015854 |  | HDFC0001646 | Saving\n3 | HDFC Bank Ltd |  | 50100026974078 |  | HDFC0001646 | Saving\n4 | HDFC Bank Ltd |  | 50100237764982 |  | HDFC0001646 | Saving\n5 | State Bank of India |  | 11288856369 |  | SBIN0005377 | Saving(Primary)\n6 | United Bank of India |  | 21010834724 |  | UTBIOGLG329 | Saving\n7 | HDFC Bank Ltd |  | 50200004074592 |  | HDFC0001646 | Cash Credit\nGST Turnover Detail\nS.NO. | GSTIN | Turnover\n1 | 18AGFPD5109G2ZP | 32565415\n | TOTAL | 32565415\nDetails of Interest From Bank\nS.NO. | PARTICULARS | AMOUNT\n1 | PUNJAB NATIONAL BANK | 12971\n2 | STATE BANK OF INDIA | 6577\n3 | HDFC BANK LIMITED | 2680\n | TOTAL | 22228\nDetails of Interest on F.D.R.\nS.NO. | PARTICULARS | AMOUNT\n1 | HDFC BANK LIMITED | 615239\n | TOTAL | 615239\nDetails of T.D.S. on Non-Salary(26 AS Import Date:30 Jun 2023)\nS.No | Name of the Deductor | Tax deduction A/C No. of the deductor | Total Tax deducted | Amount out of (4) claimed for this year | Section\n1 | HDFC BANK LIMITED | MUMH03189E | 4362 | 4362 | 194A\n2 | HDFC BANK LIMITED | MUMH03189E | 3302 | 3302 | 194A\n3 | HDFC BANK LIMITED | MUMH03189E | 5193 | 5193 | 194A\n4 | HDFC BANK LIMITED | MUMH03189E | 2349 | 2349 | 194A\n5 | HDFC BANK LIMITED | MUMH03189E | 2797 | 2797 | 194A\n6 | HDFC BANK LIMITED | MUMH03189E | 5127 | 5127 | 194A\n7 | HDFC BANK LIMITED | MUMH03189E | 1007 | 1007 | 194A\n8 | HDFC BANK LIMITED | MUMH03189E | 4000 | 4000 | 194NF\n9 | HDFC BANK LIMITED | MUMH03189E | 3444 | 3444 | 194A\n10 | HDFC BANK LIMITED | MUMH03189E | 1986 | 1986 | 194A\nScanned with CamScanner"
+}

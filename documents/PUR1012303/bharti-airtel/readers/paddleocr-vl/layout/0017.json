@@ -1,0 +1,454 @@
+{
+ "answer_key": "b90810dd67c76166be6ab9a0db6b52a9dcaa297d1c833c2fe5965f7744f7c1fd",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    37.67,
+    56.39,
+    530.94,
+    102.94
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of quoted prices which would be determined by the buyer based on its own assessment of reasonableness and based on competitive prices received in Bid / RA process."
+  },
+  {
+   "bbox": [
+    37.43,
+    114.22,
+    335.65,
+    127.66
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "एक्सेल में अपलोड किए जाने की आवश्यकता /Excel Upload Required :"
+  },
+  {
+   "bbox": [
+    37.91,
+    139.17,
+    222.41,
+    152.37
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Price break up sheet - 1778753180.xlsx"
+  },
+  {
+   "bbox": [
+    37.43,
+    163.41,
+    362.28,
+    177.09
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "अतिरिक्त योग्यता /आवश्यक डेटा/Additional Qualification/Data Required"
+  },
+  {
+   "bbox": [
+    38.15,
+    188.36,
+    251.68,
+    201.8
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Detailed Scope of Service: 1778753256.pdf"
+  },
+  {
+   "bbox": [
+    37.43,
+    209.96,
+    527.1,
+    263.23
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Internet Bandwidth And Replication Service - Internet Leased Line; Government Service Provider, Private Service Provider; Class A; National Long Distance (NLD); Procurement Of 1 Gbps ILL At Numaligarh Data Center For 60 Months Item No 10 Internet Leas.. (1)"
+  },
+  {
+   "bbox": [
+    37.43,
+    273.55,
+    242.56,
+    287.47
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "तकनीकी विशिष्टियाँ /Technical Specifications"
+  },
+  {
+   "bbox": [
+    40.31,
+    297.06,
+    553.97,
+    761.62
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "विवरण/Specification | मूल्य/Values\nकोर / Core\nType of Service | Internet Leased Line\nTypes of Service providers | Government Service provider, Private Service provider\nLicense of Internet lease line (ILL) | Class A\nLicense of Lease Line (LL/PP) | National long Distance (NLD)\nBandwidth Capacity ( In Mbps) | Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leased Link (1Gbps) 1Gbps Internet Bandwidth at NRL Numaligarh Data Center\nDDOS with Internet Lease line Services | NO\nLatency within India | Less than 60 ms\nLatency outside India | Less than 180 ms\nPacket Drop ( In percentage ) | less than 1\nType of Media | Fibre\nLink Type( Manageability) | Managed\nStatic IP required ( For ILL) | 64\nRouter/ Networking Accessories | Provided by Seller\nएडऑन /Addon(s)"
+  },
+  {
+   "bbox": [
+    346.92,
+    775.05,
+    414.82,
+    823.28
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    550.85,
+    812.25,
+    566.69,
+    820.4
+   ],
+   "id": "p010",
+   "label": "number",
+   "order": null,
+   "text": "4 / 8"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "22e62d76d0c60ad50852033c8b2cc8f294e16be4914c2d2a95e01caadd986d7e",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    37.67,
+    56.39,
+    530.94,
+    102.94
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    37.43,
+    114.22,
+    335.65,
+    127.66
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    37.91,
+    139.17,
+    222.41,
+    152.37
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    37.43,
+    163.41,
+    362.28,
+    177.09
+   ],
+   "label": "text",
+   "score": 0.926
+  },
+  {
+   "bbox": [
+    38.15,
+    188.36,
+    251.68,
+    201.8
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    37.43,
+    209.96,
+    527.1,
+    263.23
+   ],
+   "label": "text",
+   "score": 0.939
+  },
+  {
+   "bbox": [
+    37.43,
+    273.55,
+    242.56,
+    287.47
+   ],
+   "label": "text",
+   "score": 0.795
+  },
+  {
+   "bbox": [
+    40.31,
+    297.06,
+    553.97,
+    761.62
+   ],
+   "label": "table",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    346.92,
+    775.05,
+    414.82,
+    823.28
+   ],
+   "label": "footer_image",
+   "score": 0.694
+  },
+  {
+   "bbox": [
+    550.85,
+    812.25,
+    566.69,
+    820.4
+   ],
+   "label": "number",
+   "score": 0.953
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 17,
+ "page_id": "c5fbca510b61714a-p0017",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    40.31,
+    297.06,
+    553.97,
+    761.62
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>विवरण/Specification</td><td>मूल्य/Values</td></tr><tr><td colspan=\"2\">कोर / Core</td></tr><tr><td>Type of Service</td><td>Internet Leased Line</td></tr><tr><td>Types of Service providers</td><td>Government Service provider, Private Service provider</td></tr><tr><td>License of Internet lease line (ILL)</td><td>Class A</td></tr><tr><td>License of Lease Line (LL/PP)</td><td>National long Distance (NLD)</td></tr><tr><td>Bandwidth Capacity ( In Mbps)</td><td>Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leased Link (1Gbps) 1Gbps Internet Bandwidth at NRL Numaligarh Data Center</td></tr><tr><td>DDOS with Internet Lease line Services</td><td>NO</td></tr><tr><td>Latency within India</td><td>Less than 60 ms</td></tr><tr><td>Latency outside India</td><td>Less than 180 ms</td></tr><tr><td>Packet Drop ( In percentage )</td><td>less than 1</td></tr><tr><td>Type of Media</td><td>Fibre</td></tr><tr><td>Link Type( Manageability)</td><td>Managed</td></tr><tr><td>Static IP required ( For ILL)</td><td>64</td></tr><tr><td>Router/ Networking Accessories</td><td>Provided by Seller</td></tr><tr><td colspan=\"2\">एडऑन /Addon(s)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "विवरण/Specification"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्य/Values"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "कोर / Core"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Service"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Internet Leased Line"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Types of Service providers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Government Service provider, Private Service provider"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "License of Internet lease line (ILL)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Class A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "License of Lease Line (LL/PP)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "National long Distance (NLD)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bandwidth Capacity ( In Mbps)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leased Link (1Gbps) 1Gbps Internet Bandwidth at NRL Numaligarh Data Center"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DDOS with Internet Lease line Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Latency within India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less than 60 ms"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Latency outside India"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less than 180 ms"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Packet Drop ( In percentage )"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "less than 1"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Media"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fibre"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Link Type( Manageability)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Managed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Static IP required ( For ILL)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Router/ Networking Accessories"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provided by Seller"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "एडऑन /Addon(s)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of quoted prices which would be determined by the buyer based on its own assessment of reasonableness and based on competitive prices received in Bid / RA process.\nएक्सेल में अपलोड किए जाने की आवश्यकता /Excel Upload Required :\nPrice break up sheet - 1778753180.xlsx\nअतिरिक्त योग्यता /आवश्यक डेटा/Additional Qualification/Data Required\nDetailed Scope of Service: 1778753256.pdf\nInternet Bandwidth And Replication Service - Internet Leased Line; Government Service Provider, Private Service Provider; Class A; National Long Distance (NLD); Procurement Of 1 Gbps ILL At Numaligarh Data Center For 60 Months Item No 10 Internet Leas.. (1)\nतकनीकी विशिष्टियाँ /Technical Specifications\nविवरण/Specification | मूल्य/Values\nकोर / Core\nType of Service | Internet Leased Line\nTypes of Service providers | Government Service provider, Private Service provider\nLicense of Internet lease line (ILL) | Class A\nLicense of Lease Line (LL/PP) | National long Distance (NLD)\nBandwidth Capacity ( In Mbps) | Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months Item no 10 Internet Leased Link (1Gbps) 1Gbps Internet Bandwidth at NRL Numaligarh Data Center\nDDOS with Internet Lease line Services | NO\nLatency within India | Less than 60 ms\nLatency outside India | Less than 180 ms\nPacket Drop ( In percentage ) | less than 1\nType of Media | Fibre\nLink Type( Manageability) | Managed\nStatic IP required ( For ILL) | 64\nRouter/ Networking Accessories | Provided by Seller\nएडऑन /Addon(s)\n\n4 / 8"
+}

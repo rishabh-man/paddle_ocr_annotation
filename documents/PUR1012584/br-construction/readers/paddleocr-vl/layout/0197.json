@@ -1,0 +1,907 @@
+{
+ "answer_key": "e30381a60c2c0c4d7518c9935640bcb3a7557459a3508487cb06b43591d1a2a0",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    156.72,
+    48.72,
+    429.12,
+    64.8
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Applicable Govt. guidelines on PPP-MII Order, 2017"
+  },
+  {
+   "bbox": [
+    158.64,
+    65.76,
+    385.2,
+    116.64
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "File No: FP-20013/2/2017-FP-PNG-Part (4) (E-41432)\nGovernment of India\nMinistry of Petroleum and Natural Gas\n(Flagship Programme Cell)"
+  },
+  {
+   "bbox": [
+    272.64,
+    118.8,
+    298.32,
+    126.72
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "* * * *"
+  },
+  {
+   "bbox": [
+    423.84,
+    129.84,
+    538.08,
+    142.08
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Shastri Bhawan, New Delhi"
+  },
+  {
+   "bbox": [
+    446.4,
+    142.8,
+    539.04,
+    154.08
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Dated 26th April, 2022"
+  },
+  {
+   "bbox": [
+    50.16,
+    155.28,
+    65.04,
+    166.32
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "To,"
+  },
+  {
+   "bbox": [
+    65.52,
+    175.92,
+    154.08,
+    187.68
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "1. Chairman, IOCL"
+  },
+  {
+   "bbox": [
+    65.04,
+    189.84,
+    348.72,
+    202.08
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "2. C&MD, BPCL/ HPCL/ ONGC/ OIL/ GAIL/ EIL/ Balmer Lawrie"
+  },
+  {
+   "bbox": [
+    65.04,
+    202.32,
+    304.32,
+    213.36
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "3. Managing Director, MRPL/NRL/CPCL// BCPL/ OVL"
+  },
+  {
+   "bbox": [
+    65.28,
+    214.32,
+    129.36,
+    224.88
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "4. DG, DGH"
+  },
+  {
+   "bbox": [
+    65.76,
+    226.08,
+    132.72,
+    237.12
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "5. DG, PPAC"
+  },
+  {
+   "bbox": [
+    65.76,
+    237.36,
+    153.36,
+    248.88
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "6. Secretary, OIDB"
+  },
+  {
+   "bbox": [
+    65.52,
+    250.8,
+    131.04,
+    262.08
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "7. ED,PCRA"
+  },
+  {
+   "bbox": [
+    65.52,
+    264.72,
+    130.08,
+    275.76
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "8. ED, OISD"
+  },
+  {
+   "bbox": [
+    65.04,
+    277.44,
+    125.04,
+    288.96
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "9. ED, CHT"
+  },
+  {
+   "bbox": [
+    66.24,
+    289.92,
+    154.8,
+    301.44
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "10. Director, RGIPT"
+  },
+  {
+   "bbox": [
+    66.96,
+    301.68,
+    162.96,
+    313.2
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "11. Secretary, PNGRB"
+  },
+  {
+   "bbox": [
+    66.48,
+    313.44,
+    168.24,
+    324.96
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "12. CEO & MD, ISPRL"
+  },
+  {
+   "bbox": [
+    49.92,
+    331.92,
+    410.4,
+    344.64
+   ],
+   "id": "p019",
+   "label": "paragraph_title",
+   "order": 19,
+   "text": "Sub: Public Procurement (Preference to Make in India) (PPP-Mil) Order, 2017-reg."
+  },
+  {
+   "bbox": [
+    50.4,
+    349.92,
+    101.28,
+    362.16
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "Sir/Madam,"
+  },
+  {
+   "bbox": [
+    49.92,
+    370.56,
+    524.16,
+    450.0
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "I am directed to refer to this Ministry's letter of even number dated 23.02.2022 regarding Policy to Provide Purchase Preference (linked with local content) (PP-LC) in all Public Sector Undertakings under the Ministry of Petroleum and Natural Gas (MoP&NG) and to say that Public Procurement (Preference to Make in India) Order, 2017 issued by DPIIT and as amended time to time shall be applicable to all the Public Sector Undertakings and their wholly owned subsidiaries under MoP&NG; Joint Ventures that have 51% or more equity by one or more Public Sector Undertakings under MoP&NG; attached and subordinate offices of MoPNG w.e.f. 01.04.2022."
+  },
+  {
+   "bbox": [
+    50.64,
+    458.4,
+    522.96,
+    482.16
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "2. Moreover, as per para 14 of the PPP-MIT Order, the following modifications in the order shall be applicable on the procuring entities under this Ministry:"
+  },
+  {
+   "bbox": [
+    67.68,
+    489.6,
+    490.08,
+    501.84
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "a. Limit for exemption of small purchase under para 4 of the PPP-MII Order, 2017 shall be Rs. 1 crore."
+  },
+  {
+   "bbox": [
+    69.12,
+    506.4,
+    525.84,
+    541.92
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "b. Local value addition through services such as transportation, insurance, installation, commissioning, training and after sales services support like AMC/ CMC etc. shall continue to be considered in local content calculation."
+  },
+  {
+   "bbox": [
+    67.92,
+    546.24,
+    523.68,
+    569.52
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "c. HP-HT operations in upstream oil and gas business activities shall be exempted from applicability of the Order."
+  },
+  {
+   "bbox": [
+    55.2,
+    576.96,
+    383.04,
+    588.96
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "3. This issues with the approval of Hon'ble Minister, Petroleum and Natural Gas."
+  },
+  {
+   "bbox": [
+    472.8,
+    609.36,
+    530.16,
+    619.68
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "(Santanu Dhar)\nUnder Secretary to the Govt. of India"
+  },
+  {
+   "bbox": [
+    394.8,
+    618.0,
+    530.88,
+    630.0
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": ""
+  },
+  {
+   "bbox": [
+    456.0,
+    629.52,
+    530.64,
+    640.08
+   ],
+   "id": "p029",
+   "label": "text",
+   "order": 29,
+   "text": "Tel.: 011-23388652"
+  },
+  {
+   "bbox": [
+    49.44,
+    656.88,
+    85.2,
+    668.64
+   ],
+   "id": "p030",
+   "label": "text",
+   "order": 30,
+   "text": "Copy to:"
+  },
+  {
+   "bbox": [
+    65.04,
+    676.08,
+    165.36,
+    687.36
+   ],
+   "id": "p031",
+   "label": "text",
+   "order": 31,
+   "text": "a. PS to Minister, PNG"
+  },
+  {
+   "bbox": [
+    64.32,
+    688.32,
+    325.92,
+    700.08
+   ],
+   "id": "p032",
+   "label": "text",
+   "order": 32,
+   "text": "b. PPS/PS to Secretary/ AS&FA/ Sr. Economic Advisor, MoPNG"
+  },
+  {
+   "bbox": [
+    64.32,
+    701.04,
+    431.28,
+    712.8
+   ],
+   "id": "p033",
+   "label": "text",
+   "order": 33,
+   "text": "c. PPS/ PS to AS (E)/ JS(R)/ JS (M& GP)/ OSD (IC)/ JS (G)/ JS (IFD)/ DDG (ED), MoPNG"
+  },
+  {
+   "bbox": [
+    64.32,
+    712.8,
+    510.0,
+    725.52
+   ],
+   "id": "p034",
+   "label": "text",
+   "order": 34,
+   "text": "d. PPS/PS to Dir.(BR)/Dir.(E-II)/Dir.(E-I)/DS(GP)/DS(Mkt.)/DS(LPG)/DS(Admn.)/DS(RTI)/ DS (Gen) MoPNG"
+  },
+  {
+   "bbox": [
+    51.36,
+    727.92,
+    155.04,
+    749.76
+   ],
+   "id": "p035",
+   "label": "text",
+   "order": 35,
+   "text": "Copy for information to:\nSecretary, DPIIT"
+  },
+  {
+   "bbox": [
+    434.4,
+    767.52,
+    508.32,
+    803.28
+   ],
+   "id": "p036",
+   "label": "text",
+   "order": 36,
+   "text": "PARTNER\nGarney Agarvel"
+  },
+  {
+   "bbox": [
+    485.04,
+    589.92,
+    538.56,
+    611.28
+   ],
+   "id": "p037",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    431.04,
+    820.08,
+    583.92,
+    832.56
+   ],
+   "id": "p038",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012584 Page 37 of 160"
+  },
+  {
+   "bbox": [
+    10.32,
+    820.32,
+    49.92,
+    832.8
+   ],
+   "id": "p039",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "57355cc17ac34fb642fd1edbe28e50968cb80e9d40c3f0795432394c0db1a925",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    156.72,
+    48.72,
+    429.12,
+    64.8
+   ],
+   "label": "doc_title",
+   "score": 0.749
+  },
+  {
+   "bbox": [
+    158.64,
+    65.76,
+    385.2,
+    116.64
+   ],
+   "label": "doc_title",
+   "score": 0.672
+  },
+  {
+   "bbox": [
+    272.64,
+    118.8,
+    298.32,
+    126.72
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    423.84,
+    129.84,
+    538.08,
+    142.08
+   ],
+   "label": "text",
+   "score": 0.775
+  },
+  {
+   "bbox": [
+    446.4,
+    142.8,
+    539.04,
+    154.08
+   ],
+   "label": "text",
+   "score": 0.717
+  },
+  {
+   "bbox": [
+    50.16,
+    155.28,
+    65.04,
+    166.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    65.52,
+    175.92,
+    154.08,
+    187.68
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    65.04,
+    189.84,
+    348.72,
+    202.08
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    65.04,
+    202.32,
+    304.32,
+    213.36
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    65.28,
+    214.32,
+    129.36,
+    224.88
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    65.76,
+    226.08,
+    132.72,
+    237.12
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    65.76,
+    237.36,
+    153.36,
+    248.88
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    65.52,
+    250.8,
+    131.04,
+    262.08
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    65.52,
+    264.72,
+    130.08,
+    275.76
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    65.04,
+    277.44,
+    125.04,
+    288.96
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    66.24,
+    289.92,
+    154.8,
+    301.44
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    66.96,
+    301.68,
+    162.96,
+    313.2
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    66.48,
+    313.44,
+    168.24,
+    324.96
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    49.92,
+    331.92,
+    410.4,
+    344.64
+   ],
+   "label": "paragraph_title",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    50.4,
+    349.92,
+    101.28,
+    362.16
+   ],
+   "label": "text",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    49.92,
+    370.56,
+    524.16,
+    450.0
+   ],
+   "label": "text",
+   "score": 0.996
+  },
+  {
+   "bbox": [
+    50.64,
+    458.4,
+    522.96,
+    482.16
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    67.68,
+    489.6,
+    490.08,
+    501.84
+   ],
+   "label": "text",
+   "score": 0.957
+  },
+  {
+   "bbox": [
+    69.12,
+    506.4,
+    525.84,
+    541.92
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    67.92,
+    546.24,
+    523.68,
+    569.52
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    55.2,
+    576.96,
+    383.04,
+    588.96
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    485.04,
+    589.92,
+    538.56,
+    611.28
+   ],
+   "label": "image",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    472.8,
+    609.36,
+    530.16,
+    619.68
+   ],
+   "label": "text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    394.8,
+    618.0,
+    530.88,
+    630.0
+   ],
+   "label": "text",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    456.0,
+    629.52,
+    530.64,
+    640.08
+   ],
+   "label": "text",
+   "score": 0.854
+  },
+  {
+   "bbox": [
+    49.44,
+    656.88,
+    85.2,
+    668.64
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    65.04,
+    676.08,
+    165.36,
+    687.36
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    64.32,
+    688.32,
+    325.92,
+    700.08
+   ],
+   "label": "text",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    64.32,
+    701.04,
+    431.28,
+    712.8
+   ],
+   "label": "text",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    64.32,
+    712.8,
+    510.0,
+    725.52
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    51.36,
+    727.92,
+    155.04,
+    749.76
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    51.84,
+    738.96,
+    120.96,
+    750.48
+   ],
+   "label": "text",
+   "score": 0.677
+  },
+  {
+   "bbox": [
+    434.4,
+    767.52,
+    508.32,
+    803.28
+   ],
+   "label": "text",
+   "score": 0.627
+  },
+  {
+   "bbox": [
+    10.32,
+    820.32,
+    49.92,
+    832.8
+   ],
+   "label": "footer",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    431.04,
+    820.08,
+    583.92,
+    832.56
+   ],
+   "label": "footer",
+   "score": 0.962
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 197,
+ "page_id": "8da967d430e3c03d-p0197",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "Applicable Govt. guidelines on PPP-MII Order, 2017\nFile No: FP-20013/2/2017-FP-PNG-Part (4) (E-41432)\nGovernment of India\nMinistry of Petroleum and Natural Gas\n(Flagship Programme Cell)\n* * * *\nShastri Bhawan, New Delhi\nDated 26th April, 2022\nTo,\n1. Chairman, IOCL\n2. C&MD, BPCL/ HPCL/ ONGC/ OIL/ GAIL/ EIL/ Balmer Lawrie\n3. Managing Director, MRPL/NRL/CPCL// BCPL/ OVL\n4. DG, DGH\n5. DG, PPAC\n6. Secretary, OIDB\n7. ED,PCRA\n8. ED, OISD\n9. ED, CHT\n10. Director, RGIPT\n11. Secretary, PNGRB\n12. CEO & MD, ISPRL\nSub: Public Procurement (Preference to Make in India) (PPP-Mil) Order, 2017-reg.\nSir/Madam,\nI am directed to refer to this Ministry's letter of even number dated 23.02.2022 regarding Policy to Provide Purchase Preference (linked with local content) (PP-LC) in all Public Sector Undertakings under the Ministry of Petroleum and Natural Gas (MoP&NG) and to say that Public Procurement (Preference to Make in India) Order, 2017 issued by DPIIT and as amended time to time shall be applicable to all the Public Sector Undertakings and their wholly owned subsidiaries under MoP&NG; Joint Ventures that have 51% or more equity by one or more Public Sector Undertakings under MoP&NG; attached and subordinate offices of MoPNG w.e.f. 01.04.2022.\n2. Moreover, as per para 14 of the PPP-MIT Order, the following modifications in the order shall be applicable on the procuring entities under this Ministry:\na. Limit for exemption of small purchase under para 4 of the PPP-MII Order, 2017 shall be Rs. 1 crore.\nb. Local value addition through services such as transportation, insurance, installation, commissioning, training and after sales services support like AMC/ CMC etc. shall continue to be considered in local content calculation.\nc. HP-HT operations in upstream oil and gas business activities shall be exempted from applicability of the Order.\n3. This issues with the approval of Hon'ble Minister, Petroleum and Natural Gas.\n(Santanu Dhar)\nUnder Secretary to the Govt. of India\n\nTel.: 011-23388652\nCopy to:\na. PS to Minister, PNG\nb. PPS/PS to Secretary/ AS&FA/ Sr. Economic Advisor, MoPNG\nc. PPS/ PS to AS (E)/ JS(R)/ JS (M& GP)/ OSD (IC)/ JS (G)/ JS (IFD)/ DDG (ED), MoPNG\nd. PPS/PS to Dir.(BR)/Dir.(E-II)/Dir.(E-I)/DS(GP)/DS(Mkt.)/DS(LPG)/DS(Admn.)/DS(RTI)/ DS (Gen) MoPNG\nCopy for information to:\nSecretary, DPIIT\nPARTNER\nGarney Agarvel\n\nTender: PUR1012584 Page 37 of 160\nSys. Gen."
+}

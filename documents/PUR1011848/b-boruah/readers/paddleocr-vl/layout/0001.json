@@ -1,0 +1,297 @@
+{
+ "answer_key": "bb43ba30f9f6d717745b762daf4a5d840b8e5863f81118d309bcda5081773b28",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    245.68,
+    263.71,
+    412.42,
+    294.18
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "ACQPB2050F"
+  },
+  {
+   "bbox": [
+    196.97,
+    295.86,
+    363.48,
+    346.97
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "NAME /NAME\nBINOD BORUAH"
+  },
+  {
+   "bbox": [
+    198.41,
+    378.41,
+    422.74,
+    430.48
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "पिता का नाम /FATHER'S NAME\nKESHAB BORUAH"
+  },
+  {
+   "bbox": [
+    195.05,
+    463.59,
+    399.47,
+    522.14
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "जन्म तिथि /DATE OF BIRTH\n07-04-1974"
+  },
+  {
+   "bbox": [
+    2.16,
+    521.42,
+    189.3,
+    599.65
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "/SIGNATURE"
+  },
+  {
+   "bbox": [
+    394.67,
+    501.26,
+    469.04,
+    546.86
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "4"
+  },
+  {
+   "bbox": [
+    352.92,
+    549.5,
+    523.02,
+    569.41
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "आयकर आयुक्त(सिस्टम), शिलांग"
+  },
+  {
+   "bbox": [
+    35.03,
+    275.95,
+    186.18,
+    435.04
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    188.34,
+    584.77,
+    586.84,
+    607.32
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "COMMISSIONER OF INCOME-TAX(SYSTEMS) SHILLONG"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "5d26209e877abc47cc2777fb373503e523370e7cf3db27114af33f46fc9601ea",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    35.03,
+    275.95,
+    186.18,
+    435.04
+   ],
+   "label": "image",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    245.68,
+    263.71,
+    412.42,
+    294.18
+   ],
+   "label": "text",
+   "score": 0.594
+  },
+  {
+   "bbox": [
+    198.41,
+    295.14,
+    291.02,
+    315.3
+   ],
+   "label": "text",
+   "score": 0.674
+  },
+  {
+   "bbox": [
+    196.97,
+    295.86,
+    363.48,
+    346.97
+   ],
+   "label": "text",
+   "score": 0.419
+  },
+  {
+   "bbox": [
+    197.93,
+    319.62,
+    363.24,
+    346.01
+   ],
+   "label": "text",
+   "score": 0.711
+  },
+  {
+   "bbox": [
+    198.41,
+    378.41,
+    422.74,
+    430.48
+   ],
+   "label": "text",
+   "score": 0.761
+  },
+  {
+   "bbox": [
+    196.25,
+    464.07,
+    399.95,
+    491.67
+   ],
+   "label": "text",
+   "score": 0.653
+  },
+  {
+   "bbox": [
+    195.05,
+    463.59,
+    399.47,
+    522.14
+   ],
+   "label": "text",
+   "score": 0.472
+  },
+  {
+   "bbox": [
+    198.65,
+    495.27,
+    313.33,
+    521.66
+   ],
+   "label": "text",
+   "score": 0.653
+  },
+  {
+   "bbox": [
+    10.32,
+    520.7,
+    184.74,
+    545.18
+   ],
+   "label": "text",
+   "score": 0.725
+  },
+  {
+   "bbox": [
+    2.16,
+    521.42,
+    189.3,
+    599.65
+   ],
+   "label": "text",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    6.0,
+    547.58,
+    188.58,
+    591.49
+   ],
+   "label": "text",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    394.67,
+    501.26,
+    469.04,
+    546.86
+   ],
+   "label": "text",
+   "score": 0.498
+  },
+  {
+   "bbox": [
+    352.92,
+    549.5,
+    523.02,
+    569.41
+   ],
+   "label": "text",
+   "score": 0.876
+  },
+  {
+   "bbox": [
+    188.34,
+    584.77,
+    586.84,
+    607.32
+   ],
+   "label": "footer",
+   "score": 0.506
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 1,
+ "page_id": "ce8bcfc7c4a76e97-p0001",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "ACQPB2050F\nNAME /NAME\nBINOD BORUAH\nपिता का नाम /FATHER'S NAME\nKESHAB BORUAH\nजन्म तिथि /DATE OF BIRTH\n07-04-1974\n/SIGNATURE\n4\nआयकर आयुक्त(सिस्टम), शिलांग\n\nCOMMISSIONER OF INCOME-TAX(SYSTEMS) SHILLONG"
+}

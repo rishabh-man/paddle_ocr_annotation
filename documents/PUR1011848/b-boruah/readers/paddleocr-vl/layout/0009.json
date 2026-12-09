@@ -1,0 +1,476 @@
+{
+ "answer_key": "3dfb4f4f42d71c8f762840cab6eb20994bba3dd506650f24924c3a820f73b7e0",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    13.68,
+    128.4,
+    39.12,
+    136.8
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Notes:"
+  },
+  {
+   "bbox": [
+    14.16,
+    134.16,
+    565.2,
+    153.12
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "1. Form 16A contains the latest transaction reported by the deductor in the TDS / TCS Statement. For further details please view your 26AS for same AY on the website https://www.tdscpc.gov.in\n2. To update the PAN details in Income Tax Department database, apply for 'PAN change request' through NSDL or UTITSL"
+  },
+  {
+   "bbox": [
+    15.12,
+    150.48,
+    463.2,
+    163.44
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "3. In items I and II, in column for tax deposited in respect of deductee, furnish total amount of TDS, surcharge (if applicable) and education cess (if applicable)."
+  },
+  {
+   "bbox": [
+    13.44,
+    174.72,
+    105.36,
+    184.56
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "Legend used in Form 16A"
+  },
+  {
+   "bbox": [
+    19.44,
+    194.64,
+    139.44,
+    204.48
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "* Status of matching with OLTAS"
+  },
+  {
+   "bbox": [
+    21.36,
+    331.92,
+    99.84,
+    341.52
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "** Nature of Payment"
+  },
+  {
+   "bbox": [
+    296.16,
+    617.28,
+    425.76,
+    666.48
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "B. Boruah Construction\nBals\nProprietor"
+  },
+  {
+   "bbox": [
+    441.84,
+    34.08,
+    513.36,
+    42.24
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "Assessment Year: 2023-24"
+  },
+  {
+   "bbox": [
+    301.44,
+    34.8,
+    388.8,
+    43.44
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "PAN of Deductee: ACQPB2050F"
+  },
+  {
+   "bbox": [
+    153.84,
+    36.24,
+    241.68,
+    44.16
+   ],
+   "id": "p010",
+   "label": "header",
+   "order": null,
+   "text": "TAN of Deductor: SHLN02440E"
+  },
+  {
+   "bbox": [
+    21.84,
+    37.68,
+    105.12,
+    45.6
+   ],
+   "id": "p011",
+   "label": "header",
+   "order": null,
+   "text": "Certificate Number: OIHINGA"
+  },
+  {
+   "bbox": [
+    12.96,
+    48.24,
+    570.24,
+    113.04
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Place | ,GOLAGHAT,GOLAGHAT | (Signature of person responsible for deduction of tax)\nDate | 28-Oct-2023\nDesignation: PARTNER | Full Name: BINOD BORUAH"
+  },
+  {
+   "bbox": [
+    20.88,
+    205.92,
+    573.36,
+    320.88
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "Legend | Description | Definition\nU | Unmatched | Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement.\nP | Provisional | Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.\"P\" status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)\nF | Final | In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay & Accounts Officer (PAO)\nO | Overbooked | Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3506,
+  "sha256": "c129699322be9fa58509966336ae184b60f0fe76a6d7cf03ed8c1f8e7cd1e34e",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    21.84,
+    37.68,
+    105.12,
+    45.6
+   ],
+   "label": "header",
+   "score": 0.677
+  },
+  {
+   "bbox": [
+    153.84,
+    36.24,
+    241.68,
+    44.16
+   ],
+   "label": "header",
+   "score": 0.502
+  },
+  {
+   "bbox": [
+    301.44,
+    34.8,
+    388.8,
+    43.44
+   ],
+   "label": "header",
+   "score": 0.678
+  },
+  {
+   "bbox": [
+    441.84,
+    34.08,
+    513.36,
+    42.24
+   ],
+   "label": "header",
+   "score": 0.77
+  },
+  {
+   "bbox": [
+    12.96,
+    48.24,
+    570.24,
+    113.04
+   ],
+   "label": "table",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    13.68,
+    128.4,
+    39.12,
+    136.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.72
+  },
+  {
+   "bbox": [
+    14.16,
+    134.16,
+    565.2,
+    153.12
+   ],
+   "label": "text",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    15.12,
+    150.48,
+    463.2,
+    163.44
+   ],
+   "label": "text",
+   "score": 0.496
+  },
+  {
+   "bbox": [
+    13.44,
+    174.72,
+    105.36,
+    184.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    19.44,
+    194.64,
+    139.44,
+    204.48
+   ],
+   "label": "paragraph_title",
+   "score": 0.828
+  },
+  {
+   "bbox": [
+    20.88,
+    205.92,
+    573.36,
+    320.88
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    21.36,
+    331.92,
+    99.84,
+    341.52
+   ],
+   "label": "text",
+   "score": 0.636
+  },
+  {
+   "bbox": [
+    296.16,
+    617.28,
+    425.76,
+    666.48
+   ],
+   "label": "text",
+   "score": 0.87
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 9,
+ "page_id": "ce8bcfc7c4a76e97-p0009",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    12.96,
+    48.24,
+    570.24,
+    113.04
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Place</td><td>,GOLAGHAT,GOLAGHAT</td><td rowspan=\"2\">(Signature of person responsible for deduction of tax)</td></tr><tr><td>Date</td><td>28-Oct-2023</td></tr><tr><td colspan=\"2\">Designation: PARTNER</td><td>Full Name: BINOD BORUAH</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Place"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ",GOLAGHAT,GOLAGHAT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "(Signature of person responsible for deduction of tax)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28-Oct-2023"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Designation: PARTNER"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Full Name: BINOD BORUAH"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    20.88,
+    205.92,
+    573.36,
+    320.88
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>Legend</td><td>Description</td><td>Definition</td></tr><tr><td>U</td><td>Unmatched</td><td>Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement.</td></tr><tr><td>P</td><td>Provisional</td><td>Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.&quot;P&quot; status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)</td></tr><tr><td>F</td><td>Final</td><td>In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay &amp; Accounts Officer (PAO)</td></tr><tr><td>O</td><td>Overbooked</td><td>Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Legend"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Definition"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "U"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unmatched"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "P"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisional"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.\"P\" status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "F"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Final"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay & Accounts Officer (PAO)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Overbooked"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Notes:\n1. Form 16A contains the latest transaction reported by the deductor in the TDS / TCS Statement. For further details please view your 26AS for same AY on the website https://www.tdscpc.gov.in\n2. To update the PAN details in Income Tax Department database, apply for 'PAN change request' through NSDL or UTITSL\n3. In items I and II, in column for tax deposited in respect of deductee, furnish total amount of TDS, surcharge (if applicable) and education cess (if applicable).\nLegend used in Form 16A\n* Status of matching with OLTAS\n** Nature of Payment\nB. Boruah Construction\nBals\nProprietor\nAssessment Year: 2023-24\nPAN of Deductee: ACQPB2050F\nTAN of Deductor: SHLN02440E\nCertificate Number: OIHINGA\nPlace | ,GOLAGHAT,GOLAGHAT | (Signature of person responsible for deduction of tax)\nDate | 28-Oct-2023\nDesignation: PARTNER | Full Name: BINOD BORUAH\nLegend | Description | Definition\nU | Unmatched | Deductors have not deposited taxes or have furnished incorrect particulars of tax payment in the TDS/TCS statement.\nP | Provisional | Provisional tax credit is effected only for TDS / TCS Statements filed by Government deductors.\"P\" status will be changed to Final (F) on verification of payment details submitted by Pay and Accounts Officer (PAO)\nF | Final | In case of non-government deductors, payment details of TDS / TCS deposited in bank by deductor have matched with the payment details mentioned in the TDS / TCS statement filed by the deductors. In case of government deductors, details of TDS / TCS booked in Government account have been verified by Pay & Accounts Officer (PAO)\nO | Overbooked | Payment details of TDS / TCS deposited in bank by deductor have matched with details mentioned in the TDS / TCS statement but the amount is over claimed in the statement. Final (F) credit will be reflected only when deductor reduces claimed amount in the statement or makes new payment for excess amount claimed in the statement"
+}

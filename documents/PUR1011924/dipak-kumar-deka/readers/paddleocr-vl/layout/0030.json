@@ -1,0 +1,576 @@
+{
+ "answer_key": "2b58e45c42af3d9158f889eff25cb4ebe7936504674003471d7f18926facb502",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    67.42,
+    89.02,
+    332.29,
+    104.86
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "ICDS-V: Disclosure relating to Tangible Fixed Assets"
+  },
+  {
+   "bbox": [
+    97.89,
+    115.66,
+    534.3,
+    146.37
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Refer Clause 18 of Form No. 3CD as the disclosure requirements under this ICDS is same as given in the said clause."
+  },
+  {
+   "bbox": [
+    65.98,
+    167.73,
+    221.21,
+    182.61
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "ICDS-VII : Government Grant"
+  },
+  {
+   "bbox": [
+    116.12,
+    183.81,
+    191.7,
+    199.4
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Not Applicable"
+  },
+  {
+   "bbox": [
+    65.02,
+    219.8,
+    199.85,
+    234.44
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "ICDS-IX : Borrowing Cost"
+  },
+  {
+   "bbox": [
+    95.49,
+    233.24,
+    524.22,
+    277.15
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Borrowing cost which are attributable to the acquisition/construction of qualifying asset is capitalized as a part of cost of that asset till the date of the corresponding asset is put to use. The amount of borrowing cost capitalized during the previous year is NIL."
+  },
+  {
+   "bbox": [
+    97.65,
+    543.5,
+    273.27,
+    558.13
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "A. In respect of Contingent Assets"
+  },
+  {
+   "bbox": [
+    97.41,
+    567.25,
+    411.22,
+    584.05
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": " $$ \\begin{aligned}&\\text{Contingent Assets is not recognised while arriving at the taxable income.}\\end{aligned} $$ "
+  },
+  {
+   "bbox": [
+    65.74,
+    310.98,
+    505.75,
+    327.3
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "ICDS-X : Disclosure relating to Provisions, Contingent Liabilities and Contingent Assets"
+  },
+  {
+   "bbox": [
+    73.18,
+    334.5,
+    536.22,
+    519.26
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Sl No | Particulars | Amount | Amount | Amount\na | Nature of obligation | Audit Fees | Income Tax | PF and ESI\nb | Carrying amount at the beginning of the year | 20,000.00 | 2,38,817.00 | 1,50,347.00\nc | Additional provisions made during the previous year | 20,000.00 | 3,67,644.00 | 1,05,777.00\nd | Amount used or charged during the previous year | 21,000.00 | 2,97,448.00 | 13,82,814.00\ne | Unused amounts reversed during the previous year | 0.00 | 0.00 | 0.00\nf | Any amount of expected reimbursement | 0.00 | 0.00 | 0.00\ng | Carrying amount at the end of the year | 20,000.00 | 3,67,644.00 | 1,05,777.00"
+  },
+  {
+   "bbox": [
+    131.72,
+    603.01,
+    235.6,
+    658.91
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    305.42,
+    620.28,
+    384.83,
+    695.15
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    246.64,
+    747.7,
+    344.76,
+    780.09
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Prophita\nde Dias Kuma\n\nProphita, U.S.\n\nProphita, U.S."
+  },
+  {
+   "bbox": [
+    383.15,
+    820.16,
+    479.6,
+    830.24
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "dee43c88741db2fc1a6d55139bf60a0819723f1c378dc2ea397c5c5b70cb714f",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    67.42,
+    89.02,
+    332.29,
+    104.86
+   ],
+   "label": "paragraph_title",
+   "score": 0.871
+  },
+  {
+   "bbox": [
+    97.89,
+    115.66,
+    534.3,
+    146.37
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    65.98,
+    167.73,
+    221.21,
+    182.61
+   ],
+   "label": "paragraph_title",
+   "score": 0.763
+  },
+  {
+   "bbox": [
+    116.12,
+    183.81,
+    191.7,
+    199.4
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    65.02,
+    219.8,
+    199.85,
+    234.44
+   ],
+   "label": "paragraph_title",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    95.49,
+    233.24,
+    524.22,
+    277.15
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    65.74,
+    310.98,
+    505.75,
+    327.3
+   ],
+   "label": "figure_title",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    73.18,
+    334.5,
+    536.22,
+    519.26
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    97.65,
+    543.5,
+    273.27,
+    558.13
+   ],
+   "label": "paragraph_title",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    97.41,
+    567.25,
+    411.22,
+    584.05
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    131.72,
+    603.01,
+    235.6,
+    658.91
+   ],
+   "label": "image",
+   "score": 0.646
+  },
+  {
+   "bbox": [
+    305.42,
+    620.28,
+    384.83,
+    695.15
+   ],
+   "label": "image",
+   "score": 0.767
+  },
+  {
+   "bbox": [
+    246.64,
+    747.7,
+    344.76,
+    780.09
+   ],
+   "label": "footer",
+   "score": 0.437
+  },
+  {
+   "bbox": [
+    383.15,
+    820.16,
+    479.6,
+    830.24
+   ],
+   "label": "footer",
+   "score": 0.923
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 30,
+ "page_id": "85999b0380b67fee-p0030",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    73.18,
+    334.5,
+    536.22,
+    519.26
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Sl No</td><td>Particulars</td><td>Amount</td><td>Amount</td><td>Amount</td></tr><tr><td>a</td><td>Nature of obligation</td><td>Audit Fees</td><td>Income Tax</td><td>PF and ESI</td></tr><tr><td>b</td><td>Carrying amount at the beginning of the year</td><td>20,000.00</td><td>2,38,817.00</td><td>1,50,347.00</td></tr><tr><td>c</td><td>Additional provisions made during the previous year</td><td>20,000.00</td><td>3,67,644.00</td><td>1,05,777.00</td></tr><tr><td>d</td><td>Amount used or charged during the previous year</td><td>21,000.00</td><td>2,97,448.00</td><td>13,82,814.00</td></tr><tr><td>e</td><td>Unused amounts reversed during the previous year</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>f</td><td>Any amount of expected reimbursement</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>g</td><td>Carrying amount at the end of the year</td><td>20,000.00</td><td>3,67,644.00</td><td>1,05,777.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "a"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of obligation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Audit Fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF and ESI"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Carrying amount at the beginning of the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,38,817.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,50,347.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Additional provisions made during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,67,644.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,05,777.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount used or charged during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,97,448.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,82,814.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "e"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unused amounts reversed during the previous year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "f"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Any amount of expected reimbursement"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "g"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Carrying amount at the end of the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,67,644.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,05,777.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "ICDS-V: Disclosure relating to Tangible Fixed Assets\nRefer Clause 18 of Form No. 3CD as the disclosure requirements under this ICDS is same as given in the said clause.\nICDS-VII : Government Grant\nNot Applicable\nICDS-IX : Borrowing Cost\nBorrowing cost which are attributable to the acquisition/construction of qualifying asset is capitalized as a part of cost of that asset till the date of the corresponding asset is put to use. The amount of borrowing cost capitalized during the previous year is NIL.\nA. In respect of Contingent Assets\n $$ \\begin{aligned}&\\text{Contingent Assets is not recognised while arriving at the taxable income.}\\end{aligned} $$ \nICDS-X : Disclosure relating to Provisions, Contingent Liabilities and Contingent Assets\nSl No | Particulars | Amount | Amount | Amount\na | Nature of obligation | Audit Fees | Income Tax | PF and ESI\nb | Carrying amount at the beginning of the year | 20,000.00 | 2,38,817.00 | 1,50,347.00\nc | Additional provisions made during the previous year | 20,000.00 | 3,67,644.00 | 1,05,777.00\nd | Amount used or charged during the previous year | 21,000.00 | 2,97,448.00 | 13,82,814.00\ne | Unused amounts reversed during the previous year | 0.00 | 0.00 | 0.00\nf | Any amount of expected reimbursement | 0.00 | 0.00 | 0.00\ng | Carrying amount at the end of the year | 20,000.00 | 3,67,644.00 | 1,05,777.00\n\n\nProphita\nde Dias Kuma\n\nProphita, U.S.\n\nProphita, U.S.\nScanned with CamScanner"
+}

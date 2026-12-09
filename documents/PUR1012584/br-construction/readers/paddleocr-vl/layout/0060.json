@@ -1,0 +1,548 @@
+{
+ "answer_key": "fef5a1c60512c8c0346eb373acd1d283f3350fef8b9a1c4ec8839a0daa15d3c5",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    99.12,
+    699.12,
+    184.8,
+    741.6
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "MR. B.R. CONSTRUCTION\nCouncil Board\nPARTNER"
+  },
+  {
+   "bbox": [
+    298.56,
+    669.6,
+    470.4,
+    733.44
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "KISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-142077-1"
+  },
+  {
+   "bbox": [
+    356.16,
+    726.72,
+    467.04,
+    739.68
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "M-143077-1 page 22"
+  },
+  {
+   "bbox": [
+    62.4,
+    66.24,
+    439.44,
+    94.32
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Vendor No. 11106446 | W.B. No.: 24976719\nContractor Name: B.N. CONSTRUCTION | Date: 12.01.2017"
+  },
+  {
+   "bbox": [
+    58.8,
+    126.72,
+    470.88,
+    693.36
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "00940\nArresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given).\n00950 | 2.000 | EA | 28,222.63 | 56,445.26\nTR above 1MVA & including 7.5MVA | Rs.TWENTY-EIGHT THOUSAND TWO HUNDRED TWENTY-TWO & PAISE SIXTY-THREE ONLY | Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE & PAISE TWENTY-SIX ONLY\n00960\nArresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given).\n00970 | 2.000 | EA | 56,445.27 | 112,890.54\nTR above 1MVA & including 2.5MVA | Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE & PAISE TWENTY-SEVEN ONLY | Rs.ONE LAC TWELVE THOUSAND EIGHT HUNDRED NINETY & PAISE FIFTY-FOUR ONLY\n00980 | 20.000 | KG | 400.29 | 8,005.80\nSupply of silica gel for Transformer oil breather unit. Silica gel shall be conforming to IS:3401 Rev-2. Silica gel must be supplied in sealed factory packed plastic / glass air tightbottles. The job involves removing the spent silica gel from transformers and repalcing with | Rs.FOUR HUNDRED & PAISE TWENTY-NINE ONLY | Rs.EIGHT THOUSAND FIVE & PAISE EIGHTY ONLY"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "4719c0780706e2926cdb236444f8838a3d49aed93ff1854586ec8008351232e8",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    63.84,
+    68.88,
+    185.04,
+    91.2
+   ],
+   "label": "header",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    62.4,
+    66.24,
+    439.44,
+    94.32
+   ],
+   "label": "table",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    325.68,
+    66.24,
+    439.68,
+    95.76
+   ],
+   "label": "header",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    327.84,
+    68.4,
+    403.44,
+    91.44
+   ],
+   "label": "header",
+   "score": 0.709
+  },
+  {
+   "bbox": [
+    63.84,
+    129.12,
+    457.92,
+    156.72
+   ],
+   "label": "table",
+   "score": 0.51
+  },
+  {
+   "bbox": [
+    62.88,
+    173.76,
+    261.36,
+    241.44
+   ],
+   "label": "text",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    63.12,
+    254.64,
+    262.08,
+    316.08
+   ],
+   "label": "text",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    62.88,
+    411.36,
+    262.8,
+    477.84
+   ],
+   "label": "text",
+   "score": 0.407
+  },
+  {
+   "bbox": [
+    58.8,
+    126.72,
+    470.88,
+    693.36
+   ],
+   "label": "table",
+   "score": 0.325
+  },
+  {
+   "bbox": [
+    63.36,
+    483.84,
+    255.36,
+    508.08
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    62.64,
+    586.32,
+    254.16,
+    690.72
+   ],
+   "label": "text",
+   "score": 0.591
+  },
+  {
+   "bbox": [
+    103.2,
+    698.4,
+    180.72,
+    709.68
+   ],
+   "label": "text",
+   "score": 0.488
+  },
+  {
+   "bbox": [
+    99.12,
+    699.12,
+    184.8,
+    741.6
+   ],
+   "label": "text",
+   "score": 0.856
+  },
+  {
+   "bbox": [
+    274.32,
+    323.04,
+    463.68,
+    401.04
+   ],
+   "label": "table",
+   "score": 0.55
+  },
+  {
+   "bbox": [
+    274.08,
+    484.32,
+    464.16,
+    572.16
+   ],
+   "label": "table",
+   "score": 0.357
+  },
+  {
+   "bbox": [
+    274.32,
+    578.88,
+    465.12,
+    633.84
+   ],
+   "label": "text",
+   "score": 0.372
+  },
+  {
+   "bbox": [
+    348.24,
+    640.08,
+    410.16,
+    666.48
+   ],
+   "label": "image",
+   "score": 0.854
+  },
+  {
+   "bbox": [
+    300.0,
+    669.84,
+    470.64,
+    689.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    359.04,
+    690.48,
+    410.88,
+    705.36
+   ],
+   "label": "text",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    298.56,
+    669.6,
+    470.4,
+    733.44
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    313.68,
+    706.8,
+    457.44,
+    723.36
+   ],
+   "label": "text",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    357.12,
+    727.2,
+    413.28,
+    739.68
+   ],
+   "label": "text",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    356.16,
+    726.72,
+    467.04,
+    739.68
+   ],
+   "label": "text",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    431.76,
+    728.16,
+    466.8,
+    738.48
+   ],
+   "label": "text",
+   "score": 0.357
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 60,
+ "page_id": "8da967d430e3c03d-p0060",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    62.4,
+    66.24,
+    439.44,
+    94.32
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Vendor No. 11106446</td><td>W.B. No.: 24976719</td></tr><tr><td>Contractor Name: B.N. CONSTRUCTION</td><td>Date: 12.01.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Vendor No. 11106446"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "W.B. No.: 24976719"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contractor Name: B.N. CONSTRUCTION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date: 12.01.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    58.8,
+    126.72,
+    470.88,
+    693.36
+   ],
+   "block": "p005",
+   "html": "<table><tr><td colspan=\"5\">00940</td></tr><tr><td colspan=\"5\">Arresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given).</td></tr><tr><td>00950</td><td>2.000</td><td>EA</td><td>28,222.63</td><td>56,445.26</td></tr><tr><td colspan=\"3\">TR above 1MVA &amp; including 7.5MVA</td><td>Rs.TWENTY-EIGHT THOUSAND TWO HUNDRED TWENTY-TWO &amp; PAISE SIXTY-THREE ONLY</td><td>Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE &amp; PAISE TWENTY-SIX ONLY</td></tr><tr><td colspan=\"5\">00960</td></tr><tr><td colspan=\"5\">Arresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given).</td></tr><tr><td>00970</td><td>2.000</td><td>EA</td><td>56,445.27</td><td>112,890.54</td></tr><tr><td colspan=\"3\">TR above 1MVA &amp; including 2.5MVA</td><td>Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE &amp; PAISE TWENTY-SEVEN ONLY</td><td>Rs.ONE LAC TWELVE THOUSAND EIGHT HUNDRED NINETY &amp; PAISE FIFTY-FOUR ONLY</td></tr><tr><td>00980</td><td>20.000</td><td>KG</td><td>400.29</td><td>8,005.80</td></tr><tr><td colspan=\"3\">Supply of silica gel for Transformer oil breather unit. Silica gel shall be conforming to IS:3401 Rev-2. Silica gel must be supplied in sealed factory packed plastic / glass air tightbottles. The job involves removing the spent silica gel from transformers and repalcing with</td><td>Rs.FOUR HUNDRED &amp; PAISE TWENTY-NINE ONLY</td><td>Rs.EIGHT THOUSAND FIVE &amp; PAISE EIGHTY ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "00940"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Arresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given)."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00950"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28,222.63"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "56,445.26"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TR above 1MVA & including 7.5MVA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWENTY-EIGHT THOUSAND TWO HUNDRED TWENTY-TWO & PAISE SIXTY-THREE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE & PAISE TWENTY-SIX ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "00960"
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Arresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given)."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00970"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "56,445.27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "112,890.54"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "TR above 1MVA & including 2.5MVA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE & PAISE TWENTY-SEVEN ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE LAC TWELVE THOUSAND EIGHT HUNDRED NINETY & PAISE FIFTY-FOUR ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00980"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KG"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400.29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,005.80"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Supply of silica gel for Transformer oil breather unit. Silica gel shall be conforming to IS:3401 Rev-2. Silica gel must be supplied in sealed factory packed plastic / glass air tightbottles. The job involves removing the spent silica gel from transformers and repalcing with"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FOUR HUNDRED & PAISE TWENTY-NINE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.EIGHT THOUSAND FIVE & PAISE EIGHTY ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "MR. B.R. CONSTRUCTION\nCouncil Board\nPARTNER\nKISHORE KUMAR DUTTA\nB.E (Civil)\nCHARTERED ENGINEER\nM-142077-1\nM-143077-1 page 22\nVendor No. 11106446 | W.B. No.: 24976719\nContractor Name: B.N. CONSTRUCTION | Date: 12.01.2017\n00940\nArresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given).\n00950 | 2.000 | EA | 28,222.63 | 56,445.26\nTR above 1MVA & including 7.5MVA | Rs.TWENTY-EIGHT THOUSAND TWO HUNDRED TWENTY-TWO & PAISE SIXTY-THREE ONLY | Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE & PAISE TWENTY-SIX ONLY\n00960\nArresting of Oil leakages by opening of Top cover (excluding cost of material like HT/LT bushing, metal parts) (Detailed scope of work as per technical specifications given).\n00970 | 2.000 | EA | 56,445.27 | 112,890.54\nTR above 1MVA & including 2.5MVA | Rs.FIFTY-SIX THOUSAND FOUR HUNDRED FORTY-FIVE & PAISE TWENTY-SEVEN ONLY | Rs.ONE LAC TWELVE THOUSAND EIGHT HUNDRED NINETY & PAISE FIFTY-FOUR ONLY\n00980 | 20.000 | KG | 400.29 | 8,005.80\nSupply of silica gel for Transformer oil breather unit. Silica gel shall be conforming to IS:3401 Rev-2. Silica gel must be supplied in sealed factory packed plastic / glass air tightbottles. The job involves removing the spent silica gel from transformers and repalcing with | Rs.FOUR HUNDRED & PAISE TWENTY-NINE ONLY | Rs.EIGHT THOUSAND FIVE & PAISE EIGHTY ONLY"
+}

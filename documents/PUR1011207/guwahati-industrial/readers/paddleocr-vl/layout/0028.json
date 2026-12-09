@@ -1,0 +1,520 @@
+{
+ "answer_key": "4f15dd785fb2bae2f7f9f96c206ae4fb51a8086a603f463a469076bdb2d28451",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    253.2,
+    95.99,
+    341.52,
+    137.5
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]"
+  },
+  {
+   "bbox": [
+    245.04,
+    155.74,
+    349.92,
+    168.7
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Registration Certificate"
+  },
+  {
+   "bbox": [
+    85.2,
+    185.97,
+    250.8,
+    198.21
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Registration Number :18AIGPM1020J1ZI"
+  },
+  {
+   "bbox": [
+    54.48,
+    584.08,
+    500.64,
+    608.31
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "This is a system generated digitally signed Registration Certificate issued based on the deemed approval of the application for registration"
+  },
+  {
+   "bbox": [
+    450.24,
+    629.43,
+    504.0,
+    659.43
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Smy"
+  },
+  {
+   "bbox": [
+    394.08,
+    655.11,
+    517.92,
+    708.86
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    279.6,
+    24.24,
+    313.68,
+    79.67
+   ],
+   "id": "p007",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    511.2,
+    47.75,
+    546.0,
+    93.83
+   ],
+   "id": "p008",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    280.56,
+    74.87,
+    313.44,
+    82.79
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "सत्यमेव जयते"
+  },
+  {
+   "bbox": [
+    79.2,
+    209.73,
+    514.56,
+    546.16
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "1. | Legal Name | SURAJIT MAHANTA\n2. | Trade Name, if any | M/S- GUWAHATI INDUSTRIAL ART\n3. | Constitution of Business | Proprietorship\n4. | Address of Principal Place of Business | GROUND, 2, G N B ROAD, GAUHATI CLUB, Kamrup Metropolitan, Assam, 781003\n5. | Date of Liability | 01/07/2017\n6. | Period of Validity | From | 01/07/2017 | To | NA\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority\n\nSignature\nName | \nDesignation | \nJurisdictional Office | \n9. Date of issue of Certificate | 20/09/2017"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3473,
+  "sha256": "e83f7a97c307ca2e5b58ff501bf5df7dae556832ef15df422a9e7c4787500599",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    279.6,
+    24.24,
+    313.68,
+    79.67
+   ],
+   "label": "header_image",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    280.56,
+    74.87,
+    313.44,
+    82.79
+   ],
+   "label": "header",
+   "score": 0.475
+  },
+  {
+   "bbox": [
+    511.2,
+    47.75,
+    546.0,
+    93.83
+   ],
+   "label": "header_image",
+   "score": 0.846
+  },
+  {
+   "bbox": [
+    253.2,
+    95.99,
+    341.52,
+    137.5
+   ],
+   "label": "doc_title",
+   "score": 0.819
+  },
+  {
+   "bbox": [
+    245.04,
+    155.74,
+    349.92,
+    168.7
+   ],
+   "label": "text",
+   "score": 0.529
+  },
+  {
+   "bbox": [
+    85.2,
+    185.97,
+    250.8,
+    198.21
+   ],
+   "label": "text",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    79.2,
+    209.73,
+    514.56,
+    546.16
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    54.48,
+    584.08,
+    500.64,
+    608.31
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    450.24,
+    629.43,
+    504.0,
+    659.43
+   ],
+   "label": "text",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    394.08,
+    657.99,
+    518.4,
+    671.42
+   ],
+   "label": "text",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    418.32,
+    671.9,
+    495.36,
+    683.18
+   ],
+   "label": "text",
+   "score": 0.442
+  },
+  {
+   "bbox": [
+    394.08,
+    655.11,
+    517.92,
+    708.86
+   ],
+   "label": "text",
+   "score": 0.687
+  },
+  {
+   "bbox": [
+    401.04,
+    683.18,
+    510.48,
+    695.18
+   ],
+   "label": "text",
+   "score": 0.446
+  },
+  {
+   "bbox": [
+    406.32,
+    695.66,
+    506.64,
+    707.66
+   ],
+   "label": "text",
+   "score": 0.432
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 28,
+ "page_id": "54a05e0e1699993a-p0028",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    79.2,
+    209.73,
+    514.56,
+    546.16
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>1.</td><td>Legal Name</td><td colspan=\"4\">SURAJIT MAHANTA</td></tr><tr><td>2.</td><td>Trade Name, if any</td><td colspan=\"4\">M/S- GUWAHATI INDUSTRIAL ART</td></tr><tr><td>3.</td><td>Constitution of Business</td><td colspan=\"4\">Proprietorship</td></tr><tr><td>4.</td><td>Address of Principal Place of Business</td><td colspan=\"4\">GROUND, 2, G N B ROAD, GAUHATI CLUB, Kamrup Metropolitan, Assam, 781003</td></tr><tr><td>5.</td><td>Date of Liability</td><td colspan=\"4\">01/07/2017</td></tr><tr><td>6.</td><td>Period of Validity</td><td>From</td><td>01/07/2017</td><td>To</td><td>NA</td></tr><tr><td>7.</td><td>Type of Registration</td><td colspan=\"4\">Regular</td></tr><tr><td>8.</td><td colspan=\"5\">Particulars of Approving Authority</td></tr><tr><td colspan=\"6\"></td></tr><tr><td colspan=\"6\">Signature</td></tr><tr><td colspan=\"2\">Name</td><td colspan=\"4\"></td></tr><tr><td colspan=\"2\">Designation</td><td colspan=\"4\"></td></tr><tr><td colspan=\"2\">Jurisdictional Office</td><td colspan=\"4\"></td></tr><tr><td colspan=\"2\">9. Date of issue of Certificate</td><td colspan=\"4\">20/09/2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Legal Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "SURAJIT MAHANTA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade Name, if any"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "M/S- GUWAHATI INDUSTRIAL ART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution of Business"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Proprietorship"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address of Principal Place of Business"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "GROUND, 2, G N B ROAD, GAUHATI CLUB, Kamrup Metropolitan, Assam, 781003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Liability"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "01/07/2017"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Period of Validity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "From"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01/07/2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Type of Registration"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Regular"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8."
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Particulars of Approving Authority"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Signature"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Designation"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Jurisdictional Office"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "9. Date of issue of Certificate"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "20/09/2017"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Government of India\nForm GST REG-06\n[See Rule 10(1)]\nRegistration Certificate\nRegistration Number :18AIGPM1020J1ZI\nThis is a system generated digitally signed Registration Certificate issued based on the deemed approval of the application for registration\nSmy\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\n\nसत्यमेव जयते\n1. | Legal Name | SURAJIT MAHANTA\n2. | Trade Name, if any | M/S- GUWAHATI INDUSTRIAL ART\n3. | Constitution of Business | Proprietorship\n4. | Address of Principal Place of Business | GROUND, 2, G N B ROAD, GAUHATI CLUB, Kamrup Metropolitan, Assam, 781003\n5. | Date of Liability | 01/07/2017\n6. | Period of Validity | From | 01/07/2017 | To | NA\n7. | Type of Registration | Regular\n8. | Particulars of Approving Authority\n\nSignature\nName | \nDesignation | \nJurisdictional Office | \n9. Date of issue of Certificate | 20/09/2017"
+}

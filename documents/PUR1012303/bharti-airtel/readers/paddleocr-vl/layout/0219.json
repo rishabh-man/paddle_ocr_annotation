@@ -1,0 +1,543 @@
+{
+ "answer_key": "bde3566f5bb2a080529832d4e0c28ff58dd0855981d4c5ee6b93609dce0f8360",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    198.72,
+    56.64,
+    469.92,
+    125.28
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "File No. 10-07/2002-BS-I (Vol.VII)\nGovernment of India\nMinistry of Communication & IT\nDepartment of Telecommunications\nSanchar Bhawan, 20 Ashok Road, New Delhi – 110 001."
+  },
+  {
+   "bbox": [
+    478.08,
+    135.84,
+    564.96,
+    149.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Dated:20.07.2006."
+  },
+  {
+   "bbox": [
+    103.44,
+    147.6,
+    245.52,
+    214.8
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "M/s Bharti Airtel Limited\nTower-A, 4th Floor\nUnitech World (Cyber Park)\nSector-39,\nGurgaon – 122 001. (Haryana)"
+  },
+  {
+   "bbox": [
+    183.36,
+    226.08,
+    516.24,
+    240.96
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "(Attn. Shri Narender Gupta, Director – Legal & Regulatory Affairs)"
+  },
+  {
+   "bbox": [
+    103.44,
+    251.04,
+    561.12,
+    279.84
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "Subject : Change of name from M/s Bharti Tele-ventures Limited to M/s Bharti Airtel Limited."
+  },
+  {
+   "bbox": [
+    119.76,
+    291.36,
+    564.48,
+    357.84
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "With reference to your letter dated 31.05.2006 on the above subject, the undersigned is directed to inform that the change of name of M/s Bharti Tele-ventures Limited to M/s Bharti Airtel Limited as per the certificate dated 24.04.2006 issued by Register of Companies, Delhi (CGO), has been noted and taken on record for the following Licences/Registration issued by BS cell:"
+  },
+  {
+   "bbox": [
+    137.76,
+    369.12,
+    358.56,
+    382.56
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "1 National Long Distance Service Licence"
+  },
+  {
+   "bbox": [
+    138.0,
+    382.8,
+    377.52,
+    395.76
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "2 International Long Distance Service Licence"
+  },
+  {
+   "bbox": [
+    137.28,
+    395.52,
+    559.44,
+    420.96
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "3 Unified Access Service licence for Assam, West Bengal, Bihar, J&K, Orissa and UP (East) Service Areas."
+  },
+  {
+   "bbox": [
+    137.52,
+    421.2,
+    295.44,
+    435.36
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "4    IP-I. (Regd. No. 02/2000)."
+  },
+  {
+   "bbox": [
+    102.72,
+    447.6,
+    561.12,
+    475.2
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "The performance and Financial bank Guarantees submitted to the Department may be amended within two weeks from the date of issue of this letter to incorporate the new name."
+  },
+  {
+   "bbox": [
+    101.76,
+    485.76,
+    563.28,
+    513.36
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "The new Corporate Regulatory Office address is also taken on record as 4 th Floor, Tower A, Unitech World, Cyber Park, Sector -39, Gurgaon (Haryana)- 122001."
+  },
+  {
+   "bbox": [
+    492.24,
+    509.52,
+    571.68,
+    548.64
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Uthman"
+  },
+  {
+   "bbox": [
+    459.6,
+    550.8,
+    564.72,
+    579.12
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "(M. S. Shamsi)\nSection Officer (BS-I)"
+  },
+  {
+   "bbox": [
+    137.28,
+    590.64,
+    184.08,
+    603.12
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Copy to :"
+  },
+  {
+   "bbox": [
+    137.28,
+    603.36,
+    270.48,
+    616.32
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "1. The Secretary, TRAI"
+  },
+  {
+   "bbox": [
+    137.04,
+    616.32,
+    319.68,
+    629.76
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "2. Sr. DDG(LF), DOT, New Delhi"
+  },
+  {
+   "bbox": [
+    136.8,
+    629.52,
+    336.72,
+    642.72
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "3. Wireless Advisor , DOT New Delhi"
+  },
+  {
+   "bbox": [
+    136.8,
+    642.48,
+    360.72,
+    656.16
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "4. CMD, M/s Bharat Sanchar Nigam Limit"
+  },
+  {
+   "bbox": [
+    136.8,
+    656.16,
+    319.92,
+    669.6
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "5. All NLD/ILD/UASL Licensees."
+  },
+  {
+   "bbox": [
+    506.88,
+    13.2,
+    608.16,
+    102.72
+   ],
+   "id": "p021",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    246.48,
+    726.48,
+    315.6,
+    775.68
+   ],
+   "id": "p022",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3546,
+  "sha256": "eed10ac26b132f7a13c90513dd51d92d1613cfbeb44eddbcbe1f420d7aea30d9",
+  "variant": "original",
+  "width_px": 2586
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    518.64,
+    14.64,
+    588.24,
+    29.04
+   ],
+   "label": "header",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    506.88,
+    13.2,
+    608.16,
+    102.72
+   ],
+   "label": "header_image",
+   "score": 0.702
+  },
+  {
+   "bbox": [
+    198.72,
+    56.64,
+    469.92,
+    125.28
+   ],
+   "label": "doc_title",
+   "score": 0.771
+  },
+  {
+   "bbox": [
+    562.8,
+    71.28,
+    586.32,
+    102.24
+   ],
+   "label": "number",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    478.08,
+    135.84,
+    564.96,
+    149.52
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    103.44,
+    147.6,
+    245.52,
+    214.8
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    183.36,
+    226.08,
+    516.24,
+    240.96
+   ],
+   "label": "text",
+   "score": 0.584
+  },
+  {
+   "bbox": [
+    103.44,
+    251.04,
+    561.12,
+    279.84
+   ],
+   "label": "paragraph_title",
+   "score": 0.745
+  },
+  {
+   "bbox": [
+    119.76,
+    291.36,
+    564.48,
+    357.84
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    137.76,
+    369.12,
+    358.56,
+    382.56
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    138.0,
+    382.8,
+    377.52,
+    395.76
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    137.28,
+    395.52,
+    559.44,
+    420.96
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    137.52,
+    421.2,
+    295.44,
+    435.36
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    102.72,
+    447.6,
+    561.12,
+    475.2
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    101.76,
+    485.76,
+    563.28,
+    513.36
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    492.24,
+    509.52,
+    571.68,
+    548.64
+   ],
+   "label": "text",
+   "score": 0.728
+  },
+  {
+   "bbox": [
+    459.6,
+    550.8,
+    564.72,
+    579.12
+   ],
+   "label": "text",
+   "score": 0.964
+  },
+  {
+   "bbox": [
+    137.28,
+    590.64,
+    184.08,
+    603.12
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    137.28,
+    603.36,
+    270.48,
+    616.32
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    137.04,
+    616.32,
+    319.68,
+    629.76
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    136.8,
+    629.52,
+    336.72,
+    642.72
+   ],
+   "label": "text",
+   "score": 0.945
+  },
+  {
+   "bbox": [
+    136.8,
+    642.48,
+    360.72,
+    656.16
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    136.8,
+    656.16,
+    319.92,
+    669.6
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    246.48,
+    726.48,
+    315.6,
+    775.68
+   ],
+   "label": "footer_image",
+   "score": 0.542
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 219,
+ "page_id": "c5fbca510b61714a-p0219",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "File No. 10-07/2002-BS-I (Vol.VII)\nGovernment of India\nMinistry of Communication & IT\nDepartment of Telecommunications\nSanchar Bhawan, 20 Ashok Road, New Delhi – 110 001.\nDated:20.07.2006.\nM/s Bharti Airtel Limited\nTower-A, 4th Floor\nUnitech World (Cyber Park)\nSector-39,\nGurgaon – 122 001. (Haryana)\n(Attn. Shri Narender Gupta, Director – Legal & Regulatory Affairs)\nSubject : Change of name from M/s Bharti Tele-ventures Limited to M/s Bharti Airtel Limited.\nWith reference to your letter dated 31.05.2006 on the above subject, the undersigned is directed to inform that the change of name of M/s Bharti Tele-ventures Limited to M/s Bharti Airtel Limited as per the certificate dated 24.04.2006 issued by Register of Companies, Delhi (CGO), has been noted and taken on record for the following Licences/Registration issued by BS cell:\n1 National Long Distance Service Licence\n2 International Long Distance Service Licence\n3 Unified Access Service licence for Assam, West Bengal, Bihar, J&K, Orissa and UP (East) Service Areas.\n4    IP-I. (Regd. No. 02/2000).\nThe performance and Financial bank Guarantees submitted to the Department may be amended within two weeks from the date of issue of this letter to incorporate the new name.\nThe new Corporate Regulatory Office address is also taken on record as 4 th Floor, Tower A, Unitech World, Cyber Park, Sector -39, Gurgaon (Haryana)- 122001.\nUthman\n(M. S. Shamsi)\nSection Officer (BS-I)\nCopy to :\n1. The Secretary, TRAI\n2. Sr. DDG(LF), DOT, New Delhi\n3. Wireless Advisor , DOT New Delhi\n4. CMD, M/s Bharat Sanchar Nigam Limit\n5. All NLD/ILD/UASL Licensees.\n\n"
+}

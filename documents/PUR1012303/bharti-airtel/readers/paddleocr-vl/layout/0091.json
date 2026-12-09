@@ -1,0 +1,2087 @@
+{
+ "answer_key": "90ccf2d8b582950afa39f2595ba653563b09e345bcaa38197ff677ef6338d3a1",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    258.0,
+    693.84,
+    327.12,
+    774.96
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "Biarca Alte Lina\nGuvidance"
+  },
+  {
+   "bbox": [
+    364.08,
+    411.36,
+    373.92,
+    750.96
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "The accompanying notes 1 to 45 form an integral part of these Standalone Financial Statements."
+  },
+  {
+   "bbox": [
+    386.88,
+    639.12,
+    392.88,
+    748.8
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "As per our report of even date"
+  },
+  {
+   "bbox": [
+    393.6,
+    621.84,
+    400.32,
+    749.52
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "For Delighte Hackens & Seller LLP"
+  },
+  {
+   "bbox": [
+    401.76,
+    651.36,
+    408.0,
+    749.04
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Chartered Accountants"
+  },
+  {
+   "bbox": [
+    407.52,
+    558.48,
+    415.68,
+    748.32
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "(Firm's Registration No: 117366W / W-100018)"
+  },
+  {
+   "bbox": [
+    418.56,
+    649.68,
+    479.76,
+    751.2
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Vivayaswaram\nPartner\nMembership No: 094468"
+  },
+  {
+   "bbox": [
+    482.88,
+    676.56,
+    488.88,
+    749.52
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Date: May 14, 2024"
+  },
+  {
+   "bbox": [
+    489.6,
+    666.0,
+    495.6,
+    749.52
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Place: Gurugram, India"
+  },
+  {
+   "bbox": [
+    420.24,
+    547.68,
+    502.56,
+    629.52
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "Deloitte Haskins & Sells LLP\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    384.0,
+    260.88,
+    394.08,
+    526.08
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "For and on behalf of the Board of Directors of Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    420.24,
+    451.92,
+    426.96,
+    530.4
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": ""
+  },
+  {
+   "bbox": [
+    424.56,
+    412.8,
+    448.8,
+    526.32
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Chairman\nDIN: 00042491\nPlace: London, United Kingdom"
+  },
+  {
+   "bbox": [
+    464.64,
+    431.76,
+    489.84,
+    525.84
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Southern Bay\nChief Financial Officer\n(India and South Asia)\nPlace: Gurugram, India"
+  },
+  {
+   "bbox": [
+    388.8,
+    235.44,
+    480.24,
+    342.96
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Place: Gurugram, India\nGopal Mittal\nManag�al Director & CEO\nDIN: 02291778\nPlace: Gurugram, India\nRankaj Towari\nCompany Secretary"
+  },
+  {
+   "bbox": [
+    482.88,
+    254.16,
+    489.36,
+    337.68
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": ""
+  },
+  {
+   "bbox": [
+    433.92,
+    93.12,
+    508.8,
+    169.92
+   ],
+   "id": "p017",
+   "label": "seal",
+   "order": 17,
+   "text": "Bharti Airtel Limited\nairtel"
+  },
+  {
+   "bbox": [
+    144.48,
+    78.96,
+    346.08,
+    751.44
+   ],
+   "id": "p018",
+   "label": "table",
+   "order": null,
+   "text": "Particulars | Equity share capital | Other equity\nNo. of shares (in '000) | Amount | Reserves and Surplus | Common control reserve | Fair value through OCI reserve | Equity component of foreign currency convertible bond | Total | Total equity | \nSecurities premium | Retail/mail earnings | General reserve | Share-based payment reserve | Capital reserve | \nAs of April 1, 2022 | 5,884,315 | 27,950 | 565,477 | 162,300 | 22,786 | 941 | (34,260) | - | (31) | 3,542 | 720,755 | 748,705\nLoss for the year |  |  |  | (896) |  |  |  |  |  |  | (896) | (896)\nOther comprehensive loss (net of Tax) |  |  |  | (92) |  |  |  |  |  |  | (92) | (92)\nTotal comprehensive income |  |  |  | (980) |  |  |  |  |  |  | (980) | (980)\nTransactions with owners of equity |  |  |  |  |  |  |  |  |  |  |  | \nIssue of equity shares, net of expenses (note 4 (i) & (v)) | 83,107 | 416 | 58,756 |  |  |  |  |  |  |  | 58,756 | 59,172\nEmployee share-based payment expense |  |  |  |  |  | 992 |  |  |  |  | 992 | 992\nExercise of share options |  |  |  |  | (17) | (300) |  |  |  |  | (317) | (317)\nDividend paid to shareholders |  |  |  | (16,984) |  |  |  |  |  |  | (16,984) | (16,984)\nTotal | - | - | - | (646) |  |  |  |  |  |  | (646) | (646)\nAs of March 31, 2023 | 5,987,422 | 28,366 | 624,233 | 143,882 | 22,789 | 1,833 | (34,260) | - | (31) | 3,542 | 761,568 | 789,934\nPrice of the year |  |  |  | 49,882 |  |  |  |  |  |  | 49,882 | 49,882\nOther comprehensive loss (net of Tax) |  |  |  | (120) |  |  |  |  |  |  | (120) | (120)\nTotal comprehensive loss income |  |  |  | 49,762 |  |  |  |  |  |  | 49,762 | 49,762\nRepayments with owners of equity |  |  |  |  |  |  |  |  |  |  |  | \nFair value of equity shares (refer note 4 (i)) | 79,953 | 400 | 46,933 |  |  |  |  |  |  |  | 46,933 | 47,333\nEmployee share-based payment expense |  |  |  |  |  | 869 |  |  |  |  | 889 | 889\nPrice per share from fair value through OCI reserve to retained earnings |  |  |  | (31) |  |  |  |  | 31 |  |  | \n-佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔� |  |  |  |  |  |  |  |  |  |  |  | "
+  },
+  {
+   "bbox": [
+    75.12,
+    205.2,
+    102.0,
+    238.8
+   ],
+   "id": "p019",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    511.44,
+    409.92,
+    519.36,
+    417.6
+   ],
+   "id": "p020",
+   "label": "number",
+   "order": null,
+   "text": "3"
+  },
+  {
+   "bbox": [
+    98.88,
+    469.68,
+    126.24,
+    750.96
+   ],
+   "id": "p021",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Limited\nStandalone Statement of Changes in Equity\n(All amounts are in millions of Indian Rupee; unless stated otherwise)"
+  },
+  {
+   "bbox": [
+    419.28,
+    650.4,
+    460.08,
+    750.72
+   ],
+   "id": "p022",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    94.32,
+    658.56,
+    104.4,
+    750.96
+   ],
+   "id": "p023",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Limited"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "cb6c3db6eb59acc049e4924d3f5bcd477c728510a1d7c8d633a0e106401043dd",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    75.12,
+    205.2,
+    102.0,
+    238.8
+   ],
+   "label": "header_image",
+   "score": 0.743
+  },
+  {
+   "bbox": [
+    94.32,
+    658.56,
+    104.4,
+    750.96
+   ],
+   "label": "header",
+   "score": 0.363
+  },
+  {
+   "bbox": [
+    98.88,
+    469.68,
+    126.24,
+    750.96
+   ],
+   "label": "header",
+   "score": 0.397
+  },
+  {
+   "bbox": [
+    144.48,
+    78.96,
+    346.08,
+    751.44
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    258.0,
+    693.84,
+    327.12,
+    774.96
+   ],
+   "label": "seal",
+   "score": 0.711
+  },
+  {
+   "bbox": [
+    364.08,
+    411.36,
+    373.92,
+    750.96
+   ],
+   "label": "text",
+   "score": 0.664
+  },
+  {
+   "bbox": [
+    386.88,
+    639.12,
+    392.88,
+    748.8
+   ],
+   "label": "text",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    393.6,
+    621.84,
+    400.32,
+    749.52
+   ],
+   "label": "text",
+   "score": 0.579
+  },
+  {
+   "bbox": [
+    401.76,
+    651.36,
+    408.0,
+    749.04
+   ],
+   "label": "text",
+   "score": 0.692
+  },
+  {
+   "bbox": [
+    407.52,
+    558.48,
+    415.68,
+    748.32
+   ],
+   "label": "text",
+   "score": 0.556
+  },
+  {
+   "bbox": [
+    419.28,
+    650.4,
+    460.08,
+    750.72
+   ],
+   "label": "image",
+   "score": 0.413
+  },
+  {
+   "bbox": [
+    418.56,
+    649.68,
+    479.76,
+    751.2
+   ],
+   "label": "text",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    459.84,
+    690.72,
+    465.6,
+    749.28
+   ],
+   "label": "text",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    462.96,
+    715.2,
+    468.96,
+    749.28
+   ],
+   "label": "text",
+   "score": 0.439
+  },
+  {
+   "bbox": [
+    468.96,
+    660.48,
+    477.12,
+    749.52
+   ],
+   "label": "text",
+   "score": 0.541
+  },
+  {
+   "bbox": [
+    482.88,
+    676.56,
+    488.88,
+    749.52
+   ],
+   "label": "text",
+   "score": 0.542
+  },
+  {
+   "bbox": [
+    489.6,
+    666.0,
+    495.6,
+    749.52
+   ],
+   "label": "text",
+   "score": 0.584
+  },
+  {
+   "bbox": [
+    420.24,
+    547.68,
+    502.56,
+    629.52
+   ],
+   "label": "seal",
+   "score": 0.942
+  },
+  {
+   "bbox": [
+    384.0,
+    260.88,
+    394.08,
+    526.08
+   ],
+   "label": "text",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    420.24,
+    451.92,
+    426.96,
+    530.4
+   ],
+   "label": "text",
+   "score": 0.551
+  },
+  {
+   "bbox": [
+    427.44,
+    485.28,
+    432.96,
+    525.12
+   ],
+   "label": "text",
+   "score": 0.496
+  },
+  {
+   "bbox": [
+    424.56,
+    412.8,
+    448.8,
+    526.32
+   ],
+   "label": "text",
+   "score": 0.394
+  },
+  {
+   "bbox": [
+    433.2,
+    469.92,
+    439.2,
+    525.36
+   ],
+   "label": "text",
+   "score": 0.56
+  },
+  {
+   "bbox": [
+    439.68,
+    414.0,
+    446.88,
+    525.84
+   ],
+   "label": "text",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    464.64,
+    471.84,
+    471.36,
+    525.36
+   ],
+   "label": "text",
+   "score": 0.336
+  },
+  {
+   "bbox": [
+    468.96,
+    435.6,
+    476.4,
+    525.36
+   ],
+   "label": "text",
+   "score": 0.378
+  },
+  {
+   "bbox": [
+    464.64,
+    431.76,
+    489.84,
+    525.84
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    478.08,
+    434.16,
+    482.88,
+    524.88
+   ],
+   "label": "text",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    483.36,
+    442.8,
+    489.12,
+    524.88
+   ],
+   "label": "text",
+   "score": 0.479
+  },
+  {
+   "bbox": [
+    420.24,
+    288.24,
+    427.2,
+    338.16
+   ],
+   "label": "text",
+   "score": 0.446
+  },
+  {
+   "bbox": [
+    423.6,
+    234.48,
+    434.16,
+    338.4
+   ],
+   "label": "text",
+   "score": 0.481
+  },
+  {
+   "bbox": [
+    433.44,
+    282.96,
+    439.92,
+    337.68
+   ],
+   "label": "text",
+   "score": 0.524
+  },
+  {
+   "bbox": [
+    388.8,
+    235.44,
+    480.24,
+    342.96
+   ],
+   "label": "text",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    439.2,
+    254.88,
+    446.16,
+    336.24
+   ],
+   "label": "text",
+   "score": 0.495
+  },
+  {
+   "bbox": [
+    464.88,
+    280.08,
+    470.4,
+    335.76
+   ],
+   "label": "text",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    465.84,
+    256.8,
+    477.12,
+    338.64
+   ],
+   "label": "text",
+   "score": 0.465
+  },
+  {
+   "bbox": [
+    482.88,
+    254.16,
+    489.36,
+    337.68
+   ],
+   "label": "text",
+   "score": 0.539
+  },
+  {
+   "bbox": [
+    433.92,
+    93.12,
+    508.8,
+    169.92
+   ],
+   "label": "seal",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    511.44,
+    409.92,
+    519.36,
+    417.6
+   ],
+   "label": "number",
+   "score": 0.974
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 91,
+ "page_id": "c5fbca510b61714a-p0091",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    144.48,
+    78.96,
+    346.08,
+    751.44
+   ],
+   "block": "p018",
+   "html": "<table><tr><td rowspan=\"3\">Particulars</td><td colspan=\"2\">Equity share capital</td><td colspan=\"10\">Other equity</td></tr><tr><td rowspan=\"2\">No. of shares (in &#x27;000)</td><td rowspan=\"2\">Amount</td><td colspan=\"4\">Reserves and Surplus</td><td>Common control reserve</td><td rowspan=\"2\">Fair value through OCI reserve</td><td rowspan=\"2\">Equity component of foreign currency convertible bond</td><td rowspan=\"2\">Total</td><td rowspan=\"2\">Total equity</td><td></td></tr><tr><td>Securities premium</td><td>Retail/mail earnings</td><td>General reserve</td><td>Share-based payment reserve</td><td>Capital reserve</td><td></td></tr><tr><td>As of April 1, 2022</td><td>5,884,315</td><td>27,950</td><td>565,477</td><td>162,300</td><td>22,786</td><td>941</td><td>(34,260)</td><td>-</td><td>(31)</td><td>3,542</td><td>720,755</td><td>748,705</td></tr><tr><td>Loss for the year</td><td></td><td></td><td></td><td>(896)</td><td></td><td></td><td></td><td></td><td></td><td></td><td>(896)</td><td>(896)</td></tr><tr><td>Other comprehensive loss (net of Tax)</td><td></td><td></td><td></td><td>(92)</td><td></td><td></td><td></td><td></td><td></td><td></td><td>(92)</td><td>(92)</td></tr><tr><td>Total comprehensive income</td><td></td><td></td><td></td><td>(980)</td><td></td><td></td><td></td><td></td><td></td><td></td><td>(980)</td><td>(980)</td></tr><tr><td>Transactions with owners of equity</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Issue of equity shares, net of expenses (note 4 (i) &amp; (v))</td><td>83,107</td><td>416</td><td>58,756</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>58,756</td><td>59,172</td></tr><tr><td>Employee share-based payment expense</td><td></td><td></td><td></td><td></td><td></td><td>992</td><td></td><td></td><td></td><td></td><td>992</td><td>992</td></tr><tr><td>Exercise of share options</td><td></td><td></td><td></td><td></td><td>(17)</td><td>(300)</td><td></td><td></td><td></td><td></td><td>(317)</td><td>(317)</td></tr><tr><td>Dividend paid to shareholders</td><td></td><td></td><td></td><td>(16,984)</td><td></td><td></td><td></td><td></td><td></td><td></td><td>(16,984)</td><td>(16,984)</td></tr><tr><td>Total</td><td>-</td><td>-</td><td>-</td><td>(646)</td><td></td><td></td><td></td><td></td><td></td><td></td><td>(646)</td><td>(646)</td></tr><tr><td>As of March 31, 2023</td><td>5,987,422</td><td>28,366</td><td>624,233</td><td>143,882</td><td>22,789</td><td>1,833</td><td>(34,260)</td><td>-</td><td>(31)</td><td>3,542</td><td>761,568</td><td>789,934</td></tr><tr><td>Price of the year</td><td></td><td></td><td></td><td>49,882</td><td></td><td></td><td></td><td></td><td></td><td></td><td>49,882</td><td>49,882</td></tr><tr><td>Other comprehensive loss (net of Tax)</td><td></td><td></td><td></td><td>(120)</td><td></td><td></td><td></td><td></td><td></td><td></td><td>(120)</td><td>(120)</td></tr><tr><td>Total comprehensive loss income</td><td></td><td></td><td></td><td>49,762</td><td></td><td></td><td></td><td></td><td></td><td></td><td>49,762</td><td>49,762</td></tr><tr><td>Repayments with owners of equity</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Fair value of equity shares (refer note 4 (i))</td><td>79,953</td><td>400</td><td>46,933</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>46,933</td><td>47,333</td></tr><tr><td>Employee share-based payment expense</td><td></td><td></td><td></td><td></td><td></td><td>869</td><td></td><td></td><td></td><td></td><td>889</td><td>889</td></tr><tr><td>Price per share from fair value through OCI reserve to retained earnings</td><td></td><td></td><td></td><td>(31)</td><td></td><td></td><td></td><td></td><td>31</td><td></td><td></td><td></td></tr><tr><td>-佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔�</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Equity share capital"
+     },
+     {
+      "colspan": 10,
+      "rowspan": 1,
+      "text": "Other equity"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "No. of shares (in '000)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Amount"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Reserves and Surplus"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Common control reserve"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Fair value through OCI reserve"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Equity component of foreign currency convertible bond"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Total equity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Securities premium"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Retail/mail earnings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "General reserve"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Share-based payment reserve"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capital reserve"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As of April 1, 2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,884,315"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27,950"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "565,477"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "162,300"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22,786"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "941"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(34,260)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(31)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,542"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "720,755"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "748,705"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loss for the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(896)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(896)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(896)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other comprehensive loss (net of Tax)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(92)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(92)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(92)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total comprehensive income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(980)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(980)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(980)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Transactions with owners of equity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Issue of equity shares, net of expenses (note 4 (i) & (v))"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "83,107"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "416"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58,756"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58,756"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "59,172"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Employee share-based payment expense"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "992"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "992"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "992"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Exercise of share options"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(17)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(300)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(317)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(317)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dividend paid to shareholders"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(16,984)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(16,984)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(16,984)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(646)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(646)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(646)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As of March 31, 2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,987,422"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28,366"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "624,233"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "143,882"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22,789"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,833"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(34,260)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(31)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,542"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "761,568"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "789,934"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price of the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,882"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,882"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,882"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other comprehensive loss (net of Tax)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(120)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(120)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(120)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total comprehensive loss income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,762"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,762"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,762"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Repayments with owners of equity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fair value of equity shares (refer note 4 (i))"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "79,953"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "400"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46,933"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46,933"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47,333"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Employee share-based payment expense"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "869"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "889"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "889"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per share from fair value through OCI reserve to retained earnings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(31)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔�"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Biarca Alte Lina\nGuvidance\nThe accompanying notes 1 to 45 form an integral part of these Standalone Financial Statements.\nAs per our report of even date\nFor Delighte Hackens & Seller LLP\nChartered Accountants\n(Firm's Registration No: 117366W / W-100018)\nVivayaswaram\nPartner\nMembership No: 094468\nDate: May 14, 2024\nPlace: Gurugram, India\nDeloitte Haskins & Sells LLP\nChartered Accountants\nFor and on behalf of the Board of Directors of Bharti Airtel Limited\n\nChairman\nDIN: 00042491\nPlace: London, United Kingdom\nSouthern Bay\nChief Financial Officer\n(India and South Asia)\nPlace: Gurugram, India\nPlace: Gurugram, India\nGopal Mittal\nManag�al Director & CEO\nDIN: 02291778\nPlace: Gurugram, India\nRankaj Towari\nCompany Secretary\n\nBharti Airtel Limited\nairtel\nParticulars | Equity share capital | Other equity\nNo. of shares (in '000) | Amount | Reserves and Surplus | Common control reserve | Fair value through OCI reserve | Equity component of foreign currency convertible bond | Total | Total equity | \nSecurities premium | Retail/mail earnings | General reserve | Share-based payment reserve | Capital reserve | \nAs of April 1, 2022 | 5,884,315 | 27,950 | 565,477 | 162,300 | 22,786 | 941 | (34,260) | - | (31) | 3,542 | 720,755 | 748,705\nLoss for the year |  |  |  | (896) |  |  |  |  |  |  | (896) | (896)\nOther comprehensive loss (net of Tax) |  |  |  | (92) |  |  |  |  |  |  | (92) | (92)\nTotal comprehensive income |  |  |  | (980) |  |  |  |  |  |  | (980) | (980)\nTransactions with owners of equity |  |  |  |  |  |  |  |  |  |  |  | \nIssue of equity shares, net of expenses (note 4 (i) & (v)) | 83,107 | 416 | 58,756 |  |  |  |  |  |  |  | 58,756 | 59,172\nEmployee share-based payment expense |  |  |  |  |  | 992 |  |  |  |  | 992 | 992\nExercise of share options |  |  |  |  | (17) | (300) |  |  |  |  | (317) | (317)\nDividend paid to shareholders |  |  |  | (16,984) |  |  |  |  |  |  | (16,984) | (16,984)\nTotal | - | - | - | (646) |  |  |  |  |  |  | (646) | (646)\nAs of March 31, 2023 | 5,987,422 | 28,366 | 624,233 | 143,882 | 22,789 | 1,833 | (34,260) | - | (31) | 3,542 | 761,568 | 789,934\nPrice of the year |  |  |  | 49,882 |  |  |  |  |  |  | 49,882 | 49,882\nOther comprehensive loss (net of Tax) |  |  |  | (120) |  |  |  |  |  |  | (120) | (120)\nTotal comprehensive loss income |  |  |  | 49,762 |  |  |  |  |  |  | 49,762 | 49,762\nRepayments with owners of equity |  |  |  |  |  |  |  |  |  |  |  | \nFair value of equity shares (refer note 4 (i)) | 79,953 | 400 | 46,933 |  |  |  |  |  |  |  | 46,933 | 47,333\nEmployee share-based payment expense |  |  |  |  |  | 869 |  |  |  |  | 889 | 889\nPrice per share from fair value through OCI reserve to retained earnings |  |  |  | (31) |  |  |  |  | 31 |  |  | \n-佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔佔� |  |  |  |  |  |  |  |  |  |  |  | \n\n3\nBharti Airtel Limited\nStandalone Statement of Changes in Equity\n(All amounts are in millions of Indian Rupee; unless stated otherwise)\n\nBharti Airtel Limited"
+}

@@ -1,0 +1,1283 @@
+{
+ "answer_key": "8ce4d464bdb23202a18e4122050fe8f36acfcf738322e42b7b26e839c6524df2",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    360.36,
+    747.22,
+    398.27,
+    760.66
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "ᠪᠠᠢᠭᠠᠯᠢᠯᠢᠭ᠋"
+  },
+  {
+   "bbox": [
+    341.65,
+    716.5,
+    420.1,
+    788.97
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "N BONN ECO\nELEA ECO\n(ASCH)\nECO"
+  },
+  {
+   "bbox": [
+    57.34,
+    14.16,
+    571.97,
+    304.02
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "EMPLOYEES STATE INSURANCE | 2139 | 14/07/2022 | 15/07/2022 | 2139 |  | \nEMPLOYEES STATE INSURANCE | 940 | 14/08/2022 | 15/08/2022 | 940 |  | \nEMPLOYEES STATE INSURANCE | 658 | 13/09/2022 | 22/09/2022 | 658 |  | \nEMPLOYEES STATE INSURANCE | 658 | 14/10/2022 | 15/10/2022 | 658 |  | \nEMPLOYEES STATE INSURANCE | 517 | 21/11/2022 | 15/11/2022 | 517 | 6 | 517\nPROVIDENT FUND | 62292 | 14/05/2022 | 15/05/2022 | 62292 |  | \nPROVIDENT FUND | 66022 | 14/06/2022 | 15/06/2022 | 66022 |  | \nPROVIDENT FUND | 63591 | 14/07/2022 | 15/07/2022 | 63591 |  | \nPROVIDENT FUND | 44512 | 14/08/2022 | 15/08/2022 | 44512 |  | \nPROVIDENT FUND | 43640 | 14/09/2022 | 15/09/2022 | 43640 |  | \nPROVIDENT FUND | 41748 | 14/10/2022 | 15/10/2022 | 41748 |  | \nPROVIDENT FUND | 42245 | 13/11/2022 | 15/11/2022 | 42245 |  | \nPROVIDENT FUND | 46718 | 15/12/2022 | 15/12/2022 | 46718 |  | \nPROVIDENT FUND | 49816 | 14/01/2023 | 15/01/2023 | 49816 |  | \nPROVIDENT FUND | 50793 | 14/02/2023 | 15/02/2023 | 50793 |  | \nPROVIDENT FUND | 47582 | 14/03/2023 | 15/03/2023 | 47582 |  | \nPROVIDENT FUND | 50793 | 14/04/2023 | 15/04/2023 | 50793 |  | "
+  },
+  {
+   "bbox": [
+    57.58,
+    308.58,
+    560.45,
+    737.62
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "21 | a) | Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc.\n1 | expenditure of capital nature; | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n2 | expenditure of personal nature; | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n3 | expenditure on advertisement in any souvenir, brochure, tract, pamphlet or the like, published by a political party; | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n4 | Expenditure incurred at clubs being entrance fees and subscriptions | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n5 | Expenditure incurred at clubs being cost for club services and facilities used. | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n6 | Expenditure by way of penalty or fine for violation of any law for the time being force | \nParticulars | Amount in Rs.\nPF Penalty | 6000\nInterest on tDS | 42\n7 | Expenditure by way of any other penalty or fine not covered above | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n8 | Expenditure incurred for any purpose which is an offence or which is prohibited by law | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \nb) | Amounts inadmissible under section 40(1):\ni | as payment to non-resident referred to in sub-clause (i)\nA Details of payment on which tax is not deduced."
+  },
+  {
+   "bbox": [
+    146.59,
+    736.9,
+    234.64,
+    781.53
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    383.39,
+    821.12,
+    479.36,
+    830.0
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Scarned with CamScarner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "212a41e46c77fce9f5c96d429616392c262561bc2f13716d4553dd808a7e7f96",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    57.34,
+    14.16,
+    571.97,
+    304.02
+   ],
+   "label": "table",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    57.58,
+    308.58,
+    560.45,
+    737.62
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    146.59,
+    736.9,
+    234.64,
+    781.53
+   ],
+   "label": "image",
+   "score": 0.857
+  },
+  {
+   "bbox": [
+    360.36,
+    747.22,
+    398.27,
+    760.66
+   ],
+   "label": "text",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    341.65,
+    716.5,
+    420.1,
+    788.97
+   ],
+   "label": "seal",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    383.39,
+    821.12,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.945
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 18,
+ "page_id": "85999b0380b67fee-p0018",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    57.34,
+    14.16,
+    571.97,
+    304.02
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>EMPLOYEES STATE INSURANCE</td><td>2139</td><td>14/07/2022</td><td>15/07/2022</td><td>2139</td><td></td><td></td></tr><tr><td>EMPLOYEES STATE INSURANCE</td><td>940</td><td>14/08/2022</td><td>15/08/2022</td><td>940</td><td></td><td></td></tr><tr><td>EMPLOYEES STATE INSURANCE</td><td>658</td><td>13/09/2022</td><td>22/09/2022</td><td>658</td><td></td><td></td></tr><tr><td>EMPLOYEES STATE INSURANCE</td><td>658</td><td>14/10/2022</td><td>15/10/2022</td><td>658</td><td></td><td></td></tr><tr><td>EMPLOYEES STATE INSURANCE</td><td>517</td><td>21/11/2022</td><td>15/11/2022</td><td>517</td><td>6</td><td>517</td></tr><tr><td>PROVIDENT FUND</td><td>62292</td><td>14/05/2022</td><td>15/05/2022</td><td>62292</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>66022</td><td>14/06/2022</td><td>15/06/2022</td><td>66022</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>63591</td><td>14/07/2022</td><td>15/07/2022</td><td>63591</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>44512</td><td>14/08/2022</td><td>15/08/2022</td><td>44512</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>43640</td><td>14/09/2022</td><td>15/09/2022</td><td>43640</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>41748</td><td>14/10/2022</td><td>15/10/2022</td><td>41748</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>42245</td><td>13/11/2022</td><td>15/11/2022</td><td>42245</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>46718</td><td>15/12/2022</td><td>15/12/2022</td><td>46718</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>49816</td><td>14/01/2023</td><td>15/01/2023</td><td>49816</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>50793</td><td>14/02/2023</td><td>15/02/2023</td><td>50793</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>47582</td><td>14/03/2023</td><td>15/03/2023</td><td>47582</td><td></td><td></td></tr><tr><td>PROVIDENT FUND</td><td>50793</td><td>14/04/2023</td><td>15/04/2023</td><td>50793</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMPLOYEES STATE INSURANCE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2139"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/07/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/07/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2139"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMPLOYEES STATE INSURANCE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "940"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/08/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/08/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "940"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMPLOYEES STATE INSURANCE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13/09/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22/09/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMPLOYEES STATE INSURANCE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/10/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/10/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EMPLOYEES STATE INSURANCE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "517"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21/11/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/11/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "517"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "517"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "62292"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/05/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/05/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "62292"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/06/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/06/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "63591"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/07/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/07/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "63591"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44512"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/08/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/08/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44512"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43640"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/09/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/09/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43640"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41748"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/10/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/10/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41748"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42245"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13/11/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/11/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42245"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46718"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/12/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/12/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46718"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49816"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/01/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/01/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49816"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50793"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/02/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/02/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50793"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47582"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/03/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/03/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47582"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVIDENT FUND"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50793"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14/04/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15/04/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50793"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    57.58,
+    308.58,
+    560.45,
+    737.62
+   ],
+   "block": "p004",
+   "html": "<table><tr><td rowspan=\"29\">21</td><td rowspan=\"26\">a)</td><td colspan=\"5\">Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc.</td></tr><tr><td rowspan=\"3\">1</td><td colspan=\"2\">expenditure of capital nature;</td><td colspan=\"2\">Nil</td></tr><tr><td>Particulars</td><td colspan=\"2\">Amount in Rs.</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"3\">2</td><td colspan=\"2\">expenditure of personal nature;</td><td colspan=\"2\">Nil</td></tr><tr><td>Particulars</td><td colspan=\"2\">Amount in Rs.</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"3\">3</td><td colspan=\"2\">expenditure on advertisement in any souvenir, brochure, tract, pamphlet or the like, published by a political party;</td><td colspan=\"2\">Nil</td></tr><tr><td>Particulars</td><td colspan=\"2\">Amount in Rs.</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"3\">4</td><td colspan=\"2\">Expenditure incurred at clubs being entrance fees and subscriptions</td><td colspan=\"2\">Nil</td></tr><tr><td>Particulars</td><td colspan=\"2\">Amount in Rs.</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"3\">5</td><td colspan=\"2\">Expenditure incurred at clubs being cost for club services and facilities used.</td><td colspan=\"2\">Nil</td></tr><tr><td>Particulars</td><td colspan=\"2\">Amount in Rs.</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"4\">6</td><td colspan=\"2\">Expenditure by way of penalty or fine for violation of any law for the time being force</td><td colspan=\"2\"></td></tr><tr><td colspan=\"3\">Particulars</td><td>Amount in Rs.</td></tr><tr><td colspan=\"3\">PF Penalty</td><td>6000</td></tr><tr><td colspan=\"3\">Interest on tDS</td><td>42</td></tr><tr><td rowspan=\"3\">7</td><td colspan=\"2\">Expenditure by way of any other penalty or fine not covered above</td><td colspan=\"2\">Nil</td></tr><tr><td>Particulars</td><td colspan=\"2\">Amount in Rs.</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"3\">8</td><td colspan=\"2\">Expenditure incurred for any purpose which is an offence or which is prohibited by law</td><td colspan=\"2\">Nil</td></tr><tr><td>Particulars</td><td colspan=\"2\">Amount in Rs.</td><td>Remarks if any:</td></tr><tr><td></td><td colspan=\"2\"></td><td></td></tr><tr><td rowspan=\"3\">b)</td><td colspan=\"5\">Amounts inadmissible under section 40(1):</td></tr><tr><td rowspan=\"2\">i</td><td colspan=\"4\">as payment to non-resident referred to in sub-clause (i)</td></tr><tr><td colspan=\"4\">A Details of payment on which tax is not deduced.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 29,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 26,
+      "text": "a)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "1"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "expenditure of capital nature;"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "2"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "expenditure of personal nature;"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "3"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "expenditure on advertisement in any souvenir, brochure, tract, pamphlet or the like, published by a political party;"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "4"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Expenditure incurred at clubs being entrance fees and subscriptions"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "5"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Expenditure incurred at clubs being cost for club services and facilities used."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 4,
+      "text": "6"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Expenditure by way of penalty or fine for violation of any law for the time being force"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "PF Penalty"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6000"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest on tDS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "7"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Expenditure by way of any other penalty or fine not covered above"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "8"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Expenditure incurred for any purpose which is an offence or which is prohibited by law"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount in Rs."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "b)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Amounts inadmissible under section 40(1):"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "i"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "as payment to non-resident referred to in sub-clause (i)"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "A Details of payment on which tax is not deduced."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "ᠪᠠᠢᠭᠠᠯᠢᠯᠢᠭ᠋\nN BONN ECO\nELEA ECO\n(ASCH)\nECO\nEMPLOYEES STATE INSURANCE | 2139 | 14/07/2022 | 15/07/2022 | 2139 |  | \nEMPLOYEES STATE INSURANCE | 940 | 14/08/2022 | 15/08/2022 | 940 |  | \nEMPLOYEES STATE INSURANCE | 658 | 13/09/2022 | 22/09/2022 | 658 |  | \nEMPLOYEES STATE INSURANCE | 658 | 14/10/2022 | 15/10/2022 | 658 |  | \nEMPLOYEES STATE INSURANCE | 517 | 21/11/2022 | 15/11/2022 | 517 | 6 | 517\nPROVIDENT FUND | 62292 | 14/05/2022 | 15/05/2022 | 62292 |  | \nPROVIDENT FUND | 66022 | 14/06/2022 | 15/06/2022 | 66022 |  | \nPROVIDENT FUND | 63591 | 14/07/2022 | 15/07/2022 | 63591 |  | \nPROVIDENT FUND | 44512 | 14/08/2022 | 15/08/2022 | 44512 |  | \nPROVIDENT FUND | 43640 | 14/09/2022 | 15/09/2022 | 43640 |  | \nPROVIDENT FUND | 41748 | 14/10/2022 | 15/10/2022 | 41748 |  | \nPROVIDENT FUND | 42245 | 13/11/2022 | 15/11/2022 | 42245 |  | \nPROVIDENT FUND | 46718 | 15/12/2022 | 15/12/2022 | 46718 |  | \nPROVIDENT FUND | 49816 | 14/01/2023 | 15/01/2023 | 49816 |  | \nPROVIDENT FUND | 50793 | 14/02/2023 | 15/02/2023 | 50793 |  | \nPROVIDENT FUND | 47582 | 14/03/2023 | 15/03/2023 | 47582 |  | \nPROVIDENT FUND | 50793 | 14/04/2023 | 15/04/2023 | 50793 |  | \n21 | a) | Please furnish the details of amounts debited to the profit and loss account, being in the nature of capital, personal, advertisement expenditure etc.\n1 | expenditure of capital nature; | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n2 | expenditure of personal nature; | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n3 | expenditure on advertisement in any souvenir, brochure, tract, pamphlet or the like, published by a political party; | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n4 | Expenditure incurred at clubs being entrance fees and subscriptions | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n5 | Expenditure incurred at clubs being cost for club services and facilities used. | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n6 | Expenditure by way of penalty or fine for violation of any law for the time being force | \nParticulars | Amount in Rs.\nPF Penalty | 6000\nInterest on tDS | 42\n7 | Expenditure by way of any other penalty or fine not covered above | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \n8 | Expenditure incurred for any purpose which is an offence or which is prohibited by law | Nil\nParticulars | Amount in Rs. | Remarks if any:\n |  | \nb) | Amounts inadmissible under section 40(1):\ni | as payment to non-resident referred to in sub-clause (i)\nA Details of payment on which tax is not deduced.\n\nScarned with CamScarner"
+}

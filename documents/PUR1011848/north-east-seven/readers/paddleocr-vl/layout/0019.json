@@ -1,0 +1,660 @@
+{
+ "answer_key": "0379a0ba71a6319b42e3c6ccfe2fd2ad78831fd4227c9f7755f0a5ae68aecf62",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    163.62,
+    250.27,
+    426.34,
+    289.39
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    68.14,
+    293.7,
+    518.95,
+    308.82
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "CONTRACT TRADING & PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2011"
+  },
+  {
+   "bbox": [
+    332.77,
+    560.29,
+    542.22,
+    575.41
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Signed in terms of our Audit Report on even date"
+  },
+  {
+   "bbox": [
+    371.16,
+    589.57,
+    512.47,
+    628.44
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "For P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd.No.: 005223C"
+  },
+  {
+   "bbox": [
+    409.54,
+    627.48,
+    485.84,
+    648.84
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Burhan"
+  },
+  {
+   "bbox": [
+    406.18,
+    649.08,
+    506.47,
+    679.55
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "O.P.Prithani(Partner)\nM.No.94610"
+  },
+  {
+   "bbox": [
+    57.1,
+    185.96,
+    190.02,
+    216.44
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "VAR & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    426.34,
+    193.16,
+    547.02,
+    231.32
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "G.F.Road :: Bengenakhowa\nGolaghat :: Assam\nPh. No. 03774-283136"
+  },
+  {
+   "bbox": [
+    49.42,
+    298.98,
+    546.3,
+    552.14
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nb Materials Purchases | 1,091,358.00 | By Contract Receipts | 8,240,365.28\nb Labour Wages | 6,372,706.00\nb Gross Profit c/d | 776,301.28\n | 8,240,365.28 |  | 8,240,365.28\nb Staff Salary | 144,000.00 | By Gross Profit b/d | 776,301.28\nb Audit Fee | 6,618.00\nb Accounting Charges | 12,000.00\nb Bank Charges | 1,612.22\nb Depreciation | 129,818.00\nb Printing & Stationery | 4,155.00\nb Site Camping Expenses | 25,060.00\nb Telephone Expenses | 13,660.00\nb Travelling Exp. | 26,770.00\nb Net Profit Transferred to Profit & Loss Appropriation A/c | 412,608.06\nTOTAL : | 776,301.28 | TOTAL : | 776,301.28"
+  },
+  {
+   "bbox": [
+    12.96,
+    453.99,
+    27.35,
+    561.01
+   ],
+   "id": "p010",
+   "label": "aside_text",
+   "order": null,
+   "text": ": 1234567890"
+  },
+  {
+   "bbox": [
+    46.78,
+    556.21,
+    123.32,
+    581.41
+   ],
+   "id": "p011",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Gelaghat\n26.07.2011"
+  },
+  {
+   "bbox": [
+    82.29,
+    592.45,
+    193.85,
+    701.87
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    211.13,
+    593.41,
+    319.09,
+    696.83
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "9c6f162e45eb2f6641a57a2b126c5638dad55e770e683630f11ad11abea8ab4f",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    12.96,
+    453.99,
+    27.35,
+    561.01
+   ],
+   "label": "aside_text",
+   "score": 0.615
+  },
+  {
+   "bbox": [
+    57.1,
+    185.96,
+    190.02,
+    216.44
+   ],
+   "label": "header",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    426.58,
+    193.16,
+    546.78,
+    205.64
+   ],
+   "label": "header",
+   "score": 0.655
+  },
+  {
+   "bbox": [
+    426.34,
+    193.16,
+    547.02,
+    231.32
+   ],
+   "label": "header",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    460.17,
+    207.32,
+    545.34,
+    218.36
+   ],
+   "label": "header",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    447.69,
+    218.84,
+    545.82,
+    230.6
+   ],
+   "label": "header",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    163.62,
+    250.27,
+    426.34,
+    289.39
+   ],
+   "label": "doc_title",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    68.14,
+    293.7,
+    518.95,
+    308.82
+   ],
+   "label": "text",
+   "score": 0.364
+  },
+  {
+   "bbox": [
+    49.42,
+    298.98,
+    546.3,
+    552.14
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    48.22,
+    557.41,
+    120.92,
+    569.17
+   ],
+   "label": "vision_footnote",
+   "score": 0.473
+  },
+  {
+   "bbox": [
+    46.78,
+    556.21,
+    123.32,
+    581.41
+   ],
+   "label": "vision_footnote",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    54.46,
+    569.17,
+    125.48,
+    581.17
+   ],
+   "label": "text",
+   "score": 0.378
+  },
+  {
+   "bbox": [
+    82.29,
+    592.45,
+    193.85,
+    701.87
+   ],
+   "label": "image",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    211.13,
+    593.41,
+    319.09,
+    696.83
+   ],
+   "label": "image",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    332.77,
+    560.29,
+    542.22,
+    575.41
+   ],
+   "label": "text",
+   "score": 0.711
+  },
+  {
+   "bbox": [
+    370.44,
+    588.61,
+    511.27,
+    602.77
+   ],
+   "label": "text",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    398.99,
+    602.77,
+    510.31,
+    614.52
+   ],
+   "label": "text",
+   "score": 0.554
+  },
+  {
+   "bbox": [
+    371.16,
+    589.57,
+    512.47,
+    628.44
+   ],
+   "label": "text",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    389.15,
+    613.32,
+    510.55,
+    627.96
+   ],
+   "label": "text",
+   "score": 0.632
+  },
+  {
+   "bbox": [
+    409.54,
+    627.48,
+    485.84,
+    648.84
+   ],
+   "label": "text",
+   "score": 0.802
+  },
+  {
+   "bbox": [
+    406.18,
+    649.08,
+    506.47,
+    679.55
+   ],
+   "label": "text",
+   "score": 0.936
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 19,
+ "page_id": "0c73f69a697c5f2a-p0019",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    49.42,
+    298.98,
+    546.3,
+    552.14
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>b Materials Purchases</td><td>1,091,358.00</td><td rowspan=\"3\">By Contract Receipts</td><td rowspan=\"3\">8,240,365.28</td></tr><tr><td>b Labour Wages</td><td>6,372,706.00</td></tr><tr><td>b Gross Profit c/d</td><td>776,301.28</td></tr><tr><td></td><td>8,240,365.28</td><td></td><td>8,240,365.28</td></tr><tr><td>b Staff Salary</td><td>144,000.00</td><td rowspan=\"10\">By Gross Profit b/d</td><td rowspan=\"10\">776,301.28</td></tr><tr><td>b Audit Fee</td><td>6,618.00</td></tr><tr><td>b Accounting Charges</td><td>12,000.00</td></tr><tr><td>b Bank Charges</td><td>1,612.22</td></tr><tr><td>b Depreciation</td><td>129,818.00</td></tr><tr><td>b Printing &amp; Stationery</td><td>4,155.00</td></tr><tr><td>b Site Camping Expenses</td><td>25,060.00</td></tr><tr><td>b Telephone Expenses</td><td>13,660.00</td></tr><tr><td>b Travelling Exp.</td><td>26,770.00</td></tr><tr><td>b Net Profit Transferred to Profit &amp; Loss Appropriation A/c</td><td>412,608.06</td></tr><tr><td>TOTAL :</td><td>776,301.28</td><td>TOTAL :</td><td>776,301.28</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Materials Purchases"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,091,358.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "By Contract Receipts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "8,240,365.28"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Labour Wages"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,372,706.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Gross Profit c/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "776,301.28"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,240,365.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,240,365.28"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Staff Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "144,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 10,
+      "text": "By Gross Profit b/d"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 10,
+      "text": "776,301.28"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Audit Fee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,618.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Accounting Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Bank Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,612.22"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "129,818.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Printing & Stationery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,155.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Site Camping Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,060.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Telephone Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,660.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Travelling Exp."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26,770.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "b Net Profit Transferred to Profit & Loss Appropriation A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "412,608.06"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "776,301.28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "776,301.28"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM :: KANAIGHAT\nGOLAGHAT :: ASSAM\nCONTRACT TRADING & PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2011\nSigned in terms of our Audit Report on even date\nFor P V A R & ASSOCIATES\nChartered Accountants\nFirm Regd.No.: 005223C\nBurhan\nO.P.Prithani(Partner)\nM.No.94610\nVAR & Associates\nChartered Accountants\nG.F.Road :: Bengenakhowa\nGolaghat :: Assam\nPh. No. 03774-283136\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nb Materials Purchases | 1,091,358.00 | By Contract Receipts | 8,240,365.28\nb Labour Wages | 6,372,706.00\nb Gross Profit c/d | 776,301.28\n | 8,240,365.28 |  | 8,240,365.28\nb Staff Salary | 144,000.00 | By Gross Profit b/d | 776,301.28\nb Audit Fee | 6,618.00\nb Accounting Charges | 12,000.00\nb Bank Charges | 1,612.22\nb Depreciation | 129,818.00\nb Printing & Stationery | 4,155.00\nb Site Camping Expenses | 25,060.00\nb Telephone Expenses | 13,660.00\nb Travelling Exp. | 26,770.00\nb Net Profit Transferred to Profit & Loss Appropriation A/c | 412,608.06\nTOTAL : | 776,301.28 | TOTAL : | 776,301.28\n: 1234567890\nGelaghat\n26.07.2011\n\n"
+}

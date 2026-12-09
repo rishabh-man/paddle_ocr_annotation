@@ -1,0 +1,411 @@
+{
+ "answer_key": "3ae53992fc96e071490db5b3bf65e36c17cbb1291a0ecda2f8d4ffc663f0f98b",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    361.8,
+    161.49,
+    509.59,
+    249.07
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "ONE THOUSAND RUPEES\nRs.1000"
+  },
+  {
+   "bbox": [
+    47.02,
+    303.54,
+    135.79,
+    322.5
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "असम ASSAM"
+  },
+  {
+   "bbox": [
+    46.3,
+    320.82,
+    222.65,
+    437.68
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Addressable under Act TXV of 1889\nGrocery stamps (Exam page 1018-46\nStamp Duty/other the Indoor Claims\n128/8/2017 11.01.1998 12:00 AM\nAmount: 1,000.00\nFRs.5000t\nAlumina 187225\nCigarettes"
+  },
+  {
+   "bbox": [
+    478.4,
+    310.02,
+    547.5,
+    330.66
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "C 064419"
+  },
+  {
+   "bbox": [
+    185.94,
+    465.51,
+    392.99,
+    482.31
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "RETIRENENT OF PARTNERSHIP DEED"
+  },
+  {
+   "bbox": [
+    124.52,
+    491.91,
+    463.04,
+    530.3
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "THIS PARTNERSHIP DEED FOR RETIREMENT OF PARTNER is made at Golaghat on this 18th day of August, 2023"
+  },
+  {
+   "bbox": [
+    251.68,
+    539.66,
+    312.38,
+    555.25
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "BETWEEN"
+  },
+  {
+   "bbox": [
+    126.68,
+    566.05,
+    464.96,
+    643.08
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "A. SRI NANDESWAR BORA, S/O- Lt. Bhugeswar Bora, aged about 67 years, R/O- vill- Telgaram, P.O.- Kanaighat, P.S. & Dist.- Golaghat, Assam, (hereinafter referred to as \"THE RETIRING PARTNER\") of THE ONE PART."
+  },
+  {
+   "bbox": [
+    264.87,
+    653.64,
+    294.38,
+    668.03
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "AND"
+  },
+  {
+   "bbox": [
+    123.8,
+    672.59,
+    463.28,
+    722.02
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "B. (1) SRI BNOD BARUAH, S/O- Lt. Kesav Baruah, aged about 54 years, R/O.- vill- Telgaram, P.O.- Kanaighat, P.S. & Dist.- Golaghat, Assam,\nContd. P/2"
+  },
+  {
+   "bbox": [
+    399.23,
+    712.18,
+    460.89,
+    727.54
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Contd...P/2"
+  },
+  {
+   "bbox": [
+    99.09,
+    25.44,
+    141.79,
+    46.55
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "1312"
+  },
+  {
+   "bbox": [
+    308.54,
+    29.03,
+    339.97,
+    59.51
+   ],
+   "id": "p013",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    503.11,
+    33.35,
+    539.58,
+    55.67
+   ],
+   "id": "p014",
+   "label": "number",
+   "order": null,
+   "text": "135"
+  },
+  {
+   "bbox": [
+    46.06,
+    50.63,
+    553.25,
+    302.1
+   ],
+   "id": "p015",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    414.1,
+    309.3,
+    545.82,
+    492.39
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "67eacf56d692caf596c09ddcf520273029b9422e5bb00145191a88c03db4d4b9",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    99.09,
+    25.44,
+    141.79,
+    46.55
+   ],
+   "label": "header",
+   "score": 0.451
+  },
+  {
+   "bbox": [
+    308.54,
+    29.03,
+    339.97,
+    59.51
+   ],
+   "label": "header_image",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    503.11,
+    33.35,
+    539.58,
+    55.67
+   ],
+   "label": "number",
+   "score": 0.597
+  },
+  {
+   "bbox": [
+    46.06,
+    50.63,
+    553.25,
+    302.1
+   ],
+   "label": "image",
+   "score": 0.758
+  },
+  {
+   "bbox": [
+    361.8,
+    161.49,
+    509.59,
+    249.07
+   ],
+   "label": "text",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    47.02,
+    303.54,
+    135.79,
+    322.5
+   ],
+   "label": "paragraph_title",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    50.38,
+    325.86,
+    222.89,
+    393.53
+   ],
+   "label": "text",
+   "score": 0.594
+  },
+  {
+   "bbox": [
+    46.3,
+    320.82,
+    222.65,
+    437.68
+   ],
+   "label": "text",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    45.34,
+    387.77,
+    207.05,
+    439.36
+   ],
+   "label": "text",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    478.4,
+    310.02,
+    547.5,
+    330.66
+   ],
+   "label": "text",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    414.1,
+    309.3,
+    545.82,
+    492.39
+   ],
+   "label": "image",
+   "score": 0.42
+  },
+  {
+   "bbox": [
+    185.94,
+    465.51,
+    392.99,
+    482.31
+   ],
+   "label": "paragraph_title",
+   "score": 0.751
+  },
+  {
+   "bbox": [
+    124.52,
+    491.91,
+    463.04,
+    530.3
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    251.68,
+    539.66,
+    312.38,
+    555.25
+   ],
+   "label": "paragraph_title",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    126.68,
+    566.05,
+    464.96,
+    643.08
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    264.87,
+    653.64,
+    294.38,
+    668.03
+   ],
+   "label": "paragraph_title",
+   "score": 0.888
+  },
+  {
+   "bbox": [
+    123.8,
+    672.59,
+    463.28,
+    722.02
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    399.23,
+    712.18,
+    460.89,
+    727.54
+   ],
+   "label": "text",
+   "score": 0.574
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 48,
+ "page_id": "0c73f69a697c5f2a-p0048",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "ONE THOUSAND RUPEES\nRs.1000\nअसम ASSAM\nAddressable under Act TXV of 1889\nGrocery stamps (Exam page 1018-46\nStamp Duty/other the Indoor Claims\n128/8/2017 11.01.1998 12:00 AM\nAmount: 1,000.00\nFRs.5000t\nAlumina 187225\nCigarettes\nC 064419\nRETIRENENT OF PARTNERSHIP DEED\nTHIS PARTNERSHIP DEED FOR RETIREMENT OF PARTNER is made at Golaghat on this 18th day of August, 2023\nBETWEEN\nA. SRI NANDESWAR BORA, S/O- Lt. Bhugeswar Bora, aged about 67 years, R/O- vill- Telgaram, P.O.- Kanaighat, P.S. & Dist.- Golaghat, Assam, (hereinafter referred to as \"THE RETIRING PARTNER\") of THE ONE PART.\nAND\nB. (1) SRI BNOD BARUAH, S/O- Lt. Kesav Baruah, aged about 54 years, R/O.- vill- Telgaram, P.O.- Kanaighat, P.S. & Dist.- Golaghat, Assam,\nContd. P/2\nContd...P/2\n1312\n\n135\n\n"
+}

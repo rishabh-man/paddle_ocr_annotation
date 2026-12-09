@@ -1,0 +1,589 @@
+{
+ "answer_key": "a2fda729362941c35ca6ffc5eeece708c4c087be5d209cd70789e25224fcbd4d",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    61.44,
+    35.04,
+    560.16,
+    73.92
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "any other undertaking or security for any indebtedness of the Contractor to the NRL and notwithstanding that any such security shall at the time when claim is made against the Guarantor or proceedings taken against the Guarantor hereunder, be outstanding or unrealized."
+  },
+  {
+   "bbox": [
+    42.96,
+    87.84,
+    560.64,
+    127.2
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "4. The amount stated by the NRL in any demand, claim or notice made with reference to this Guarantee shall as between the Guarantor and the NRL for the purpose of this Guarantee be final, conclusive and binding of the amount payable by the Guarantor to the NRL hereunder."
+  },
+  {
+   "bbox": [
+    42.96,
+    140.4,
+    561.36,
+    233.52
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "5. The liability of the Guarantor to the NRL under this Guarantee shall remain in full force and effect notwithstanding the existence of any difference or dispute between the Contractor and the NRL, the Contractor and the Guarantor and/or the Guarantor and the NRL or otherwise howsoever related to this Guarantee or the liability of the Contractor to the NRL, and notwithstanding the existence of any instructions or purported instructions by the Contractor or any other person to the Guarantor not to pay or for any cause withhold or defer payment to the NRL under this Guarantee, with the intent that notwithstanding the existing of such difference, dispute or instructions, the Guarantor shall be and remain liable to make payment to the NRL in terms thereof."
+  },
+  {
+   "bbox": [
+    43.2,
+    246.48,
+    561.84,
+    299.28
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "6. We, the Guarantor, further agree that NRL shall be the sole judge to decide as to whether the Contractor is in default of due and faithful fulfilment and compliance with the terms and conditions contained in the aforesaid Contract Documents and the decision of NRL that the Contractor is in default as aforesaid shall be final and binding on us, notwithstanding any differences between NRL and the Contractor or any dispute pending before any Court, Tribunal, Arbitrator or any other authority."
+  },
+  {
+   "bbox": [
+    43.68,
+    312.72,
+    560.16,
+    339.6
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "7. This Guarantee shall not be determined or affected by the liquidation or winding up or dissolution or change of constitution or insolvency of the Contractor or any change in the legal constitution of the Guarantor or the NRL."
+  },
+  {
+   "bbox": [
+    43.2,
+    352.56,
+    559.68,
+    378.96
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "8. Any notice by way of request, demand or otherwise hereunder shall be sufficiently given or made if addressed to the Guarantor and sent by courier or by registered mail or via email to the Guarantor at the address set forth herein."
+  },
+  {
+   "bbox": [
+    43.68,
+    392.4,
+    560.88,
+    428.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "9. We undertake to make the payment on receipt of your notice of claim on us addressed to name of Guarantor along with branch address and delivered at our above branch and/or via email to: [insert email ID] which shall be deemed to have been duly authorized to receive the said notice of claim."
+  },
+  {
+   "bbox": [
+    44.88,
+    438.24,
+    559.44,
+    462.96
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "10. We, the Guarantor, further undertake not to revoke this Guarantee during its currency except with the previous express consent of NRL in writing."
+  },
+  {
+   "bbox": [
+    44.4,
+    473.76,
+    560.16,
+    498.24
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "11. The Guarantor declares that it has power to issue this Guarantee and discharge the obligations contemplated herein, the undersigned is duly authorised and has full power to execute this Guarantee for and on behalf of the Guarantor."
+  },
+  {
+   "bbox": [
+    45.12,
+    507.84,
+    505.92,
+    521.28
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "12. This Guarantee issued by us is in full compliance with applicable laws of India, as amended from time to time."
+  },
+  {
+   "bbox": [
+    45.36,
+    531.12,
+    564.0,
+    567.36
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "13. This Guarantee is for the benefit of NRL and its successors and assigns. This Guarantee is binding not only on the Guarantor, but also on the Guarantor's successors and permitted assigns. The Guarantor shall not assign its rights and obligations hereunder to any person, insurer, company or other entity except as permitted by NRL in writing."
+  },
+  {
+   "bbox": [
+    45.36,
+    579.12,
+    199.44,
+    590.88
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "14. Notwithstanding anything herein:"
+  },
+  {
+   "bbox": [
+    61.68,
+    592.32,
+    464.88,
+    604.8
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "i. The Guarantor's liability under this Guarantee shall not exceed Rs. [insert Guarantee Amount];"
+  },
+  {
+   "bbox": [
+    60.48,
+    605.76,
+    282.72,
+    617.76
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "ii. This Guarantee shall remain in force until [insert];"
+  },
+  {
+   "bbox": [
+    59.04,
+    619.2,
+    402.72,
+    631.2
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "iii. This Guarantee shall have additional claim period of [six] months thereafter; and"
+  },
+  {
+   "bbox": [
+    59.28,
+    632.64,
+    560.64,
+    670.32
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "iv. The Guarantor is liable to pay the Guarantee Amount or any part thereof under this Guarantee only if NRL serves upon the Guarantor a written claim or demand upon the Guarantor or any branch thereof on or before the aforesaid claim period."
+  },
+  {
+   "bbox": [
+    33.36,
+    698.16,
+    227.76,
+    711.6
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Signed and sealed this [●] day of [●], [●] at [●]."
+  },
+  {
+   "bbox": [
+    33.36,
+    724.56,
+    208.32,
+    736.8
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "SIGNED, SEALED, AND DELIVERED"
+  },
+  {
+   "bbox": [
+    33.6,
+    738.48,
+    191.28,
+    750.48
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "For and on behalf of the Guarantor by:"
+  },
+  {
+   "bbox": [
+    33.84,
+    764.64,
+    81.84,
+    777.6
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "(Signature)"
+  },
+  {
+   "bbox": [
+    33.84,
+    778.56,
+    68.16,
+    790.56
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "(Name)"
+  },
+  {
+   "bbox": [
+    435.84,
+    767.76,
+    506.16,
+    779.28
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "M/S B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    434.4,
+    768.48,
+    507.84,
+    803.04
+   ],
+   "id": "p023",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    426.24,
+    820.08,
+    583.68,
+    832.32
+   ],
+   "id": "p024",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1012584 Page 113 of 160"
+  },
+  {
+   "bbox": [
+    10.56,
+    820.32,
+    49.92,
+    832.56
+   ],
+   "id": "p025",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "231f9854ea48cc7863601eb3281a6a91f4e3f4b249d74f44ba14f3f90ac91595",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    61.44,
+    35.04,
+    560.16,
+    73.92
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    42.96,
+    87.84,
+    560.64,
+    127.2
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    42.96,
+    140.4,
+    561.36,
+    233.52
+   ],
+   "label": "text",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    43.2,
+    246.48,
+    561.84,
+    299.28
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    43.68,
+    312.72,
+    560.16,
+    339.6
+   ],
+   "label": "text",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    43.2,
+    352.56,
+    559.68,
+    378.96
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    43.68,
+    392.4,
+    560.88,
+    428.4
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    44.88,
+    438.24,
+    559.44,
+    462.96
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    44.4,
+    473.76,
+    560.16,
+    498.24
+   ],
+   "label": "text",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    45.12,
+    507.84,
+    505.92,
+    521.28
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    45.36,
+    531.12,
+    564.0,
+    567.36
+   ],
+   "label": "text",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    45.36,
+    579.12,
+    199.44,
+    590.88
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    61.68,
+    592.32,
+    464.88,
+    604.8
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    60.48,
+    605.76,
+    282.72,
+    617.76
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    59.04,
+    619.2,
+    402.72,
+    631.2
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    59.28,
+    632.64,
+    560.64,
+    670.32
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    33.36,
+    698.16,
+    227.76,
+    711.6
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    33.36,
+    724.56,
+    208.32,
+    736.8
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    33.6,
+    738.48,
+    191.28,
+    750.48
+   ],
+   "label": "text",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    33.84,
+    764.64,
+    81.84,
+    777.6
+   ],
+   "label": "text",
+   "score": 0.851
+  },
+  {
+   "bbox": [
+    33.84,
+    778.56,
+    68.16,
+    790.56
+   ],
+   "label": "text",
+   "score": 0.81
+  },
+  {
+   "bbox": [
+    435.84,
+    767.76,
+    506.16,
+    779.28
+   ],
+   "label": "text",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    434.4,
+    768.48,
+    507.84,
+    803.04
+   ],
+   "label": "image",
+   "score": 0.518
+  },
+  {
+   "bbox": [
+    10.56,
+    820.32,
+    49.92,
+    832.56
+   ],
+   "label": "footer",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    426.24,
+    820.08,
+    583.68,
+    832.32
+   ],
+   "label": "footer",
+   "score": 0.915
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 273,
+ "page_id": "8da967d430e3c03d-p0273",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "any other undertaking or security for any indebtedness of the Contractor to the NRL and notwithstanding that any such security shall at the time when claim is made against the Guarantor or proceedings taken against the Guarantor hereunder, be outstanding or unrealized.\n4. The amount stated by the NRL in any demand, claim or notice made with reference to this Guarantee shall as between the Guarantor and the NRL for the purpose of this Guarantee be final, conclusive and binding of the amount payable by the Guarantor to the NRL hereunder.\n5. The liability of the Guarantor to the NRL under this Guarantee shall remain in full force and effect notwithstanding the existence of any difference or dispute between the Contractor and the NRL, the Contractor and the Guarantor and/or the Guarantor and the NRL or otherwise howsoever related to this Guarantee or the liability of the Contractor to the NRL, and notwithstanding the existence of any instructions or purported instructions by the Contractor or any other person to the Guarantor not to pay or for any cause withhold or defer payment to the NRL under this Guarantee, with the intent that notwithstanding the existing of such difference, dispute or instructions, the Guarantor shall be and remain liable to make payment to the NRL in terms thereof.\n6. We, the Guarantor, further agree that NRL shall be the sole judge to decide as to whether the Contractor is in default of due and faithful fulfilment and compliance with the terms and conditions contained in the aforesaid Contract Documents and the decision of NRL that the Contractor is in default as aforesaid shall be final and binding on us, notwithstanding any differences between NRL and the Contractor or any dispute pending before any Court, Tribunal, Arbitrator or any other authority.\n7. This Guarantee shall not be determined or affected by the liquidation or winding up or dissolution or change of constitution or insolvency of the Contractor or any change in the legal constitution of the Guarantor or the NRL.\n8. Any notice by way of request, demand or otherwise hereunder shall be sufficiently given or made if addressed to the Guarantor and sent by courier or by registered mail or via email to the Guarantor at the address set forth herein.\n9. We undertake to make the payment on receipt of your notice of claim on us addressed to name of Guarantor along with branch address and delivered at our above branch and/or via email to: [insert email ID] which shall be deemed to have been duly authorized to receive the said notice of claim.\n10. We, the Guarantor, further undertake not to revoke this Guarantee during its currency except with the previous express consent of NRL in writing.\n11. The Guarantor declares that it has power to issue this Guarantee and discharge the obligations contemplated herein, the undersigned is duly authorised and has full power to execute this Guarantee for and on behalf of the Guarantor.\n12. This Guarantee issued by us is in full compliance with applicable laws of India, as amended from time to time.\n13. This Guarantee is for the benefit of NRL and its successors and assigns. This Guarantee is binding not only on the Guarantor, but also on the Guarantor's successors and permitted assigns. The Guarantor shall not assign its rights and obligations hereunder to any person, insurer, company or other entity except as permitted by NRL in writing.\n14. Notwithstanding anything herein:\ni. The Guarantor's liability under this Guarantee shall not exceed Rs. [insert Guarantee Amount];\nii. This Guarantee shall remain in force until [insert];\niii. This Guarantee shall have additional claim period of [six] months thereafter; and\niv. The Guarantor is liable to pay the Guarantee Amount or any part thereof under this Guarantee only if NRL serves upon the Guarantor a written claim or demand upon the Guarantor or any branch thereof on or before the aforesaid claim period.\nSigned and sealed this [●] day of [●], [●] at [●].\nSIGNED, SEALED, AND DELIVERED\nFor and on behalf of the Guarantor by:\n(Signature)\n(Name)\nM/S B.R. CONSTRUCTION\n\nTender: PUR1012584 Page 113 of 160\nSys. Gen."
+}

@@ -1,0 +1,448 @@
+{
+ "answer_key": "d06af79439303e96c5eccb504a9e2d2bd82728ea50b76676107e665db1ff5826",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    40.32,
+    72.72,
+    312.0,
+    121.92
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Acknowledgement Receipt of Income Tax Forms"
+  },
+  {
+   "bbox": [
+    41.04,
+    123.84,
+    232.08,
+    141.84
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "(Other Than Income Tax Return)"
+  },
+  {
+   "bbox": [
+    42.48,
+    156.96,
+    314.64,
+    186.96
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "e-Filing Acknowledgement Number / Quarterly Statement Receipt Number 323217290270923"
+  },
+  {
+   "bbox": [
+    412.32,
+    155.76,
+    469.44,
+    167.52
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Date of e-Filing"
+  },
+  {
+   "bbox": [
+    411.36,
+    169.92,
+    470.16,
+    182.4
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "27-Sep-2023"
+  },
+  {
+   "bbox": [
+    45.84,
+    500.88,
+    359.52,
+    516.96
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "(This is a computer generated Acknowledgement Receipt and needs no signature)"
+  },
+  {
+   "bbox": [
+    24.48,
+    630.0,
+    128.88,
+    669.36
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "M/S B.R. CONSTRUCTION\nGarnag Azemel\nPARTNER"
+  },
+  {
+   "bbox": [
+    252.0,
+    593.76,
+    374.64,
+    686.64
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "ATTESTED\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokakhal\nRegd. No. BKT-01\nBokakhal, Dist. Golakhal (As-"
+  },
+  {
+   "bbox": [
+    349.2,
+    83.04,
+    470.64,
+    116.16
+   ],
+   "id": "p009",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.12,
+    197.76,
+    470.4,
+    494.16
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Name | M/s B. R. CONSTRUCTIONS\nPAN/TAN | AALFB4612N\nAddress | B R CONSTRUCTIONS, BOKAKHAT HOSPITAL ROAD, BOKAKHAT HOSPITAL ROAD, GOLAGHAT, , 04, 785612\nForm No. | Form 3CB-3CD\nForm Description | Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G\nAssessment Year | 2023-24\nFinancial Year | -\nMonth | -\nQuarter | -\nFiling Type | Original\nCapacity | Chartered Accountant\nVerified By | 538404"
+  },
+  {
+   "bbox": [
+    284.16,
+    612.48,
+    351.84,
+    641.04
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "56387b583e7bb3bcdd9c0ea0bedfe1d35d0a5eb38dc41150a369ae209be3a02c",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    40.32,
+    72.72,
+    312.0,
+    121.92
+   ],
+   "label": "doc_title",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    41.04,
+    123.84,
+    232.08,
+    141.84
+   ],
+   "label": "doc_title",
+   "score": 0.568
+  },
+  {
+   "bbox": [
+    349.2,
+    83.04,
+    470.64,
+    116.16
+   ],
+   "label": "header_image",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    42.48,
+    156.96,
+    314.64,
+    186.96
+   ],
+   "label": "paragraph_title",
+   "score": 0.747
+  },
+  {
+   "bbox": [
+    412.32,
+    155.76,
+    469.44,
+    167.52
+   ],
+   "label": "text",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    411.36,
+    169.92,
+    470.16,
+    182.4
+   ],
+   "label": "text",
+   "score": 0.921
+  },
+  {
+   "bbox": [
+    45.12,
+    197.76,
+    470.4,
+    494.16
+   ],
+   "label": "table",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    45.84,
+    500.88,
+    359.52,
+    516.96
+   ],
+   "label": "text",
+   "score": 0.858
+  },
+  {
+   "bbox": [
+    24.48,
+    630.0,
+    128.88,
+    669.36
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    265.92,
+    593.28,
+    337.68,
+    615.12
+   ],
+   "label": "text",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    284.16,
+    612.48,
+    351.84,
+    641.04
+   ],
+   "label": "image",
+   "score": 0.358
+  },
+  {
+   "bbox": [
+    252.0,
+    593.76,
+    374.64,
+    686.64
+   ],
+   "label": "text",
+   "score": 0.813
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 115,
+ "page_id": "8da967d430e3c03d-p0115",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    45.12,
+    197.76,
+    470.4,
+    494.16
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Name</td><td>M/s B. R. CONSTRUCTIONS</td></tr><tr><td>PAN/TAN</td><td>AALFB4612N</td></tr><tr><td>Address</td><td>B R CONSTRUCTIONS, BOKAKHAT HOSPITAL ROAD, BOKAKHAT HOSPITAL ROAD, GOLAGHAT, , 04, 785612</td></tr><tr><td>Form No.</td><td>Form 3CB-3CD</td></tr><tr><td>Form Description</td><td>Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G</td></tr><tr><td>Assessment Year</td><td>2023-24</td></tr><tr><td>Financial Year</td><td>-</td></tr><tr><td>Month</td><td>-</td></tr><tr><td>Quarter</td><td>-</td></tr><tr><td>Filing Type</td><td>Original</td></tr><tr><td>Capacity</td><td>Chartered Accountant</td></tr><tr><td>Verified By</td><td>538404</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/s B. R. CONSTRUCTIONS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN/TAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AALFB4612N"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B R CONSTRUCTIONS, BOKAKHAT HOSPITAL ROAD, BOKAKHAT HOSPITAL ROAD, GOLAGHAT, , 04, 785612"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form 3CB-3CD"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assessment Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2023-24"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Financial Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Month"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quarter"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Filing Type"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Original"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capacity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chartered Accountant"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Verified By"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "538404"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Acknowledgement Receipt of Income Tax Forms\n(Other Than Income Tax Return)\ne-Filing Acknowledgement Number / Quarterly Statement Receipt Number 323217290270923\nDate of e-Filing\n27-Sep-2023\n(This is a computer generated Acknowledgement Receipt and needs no signature)\nM/S B.R. CONSTRUCTION\nGarnag Azemel\nPARTNER\nATTESTED\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC, Bokakhal\nRegd. No. BKT-01\nBokakhal, Dist. Golakhal (As-\n\nName | M/s B. R. CONSTRUCTIONS\nPAN/TAN | AALFB4612N\nAddress | B R CONSTRUCTIONS, BOKAKHAT HOSPITAL ROAD, BOKAKHAT HOSPITAL ROAD, GOLAGHAT, , 04, 785612\nForm No. | Form 3CB-3CD\nForm Description | Audit report under section 44AB of the Income-tax Act, 1961, in the case of a person referred to in clause (b) of sub-rule (1) of rule 6G\nAssessment Year | 2023-24\nFinancial Year | -\nMonth | -\nQuarter | -\nFiling Type | Original\nCapacity | Chartered Accountant\nVerified By | 538404\n"
+}

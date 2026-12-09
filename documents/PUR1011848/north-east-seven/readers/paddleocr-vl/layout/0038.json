@@ -1,0 +1,1152 @@
+{
+ "answer_key": "314e2295c9899284553eedf4c0b3a2c7dd1f3f5a637f7f41bd09281d85dfa674",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    20.64,
+    190.06,
+    261.54,
+    218.86
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "The item covers the following services:"
+  },
+  {
+   "bbox": [
+    250.5,
+    229.9,
+    342.88,
+    250.54
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "1,100.000 M"
+  },
+  {
+   "bbox": [
+    474.13,
+    237.34,
+    516.36,
+    253.42
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "740.00"
+  },
+  {
+   "bbox": [
+    77.5,
+    254.86,
+    460.46,
+    282.46
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "PIPE, B?36.10, ASTM A 106 GR.B, BE, SEAMLESS, 3.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    252.42,
+    304.3,
+    344.08,
+    323.73
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "1,056.000 M"
+  },
+  {
+   "bbox": [
+    473.41,
+    310.78,
+    515.88,
+    327.57
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "920.00"
+  },
+  {
+   "bbox": [
+    579.71,
+    311.98,
+    645.45,
+    330.21
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "971,520.00"
+  },
+  {
+   "bbox": [
+    80.38,
+    329.01,
+    460.46,
+    355.41
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "PIPE, B?36.10, ASTM A 106 GR.B, BE, SEAMLESS, 4.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    300.89,
+    378.45,
+    360.88,
+    395.97
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "4 NOS"
+  },
+  {
+   "bbox": [
+    473.41,
+    383.49,
+    514.92,
+    399.09
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "730.00"
+  },
+  {
+   "bbox": [
+    591.95,
+    385.41,
+    644.49,
+    401.73
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "2,920.00"
+  },
+  {
+   "bbox": [
+    84.46,
+    402.69,
+    461.66,
+    427.17
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "FLNG.WN, B?16.5, ASTM A 105, 150, RF/125AARH, 2.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    303.77,
+    450.92,
+    362.08,
+    466.76
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "6 NOS"
+  },
+  {
+   "bbox": [
+    465.02,
+    453.8,
+    514.92,
+    470.12
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "1,090.00"
+  },
+  {
+   "bbox": [
+    592.91,
+    456.44,
+    644.25,
+    472.52
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "6,540.00"
+  },
+  {
+   "bbox": [
+    87.58,
+    474.2,
+    462.38,
+    497.48
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "FLNG.WN, B?16.5, ASTM A 105, 150, RF/125AARH, 3.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    303.29,
+    520.52,
+    362.56,
+    538.04
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "2 NOS"
+  },
+  {
+   "bbox": [
+    465.74,
+    524.12,
+    515.64,
+    540.68
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "1,610.00"
+  },
+  {
+   "bbox": [
+    592.91,
+    527.0,
+    642.82,
+    542.6
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "3,220.00"
+  },
+  {
+   "bbox": [
+    89.98,
+    546.92,
+    462.86,
+    567.79
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "FLNG.WN, B?16.5, ASTM A 105, 150, RF/125AARH, 4.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    307.13,
+    591.79,
+    363.52,
+    608.83
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "1 NOS"
+  },
+  {
+   "bbox": [
+    466.93,
+    594.19,
+    515.88,
+    610.75
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "1,725.00"
+  },
+  {
+   "bbox": [
+    594.59,
+    597.07,
+    643.53,
+    612.19
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "1,725.00"
+  },
+  {
+   "bbox": [
+    92.62,
+    617.95,
+    448.7,
+    636.43
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "FLNG.BLIND, B?16.5, ASTM A 105, 150, RF/125AARH, 4.0 INCH"
+  },
+  {
+   "bbox": [
+    307.85,
+    661.39,
+    364.96,
+    677.23
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "3 NOS"
+  },
+  {
+   "bbox": [
+    476.77,
+    664.03,
+    516.36,
+    678.91
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "610.00"
+  },
+  {
+   "bbox": [
+    594.11,
+    665.71,
+    642.1,
+    681.31
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "1,830.00"
+  },
+  {
+   "bbox": [
+    95.26,
+    688.74,
+    473.89,
+    706.02
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": "ELBOW.90, B?16.9, ASTM A 234 GR.WPB, BW, 1.5D, 2.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    301.37,
+    731.46,
+    366.4,
+    747.06
+   ],
+   "id": "p029",
+   "label": "text",
+   "order": 29,
+   "text": "20 NOS"
+  },
+  {
+   "bbox": [
+    468.13,
+    733.14,
+    517.32,
+    748.5
+   ],
+   "id": "p030",
+   "label": "text",
+   "order": 30,
+   "text": "1,050.00"
+  },
+  {
+   "bbox": [
+    586.19,
+    734.1,
+    642.34,
+    749.22
+   ],
+   "id": "p031",
+   "label": "text",
+   "order": 31,
+   "text": "21.000.00"
+  },
+  {
+   "bbox": [
+    97.66,
+    758.1,
+    473.65,
+    774.66
+   ],
+   "id": "p032",
+   "label": "text",
+   "order": 32,
+   "text": "ELBOW.90, B?16.9, ASTM A 234 GR.WPB, BW, 1.5D, 4.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    308.57,
+    799.38,
+    366.88,
+    814.49
+   ],
+   "id": "p033",
+   "label": "text",
+   "order": 33,
+   "text": "2 NOS"
+  },
+  {
+   "bbox": [
+    477.25,
+    800.82,
+    517.08,
+    814.01
+   ],
+   "id": "p034",
+   "label": "text",
+   "order": 34,
+   "text": "515.00"
+  },
+  {
+   "bbox": [
+    100.78,
+    825.53,
+    435.74,
+    842.09
+   ],
+   "id": "p035",
+   "label": "text",
+   "order": 35,
+   "text": "T.EQUAL, B?16.9, ASTM A 234 GR.WPB, BW, 2.0 INCH, STD"
+  },
+  {
+   "bbox": [
+    562.67,
+    39.6,
+    624.34,
+    71.51
+   ],
+   "id": "p036",
+   "label": "header",
+   "order": null,
+   "text": "Page\n14 OF 19"
+  },
+  {
+   "bbox": [
+    432.14,
+    74.39,
+    645.69,
+    118.55
+   ],
+   "id": "p037",
+   "label": "table",
+   "order": null,
+   "text": "WO number/date\n4300050485-SAR/22.05.2017"
+  },
+  {
+   "bbox": [
+    17.52,
+    113.99,
+    653.61,
+    185.75
+   ],
+   "id": "p038",
+   "label": "table",
+   "order": null,
+   "text": "Item No. | Service Code Description | Order qty. | Unit | Price per unit | Total value"
+  },
+  {
+   "bbox": [
+    25.91,
+    298.3,
+    43.91,
+    313.65
+   ],
+   "id": "p039",
+   "label": "aside_text",
+   "order": null,
+   "text": "20"
+  },
+  {
+   "bbox": [
+    29.27,
+    372.21,
+    46.79,
+    387.33
+   ],
+   "id": "p040",
+   "label": "aside_text",
+   "order": null,
+   "text": "30"
+  },
+  {
+   "bbox": [
+    32.87,
+    445.16,
+    50.39,
+    460.76
+   ],
+   "id": "p041",
+   "label": "aside_text",
+   "order": null,
+   "text": "40"
+  },
+  {
+   "bbox": [
+    35.99,
+    517.88,
+    52.79,
+    532.28
+   ],
+   "id": "p042",
+   "label": "aside_text",
+   "order": null,
+   "text": "50"
+  },
+  {
+   "bbox": [
+    38.15,
+    589.15,
+    55.67,
+    604.99
+   ],
+   "id": "p043",
+   "label": "aside_text",
+   "order": null,
+   "text": "60"
+  },
+  {
+   "bbox": [
+    41.75,
+    660.67,
+    58.31,
+    674.59
+   ],
+   "id": "p044",
+   "label": "aside_text",
+   "order": null,
+   "text": "70"
+  },
+  {
+   "bbox": [
+    44.63,
+    730.74,
+    60.95,
+    744.9
+   ],
+   "id": "p045",
+   "label": "aside_text",
+   "order": null,
+   "text": "80"
+  },
+  {
+   "bbox": [
+    47.51,
+    798.9,
+    64.31,
+    813.29
+   ],
+   "id": "p046",
+   "label": "aside_text",
+   "order": null,
+   "text": "90"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 4167,
+  "sha256": "44f7e781c1cffe72da9f45615f2931e7e3473d057aacbaafdf2dce591288cdef",
+  "variant": "original",
+  "width_px": 2959
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    562.67,
+    39.6,
+    624.34,
+    71.51
+   ],
+   "label": "header",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    432.14,
+    74.39,
+    645.69,
+    118.55
+   ],
+   "label": "table",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    17.52,
+    113.99,
+    653.61,
+    185.75
+   ],
+   "label": "table",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    20.64,
+    190.06,
+    261.54,
+    218.86
+   ],
+   "label": "text",
+   "score": 0.744
+  },
+  {
+   "bbox": [
+    250.5,
+    229.9,
+    342.88,
+    250.54
+   ],
+   "label": "text",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    327.29,
+    233.02,
+    343.12,
+    249.58
+   ],
+   "label": "text",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    474.13,
+    237.34,
+    516.36,
+    253.42
+   ],
+   "label": "text",
+   "score": 0.453
+  },
+  {
+   "bbox": [
+    25.91,
+    298.3,
+    43.91,
+    313.65
+   ],
+   "label": "aside_text",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    29.27,
+    372.21,
+    46.79,
+    387.33
+   ],
+   "label": "aside_text",
+   "score": 0.757
+  },
+  {
+   "bbox": [
+    32.87,
+    445.16,
+    50.39,
+    460.76
+   ],
+   "label": "aside_text",
+   "score": 0.655
+  },
+  {
+   "bbox": [
+    35.99,
+    517.88,
+    52.79,
+    532.28
+   ],
+   "label": "aside_text",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    38.15,
+    589.15,
+    55.67,
+    604.99
+   ],
+   "label": "aside_text",
+   "score": 0.705
+  },
+  {
+   "bbox": [
+    41.75,
+    660.67,
+    58.31,
+    674.59
+   ],
+   "label": "aside_text",
+   "score": 0.614
+  },
+  {
+   "bbox": [
+    44.63,
+    730.74,
+    60.95,
+    744.9
+   ],
+   "label": "aside_text",
+   "score": 0.701
+  },
+  {
+   "bbox": [
+    47.51,
+    798.9,
+    64.31,
+    813.29
+   ],
+   "label": "aside_text",
+   "score": 0.653
+  },
+  {
+   "bbox": [
+    77.5,
+    254.86,
+    460.46,
+    282.46
+   ],
+   "label": "text",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    252.42,
+    304.3,
+    344.08,
+    323.73
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    328.01,
+    308.14,
+    343.84,
+    323.01
+   ],
+   "label": "text",
+   "score": 0.325
+  },
+  {
+   "bbox": [
+    473.41,
+    310.78,
+    515.88,
+    327.57
+   ],
+   "label": "text",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    579.71,
+    311.98,
+    645.45,
+    330.21
+   ],
+   "label": "text",
+   "score": 0.304
+  },
+  {
+   "bbox": [
+    80.38,
+    329.01,
+    460.46,
+    355.41
+   ],
+   "label": "text",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    300.89,
+    378.45,
+    360.88,
+    395.97
+   ],
+   "label": "text",
+   "score": 0.522
+  },
+  {
+   "bbox": [
+    473.41,
+    383.49,
+    514.92,
+    399.09
+   ],
+   "label": "text",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    591.95,
+    385.41,
+    644.49,
+    401.73
+   ],
+   "label": "text",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    84.46,
+    402.69,
+    461.66,
+    427.17
+   ],
+   "label": "text",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    303.77,
+    450.92,
+    362.08,
+    466.76
+   ],
+   "label": "text",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    465.02,
+    453.8,
+    514.92,
+    470.12
+   ],
+   "label": "text",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    592.91,
+    456.44,
+    644.25,
+    472.52
+   ],
+   "label": "text",
+   "score": 0.311
+  },
+  {
+   "bbox": [
+    87.58,
+    474.2,
+    462.38,
+    497.48
+   ],
+   "label": "text",
+   "score": 0.799
+  },
+  {
+   "bbox": [
+    303.29,
+    520.52,
+    362.56,
+    538.04
+   ],
+   "label": "text",
+   "score": 0.609
+  },
+  {
+   "bbox": [
+    465.74,
+    524.12,
+    515.64,
+    540.68
+   ],
+   "label": "text",
+   "score": 0.473
+  },
+  {
+   "bbox": [
+    592.91,
+    527.0,
+    642.82,
+    542.6
+   ],
+   "label": "text",
+   "score": 0.334
+  },
+  {
+   "bbox": [
+    89.98,
+    546.92,
+    462.86,
+    567.79
+   ],
+   "label": "text",
+   "score": 0.828
+  },
+  {
+   "bbox": [
+    307.13,
+    591.79,
+    363.52,
+    608.83
+   ],
+   "label": "text",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    332.57,
+    592.27,
+    364.0,
+    608.35
+   ],
+   "label": "text",
+   "score": 0.5
+  },
+  {
+   "bbox": [
+    466.93,
+    594.19,
+    515.88,
+    610.75
+   ],
+   "label": "text",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    594.59,
+    597.07,
+    643.53,
+    612.19
+   ],
+   "label": "text",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    92.62,
+    617.95,
+    448.7,
+    636.43
+   ],
+   "label": "text",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    307.85,
+    661.39,
+    364.96,
+    677.23
+   ],
+   "label": "text",
+   "score": 0.652
+  },
+  {
+   "bbox": [
+    476.77,
+    664.03,
+    516.36,
+    678.91
+   ],
+   "label": "text",
+   "score": 0.526
+  },
+  {
+   "bbox": [
+    594.11,
+    665.71,
+    642.1,
+    681.31
+   ],
+   "label": "text",
+   "score": 0.411
+  },
+  {
+   "bbox": [
+    95.26,
+    688.74,
+    473.89,
+    706.02
+   ],
+   "label": "text",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    301.37,
+    731.46,
+    366.4,
+    747.06
+   ],
+   "label": "text",
+   "score": 0.573
+  },
+  {
+   "bbox": [
+    468.13,
+    733.14,
+    517.32,
+    748.5
+   ],
+   "label": "text",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    586.19,
+    734.1,
+    642.34,
+    749.22
+   ],
+   "label": "text",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    97.66,
+    758.1,
+    473.65,
+    774.66
+   ],
+   "label": "text",
+   "score": 0.747
+  },
+  {
+   "bbox": [
+    308.57,
+    799.38,
+    366.88,
+    814.49
+   ],
+   "label": "text",
+   "score": 0.466
+  },
+  {
+   "bbox": [
+    477.25,
+    800.82,
+    517.08,
+    814.01
+   ],
+   "label": "text",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    100.78,
+    825.53,
+    435.74,
+    842.09
+   ],
+   "label": "text",
+   "score": 0.79
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 38,
+ "page_id": "0c73f69a697c5f2a-p0038",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    432.14,
+    74.39,
+    645.69,
+    118.55
+   ],
+   "block": "p037",
+   "html": "<table><tr><td>WO number/date</td></tr><tr><td>4300050485-SAR/22.05.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WO number/date"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300050485-SAR/22.05.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    17.52,
+    113.99,
+    653.61,
+    185.75
+   ],
+   "block": "p038",
+   "html": "<table><tr><td>Item No.</td><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "The item covers the following services:\n1,100.000 M\n740.00\nPIPE, B?36.10, ASTM A 106 GR.B, BE, SEAMLESS, 3.0 INCH, STD\n1,056.000 M\n920.00\n971,520.00\nPIPE, B?36.10, ASTM A 106 GR.B, BE, SEAMLESS, 4.0 INCH, STD\n4 NOS\n730.00\n2,920.00\nFLNG.WN, B?16.5, ASTM A 105, 150, RF/125AARH, 2.0 INCH, STD\n6 NOS\n1,090.00\n6,540.00\nFLNG.WN, B?16.5, ASTM A 105, 150, RF/125AARH, 3.0 INCH, STD\n2 NOS\n1,610.00\n3,220.00\nFLNG.WN, B?16.5, ASTM A 105, 150, RF/125AARH, 4.0 INCH, STD\n1 NOS\n1,725.00\n1,725.00\nFLNG.BLIND, B?16.5, ASTM A 105, 150, RF/125AARH, 4.0 INCH\n3 NOS\n610.00\n1,830.00\nELBOW.90, B?16.9, ASTM A 234 GR.WPB, BW, 1.5D, 2.0 INCH, STD\n20 NOS\n1,050.00\n21.000.00\nELBOW.90, B?16.9, ASTM A 234 GR.WPB, BW, 1.5D, 4.0 INCH, STD\n2 NOS\n515.00\nT.EQUAL, B?16.9, ASTM A 234 GR.WPB, BW, 2.0 INCH, STD\nPage\n14 OF 19\nWO number/date\n4300050485-SAR/22.05.2017\nItem No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n20\n30\n40\n50\n60\n70\n80\n90"
+}

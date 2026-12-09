@@ -1,0 +1,927 @@
+{
+ "answer_key": "94bd2e9ce5f625483e0bd71ac00b79ec432c1056b85ee423f04cc61197ceea4b",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    481.68,
+    34.08,
+    515.52,
+    64.56
+   ],
+   "id": "p001",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    64.8,
+    50.4,
+    272.88,
+    89.28
+   ],
+   "id": "p002",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bharti Airtel Limited\nStandalone Statement of Cash Flows\n(All amounts are in millions of Indian Rupees)"
+  },
+  {
+   "bbox": [
+    63.84,
+    92.4,
+    556.56,
+    690.0
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " | For the year ended\nMarch 31, 2024 | March 31, 2023\nCash flows from operating activities |  | \nProfit before tax | 71,161 | 12,693\nAdjustments for: |  | \nDepreciation and amortisation expenses | 291,085 | 263,550\nFinance costs | 143,246 | 143,973\nInterest income | (7,409) | (2,499)\nDividend income | (525) | (15,181)\nNet loss / (gain) on derivative financial instruments | 267 | (3,502)\nNet gain on fair value through profit or loss (FVTPL) investments | (1,871) | (1,987)\nExceptional items (net) | 12,763 | 42,764\nProfit / (loss) on sale of property, plant and equipment | 7 | (61)\nEmployee share based payment expense | 832 | 961\nProvision for doubtful debts / bad debts written off | 2,535 | 2,741\nOther non - cash items | 1,053 | 737\nOperating cash flows before changes in assets and liabilities | 513,144 | 444,249\nChanges in assets and liabilities |  | \nTrade receivables | (6,187) | 3,738\nTrade payables | 8,094 | (11,033)\nInventories | - | (20)\nProvisions | 14,366 | 3,422\nOther financial and non-financial liabilities | 12,189 | 6,138\nOther financial and non-financial assets | (12,896) | (8,778)\nNet cash generated from operations before tax | 528,710 | 437,716\nIncome tax refund /(paid) - (net) | 3,378 | (1,890)\nNet cash generated from operating activities (a) | 532,088 | 435,826\nCash flows from investing activities |  | \nPurchase of property, plant and equipment and capital-work-in-progress | (262,354) | (161,738)\nProceeds from sale of property, plant and equipment | 1,113 | 827\nPurchase of intangible assets and intangible assets under development | (4,260) | (2,826)\nPayment towards spectrum (including deferred payment liability)* | (119,432) | (83,124)\nProceeds from sale / (purchase) of current investments (net) | 28,630 | (25,238)\nPurchase of non-current investments | (230) | (253)\nProceeds from sale of non-current investments | 69 | -\nNet proceeds from sale of investment in subsidiary (refer note 4(iv)) | 144,402 | -\nInvestment in subsidiary | (144,578) | -\nInvestment in associate and joint venture | (300) | (11,832)\nLoan given to subsidiaries | (20,116) | (47,908)\nLoan repayment by subsidiaries | 20,119 | 15,668\nDividend received | 525 | 15,181\nInterest received | 7,644 | 1,180\nNet cash used in investing activities (b) | (348,768) | (300,063)"
+  },
+  {
+   "bbox": [
+    150.48,
+    693.6,
+    234.72,
+    775.68
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    258.96,
+    706.32,
+    343.44,
+    774.0
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    424.08,
+    710.88,
+    500.64,
+    786.72
+   ],
+   "id": "p006",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    298.08,
+    779.28,
+    306.24,
+    788.88
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "4"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "91aa99b7dcbf2f8da99ecfb226043ae042e4f8e0a8be65c9e8b0486db6751290",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    64.8,
+    50.4,
+    272.88,
+    89.28
+   ],
+   "label": "figure_title",
+   "score": 0.625
+  },
+  {
+   "bbox": [
+    481.68,
+    34.08,
+    515.52,
+    64.56
+   ],
+   "label": "header_image",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    63.84,
+    92.4,
+    556.56,
+    690.0
+   ],
+   "label": "table",
+   "score": 0.998
+  },
+  {
+   "bbox": [
+    150.48,
+    693.6,
+    234.72,
+    775.68
+   ],
+   "label": "image",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    258.96,
+    706.32,
+    343.44,
+    774.0
+   ],
+   "label": "image",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    424.08,
+    710.88,
+    500.64,
+    786.72
+   ],
+   "label": "image",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    298.08,
+    779.28,
+    306.24,
+    788.88
+   ],
+   "label": "number",
+   "score": 0.966
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 92,
+ "page_id": "c5fbca510b61714a-p0092",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    63.84,
+    92.4,
+    556.56,
+    690.0
+   ],
+   "block": "p003",
+   "html": "<table><tr><td rowspan=\"2\"></td><td colspan=\"2\">For the year ended</td></tr><tr><td>March 31, 2024</td><td>March 31, 2023</td></tr><tr><td>Cash flows from operating activities</td><td></td><td></td></tr><tr><td>Profit before tax</td><td>71,161</td><td>12,693</td></tr><tr><td>Adjustments for:</td><td></td><td></td></tr><tr><td>Depreciation and amortisation expenses</td><td>291,085</td><td>263,550</td></tr><tr><td>Finance costs</td><td>143,246</td><td>143,973</td></tr><tr><td>Interest income</td><td>(7,409)</td><td>(2,499)</td></tr><tr><td>Dividend income</td><td>(525)</td><td>(15,181)</td></tr><tr><td>Net loss / (gain) on derivative financial instruments</td><td>267</td><td>(3,502)</td></tr><tr><td>Net gain on fair value through profit or loss (FVTPL) investments</td><td>(1,871)</td><td>(1,987)</td></tr><tr><td>Exceptional items (net)</td><td>12,763</td><td>42,764</td></tr><tr><td>Profit / (loss) on sale of property, plant and equipment</td><td>7</td><td>(61)</td></tr><tr><td>Employee share based payment expense</td><td>832</td><td>961</td></tr><tr><td>Provision for doubtful debts / bad debts written off</td><td>2,535</td><td>2,741</td></tr><tr><td>Other non - cash items</td><td>1,053</td><td>737</td></tr><tr><td>Operating cash flows before changes in assets and liabilities</td><td>513,144</td><td>444,249</td></tr><tr><td>Changes in assets and liabilities</td><td></td><td></td></tr><tr><td>Trade receivables</td><td>(6,187)</td><td>3,738</td></tr><tr><td>Trade payables</td><td>8,094</td><td>(11,033)</td></tr><tr><td>Inventories</td><td>-</td><td>(20)</td></tr><tr><td>Provisions</td><td>14,366</td><td>3,422</td></tr><tr><td>Other financial and non-financial liabilities</td><td>12,189</td><td>6,138</td></tr><tr><td>Other financial and non-financial assets</td><td>(12,896)</td><td>(8,778)</td></tr><tr><td>Net cash generated from operations before tax</td><td>528,710</td><td>437,716</td></tr><tr><td>Income tax refund /(paid) - (net)</td><td>3,378</td><td>(1,890)</td></tr><tr><td>Net cash generated from operating activities (a)</td><td>532,088</td><td>435,826</td></tr><tr><td>Cash flows from investing activities</td><td></td><td></td></tr><tr><td>Purchase of property, plant and equipment and capital-work-in-progress</td><td>(262,354)</td><td>(161,738)</td></tr><tr><td>Proceeds from sale of property, plant and equipment</td><td>1,113</td><td>827</td></tr><tr><td>Purchase of intangible assets and intangible assets under development</td><td>(4,260)</td><td>(2,826)</td></tr><tr><td>Payment towards spectrum (including deferred payment liability)*</td><td>(119,432)</td><td>(83,124)</td></tr><tr><td>Proceeds from sale / (purchase) of current investments (net)</td><td>28,630</td><td>(25,238)</td></tr><tr><td>Purchase of non-current investments</td><td>(230)</td><td>(253)</td></tr><tr><td>Proceeds from sale of non-current investments</td><td>69</td><td>-</td></tr><tr><td>Net proceeds from sale of investment in subsidiary (refer note 4(iv))</td><td>144,402</td><td>-</td></tr><tr><td>Investment in subsidiary</td><td>(144,578)</td><td>-</td></tr><tr><td>Investment in associate and joint venture</td><td>(300)</td><td>(11,832)</td></tr><tr><td>Loan given to subsidiaries</td><td>(20,116)</td><td>(47,908)</td></tr><tr><td>Loan repayment by subsidiaries</td><td>20,119</td><td>15,668</td></tr><tr><td>Dividend received</td><td>525</td><td>15,181</td></tr><tr><td>Interest received</td><td>7,644</td><td>1,180</td></tr><tr><td>Net cash used in investing activities (b)</td><td>(348,768)</td><td>(300,063)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "For the year ended"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash flows from operating activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit before tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "71,161"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,693"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Adjustments for:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation and amortisation expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "291,085"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "263,550"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Finance costs"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "143,246"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "143,973"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(7,409)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(2,499)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dividend income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(525)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(15,181)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net loss / (gain) on derivative financial instruments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "267"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(3,502)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net gain on fair value through profit or loss (FVTPL) investments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(1,871)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(1,987)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Exceptional items (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,763"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,764"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Profit / (loss) on sale of property, plant and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(61)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Employee share based payment expense"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "832"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "961"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provision for doubtful debts / bad debts written off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,535"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,741"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other non - cash items"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,053"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "737"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Operating cash flows before changes in assets and liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "513,144"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "444,249"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Changes in assets and liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade receivables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(6,187)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,738"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Trade payables"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,094"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(11,033)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Inventories"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(20)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provisions"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14,366"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,422"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other financial and non-financial liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,189"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,138"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other financial and non-financial assets"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(12,896)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(8,778)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net cash generated from operations before tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "528,710"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "437,716"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income tax refund /(paid) - (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,378"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(1,890)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net cash generated from operating activities (a)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "532,088"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "435,826"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash flows from investing activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Purchase of property, plant and equipment and capital-work-in-progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(262,354)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(161,738)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proceeds from sale of property, plant and equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,113"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "827"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Purchase of intangible assets and intangible assets under development"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(4,260)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(2,826)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment towards spectrum (including deferred payment liability)*"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(119,432)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(83,124)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proceeds from sale / (purchase) of current investments (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28,630"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(25,238)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Purchase of non-current investments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(230)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(253)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proceeds from sale of non-current investments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "69"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net proceeds from sale of investment in subsidiary (refer note 4(iv))"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "144,402"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Investment in subsidiary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(144,578)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Investment in associate and joint venture"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(300)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(11,832)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loan given to subsidiaries"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(20,116)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(47,908)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Loan repayment by subsidiaries"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,119"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,668"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dividend received"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "525"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,181"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest received"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,644"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,180"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net cash used in investing activities (b)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(348,768)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(300,063)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "\nBharti Airtel Limited\nStandalone Statement of Cash Flows\n(All amounts are in millions of Indian Rupees)\n | For the year ended\nMarch 31, 2024 | March 31, 2023\nCash flows from operating activities |  | \nProfit before tax | 71,161 | 12,693\nAdjustments for: |  | \nDepreciation and amortisation expenses | 291,085 | 263,550\nFinance costs | 143,246 | 143,973\nInterest income | (7,409) | (2,499)\nDividend income | (525) | (15,181)\nNet loss / (gain) on derivative financial instruments | 267 | (3,502)\nNet gain on fair value through profit or loss (FVTPL) investments | (1,871) | (1,987)\nExceptional items (net) | 12,763 | 42,764\nProfit / (loss) on sale of property, plant and equipment | 7 | (61)\nEmployee share based payment expense | 832 | 961\nProvision for doubtful debts / bad debts written off | 2,535 | 2,741\nOther non - cash items | 1,053 | 737\nOperating cash flows before changes in assets and liabilities | 513,144 | 444,249\nChanges in assets and liabilities |  | \nTrade receivables | (6,187) | 3,738\nTrade payables | 8,094 | (11,033)\nInventories | - | (20)\nProvisions | 14,366 | 3,422\nOther financial and non-financial liabilities | 12,189 | 6,138\nOther financial and non-financial assets | (12,896) | (8,778)\nNet cash generated from operations before tax | 528,710 | 437,716\nIncome tax refund /(paid) - (net) | 3,378 | (1,890)\nNet cash generated from operating activities (a) | 532,088 | 435,826\nCash flows from investing activities |  | \nPurchase of property, plant and equipment and capital-work-in-progress | (262,354) | (161,738)\nProceeds from sale of property, plant and equipment | 1,113 | 827\nPurchase of intangible assets and intangible assets under development | (4,260) | (2,826)\nPayment towards spectrum (including deferred payment liability)* | (119,432) | (83,124)\nProceeds from sale / (purchase) of current investments (net) | 28,630 | (25,238)\nPurchase of non-current investments | (230) | (253)\nProceeds from sale of non-current investments | 69 | -\nNet proceeds from sale of investment in subsidiary (refer note 4(iv)) | 144,402 | -\nInvestment in subsidiary | (144,578) | -\nInvestment in associate and joint venture | (300) | (11,832)\nLoan given to subsidiaries | (20,116) | (47,908)\nLoan repayment by subsidiaries | 20,119 | 15,668\nDividend received | 525 | 15,181\nInterest received | 7,644 | 1,180\nNet cash used in investing activities (b) | (348,768) | (300,063)\n\n\n\n4"
+}

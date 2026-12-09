@@ -1,0 +1,302 @@
+{
+ "answer_key": "73358e80449993aa8417bb1cb98f41e4c13d5435e1863bc68a338947e1c166e0",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    100.56,
+    474.96,
+    181.2,
+    488.16
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "SITC of 7.5 MTR pole"
+  },
+  {
+   "bbox": [
+    99.84,
+    495.12,
+    406.08,
+    583.92
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Design, fabrication, supply, installation, preparing foundations, installing in position, testing and commissioning of 9.0 M height (7.5 M above ground level and 1.5 M below ground level) M.S tubular steel swaged poles suitable for 150 Watts LED luminaria as per details given in sketch, including supply of all material, Painting with 2 coats primer and 2 coats silver matetic colour suitable for outdoor application and labour complete as per specification and direction of the Engineer-in-charge 350mm x 350mm x 10mm MS plate to be welded to each pole at the bottom. The pole should have provision of earthing connection with 50mm x 50mm x 6 mm MS flat welded to the pole and direction of Engineer-in-Charge"
+  },
+  {
+   "bbox": [
+    365.52,
+    586.32,
+    457.92,
+    601.44
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "M/S B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    363.6,
+    597.12,
+    460.56,
+    637.68
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "PARTNER\nGOUVENAGO"
+  },
+  {
+   "bbox": [
+    411.12,
+    67.68,
+    449.52,
+    86.16
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Page\n8 OF 23"
+  },
+  {
+   "bbox": [
+    334.08,
+    94.08,
+    444.72,
+    114.48
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "4300067356-SKD/13.08.2021"
+  },
+  {
+   "bbox": [
+    65.52,
+    123.36,
+    472.32,
+    466.08
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Item No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n | Degree of Protection Clearance & Creepege Distance. Mechanical Operation Effectiveness of Protective Circuits Degree Of Protection The Panels should have padlock facility. The Moduler enclosure to assemble Panel should be add with Polycarbonite wedges links. For avoiding condensation or formation of water droplets inside the Panel, measures must be taken following safety standard IEC 60364-5-52 using Passive Solutions. For that moisture absorbent material should be considered made of synthetic rubber, super absorbent polymer and nonwoven fabric which should have absorbency of 0.8g ( $H_{2}O$)/1g (product) @25deg C and 95% RH or Higher and as per direction of Engineer-in-Charge Panel Details Size # 800 [L] x 1285 [H] x 620 [D] mm (appx) Incomer - 125A FP MCB 10kA # 1 No 125A FP RCCB 300mA # 1 No 115A T Contactor with 220VAC Coil # 1 No 24 Hrs Timer - 1 No A/C/M Selector Switch - 1 No Start Push Button with 1 NO Contact - 1 no Stop Push Button with 1 NC Contact - 1 no Control Fuse with base (2A/32A) # 1 no Outgoing - 25A FP 10kA MCB # 4 Nos ( From Contactor + Timer) 32A FP 10kA MCB # 2 Nos ( From MCB + RCCB) -\n130 | SITC of 7.5 MTR pole | 85 | NOS | 15,000.00 | 1,275,000.00"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "d7a9425a6091d36599b2a61844e3c1984268eda582e6371bcee0dff1a2e9e723",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    411.12,
+    67.68,
+    449.52,
+    86.16
+   ],
+   "label": "header",
+   "score": 0.775
+  },
+  {
+   "bbox": [
+    334.08,
+    94.08,
+    444.72,
+    114.48
+   ],
+   "label": "header",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    65.52,
+    123.36,
+    472.32,
+    466.08
+   ],
+   "label": "table",
+   "score": 0.732
+  },
+  {
+   "bbox": [
+    66.96,
+    447.84,
+    83.52,
+    457.68
+   ],
+   "label": "number",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    344.64,
+    448.08,
+    384.72,
+    458.4
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    100.56,
+    474.96,
+    181.2,
+    488.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    99.84,
+    495.12,
+    406.08,
+    583.92
+   ],
+   "label": "text",
+   "score": 0.821
+  },
+  {
+   "bbox": [
+    365.52,
+    586.32,
+    457.92,
+    601.44
+   ],
+   "label": "text",
+   "score": 0.735
+  },
+  {
+   "bbox": [
+    363.6,
+    597.12,
+    460.56,
+    637.68
+   ],
+   "label": "text",
+   "score": 0.874
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 74,
+ "page_id": "8da967d430e3c03d-p0074",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    65.52,
+    123.36,
+    472.32,
+    466.08
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>Item No.</td><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr><tr><td></td><td colspan=\"5\">Degree of Protection Clearance &amp; Creepege Distance. Mechanical Operation Effectiveness of Protective Circuits Degree Of Protection The Panels should have padlock facility. The Moduler enclosure to assemble Panel should be add with Polycarbonite wedges links. For avoiding condensation or formation of water droplets inside the Panel, measures must be taken following safety standard IEC 60364-5-52 using Passive Solutions. For that moisture absorbent material should be considered made of synthetic rubber, super absorbent polymer and nonwoven fabric which should have absorbency of 0.8g ( $H_{2}O$)/1g (product) @25deg C and 95% RH or Higher and as per direction of Engineer-in-Charge Panel Details Size # 800 [L] x 1285 [H] x 620 [D] mm (appx) Incomer - 125A FP MCB 10kA # 1 No 125A FP RCCB 300mA # 1 No 115A T Contactor with 220VAC Coil # 1 No 24 Hrs Timer - 1 No A/C/M Selector Switch - 1 No Start Push Button with 1 NO Contact - 1 no Stop Push Button with 1 NC Contact - 1 no Control Fuse with base (2A/32A) # 1 no Outgoing - 25A FP 10kA MCB # 4 Nos ( From Contactor + Timer) 32A FP 10kA MCB # 2 Nos ( From MCB + RCCB) -</td></tr><tr><td>130</td><td>SITC of 7.5 MTR pole</td><td>85</td><td>NOS</td><td>15,000.00</td><td>1,275,000.00</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Degree of Protection Clearance & Creepege Distance. Mechanical Operation Effectiveness of Protective Circuits Degree Of Protection The Panels should have padlock facility. The Moduler enclosure to assemble Panel should be add with Polycarbonite wedges links. For avoiding condensation or formation of water droplets inside the Panel, measures must be taken following safety standard IEC 60364-5-52 using Passive Solutions. For that moisture absorbent material should be considered made of synthetic rubber, super absorbent polymer and nonwoven fabric which should have absorbency of 0.8g ( $H_{2}O$)/1g (product) @25deg C and 95% RH or Higher and as per direction of Engineer-in-Charge Panel Details Size # 800 [L] x 1285 [H] x 620 [D] mm (appx) Incomer - 125A FP MCB 10kA # 1 No 125A FP RCCB 300mA # 1 No 115A T Contactor with 220VAC Coil # 1 No 24 Hrs Timer - 1 No A/C/M Selector Switch - 1 No Start Push Button with 1 NO Contact - 1 no Stop Push Button with 1 NC Contact - 1 no Control Fuse with base (2A/32A) # 1 no Outgoing - 25A FP 10kA MCB # 4 Nos ( From Contactor + Timer) 32A FP 10kA MCB # 2 Nos ( From MCB + RCCB) -"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "130"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC of 7.5 MTR pole"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "85"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,275,000.00"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "SITC of 7.5 MTR pole\nDesign, fabrication, supply, installation, preparing foundations, installing in position, testing and commissioning of 9.0 M height (7.5 M above ground level and 1.5 M below ground level) M.S tubular steel swaged poles suitable for 150 Watts LED luminaria as per details given in sketch, including supply of all material, Painting with 2 coats primer and 2 coats silver matetic colour suitable for outdoor application and labour complete as per specification and direction of the Engineer-in-charge 350mm x 350mm x 10mm MS plate to be welded to each pole at the bottom. The pole should have provision of earthing connection with 50mm x 50mm x 6 mm MS flat welded to the pole and direction of Engineer-in-Charge\nM/S B.R. CONSTRUCTION\nPARTNER\nGOUVENAGO\nPage\n8 OF 23\n4300067356-SKD/13.08.2021\nItem No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n | Degree of Protection Clearance & Creepege Distance. Mechanical Operation Effectiveness of Protective Circuits Degree Of Protection The Panels should have padlock facility. The Moduler enclosure to assemble Panel should be add with Polycarbonite wedges links. For avoiding condensation or formation of water droplets inside the Panel, measures must be taken following safety standard IEC 60364-5-52 using Passive Solutions. For that moisture absorbent material should be considered made of synthetic rubber, super absorbent polymer and nonwoven fabric which should have absorbency of 0.8g ( $H_{2}O$)/1g (product) @25deg C and 95% RH or Higher and as per direction of Engineer-in-Charge Panel Details Size # 800 [L] x 1285 [H] x 620 [D] mm (appx) Incomer - 125A FP MCB 10kA # 1 No 125A FP RCCB 300mA # 1 No 115A T Contactor with 220VAC Coil # 1 No 24 Hrs Timer - 1 No A/C/M Selector Switch - 1 No Start Push Button with 1 NO Contact - 1 no Stop Push Button with 1 NC Contact - 1 no Control Fuse with base (2A/32A) # 1 no Outgoing - 25A FP 10kA MCB # 4 Nos ( From Contactor + Timer) 32A FP 10kA MCB # 2 Nos ( From MCB + RCCB) -\n130 | SITC of 7.5 MTR pole | 85 | NOS | 15,000.00 | 1,275,000.00"
+}

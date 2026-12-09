@@ -1,0 +1,945 @@
+{
+ "answer_key": "717635f9aa31d1fea579d215d332de0b95c0d9457473224feb863b1603c17494",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    526.03,
+    24.71,
+    557.22,
+    65.51
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "中国银行股份有限公司"
+  },
+  {
+   "bbox": [
+    42.72,
+    102.94,
+    184.78,
+    117.57
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Official address of Enterprise"
+  },
+  {
+   "bbox": [
+    43.44,
+    259.62,
+    238.3,
+    274.26
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "National Industry Classification Code(S)"
+  },
+  {
+   "bbox": [
+    339.57,
+    692.73,
+    385.4,
+    723.68
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "For, Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    402.2,
+    683.61,
+    506.83,
+    696.09
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": ""
+  },
+  {
+   "bbox": [
+    310.53,
+    706.89,
+    432.68,
+    733.76
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    310.29,
+    717.92,
+    432.44,
+    768.31
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Guwahati-Moushmi\nG. N. B. Road\nNear Guwahati Club\nGuwahati-781003\nElubudi\nProprietor"
+  },
+  {
+   "bbox": [
+    467.71,
+    699.69,
+    536.83,
+    734.96
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": ""
+  },
+  {
+   "bbox": [
+    33.12,
+    16.32,
+    94.79,
+    26.15
+   ],
+   "id": "p009",
+   "label": "header",
+   "order": null,
+   "text": "10/18/23, 4:24 AM"
+  },
+  {
+   "bbox": [
+    265.89,
+    16.8,
+    390.92,
+    28.07
+   ],
+   "id": "p010",
+   "label": "figure_title",
+   "order": null,
+   "text": "Print : Udyam Registration Certificate"
+  },
+  {
+   "bbox": [
+    43.92,
+    30.23,
+    550.74,
+    93.58
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "SN | Unit Name | Flat | Building | Village/Town | Block | Road | City | Pin | State | District\n1 | Guwahati Industrial Art | Plot No-2A | Near Guwahati Club | Guwahati Club |  | G.N.B. Road | Guwahati | 781003 | ASSAM | KAMR METR"
+  },
+  {
+   "bbox": [
+    48.72,
+    131.97,
+    528.19,
+    243.79
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "Flat/Door/Block No. | 2 | Name of Premises/ Building | Bora Complex\nVillage/Town | Guwahati | Block | 10\nRoad/Street/Lane | G.N.B. Road | City | Guwahati\nState | ASSAM | District | KAMRUP METRO, Pin: 781003\nMobile | 9864358658 | Email: | ghyindart@gmail.com\nLatitude |  | Longitude: | "
+  },
+  {
+   "bbox": [
+    48.72,
+    289.14,
+    528.91,
+    328.49
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "SNo. | Nic 2 Digit | Nic 4 Digit | Nic 5 Digit | Activity\n1 | 32 - Other manufacturing | 3230 - Manufacture of sports goods | 32300 - Manufacture of sports goods | Manufact"
+  },
+  {
+   "bbox": [
+    47.52,
+    344.81,
+    532.03,
+    565.32
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "Are you interested to get registered on TReDS Portals (one or more) | No\nAre you interested to get registered on National Career Service (NCS) Portal | N/A\nAre you interested to get registered on NSIC B2B Portal | N/A\nAre you interested in availing Free .IN Domain and a business email ID | N/A\nDistrict Industries Centre | DIC Kamrup Metropolitan ( AS )\nMSME-DFO | GUWAHATI ( ASSAM )\nDate of Udyam Registration | 28/08/2021\nDate of Printing | 18/10/2023"
+  },
+  {
+   "bbox": [
+    48.72,
+    577.8,
+    531.55,
+    671.85
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "IEC Details\nIEC Number | \nIEC Status | Inactive\nIEC Registration Date | \nIEC Modification Date | "
+  },
+  {
+   "bbox": [
+    37.92,
+    758.96,
+    287.97,
+    769.99
+   ],
+   "id": "p016",
+   "label": "footer",
+   "order": null,
+   "text": "https://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx"
+  },
+  {
+   "bbox": [
+    529.63,
+    760.16,
+    542.11,
+    769.99
+   ],
+   "id": "p017",
+   "label": "number",
+   "order": null,
+   "text": "4/4"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3472,
+  "sha256": "24ec06056608354b4f2b640dedc259dae28c9990452119c257d90cbd97d3dd47",
+  "variant": "original",
+  "width_px": 2484
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    33.12,
+    16.32,
+    94.79,
+    26.15
+   ],
+   "label": "header",
+   "score": 0.955
+  },
+  {
+   "bbox": [
+    265.89,
+    16.8,
+    390.92,
+    28.07
+   ],
+   "label": "figure_title",
+   "score": 0.864
+  },
+  {
+   "bbox": [
+    43.92,
+    30.23,
+    550.74,
+    93.58
+   ],
+   "label": "table",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    526.03,
+    24.71,
+    557.22,
+    65.51
+   ],
+   "label": "seal",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    42.72,
+    102.94,
+    184.78,
+    117.57
+   ],
+   "label": "paragraph_title",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    48.72,
+    131.97,
+    528.19,
+    243.79
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    43.44,
+    259.62,
+    238.3,
+    274.26
+   ],
+   "label": "paragraph_title",
+   "score": 0.853
+  },
+  {
+   "bbox": [
+    48.72,
+    289.14,
+    528.91,
+    328.49
+   ],
+   "label": "table",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    47.52,
+    344.81,
+    532.03,
+    565.32
+   ],
+   "label": "table",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    48.72,
+    577.8,
+    531.55,
+    671.85
+   ],
+   "label": "table",
+   "score": 0.471
+  },
+  {
+   "bbox": [
+    426.68,
+    619.79,
+    466.75,
+    634.9
+   ],
+   "label": "text",
+   "score": 0.54
+  },
+  {
+   "bbox": [
+    50.87,
+    659.14,
+    163.9,
+    671.13
+   ],
+   "label": "text",
+   "score": 0.306
+  },
+  {
+   "bbox": [
+    339.57,
+    692.73,
+    385.4,
+    723.68
+   ],
+   "label": "text",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    402.2,
+    683.61,
+    506.83,
+    696.09
+   ],
+   "label": "text",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    310.53,
+    706.89,
+    432.68,
+    733.76
+   ],
+   "label": "text",
+   "score": 0.414
+  },
+  {
+   "bbox": [
+    310.29,
+    717.92,
+    432.44,
+    768.31
+   ],
+   "label": "text",
+   "score": 0.733
+  },
+  {
+   "bbox": [
+    467.71,
+    699.69,
+    536.83,
+    734.96
+   ],
+   "label": "text",
+   "score": 0.769
+  },
+  {
+   "bbox": [
+    37.92,
+    758.96,
+    287.97,
+    769.99
+   ],
+   "label": "footer",
+   "score": 0.759
+  },
+  {
+   "bbox": [
+    529.63,
+    760.16,
+    542.11,
+    769.99
+   ],
+   "label": "number",
+   "score": 0.962
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 81,
+ "page_id": "54a05e0e1699993a-p0081",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    43.92,
+    30.23,
+    550.74,
+    93.58
+   ],
+   "block": "p011",
+   "html": "<table><tr><td>SN</td><td>Unit Name</td><td>Flat</td><td>Building</td><td>Village/Town</td><td>Block</td><td>Road</td><td>City</td><td>Pin</td><td>State</td><td>District</td></tr><tr><td>1</td><td>Guwahati Industrial Art</td><td>Plot No-2A</td><td>Near Guwahati Club</td><td>Guwahati Club</td><td></td><td>G.N.B. Road</td><td>Guwahati</td><td>781003</td><td>ASSAM</td><td>KAMR METR</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Flat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Village/Town"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pin"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati Industrial Art"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Plot No-2A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Near Guwahati Club"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati Club"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "G.N.B. Road"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "781003"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KAMR METR"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    48.72,
+    131.97,
+    528.19,
+    243.79
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>Flat/Door/Block No.</td><td>2</td><td>Name of Premises/ Building</td><td>Bora Complex</td></tr><tr><td>Village/Town</td><td>Guwahati</td><td>Block</td><td>10</td></tr><tr><td>Road/Street/Lane</td><td>G.N.B. Road</td><td>City</td><td>Guwahati</td></tr><tr><td>State</td><td>ASSAM</td><td>District</td><td>KAMRUP METRO, Pin: 781003</td></tr><tr><td>Mobile</td><td>9864358658</td><td>Email:</td><td>ghyindart@gmail.com</td></tr><tr><td>Latitude</td><td></td><td>Longitude:</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Flat/Door/Block No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Premises/ Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bora Complex"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Village/Town"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road/Street/Lane"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "G.N.B. Road"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Guwahati"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "KAMRUP METRO, Pin: 781003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9864358658"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ghyindart@gmail.com"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Latitude"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Longitude:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    48.72,
+    289.14,
+    528.91,
+    328.49
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>SNo.</td><td>Nic 2 Digit</td><td>Nic 4 Digit</td><td>Nic 5 Digit</td><td>Activity</td></tr><tr><td>1</td><td>32 - Other manufacturing</td><td>3230 - Manufacture of sports goods</td><td>32300 - Manufacture of sports goods</td><td>Manufact</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SNo."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nic 2 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nic 4 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nic 5 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Activity"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32 - Other manufacturing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3230 - Manufacture of sports goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32300 - Manufacture of sports goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufact"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    47.52,
+    344.81,
+    532.03,
+    565.32
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>Are you interested to get registered on TReDS Portals (one or more)</td><td>No</td></tr><tr><td>Are you interested to get registered on National Career Service (NCS) Portal</td><td>N/A</td></tr><tr><td>Are you interested to get registered on NSIC B2B Portal</td><td>N/A</td></tr><tr><td>Are you interested in availing Free .IN Domain and a business email ID</td><td>N/A</td></tr><tr><td>District Industries Centre</td><td>DIC Kamrup Metropolitan ( AS )</td></tr><tr><td>MSME-DFO</td><td>GUWAHATI ( ASSAM )</td></tr><tr><td>Date of Udyam Registration</td><td>28/08/2021</td></tr><tr><td>Date of Printing</td><td>18/10/2023</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Are you interested to get registered on TReDS Portals (one or more)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Are you interested to get registered on National Career Service (NCS) Portal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N/A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Are you interested to get registered on NSIC B2B Portal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N/A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Are you interested in availing Free .IN Domain and a business email ID"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "N/A"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District Industries Centre"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DIC Kamrup Metropolitan ( AS )"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MSME-DFO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GUWAHATI ( ASSAM )"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Udyam Registration"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28/08/2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Printing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18/10/2023"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    48.72,
+    577.8,
+    531.55,
+    671.85
+   ],
+   "block": "p015",
+   "html": "<table><tr><td colspan=\"2\">IEC Details</td></tr><tr><td>IEC Number</td><td></td></tr><tr><td>IEC Status</td><td>Inactive</td></tr><tr><td>IEC Registration Date</td><td></td></tr><tr><td>IEC Modification Date</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "IEC Details"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IEC Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IEC Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Inactive"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IEC Registration Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IEC Modification Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "中国银行股份有限公司\nOfficial address of Enterprise\nNational Industry Classification Code(S)\nFor, Guwahati Industrial Art\n\nGuwahati Industrial Art\nGuwahati-Moushmi\nG. N. B. Road\nNear Guwahati Club\nGuwahati-781003\nElubudi\nProprietor\n\n10/18/23, 4:24 AM\nPrint : Udyam Registration Certificate\nSN | Unit Name | Flat | Building | Village/Town | Block | Road | City | Pin | State | District\n1 | Guwahati Industrial Art | Plot No-2A | Near Guwahati Club | Guwahati Club |  | G.N.B. Road | Guwahati | 781003 | ASSAM | KAMR METR\nFlat/Door/Block No. | 2 | Name of Premises/ Building | Bora Complex\nVillage/Town | Guwahati | Block | 10\nRoad/Street/Lane | G.N.B. Road | City | Guwahati\nState | ASSAM | District | KAMRUP METRO, Pin: 781003\nMobile | 9864358658 | Email: | ghyindart@gmail.com\nLatitude |  | Longitude: | \nSNo. | Nic 2 Digit | Nic 4 Digit | Nic 5 Digit | Activity\n1 | 32 - Other manufacturing | 3230 - Manufacture of sports goods | 32300 - Manufacture of sports goods | Manufact\nAre you interested to get registered on TReDS Portals (one or more) | No\nAre you interested to get registered on National Career Service (NCS) Portal | N/A\nAre you interested to get registered on NSIC B2B Portal | N/A\nAre you interested in availing Free .IN Domain and a business email ID | N/A\nDistrict Industries Centre | DIC Kamrup Metropolitan ( AS )\nMSME-DFO | GUWAHATI ( ASSAM )\nDate of Udyam Registration | 28/08/2021\nDate of Printing | 18/10/2023\nIEC Details\nIEC Number | \nIEC Status | Inactive\nIEC Registration Date | \nIEC Modification Date | \nhttps://udyamregistration.gov.in/Udyam_User/Udyam_PrintApplication.aspx\n4/4"
+}

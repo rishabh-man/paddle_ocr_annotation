@@ -1,0 +1,171 @@
+{
+ "answer_key": "d21d598c1d5e8a7325b240a3a87f4a79a0e68643177b35f79c9a9159d9dc63a6",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    155.76,
+    90.95,
+    395.52,
+    113.5
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Forced Wheel Key size-12 inch"
+  },
+  {
+   "bbox": [
+    432.0,
+    653.43,
+    510.96,
+    730.7
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "MODERN MACHINERY MART\nKOLATAT"
+  },
+  {
+   "bbox": [
+    4.56,
+    152.38,
+    231.12,
+    576.4
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    332.16,
+    157.66,
+    506.64,
+    345.55
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    402.0,
+    329.47,
+    443.04,
+    344.59
+   ],
+   "id": "p005",
+   "label": "figure_title",
+   "order": null,
+   "text": "4 inch"
+  },
+  {
+   "bbox": [
+    68.4,
+    666.87,
+    287.76,
+    681.26
+   ],
+   "id": "p006",
+   "label": "footer",
+   "order": null,
+   "text": "Diameter of the wheel key and handle: 20 mm"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "a73cd026de196d66494df960dda6cf7670952b26f31d835e48db115199cb4ecf",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    155.76,
+    90.95,
+    395.52,
+    113.5
+   ],
+   "label": "paragraph_title",
+   "score": 0.432
+  },
+  {
+   "bbox": [
+    4.56,
+    152.38,
+    231.12,
+    576.4
+   ],
+   "label": "image",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    332.16,
+    157.66,
+    506.64,
+    345.55
+   ],
+   "label": "image",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    402.0,
+    329.47,
+    443.04,
+    344.59
+   ],
+   "label": "figure_title",
+   "score": 0.31
+  },
+  {
+   "bbox": [
+    68.4,
+    666.87,
+    287.76,
+    681.26
+   ],
+   "label": "footer",
+   "score": 0.671
+  },
+  {
+   "bbox": [
+    432.0,
+    653.43,
+    510.96,
+    730.7
+   ],
+   "label": "seal",
+   "score": 0.54
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 50,
+ "page_id": "7605d34cd44d7082-p0050",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "Forced Wheel Key size-12 inch\nMODERN MACHINERY MART\nKOLATAT\n\n\n4 inch\nDiameter of the wheel key and handle: 20 mm"
+}

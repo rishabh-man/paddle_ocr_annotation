@@ -1,0 +1,137 @@
+{
+ "answer_key": "c3359214f7cb0798fe205af5d0944389ebd98a976668b0f6d9770a59a3fc9f43",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    216.96,
+    284.16,
+    351.12,
+    317.28
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "airtel"
+  },
+  {
+   "bbox": [
+    206.16,
+    424.8,
+    405.36,
+    486.72
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Bharti Airtel Limited\nInd AS Standalone Financial Statements\nMarch 31, 2023"
+  },
+  {
+   "bbox": [
+    216.24,
+    205.2,
+    353.28,
+    318.48
+   ],
+   "id": "p003",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    257.76,
+    705.84,
+    349.2,
+    771.36
+   ],
+   "id": "p004",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "954a96f1333967068fcb37203910ba8919f6bc6392b06f5ce3f7285ecf01778a",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    216.24,
+    205.2,
+    353.28,
+    318.48
+   ],
+   "label": "image",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    216.96,
+    284.16,
+    351.12,
+    317.28
+   ],
+   "label": "paragraph_title",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    255.12,
+    425.52,
+    358.08,
+    440.64
+   ],
+   "label": "text",
+   "score": 0.341
+  },
+  {
+   "bbox": [
+    206.16,
+    424.8,
+    405.36,
+    486.72
+   ],
+   "label": "text",
+   "score": 0.914
+  },
+  {
+   "bbox": [
+    257.76,
+    705.84,
+    349.2,
+    771.36
+   ],
+   "label": "image",
+   "score": 0.683
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 81,
+ "page_id": "c5fbca510b61714a-p0081",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "airtel\nBharti Airtel Limited\nInd AS Standalone Financial Statements\nMarch 31, 2023\n\n"
+}

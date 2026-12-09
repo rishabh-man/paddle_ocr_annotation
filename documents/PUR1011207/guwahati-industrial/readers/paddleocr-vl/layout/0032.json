@@ -1,0 +1,566 @@
+{
+ "answer_key": "56a0ed6d86a3bbf922b255f77261d02b3219a42ae60eba8d3d8794d2178c8a54",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    57.12,
+    317.5,
+    408.48,
+    332.14
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Remarks: As per discussion held on 18.10.2022 following points to be noted:-"
+  },
+  {
+   "bbox": [
+    56.16,
+    337.66,
+    508.56,
+    367.17
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "1. Security Deposit of @ 5% of the bid value to be deposited to ensure maintenance during warranty period as promised in the quotation."
+  },
+  {
+   "bbox": [
+    54.96,
+    372.69,
+    508.08,
+    401.49
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "2. Repairing to be completed within 90 days of the issue of the work order. Any extension in the process of execution to be decided by the school authority."
+  },
+  {
+   "bbox": [
+    53.76,
+    405.81,
+    508.32,
+    433.41
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "3. Payment will be made phase wise after submission of bill (inclusive all) through A/c payee cheque only based on the compliance report."
+  },
+  {
+   "bbox": [
+    52.8,
+    437.49,
+    338.64,
+    451.89
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "4. Statutory tax/s will be deducted at source as per Govt. rule."
+  },
+  {
+   "bbox": [
+    51.84,
+    458.13,
+    165.12,
+    505.4
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    49.2,
+    498.68,
+    148.56,
+    527.72
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Principal\nDPS ONGC, Nazira"
+  },
+  {
+   "bbox": [
+    378.96,
+    606.68,
+    502.8,
+    658.75
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Guwahati Industrial Art"
+  },
+  {
+   "bbox": [
+    518.64,
+    27.36,
+    559.92,
+    87.11
+   ],
+   "id": "p009",
+   "label": "aside_text",
+   "order": null,
+   "text": "32"
+  },
+  {
+   "bbox": [
+    73.92,
+    45.6,
+    491.04,
+    294.22
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "2.4 | Cushion Coat: | Applying three layers of Cushion coat in layers and same will be cured for minimum 24 hours. |  | \n2.5 | Color Coat: Top Color/ Roller Coat: | Two coats of top coat will be applied, one coat with squeeze & one coat with roller of approved shade.\n2.6 | Line Marking: | 1 coat as per standard norms.\n3. | Basketball Pole Set Fixed with Board 20mm | Fixed 8\" Round Pipe 3.2 mtr Extension the trolley is enabled with 900 to 1000 kg weighted batteries for best stability. | 1 pair | 138802/-\nInstallation charges | Nil (included in above)\nGST | 235455/- (@ 18%) + 16656/- (@ 12%) = 252111/-\nTotal | 1699000/-"
+  },
+  {
+   "bbox": [
+    50.16,
+    456.93,
+    166.32,
+    527.48
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    229.68,
+    500.36,
+    329.28,
+    571.64
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    426.0,
+    575.48,
+    465.36,
+    610.28
+   ],
+   "id": "p013",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    253.44,
+    596.36,
+    280.56,
+    614.6
+   ],
+   "id": "p014",
+   "label": "number",
+   "order": null,
+   "text": "2/2"
+  },
+  {
+   "bbox": [
+    145.92,
+    830.58,
+    172.56,
+    834.9
+   ],
+   "id": "p015",
+   "label": "footer",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3479,
+  "sha256": "3504d13f221daa3002c1624e499e155bb68242da53ed601a2ec09c37edcdfee7",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    518.64,
+    27.36,
+    559.92,
+    87.11
+   ],
+   "label": "aside_text",
+   "score": 0.536
+  },
+  {
+   "bbox": [
+    73.92,
+    45.6,
+    491.04,
+    294.22
+   ],
+   "label": "table",
+   "score": 0.994
+  },
+  {
+   "bbox": [
+    57.12,
+    317.5,
+    408.48,
+    332.14
+   ],
+   "label": "text",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    56.16,
+    337.66,
+    508.56,
+    367.17
+   ],
+   "label": "text",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    54.96,
+    372.69,
+    508.08,
+    401.49
+   ],
+   "label": "text",
+   "score": 0.985
+  },
+  {
+   "bbox": [
+    53.76,
+    405.81,
+    508.32,
+    433.41
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    52.8,
+    437.49,
+    338.64,
+    451.89
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    51.84,
+    458.13,
+    165.12,
+    505.4
+   ],
+   "label": "text",
+   "score": 0.438
+  },
+  {
+   "bbox": [
+    50.16,
+    456.93,
+    166.32,
+    527.48
+   ],
+   "label": "image",
+   "score": 0.342
+  },
+  {
+   "bbox": [
+    50.16,
+    501.32,
+    96.48,
+    513.32
+   ],
+   "label": "text",
+   "score": 0.462
+  },
+  {
+   "bbox": [
+    49.2,
+    498.68,
+    148.56,
+    527.72
+   ],
+   "label": "text",
+   "score": 0.5
+  },
+  {
+   "bbox": [
+    49.68,
+    512.84,
+    147.12,
+    527.72
+   ],
+   "label": "text",
+   "score": 0.57
+  },
+  {
+   "bbox": [
+    229.68,
+    500.36,
+    329.28,
+    571.64
+   ],
+   "label": "image",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    253.44,
+    596.36,
+    280.56,
+    614.6
+   ],
+   "label": "number",
+   "score": 0.85
+  },
+  {
+   "bbox": [
+    426.0,
+    575.48,
+    465.36,
+    610.28
+   ],
+   "label": "image",
+   "score": 0.497
+  },
+  {
+   "bbox": [
+    378.96,
+    607.16,
+    502.32,
+    623.0
+   ],
+   "label": "text",
+   "score": 0.322
+  },
+  {
+   "bbox": [
+    403.68,
+    622.52,
+    479.04,
+    633.79
+   ],
+   "label": "text",
+   "score": 0.371
+  },
+  {
+   "bbox": [
+    378.96,
+    606.68,
+    502.8,
+    658.75
+   ],
+   "label": "text",
+   "score": 0.787
+  },
+  {
+   "bbox": [
+    386.4,
+    633.79,
+    494.64,
+    646.51
+   ],
+   "label": "text",
+   "score": 0.358
+  },
+  {
+   "bbox": [
+    391.2,
+    646.51,
+    490.8,
+    658.03
+   ],
+   "label": "text",
+   "score": 0.399
+  },
+  {
+   "bbox": [
+    145.92,
+    830.58,
+    172.56,
+    834.9
+   ],
+   "label": "footer",
+   "score": 0.325
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 32,
+ "page_id": "54a05e0e1699993a-p0032",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    73.92,
+    45.6,
+    491.04,
+    294.22
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>2.4</td><td>Cushion Coat:</td><td>Applying three layers of Cushion coat in layers and same will be cured for minimum 24 hours.</td><td rowspan=\"3\"></td><td rowspan=\"3\"></td></tr><tr><td>2.5</td><td>Color Coat: Top Color/ Roller Coat:</td><td>Two coats of top coat will be applied, one coat with squeeze &amp; one coat with roller of approved shade.</td></tr><tr><td>2.6</td><td>Line Marking:</td><td>1 coat as per standard norms.</td></tr><tr><td>3.</td><td>Basketball Pole Set Fixed with Board 20mm</td><td>Fixed 8&quot; Round Pipe 3.2 mtr Extension the trolley is enabled with 900 to 1000 kg weighted batteries for best stability.</td><td>1 pair</td><td>138802/-</td></tr><tr><td colspan=\"4\">Installation charges</td><td>Nil (included in above)</td></tr><tr><td colspan=\"4\">GST</td><td>235455/- (@ 18%) + 16656/- (@ 12%) = 252111/-</td></tr><tr><td colspan=\"4\">Total</td><td>1699000/-</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cushion Coat:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Applying three layers of Cushion coat in layers and same will be cured for minimum 24 hours."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Color Coat: Top Color/ Roller Coat:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Two coats of top coat will be applied, one coat with squeeze & one coat with roller of approved shade."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Line Marking:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 coat as per standard norms."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Basketball Pole Set Fixed with Board 20mm"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Fixed 8\" Round Pipe 3.2 mtr Extension the trolley is enabled with 900 to 1000 kg weighted batteries for best stability."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1 pair"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "138802/-"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Installation charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nil (included in above)"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "GST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "235455/- (@ 18%) + 16656/- (@ 12%) = 252111/-"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1699000/-"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "Remarks: As per discussion held on 18.10.2022 following points to be noted:-\n1. Security Deposit of @ 5% of the bid value to be deposited to ensure maintenance during warranty period as promised in the quotation.\n2. Repairing to be completed within 90 days of the issue of the work order. Any extension in the process of execution to be decided by the school authority.\n3. Payment will be made phase wise after submission of bill (inclusive all) through A/c payee cheque only based on the compliance report.\n4. Statutory tax/s will be deducted at source as per Govt. rule.\n\nPrincipal\nDPS ONGC, Nazira\nGuwahati Industrial Art\n32\n2.4 | Cushion Coat: | Applying three layers of Cushion coat in layers and same will be cured for minimum 24 hours. |  | \n2.5 | Color Coat: Top Color/ Roller Coat: | Two coats of top coat will be applied, one coat with squeeze & one coat with roller of approved shade.\n2.6 | Line Marking: | 1 coat as per standard norms.\n3. | Basketball Pole Set Fixed with Board 20mm | Fixed 8\" Round Pipe 3.2 mtr Extension the trolley is enabled with 900 to 1000 kg weighted batteries for best stability. | 1 pair | 138802/-\nInstallation charges | Nil (included in above)\nGST | 235455/- (@ 18%) + 16656/- (@ 12%) = 252111/-\nTotal | 1699000/-\n\n\n\n2/2\n"
+}

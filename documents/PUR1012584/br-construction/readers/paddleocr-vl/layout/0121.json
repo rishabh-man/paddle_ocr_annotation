@@ -1,0 +1,1568 @@
+{
+ "answer_key": "c5ccc47abad868f30a70564ccddf2984a933efe64b0d0518c4ce22febdb2bf4c",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    83.28,
+    347.04,
+    95.52,
+    481.2
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "BALANCE SHEET AS ON 31-03-2022"
+  },
+  {
+   "bbox": [
+    420.96,
+    605.52,
+    429.12,
+    656.64
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Place : Golaghat"
+  },
+  {
+   "bbox": [
+    429.36,
+    598.8,
+    438.0,
+    658.8
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Dated : 16-09-2022"
+  },
+  {
+   "bbox": [
+    437.04,
+    535.44,
+    448.08,
+    657.12
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "UDIN :22094610ASTN8D3111"
+  },
+  {
+   "bbox": [
+    439.68,
+    193.2,
+    486.0,
+    275.28
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "PVAR & ASSOCIATES\nCharter of Accountants\nFrom Rev. No. 005223C\nReithard\nOil Firmen (Partner)\nSt. No. 94910"
+  },
+  {
+   "bbox": [
+    466.08,
+    612.48,
+    474.24,
+    710.64
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "M/S B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    464.64,
+    609.36,
+    506.16,
+    713.76
+   ],
+   "id": "p007",
+   "label": "seal",
+   "order": 7,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    477.12,
+    625.44,
+    487.44,
+    669.84
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Acroved"
+  },
+  {
+   "bbox": [
+    487.92,
+    610.56,
+    497.76,
+    707.76
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "PARTNER"
+  },
+  {
+   "bbox": [
+    474.96,
+    503.52,
+    492.96,
+    574.32
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    434.64,
+    386.64,
+    474.72,
+    480.72
+   ],
+   "id": "p011",
+   "label": "seal",
+   "order": 11,
+   "text": "FRN.0062230"
+  },
+  {
+   "bbox": [
+    29.76,
+    156.96,
+    48.48,
+    232.32
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "Goleghet-T65702\n283136"
+  },
+  {
+   "bbox": [
+    88.8,
+    160.8,
+    421.2,
+    666.72
+   ],
+   "id": "p013",
+   "label": "table",
+   "order": null,
+   "text": "LIABILITIES | SC | AMOUNT (RS.) | ASSETS | SC | AMOUNT (RS.)\nPARTNER'S FIXED CAPITAL AIC | 1 | 17,32,461.61 | FIXED ASSETS |  | 6,36,961.00\nSml. Sarita Agarwalla |  | 1,00,903.41 | Ford EcoSports |  | 95,544.00\nSri Gaurav Agarwalla | 2 | 49,99,466.24 | Less : Depr�iation |  | 11,897.74\nPARTNER'S CURRENT CAPITAL AIC |  | 57,92,958.00 | Computer |  | 4,759.00\nSml. Sarita Agarwalla |  |  | Less : Deprñiation |  | \nSri Gaurav Agarwalla |  |  | DEPOSIT AND ADVANCES |  | \nSECURED LOAN |  |  | SOEMDIFDSweep |  | 1,62,31,724.69\nHDFC/CA/SS0200028336142 |  |  | Security for NFR |  | 10,32,000.00\nUNSECURED LOANS | 3 |  | GST Credit |  | 7,73,736.36\n |  |  | IT Refundable (AY 2018-19) |  | 1,44,406.78\nDEPOSIT |  |  | TDS (AY 2021-2022) |  | 7,47,241.00\nO P Gandia |  | 15,00,000.00 |  |  | \nBadan Banah |  | 1,50,000.00 | CURRENT ASSETS |  | \nPijus Das |  | 3,50,000.00 | Retention from NRL |  | \nShree Shyam Associates |  | 10,32,000.00 | Receivable from NRL |  | \n |  |  | Work in Progress |  | \nCURRENT LIABILITIES & PROVISION |  |  |  |  | \nCreditors for Goods | 4 |  | CASH & BANK DEPOSIT |  | 6,48,189.00\nCreditors for Services |  |  | Cheque in Hand |  | 10,719.02\nPVAR & Associates |  | 50,000.00 | PNB, Tinsukla |  | 1,12,461.76\nAccounting Charges Payable |  | 36,000.00 | Indian Bank, Bokabhat |  | 31,553.07\n |  |  | Indian Bank, Nagaon |  | 64,712.22\nPROVISION |  |  | SBI, NRC Branch |  | 21,43,403.36\nEPF Payable |  | 1,67,232.00 | Cash in Hand |  | \nService Tax |  | 73,705.00 |  |  | \nTDS Payable |  | 1,96,391.00 |  |  | \nProvision for Income Tax |  | 5,85,016.00 |  |  | \nAdvance against Sale |  |  |  |  | \nBrahmaputra Commerce |  |  | 9,15,271.00 |  | \nTOTAL : |  |  | TOTAL : |  | "
+  },
+  {
+   "bbox": [
+    419.04,
+    168.24,
+    428.16,
+    309.12
+   ],
+   "id": "p014",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Signed in terms of attached report on even date"
+  },
+  {
+   "bbox": [
+    50.4,
+    358.32,
+    80.4,
+    469.68
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "M/S D. R. CONSTRUCTION\nBOKAKHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    434.16,
+    370.8,
+    529.44,
+    483.12
+   ],
+   "id": "p016",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    41.28,
+    537.84,
+    52.08,
+    631.2
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "Chartered Accountants"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "f0ab7a2b68aba81b9a4f0a6233b8ee5435c0bfff6956ab49760695d0535ba341",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    41.28,
+    537.84,
+    52.08,
+    631.2
+   ],
+   "label": "header",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    30.48,
+    159.6,
+    38.88,
+    216.0
+   ],
+   "label": "header",
+   "score": 0.408
+  },
+  {
+   "bbox": [
+    29.76,
+    156.96,
+    48.48,
+    232.32
+   ],
+   "label": "header",
+   "score": 0.786
+  },
+  {
+   "bbox": [
+    38.64,
+    157.68,
+    46.32,
+    183.84
+   ],
+   "label": "header",
+   "score": 0.333
+  },
+  {
+   "bbox": [
+    50.4,
+    358.32,
+    80.4,
+    469.68
+   ],
+   "label": "header",
+   "score": 0.405
+  },
+  {
+   "bbox": [
+    68.64,
+    376.08,
+    79.92,
+    451.68
+   ],
+   "label": "text",
+   "score": 0.374
+  },
+  {
+   "bbox": [
+    83.28,
+    347.04,
+    95.52,
+    481.2
+   ],
+   "label": "text",
+   "score": 0.657
+  },
+  {
+   "bbox": [
+    88.8,
+    160.8,
+    421.2,
+    666.72
+   ],
+   "label": "table",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    420.96,
+    605.52,
+    429.12,
+    656.64
+   ],
+   "label": "text",
+   "score": 0.68
+  },
+  {
+   "bbox": [
+    429.36,
+    598.8,
+    438.0,
+    658.8
+   ],
+   "label": "text",
+   "score": 0.68
+  },
+  {
+   "bbox": [
+    437.04,
+    535.44,
+    448.08,
+    657.12
+   ],
+   "label": "text",
+   "score": 0.631
+  },
+  {
+   "bbox": [
+    419.04,
+    168.24,
+    428.16,
+    309.12
+   ],
+   "label": "vision_footnote",
+   "score": 0.648
+  },
+  {
+   "bbox": [
+    439.92,
+    193.92,
+    449.04,
+    276.72
+   ],
+   "label": "text",
+   "score": 0.441
+  },
+  {
+   "bbox": [
+    447.6,
+    194.64,
+    455.04,
+    259.68
+   ],
+   "label": "text",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    439.68,
+    193.2,
+    486.0,
+    275.28
+   ],
+   "label": "text",
+   "score": 0.518
+  },
+  {
+   "bbox": [
+    452.4,
+    195.12,
+    461.04,
+    267.6
+   ],
+   "label": "text",
+   "score": 0.386
+  },
+  {
+   "bbox": [
+    459.12,
+    206.4,
+    470.64,
+    250.56
+   ],
+   "label": "text",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    470.4,
+    197.28,
+    477.6,
+    253.92
+   ],
+   "label": "text",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    470.64,
+    194.64,
+    485.52,
+    254.88
+   ],
+   "label": "text",
+   "score": 0.47
+  },
+  {
+   "bbox": [
+    477.36,
+    197.52,
+    484.56,
+    247.44
+   ],
+   "label": "text",
+   "score": 0.351
+  },
+  {
+   "bbox": [
+    466.08,
+    612.48,
+    474.24,
+    710.64
+   ],
+   "label": "text",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    464.64,
+    609.36,
+    506.16,
+    713.76
+   ],
+   "label": "seal",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    477.12,
+    625.44,
+    487.44,
+    669.84
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    487.92,
+    610.56,
+    497.76,
+    707.76
+   ],
+   "label": "text",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    489.6,
+    610.8,
+    498.24,
+    650.88
+   ],
+   "label": "text",
+   "score": 0.389
+  },
+  {
+   "bbox": [
+    474.96,
+    503.52,
+    492.96,
+    574.32
+   ],
+   "label": "text",
+   "score": 0.641
+  },
+  {
+   "bbox": [
+    434.64,
+    386.64,
+    474.72,
+    480.72
+   ],
+   "label": "seal",
+   "score": 0.602
+  },
+  {
+   "bbox": [
+    472.56,
+    379.44,
+    493.68,
+    473.04
+   ],
+   "label": "text",
+   "score": 0.301
+  },
+  {
+   "bbox": [
+    434.16,
+    370.8,
+    529.44,
+    483.12
+   ],
+   "label": "footer_image",
+   "score": 0.543
+  },
+  {
+   "bbox": [
+    489.6,
+    372.0,
+    505.68,
+    475.2
+   ],
+   "label": "text",
+   "score": 0.378
+  },
+  {
+   "bbox": [
+    503.28,
+    389.04,
+    516.0,
+    456.48
+   ],
+   "label": "text",
+   "score": 0.409
+  },
+  {
+   "bbox": [
+    513.12,
+    369.36,
+    528.96,
+    484.32
+   ],
+   "label": "text",
+   "score": 0.392
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 121,
+ "page_id": "8da967d430e3c03d-p0121",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    88.8,
+    160.8,
+    421.2,
+    666.72
+   ],
+   "block": "p013",
+   "html": "<table><tr><td>LIABILITIES</td><td>SC</td><td>AMOUNT (RS.)</td><td>ASSETS</td><td>SC</td><td>AMOUNT (RS.)</td></tr><tr><td>PARTNER&#x27;S FIXED CAPITAL AIC</td><td>1</td><td>17,32,461.61</td><td>FIXED ASSETS</td><td></td><td>6,36,961.00</td></tr><tr><td>Sml. Sarita Agarwalla</td><td></td><td>1,00,903.41</td><td>Ford EcoSports</td><td></td><td>95,544.00</td></tr><tr><td>Sri Gaurav Agarwalla</td><td>2</td><td>49,99,466.24</td><td>Less : Depr�iation</td><td></td><td>11,897.74</td></tr><tr><td>PARTNER&#x27;S CURRENT CAPITAL AIC</td><td></td><td>57,92,958.00</td><td>Computer</td><td></td><td>4,759.00</td></tr><tr><td>Sml. Sarita Agarwalla</td><td></td><td></td><td>Less : Deprñiation</td><td></td><td></td></tr><tr><td>Sri Gaurav Agarwalla</td><td></td><td></td><td>DEPOSIT AND ADVANCES</td><td></td><td></td></tr><tr><td>SECURED LOAN</td><td></td><td></td><td>SOEMDIFDSweep</td><td></td><td>1,62,31,724.69</td></tr><tr><td>HDFC/CA/SS0200028336142</td><td></td><td></td><td>Security for NFR</td><td></td><td>10,32,000.00</td></tr><tr><td>UNSECURED LOANS</td><td>3</td><td></td><td>GST Credit</td><td></td><td>7,73,736.36</td></tr><tr><td></td><td></td><td></td><td>IT Refundable (AY 2018-19)</td><td></td><td>1,44,406.78</td></tr><tr><td>DEPOSIT</td><td></td><td></td><td>TDS (AY 2021-2022)</td><td></td><td>7,47,241.00</td></tr><tr><td>O P Gandia</td><td></td><td>15,00,000.00</td><td></td><td></td><td></td></tr><tr><td>Badan Banah</td><td></td><td>1,50,000.00</td><td>CURRENT ASSETS</td><td></td><td></td></tr><tr><td>Pijus Das</td><td></td><td>3,50,000.00</td><td>Retention from NRL</td><td></td><td></td></tr><tr><td>Shree Shyam Associates</td><td></td><td>10,32,000.00</td><td>Receivable from NRL</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Work in Progress</td><td></td><td></td></tr><tr><td>CURRENT LIABILITIES &amp; PROVISION</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Creditors for Goods</td><td>4</td><td></td><td>CASH &amp; BANK DEPOSIT</td><td></td><td>6,48,189.00</td></tr><tr><td>Creditors for Services</td><td></td><td></td><td>Cheque in Hand</td><td></td><td>10,719.02</td></tr><tr><td>PVAR &amp; Associates</td><td></td><td>50,000.00</td><td>PNB, Tinsukla</td><td></td><td>1,12,461.76</td></tr><tr><td>Accounting Charges Payable</td><td></td><td>36,000.00</td><td>Indian Bank, Bokabhat</td><td></td><td>31,553.07</td></tr><tr><td></td><td></td><td></td><td>Indian Bank, Nagaon</td><td></td><td>64,712.22</td></tr><tr><td>PROVISION</td><td></td><td></td><td>SBI, NRC Branch</td><td></td><td>21,43,403.36</td></tr><tr><td>EPF Payable</td><td></td><td>1,67,232.00</td><td>Cash in Hand</td><td></td><td></td></tr><tr><td>Service Tax</td><td></td><td>73,705.00</td><td></td><td></td><td></td></tr><tr><td>TDS Payable</td><td></td><td>1,96,391.00</td><td></td><td></td><td></td></tr><tr><td>Provision for Income Tax</td><td></td><td>5,85,016.00</td><td></td><td></td><td></td></tr><tr><td>Advance against Sale</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Brahmaputra Commerce</td><td></td><td></td><td>9,15,271.00</td><td></td><td></td></tr><tr><td>TOTAL :</td><td></td><td></td><td>TOTAL :</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LIABILITIES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT (RS.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT (RS.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTNER'S FIXED CAPITAL AIC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17,32,461.61"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIXED ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,36,961.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sml. Sarita Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,00,903.41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ford EcoSports"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "95,544.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sri Gaurav Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49,99,466.24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less : Depr�iation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,897.74"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTNER'S CURRENT CAPITAL AIC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57,92,958.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Computer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4,759.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sml. Sarita Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less : Deprñiation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sri Gaurav Agarwalla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DEPOSIT AND ADVANCES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SECURED LOAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SOEMDIFDSweep"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,62,31,724.69"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HDFC/CA/SS0200028336142"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Security for NFR"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,32,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UNSECURED LOANS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GST Credit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,73,736.36"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IT Refundable (AY 2018-19)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,44,406.78"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DEPOSIT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS (AY 2021-2022)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7,47,241.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "O P Gandia"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,00,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Badan Banah"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,50,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CURRENT ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Pijus Das"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,50,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Retention from NRL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Shree Shyam Associates"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,32,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Receivable from NRL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Work in Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CURRENT LIABILITIES & PROVISION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Creditors for Goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CASH & BANK DEPOSIT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,48,189.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Creditors for Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cheque in Hand"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,719.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PVAR & Associates"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PNB, Tinsukla"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,12,461.76"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Accounting Charges Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indian Bank, Bokabhat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31,553.07"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indian Bank, Nagaon"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,712.22"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROVISION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SBI, NRC Branch"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21,43,403.36"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EPF Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,67,232.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash in Hand"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "73,705.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS Payable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,96,391.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Provision for Income Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,85,016.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Advance against Sale"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Brahmaputra Commerce"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,15,271.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "BALANCE SHEET AS ON 31-03-2022\nPlace : Golaghat\nDated : 16-09-2022\nUDIN :22094610ASTN8D3111\nPVAR & ASSOCIATES\nCharter of Accountants\nFrom Rev. No. 005223C\nReithard\nOil Firmen (Partner)\nSt. No. 94910\nM/S B.R. CONSTRUCTION\nPARTNER\nAcroved\nPARTNER\nATTESTED\nFRN.0062230\nGoleghet-T65702\n283136\nLIABILITIES | SC | AMOUNT (RS.) | ASSETS | SC | AMOUNT (RS.)\nPARTNER'S FIXED CAPITAL AIC | 1 | 17,32,461.61 | FIXED ASSETS |  | 6,36,961.00\nSml. Sarita Agarwalla |  | 1,00,903.41 | Ford EcoSports |  | 95,544.00\nSri Gaurav Agarwalla | 2 | 49,99,466.24 | Less : Depr�iation |  | 11,897.74\nPARTNER'S CURRENT CAPITAL AIC |  | 57,92,958.00 | Computer |  | 4,759.00\nSml. Sarita Agarwalla |  |  | Less : Deprñiation |  | \nSri Gaurav Agarwalla |  |  | DEPOSIT AND ADVANCES |  | \nSECURED LOAN |  |  | SOEMDIFDSweep |  | 1,62,31,724.69\nHDFC/CA/SS0200028336142 |  |  | Security for NFR |  | 10,32,000.00\nUNSECURED LOANS | 3 |  | GST Credit |  | 7,73,736.36\n |  |  | IT Refundable (AY 2018-19) |  | 1,44,406.78\nDEPOSIT |  |  | TDS (AY 2021-2022) |  | 7,47,241.00\nO P Gandia |  | 15,00,000.00 |  |  | \nBadan Banah |  | 1,50,000.00 | CURRENT ASSETS |  | \nPijus Das |  | 3,50,000.00 | Retention from NRL |  | \nShree Shyam Associates |  | 10,32,000.00 | Receivable from NRL |  | \n |  |  | Work in Progress |  | \nCURRENT LIABILITIES & PROVISION |  |  |  |  | \nCreditors for Goods | 4 |  | CASH & BANK DEPOSIT |  | 6,48,189.00\nCreditors for Services |  |  | Cheque in Hand |  | 10,719.02\nPVAR & Associates |  | 50,000.00 | PNB, Tinsukla |  | 1,12,461.76\nAccounting Charges Payable |  | 36,000.00 | Indian Bank, Bokabhat |  | 31,553.07\n |  |  | Indian Bank, Nagaon |  | 64,712.22\nPROVISION |  |  | SBI, NRC Branch |  | 21,43,403.36\nEPF Payable |  | 1,67,232.00 | Cash in Hand |  | \nService Tax |  | 73,705.00 |  |  | \nTDS Payable |  | 1,96,391.00 |  |  | \nProvision for Income Tax |  | 5,85,016.00 |  |  | \nAdvance against Sale |  |  |  |  | \nBrahmaputra Commerce |  |  | 9,15,271.00 |  | \nTOTAL : |  |  | TOTAL : |  | \nSigned in terms of attached report on even date\nM/S D. R. CONSTRUCTION\nBOKAKHAT\nGOLAGHAT :: ASSAM\n\nChartered Accountants"
+}

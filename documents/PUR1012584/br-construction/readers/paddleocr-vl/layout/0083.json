@@ -1,0 +1,503 @@
+{
+ "answer_key": "889abab6662795025b9b104d7b5a02b187fd83dc5b85fc88ccb878edebb046ce",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    67.92,
+    249.6,
+    123.36,
+    260.88
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Thanking You"
+  },
+  {
+   "bbox": [
+    67.2,
+    268.56,
+    129.84,
+    279.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Yours faithfully,"
+  },
+  {
+   "bbox": [
+    67.2,
+    287.28,
+    193.92,
+    298.8
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "For Numallgarh Refinery Limited"
+  },
+  {
+   "bbox": [
+    72.48,
+    309.84,
+    224.64,
+    337.68
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Digitalized by SUSHEN XUMAR DAS\nDate: 2021.08.14 15:25:03 IST"
+  },
+  {
+   "bbox": [
+    67.2,
+    335.52,
+    218.64,
+    346.08
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "For General Manager (Commercial) I/e"
+  },
+  {
+   "bbox": [
+    412.32,
+    67.68,
+    453.6,
+    86.16
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "18 OF 23"
+  },
+  {
+   "bbox": [
+    67.44,
+    91.68,
+    473.76,
+    230.64
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": " | WO number/unit 4300067356-SKD/13.08.2021\nItem No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n |  |  |  |  | \nTotal Value ( Exc. Taxes ) : (INR) | 12,273,275.00\nTotal Amount (in words): SEVENTY FIVE only | ONE CRORE TWENTY TWO LAC SEVENTY THREE THOUSAND TWO HUNDRED"
+  },
+  {
+   "bbox": [
+    326.4,
+    257.28,
+    471.84,
+    338.88
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "081912\nRAJ PRAKASH JAISWAL NOTARY PUBLIC. Bokhala Regd No. BKT 01\nBokhala Dist. Golaghal"
+  },
+  {
+   "bbox": [
+    324.0,
+    687.12,
+    421.68,
+    737.04
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "3a2ea11a4419da63384cb63709af1baf8165b53dd15270c3bf7a6708863fc115",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    413.52,
+    68.64,
+    432.24,
+    75.6
+   ],
+   "label": "header",
+   "score": 0.304
+  },
+  {
+   "bbox": [
+    412.32,
+    67.68,
+    453.6,
+    86.16
+   ],
+   "label": "header",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    329.52,
+    91.68,
+    474.0,
+    115.92
+   ],
+   "label": "table",
+   "score": 0.611
+  },
+  {
+   "bbox": [
+    66.72,
+    126.24,
+    471.6,
+    154.56
+   ],
+   "label": "table",
+   "score": 0.465
+  },
+  {
+   "bbox": [
+    67.44,
+    91.68,
+    473.76,
+    230.64
+   ],
+   "label": "table",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    67.92,
+    201.6,
+    469.44,
+    224.88
+   ],
+   "label": "text",
+   "score": 0.41
+  },
+  {
+   "bbox": [
+    67.92,
+    249.6,
+    123.36,
+    260.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.58
+  },
+  {
+   "bbox": [
+    67.2,
+    268.56,
+    129.84,
+    279.36
+   ],
+   "label": "text",
+   "score": 0.629
+  },
+  {
+   "bbox": [
+    67.2,
+    287.28,
+    193.92,
+    298.8
+   ],
+   "label": "text",
+   "score": 0.637
+  },
+  {
+   "bbox": [
+    74.64,
+    308.16,
+    126.24,
+    316.56
+   ],
+   "label": "text",
+   "score": 0.552
+  },
+  {
+   "bbox": [
+    72.48,
+    309.84,
+    224.64,
+    337.68
+   ],
+   "label": "text",
+   "score": 0.472
+  },
+  {
+   "bbox": [
+    75.12,
+    317.76,
+    223.68,
+    326.4
+   ],
+   "label": "text",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    74.88,
+    325.92,
+    184.08,
+    335.04
+   ],
+   "label": "text",
+   "score": 0.501
+  },
+  {
+   "bbox": [
+    67.2,
+    335.52,
+    218.64,
+    346.08
+   ],
+   "label": "text",
+   "score": 0.732
+  },
+  {
+   "bbox": [
+    350.64,
+    260.16,
+    424.56,
+    273.84
+   ],
+   "label": "text",
+   "score": 0.347
+  },
+  {
+   "bbox": [
+    349.68,
+    259.68,
+    441.6,
+    298.08
+   ],
+   "label": "seal",
+   "score": 0.397
+  },
+  {
+   "bbox": [
+    326.4,
+    257.28,
+    471.84,
+    338.88
+   ],
+   "label": "table",
+   "score": 0.428
+  },
+  {
+   "bbox": [
+    339.6,
+    297.84,
+    405.84,
+    306.0
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    326.4,
+    688.56,
+    419.04,
+    701.76
+   ],
+   "label": "footer",
+   "score": 0.549
+  },
+  {
+   "bbox": [
+    324.0,
+    687.12,
+    421.68,
+    737.04
+   ],
+   "label": "footer_image",
+   "score": 0.481
+  },
+  {
+   "bbox": [
+    384.72,
+    715.44,
+    421.44,
+    725.04
+   ],
+   "label": "footer",
+   "score": 0.325
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 83,
+ "page_id": "8da967d430e3c03d-p0083",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    67.44,
+    91.68,
+    473.76,
+    230.64
+   ],
+   "block": "p007",
+   "html": "<table><tr><td colspan=\"4\"></td><td colspan=\"2\">WO number/unit 4300067356-SKD/13.08.2021</td></tr><tr><td>Item No.</td><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"5\">Total Value ( Exc. Taxes ) : (INR)</td><td>12,273,275.00</td></tr><tr><td colspan=\"2\">Total Amount (in words): SEVENTY FIVE only</td><td colspan=\"4\">ONE CRORE TWENTY TWO LAC SEVENTY THREE THOUSAND TWO HUNDRED</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "WO number/unit 4300067356-SKD/13.08.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Total Value ( Exc. Taxes ) : (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,273,275.00"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Total Amount (in words): SEVENTY FIVE only"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "ONE CRORE TWENTY TWO LAC SEVENTY THREE THOUSAND TWO HUNDRED"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    326.4,
+    257.28,
+    471.84,
+    338.88
+   ],
+   "block": "p008",
+   "html": "<table><tr><td><img src=\"imgs/img_in_seal_box_1457_1082_1840_1242.jpg\" alt=\"Image\"\" />\n\n081912\n\n</td></tr><tr><td>RAJ PRAKASH JAISWAL NOTARY PUBLIC. Bokhala Regd No. BKT 01</td></tr><tr><td>Bokhala Dist. Golaghal</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "081912"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RAJ PRAKASH JAISWAL NOTARY PUBLIC. Bokhala Regd No. BKT 01"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bokhala Dist. Golaghal"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Thanking You\nYours faithfully,\nFor Numallgarh Refinery Limited\nDigitalized by SUSHEN XUMAR DAS\nDate: 2021.08.14 15:25:03 IST\nFor General Manager (Commercial) I/e\n18 OF 23\n | WO number/unit 4300067356-SKD/13.08.2021\nItem No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n |  |  |  |  | \nTotal Value ( Exc. Taxes ) : (INR) | 12,273,275.00\nTotal Amount (in words): SEVENTY FIVE only | ONE CRORE TWENTY TWO LAC SEVENTY THREE THOUSAND TWO HUNDRED\n081912\nRAJ PRAKASH JAISWAL NOTARY PUBLIC. Bokhala Regd No. BKT 01\nBokhala Dist. Golaghal\n"
+}

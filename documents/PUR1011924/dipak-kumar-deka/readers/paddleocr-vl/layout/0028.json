@@ -1,0 +1,792 @@
+{
+ "answer_key": "eeb9d204f1866e4ee3630449c3f6eb0019f0bf5fec34bc8b60d45b98aefee860",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    23.51,
+    272.83,
+    558.77,
+    289.86
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Particulars of Depreciation allowable as per the Income-Tax Act, 1961 in respect of each asset or block of assets in the following form."
+  },
+  {
+   "bbox": [
+    39.35,
+    442.0,
+    111.32,
+    452.55
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Block 15% Motor Car"
+  },
+  {
+   "bbox": [
+    138.43,
+    521.66,
+    214.01,
+    555.01
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Shay"
+  },
+  {
+   "bbox": [
+    264.39,
+    537.74,
+    328.93,
+    600.37
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "F"
+  },
+  {
+   "bbox": [
+    239.44,
+    244.99,
+    336.13,
+    267.31
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "DIPAK KUMAR DEKA Annexuro \"A\""
+  },
+  {
+   "bbox": [
+    15.11,
+    282.43,
+    582.52,
+    440.32
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Description of asset/block of assets. | Rate of Dep. % | Actual cost or written down values | Adjustment t made to the written down value under section 115BAC/115BAD (for assessment of year 2021-2022 only) | Adjustment t made to written down value of intangible asset due to excluding value of goodwill of a business or profession | Adjusted written down value | Additional/deductions during the year with dates in the case of any addition of an asset, date put to use, including adjustment | Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994 | Change in rate of exchange of currency | Subsidy or grant or reimbursement, by whatever name called | Other Adjustments | Depreciation allowable | Written down value at the end of the year | BIF Add. Dep added in depreciation allowable\nMotor Car | 15% | 91,973 | 0 | 0 | 91,973 | 48,08,877 | 0 | 0 | 0 | 0 | 6,94,503 | 43,06,347 | 0\nComputer | 40% | 39 | 0 | 0 | 39 | 0 | 0 | 0 | 0 | 0 | 16 | 23 | 0\nPlant and Machinery | 15% | 45,73,202 | 0 | 0 | 45,73,202 | 0 | 0 | 0 | 0 | 0 | 6,85,980 | 38,87,222 | 0\nTotal |  | 46,65,214 | 0 | 0 | 46,65,214 | 48,08,877 | 0 | 0 | 0 | 0 | 12,85,459 | 81,53,592 | "
+  },
+  {
+   "bbox": [
+    187.62,
+    437.2,
+    399.95,
+    451.11
+   ],
+   "id": "p007",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "Addition/Deduction in Fixed Assets During the Financial Year"
+  },
+  {
+   "bbox": [
+    25.19,
+    458.07,
+    580.84,
+    519.74
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "S.No. | Particulars | More Than 180 Days | Less Than 180 Days | Total | Date of Accounting | Date of Put to the Use\n1 | JCB-AS05S1992 | 29,33,877 | 0 | 29,33,877 | 12/05/2022 | 12/05/2022\n2 | Truck -AS05AC3413 | 0 | 18,75,000 | 18,75,000 | 31/01/2023 | 31/01/2023\n | Total | 29,33,877 | 18,75,000 | 48,08,877 |  | "
+  },
+  {
+   "bbox": [
+    242.32,
+    689.39,
+    347.16,
+    782.49
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    383.15,
+    820.88,
+    479.36,
+    830.0
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "5c4733e44a14f5b065f543ebf81b17d62a7a4d9bedc15713a0abfb3b803b9e39",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    239.44,
+    244.99,
+    336.13,
+    267.31
+   ],
+   "label": "header",
+   "score": 0.534
+  },
+  {
+   "bbox": [
+    23.51,
+    272.83,
+    558.77,
+    289.86
+   ],
+   "label": "text",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    15.11,
+    282.43,
+    582.52,
+    440.32
+   ],
+   "label": "table",
+   "score": 0.98
+  },
+  {
+   "bbox": [
+    187.62,
+    437.2,
+    399.95,
+    451.11
+   ],
+   "label": "vision_footnote",
+   "score": 0.466
+  },
+  {
+   "bbox": [
+    39.35,
+    442.0,
+    111.32,
+    452.55
+   ],
+   "label": "text",
+   "score": 0.688
+  },
+  {
+   "bbox": [
+    25.19,
+    458.07,
+    580.84,
+    519.74
+   ],
+   "label": "table",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    138.43,
+    521.66,
+    214.01,
+    555.01
+   ],
+   "label": "text",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    264.39,
+    537.74,
+    328.93,
+    600.37
+   ],
+   "label": "seal",
+   "score": 0.902
+  },
+  {
+   "bbox": [
+    242.32,
+    689.39,
+    347.16,
+    782.49
+   ],
+   "label": "image",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    383.15,
+    820.88,
+    479.36,
+    830.0
+   ],
+   "label": "footer",
+   "score": 0.786
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 28,
+ "page_id": "85999b0380b67fee-p0028",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    15.11,
+    282.43,
+    582.52,
+    440.32
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Description of asset/block of assets.</td><td>Rate of Dep. %</td><td>Actual cost or written down values</td><td>Adjustment t made to the written down value under section 115BAC/115BAD (for assessment of year 2021-2022 only)</td><td>Adjustment t made to written down value of intangible asset due to excluding value of goodwill of a business or profession</td><td>Adjusted written down value</td><td>Additional/deductions during the year with dates in the case of any addition of an asset, date put to use, including adjustment</td><td>Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994</td><td>Change in rate of exchange of currency</td><td>Subsidy or grant or reimbursement, by whatever name called</td><td>Other Adjustments</td><td>Depreciation allowable</td><td>Written down value at the end of the year</td><td>BIF Add. Dep added in depreciation allowable</td></tr><tr><td>Motor Car</td><td>15%</td><td>91,973</td><td>0</td><td>0</td><td>91,973</td><td>48,08,877</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6,94,503</td><td>43,06,347</td><td>0</td></tr><tr><td>Computer</td><td>40%</td><td>39</td><td>0</td><td>0</td><td>39</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td>23</td><td>0</td></tr><tr><td>Plant and Machinery</td><td>15%</td><td>45,73,202</td><td>0</td><td>0</td><td>45,73,202</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6,85,980</td><td>38,87,222</td><td>0</td></tr><tr><td>Total</td><td></td><td>46,65,214</td><td>0</td><td>0</td><td>46,65,214</td><td>48,08,877</td><td>0</td><td>0</td><td>0</td><td>0</td><td>12,85,459</td><td>81,53,592</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of asset/block of assets."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate of Dep. %"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Actual cost or written down values"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Adjustment t made to the written down value under section 115BAC/115BAD (for assessment of year 2021-2022 only)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Adjustment t made to written down value of intangible asset due to excluding value of goodwill of a business or profession"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Adjusted written down value"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Additional/deductions during the year with dates in the case of any addition of an asset, date put to use, including adjustment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Change in rate of exchange of currency"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Subsidy or grant or reimbursement, by whatever name called"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Other Adjustments"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Depreciation allowable"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Written down value at the end of the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BIF Add. Dep added in depreciation allowable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Motor Car"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "91,973"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "91,973"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48,08,877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,94,503"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,06,347"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Computer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Plant and Machinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45,73,202"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45,73,202"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,85,980"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38,87,222"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46,65,214"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46,65,214"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48,08,877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,85,459"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "81,53,592"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    25.19,
+    458.07,
+    580.84,
+    519.74
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>S.No.</td><td>Particulars</td><td>More Than 180 Days</td><td>Less Than 180 Days</td><td>Total</td><td>Date of Accounting</td><td>Date of Put to the Use</td></tr><tr><td>1</td><td>JCB-AS05S1992</td><td>29,33,877</td><td>0</td><td>29,33,877</td><td>12/05/2022</td><td>12/05/2022</td></tr><tr><td>2</td><td>Truck -AS05AC3413</td><td>0</td><td>18,75,000</td><td>18,75,000</td><td>31/01/2023</td><td>31/01/2023</td></tr><tr><td></td><td>Total</td><td>29,33,877</td><td>18,75,000</td><td>48,08,877</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "More Than 180 Days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less Than 180 Days"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Accounting"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Put to the Use"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "JCB-AS05S1992"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,33,877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,33,877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12/05/2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12/05/2022"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Truck -AS05AC3413"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,75,000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,75,000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31/01/2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31/01/2023"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29,33,877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18,75,000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48,08,877"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Particulars of Depreciation allowable as per the Income-Tax Act, 1961 in respect of each asset or block of assets in the following form.\nBlock 15% Motor Car\nShay\nF\nDIPAK KUMAR DEKA Annexuro \"A\"\nDescription of asset/block of assets. | Rate of Dep. % | Actual cost or written down values | Adjustment t made to the written down value under section 115BAC/115BAD (for assessment of year 2021-2022 only) | Adjustment t made to written down value of intangible asset due to excluding value of goodwill of a business or profession | Adjusted written down value | Additional/deductions during the year with dates in the case of any addition of an asset, date put to use, including adjustment | Central Value Added Tax credit claimed and allowed under the Central Excise Rules, 1944, in respect of assets acquired on or after 1st March, 1994 | Change in rate of exchange of currency | Subsidy or grant or reimbursement, by whatever name called | Other Adjustments | Depreciation allowable | Written down value at the end of the year | BIF Add. Dep added in depreciation allowable\nMotor Car | 15% | 91,973 | 0 | 0 | 91,973 | 48,08,877 | 0 | 0 | 0 | 0 | 6,94,503 | 43,06,347 | 0\nComputer | 40% | 39 | 0 | 0 | 39 | 0 | 0 | 0 | 0 | 0 | 16 | 23 | 0\nPlant and Machinery | 15% | 45,73,202 | 0 | 0 | 45,73,202 | 0 | 0 | 0 | 0 | 0 | 6,85,980 | 38,87,222 | 0\nTotal |  | 46,65,214 | 0 | 0 | 46,65,214 | 48,08,877 | 0 | 0 | 0 | 0 | 12,85,459 | 81,53,592 | \nAddition/Deduction in Fixed Assets During the Financial Year\nS.No. | Particulars | More Than 180 Days | Less Than 180 Days | Total | Date of Accounting | Date of Put to the Use\n1 | JCB-AS05S1992 | 29,33,877 | 0 | 29,33,877 | 12/05/2022 | 12/05/2022\n2 | Truck -AS05AC3413 | 0 | 18,75,000 | 18,75,000 | 31/01/2023 | 31/01/2023\n | Total | 29,33,877 | 18,75,000 | 48,08,877 |  | \n\nScanned with CamScanner"
+}

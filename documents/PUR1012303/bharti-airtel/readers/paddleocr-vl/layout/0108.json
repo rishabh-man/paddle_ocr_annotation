@@ -1,0 +1,513 @@
+{
+ "answer_key": "cbf4c6d434c297a6a1bfb1573656e590c1ac939060fac8d3be2d82d7056c5989",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    39.11,
+    156.95,
+    215.47,
+    168.71
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Our Reference: Tender No. PUR1012303"
+  },
+  {
+   "bbox": [
+    487.81,
+    157.19,
+    563.15,
+    167.99
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date: 14-05-2026"
+  },
+  {
+   "bbox": [
+    38.87,
+    172.31,
+    477.01,
+    184.31
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Tender document for the job:- Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months"
+  },
+  {
+   "bbox": [
+    36.47,
+    195.11,
+    555.71,
+    231.35
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "The subject job falls under the category of critical security operation and equipment’s etc. Hence, there will be no relaxation pertaining to ‘prior turnover’ and ‘prior experience’ for MSE and ‘Start Up’ bidders in this tender. Price preference for MSE bidders will be applicable subject to submission of valid supporting documents by the bidder [Please refer Annexure 3]."
+  },
+  {
+   "bbox": [
+    34.55,
+    241.91,
+    76.54,
+    253.19
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Dear Sirs,\nOnline offers in Two Part Bid is invited from competent and experienced domestic (Indian) bidders by Numaligarh Refinery Ltd. for the job as detailed below:"
+  },
+  {
+   "bbox": [
+    34.31,
+    263.51,
+    553.79,
+    287.03
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": ""
+  },
+  {
+   "bbox": [
+    229.15,
+    36.24,
+    365.43,
+    47.52
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "NOTICE INVITING TENDER"
+  },
+  {
+   "bbox": [
+    36.71,
+    59.52,
+    572.27,
+    145.19
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "Contact Persons for this tender:\nFor Commercial Related Matters: | For Technical Related Matters:\nName: | Nilakshi Thakur | Name: | Kangkan Talukdar\nDesignation: | DGM (Commercial) | Designation: | AM (IIS)\nE-mail ID: | nilakshi.thakur@nrl.co.in | E-mail ID: | kangkan.talukdar@nrl.co.in\nMobile Number: | 9435599859 | Mobile Number: | 8638748360"
+  },
+  {
+   "bbox": [
+    38.39,
+    282.95,
+    570.35,
+    805.89
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "1. | Earnest Money Deposit | Rs. 1,72,000.00 (Rupees One Lakh Seventy-Two Thousand only)# The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD. # Please ignore any other figure if appearing in GeM Bid / GeM Portal.\n2. | Contract Period | 60 (Sixty) Months from the date of WO/LOA. (Provision for further extension of the contractual period by another 12 (Twelve) Months at the same rates, terms & conditions and depending on satisfactory performance and service requirement)\n3. | Place of submission of Bid | Online in the e-tender portal i.e., https://gem.gov.in Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered.\n4(a) | Online Bid & EMD Submission: | As per GeM bid document | Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice.\n4(b) | Bid Opening date & time | As per GeM bid document\n5 | Bidder queries, if any / Site Visit: | Latest by 21.05.2026 Queries raised after the above date may not be entertained by NRL.\nCLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Technical Specifications and Drawings which have been compiled with all reasonable care, in to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, or omission is observed, Bidder may request information/ clarification of the Bidding Docu mail so as to reach office of NRL not later than 07 days prior to the last date for submission o (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR)."
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "0e3ab8a01cce9a10a9e179bab594a45dcee3c6bb5b6cb643d5c8c445d1752f9e",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    229.15,
+    36.24,
+    365.43,
+    47.52
+   ],
+   "label": "header",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    234.66,
+    63.12,
+    374.31,
+    73.68
+   ],
+   "label": "figure_title",
+   "score": 0.63
+  },
+  {
+   "bbox": [
+    36.71,
+    59.52,
+    572.27,
+    145.19
+   ],
+   "label": "table",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    39.11,
+    156.95,
+    215.47,
+    168.71
+   ],
+   "label": "text",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    487.81,
+    157.19,
+    563.15,
+    167.99
+   ],
+   "label": "text",
+   "score": 0.81
+  },
+  {
+   "bbox": [
+    38.87,
+    172.31,
+    477.01,
+    184.31
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    36.47,
+    195.11,
+    555.71,
+    231.35
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    34.55,
+    241.91,
+    76.54,
+    253.19
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    34.31,
+    263.51,
+    553.79,
+    287.03
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    38.39,
+    282.95,
+    570.35,
+    805.89
+   ],
+   "label": "table",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    452.53,
+    648.7,
+    566.03,
+    753.81
+   ],
+   "label": "seal",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    459.73,
+    659.26,
+    530.28,
+    734.37
+   ],
+   "label": "seal",
+   "score": 0.612
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 108,
+ "page_id": "c5fbca510b61714a-p0108",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    36.71,
+    59.52,
+    572.27,
+    145.19
+   ],
+   "block": "p008",
+   "html": "<table><tr><td colspan=\"4\">Contact Persons for this tender:</td></tr><tr><td colspan=\"2\">For Commercial Related Matters:</td><td colspan=\"2\">For Technical Related Matters:</td></tr><tr><td>Name:</td><td>Nilakshi Thakur</td><td>Name:</td><td>Kangkan Talukdar</td></tr><tr><td>Designation:</td><td>DGM (Commercial)</td><td>Designation:</td><td>AM (IIS)</td></tr><tr><td>E-mail ID:</td><td>nilakshi.thakur@nrl.co.in</td><td>E-mail ID:</td><td>kangkan.talukdar@nrl.co.in</td></tr><tr><td>Mobile Number:</td><td>9435599859</td><td>Mobile Number:</td><td>8638748360</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Contact Persons for this tender:"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "For Commercial Related Matters:"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "For Technical Related Matters:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nilakshi Thakur"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kangkan Talukdar"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DGM (Commercial)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Designation:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AM (IIS)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E-mail ID:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "nilakshi.thakur@nrl.co.in"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E-mail ID:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "kangkan.talukdar@nrl.co.in"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile Number:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9435599859"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile Number:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8638748360"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    38.39,
+    282.95,
+    570.35,
+    805.89
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>1.</td><td>Earnest Money Deposit</td><td colspan=\"2\">Rs. 1,72,000.00 (Rupees One Lakh Seventy-Two Thousand only)# The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD. # Please ignore any other figure if appearing in GeM Bid / GeM Portal.</td></tr><tr><td>2.</td><td>Contract Period</td><td colspan=\"2\">60 (Sixty) Months from the date of WO/LOA. (Provision for further extension of the contractual period by another 12 (Twelve) Months at the same rates, terms &amp; conditions and depending on satisfactory performance and service requirement)</td></tr><tr><td>3.</td><td>Place of submission of Bid</td><td colspan=\"2\">Online in the e-tender portal i.e., https://gem.gov.in Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered.</td></tr><tr><td>4(a)</td><td>Online Bid &amp; EMD Submission:</td><td>As per GeM bid document</td><td rowspan=\"2\">Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice.</td></tr><tr><td>4(b)</td><td>Bid Opening date &amp; time</td><td>As per GeM bid document</td></tr><tr><td rowspan=\"2\">5</td><td>Bidder queries, if any / Site Visit:</td><td colspan=\"2\">Latest by 21.05.2026 Queries raised after the above date may not be entertained by NRL.</td></tr><tr><td colspan=\"3\">CLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Technical Specifications and Drawings which have been compiled with all reasonable care, in to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, or omission is observed, Bidder may request information/ clarification of the Bidding Docu mail so as to reach office of NRL not later than 07 days prior to the last date for submission o (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR).</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Earnest Money Deposit"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Rs. 1,72,000.00 (Rupees One Lakh Seventy-Two Thousand only)# The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD. # Please ignore any other figure if appearing in GeM Bid / GeM Portal."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract Period"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "60 (Sixty) Months from the date of WO/LOA. (Provision for further extension of the contractual period by another 12 (Twelve) Months at the same rates, terms & conditions and depending on satisfactory performance and service requirement)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Place of submission of Bid"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Online in the e-tender portal i.e., https://gem.gov.in Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4(a)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Online Bid & EMD Submission:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per GeM bid document"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4(b)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bid Opening date & time"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "As per GeM bid document"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder queries, if any / Site Visit:"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Latest by 21.05.2026 Queries raised after the above date may not be entertained by NRL."
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "CLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Technical Specifications and Drawings which have been compiled with all reasonable care, in to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, or omission is observed, Bidder may request information/ clarification of the Bidding Docu mail so as to reach office of NRL not later than 07 days prior to the last date for submission o (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR)."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Our Reference: Tender No. PUR1012303\nDate: 14-05-2026\nTender document for the job:- Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\nThe subject job falls under the category of critical security operation and equipment’s etc. Hence, there will be no relaxation pertaining to ‘prior turnover’ and ‘prior experience’ for MSE and ‘Start Up’ bidders in this tender. Price preference for MSE bidders will be applicable subject to submission of valid supporting documents by the bidder [Please refer Annexure 3].\nDear Sirs,\nOnline offers in Two Part Bid is invited from competent and experienced domestic (Indian) bidders by Numaligarh Refinery Ltd. for the job as detailed below:\n\nNOTICE INVITING TENDER\nContact Persons for this tender:\nFor Commercial Related Matters: | For Technical Related Matters:\nName: | Nilakshi Thakur | Name: | Kangkan Talukdar\nDesignation: | DGM (Commercial) | Designation: | AM (IIS)\nE-mail ID: | nilakshi.thakur@nrl.co.in | E-mail ID: | kangkan.talukdar@nrl.co.in\nMobile Number: | 9435599859 | Mobile Number: | 8638748360\n1. | Earnest Money Deposit | Rs. 1,72,000.00 (Rupees One Lakh Seventy-Two Thousand only)# The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD. # Please ignore any other figure if appearing in GeM Bid / GeM Portal.\n2. | Contract Period | 60 (Sixty) Months from the date of WO/LOA. (Provision for further extension of the contractual period by another 12 (Twelve) Months at the same rates, terms & conditions and depending on satisfactory performance and service requirement)\n3. | Place of submission of Bid | Online in the e-tender portal i.e., https://gem.gov.in Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered.\n4(a) | Online Bid & EMD Submission: | As per GeM bid document | Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice.\n4(b) | Bid Opening date & time | As per GeM bid document\n5 | Bidder queries, if any / Site Visit: | Latest by 21.05.2026 Queries raised after the above date may not be entertained by NRL.\nCLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Technical Specifications and Drawings which have been compiled with all reasonable care, in to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, or omission is observed, Bidder may request information/ clarification of the Bidding Docu mail so as to reach office of NRL not later than 07 days prior to the last date for submission o (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR)."
+}

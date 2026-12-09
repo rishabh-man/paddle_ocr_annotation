@@ -1,0 +1,1030 @@
+{
+ "answer_key": "c7b3659863366d29f5d95fd6d04d3d03bb186fbd2de5b6c6235593fafce5e562",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    88.8,
+    98.64,
+    232.08,
+    110.4
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Annexure to Auditor's Report"
+  },
+  {
+   "bbox": [
+    89.04,
+    119.28,
+    164.88,
+    131.04
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "List of entities:"
+  },
+  {
+   "bbox": [
+    268.08,
+    687.84,
+    331.2,
+    747.12
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "Bharat Intel Limited\nGvun"
+  },
+  {
+   "bbox": [
+    352.8,
+    716.4,
+    434.88,
+    790.8
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "Deloitte Haskins & Sells LLP"
+  },
+  {
+   "bbox": [
+    64.56,
+    33.84,
+    193.2,
+    63.84
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Deloitte\nHaskins & Sells LLP"
+  },
+  {
+   "bbox": [
+    87.6,
+    138.96,
+    532.32,
+    727.92
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "1 | Bharti Airtel Limited |  | \n | Subsidiaries |  | \n2 | Bharti Airtel Services Limited | 37 | Airtel Mobile Commerce (Tanzania) Limited\n3 | Bharti Hexacom Limited | 38 | Airtel Mobile Commerce Tchad S.A.\n4 | Bharti Telemedia Limited | 39 | Bharti Airtel Rwanda Holdings Limited\n5 | Airtel Limited | 40 | Airtel Money Transfer Limited\n6 | Nxtra Data Limited | 41 | Airtel Money Tanzania Limited\n7 | Xtelfy Limited | 42 | Airtel Mobile Commerce Nigeria Limited\n8 | Indo Teleports Limited | 43 | Bharti Airtel International (Mauritius) Investments Limited $^{*}$\n9 | Oneweb India Communications Private Limited $^{*}$ | 44 | Airtel Mobile Commerce (Seychelles) B.V.\n10 | Bharti Airtel (France) SAS | 45 | Airtel Mobile Commerce Congo B.V.\n11 | Bharti Airtel (Hong Kong) Limited | 46 | Airtel Mobile Commerce Kenya B.V.\n12 | Bharti Airtel (Japan) Private Limited $^{**}$ | 47 | Airtel Mobile Commerce Uganda Limited\n13 | Bharti Airtel (UK) Limited | 48 | Airtel Mobile Commerce Zambia Limited\n14 | Bharti Airtel (USA) Limited | 49 | Airtel Money RDC S.A.\n15 | Bharti Airtel International (Mauritius) Limited $^{*}$ | 50 | Airtel Money Niger S.A.\n16 | Bharti Airtel International (Netherlands) B.V. | 51 | Airtel Money S.A.\n17 | Bharti Airtel Lanka (Private) Limited $^{**}$ | 52 | Airtel Networks Kenya Limited\n18 | Bharti International (Singapore) Pte. Ltd. | 53 | Airtel Networks Limited\n19 | Network i2i Limited | 54 | Airtel Networks Zambia plc\n20 | Airtel (Seychelles) Limited | 55 | Airtel Rwanda Limited\n21 | Airtel Congo S.A. | 56 | Airtel Tanzania Public Limited Company\n22 | Airtel Gabon S.A. | 57 | Airtel Tchad S.A.\n23 | Airtel Madagascar S.A. | 58 | Airtel Uganda Limited\n24 | Airtel Malawi Public Limited Company | 59 | Bharti Airtel Africa B.V.\n25 | Airtel Mobile Commerce B.V. | 60 | Bharti Airtel Chad Holdings B.V.\n26 | Airtel Mobile Commerce Holdings B.V. | 61 | Bharti Airtel Congo Holdings B.V.\n27 | Bharti Airtel Malawi Holdings B.V. | 62 | Bharti Airtel Developers Forum Limited\n28 | Bharti Airtel Mali Holdings B.V. | 63 | Bharti Airtel Gabon Holdings B.V.\n29 | Bharti Airtel Niger Holdings B.V. | 64 | Bharti Airtel Kenya B.V.\n30 | Bharti Airtel Nigeria B.V. | 65 | Bharti Airtel Madagascar Holdings B.V.\n31 | Bharti Airtel RDC Holdings B.V. | 66 | Airtel Africa Mauritius Limited\n32 | Airtel Mobile Commerce (Kenya) Limited | 67 | Bharti Airtel Holding (Mauritius) Limited\n33 | Airtel Mobile Commerce Limited | 68 | Bharti Airtel Overseas (Mauritius) Limited\n34 | Airtel Mobile Commerce Madagascar S.A. | 69 | Airtel Africa plc\n35 | Airtel Mobile Commerce Rwanda Limited | 70 | Airtel Mobile Commerce Nigeria B.V.\n36 | Airtel Mobile Commerce (Seychelles) Limited | 71 | Bharti Airtel Employees Welfare Trust skins"
+  },
+  {
+   "bbox": [
+    470.16,
+    752.4,
+    516.0,
+    763.68
+   ],
+   "id": "p007",
+   "label": "number",
+   "order": null,
+   "text": "Page 5 of 7"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "9ab1c41bf8f777550cb787489b1c5b4f8c9f2d09a1e22d92349280cb7c21109f",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    65.76,
+    34.32,
+    120.48,
+    47.76
+   ],
+   "label": "header",
+   "score": 0.328
+  },
+  {
+   "bbox": [
+    64.56,
+    33.84,
+    193.2,
+    63.84
+   ],
+   "label": "header",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    88.8,
+    98.64,
+    232.08,
+    110.4
+   ],
+   "label": "text",
+   "score": 0.611
+  },
+  {
+   "bbox": [
+    89.04,
+    119.28,
+    164.88,
+    131.04
+   ],
+   "label": "text",
+   "score": 0.788
+  },
+  {
+   "bbox": [
+    87.6,
+    138.96,
+    532.32,
+    727.92
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    268.08,
+    687.84,
+    331.2,
+    747.12
+   ],
+   "label": "seal",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    352.8,
+    716.4,
+    434.88,
+    790.8
+   ],
+   "label": "seal",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    470.16,
+    752.4,
+    516.0,
+    763.68
+   ],
+   "label": "number",
+   "score": 0.972
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 100,
+ "page_id": "c5fbca510b61714a-p0100",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    87.6,
+    138.96,
+    532.32,
+    727.92
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>1</td><td>Bharti Airtel Limited</td><td></td><td></td></tr><tr><td></td><td>Subsidiaries</td><td></td><td></td></tr><tr><td>2</td><td>Bharti Airtel Services Limited</td><td>37</td><td>Airtel Mobile Commerce (Tanzania) Limited</td></tr><tr><td>3</td><td>Bharti Hexacom Limited</td><td>38</td><td>Airtel Mobile Commerce Tchad S.A.</td></tr><tr><td>4</td><td>Bharti Telemedia Limited</td><td>39</td><td>Bharti Airtel Rwanda Holdings Limited</td></tr><tr><td>5</td><td>Airtel Limited</td><td>40</td><td>Airtel Money Transfer Limited</td></tr><tr><td>6</td><td>Nxtra Data Limited</td><td>41</td><td>Airtel Money Tanzania Limited</td></tr><tr><td>7</td><td>Xtelfy Limited</td><td>42</td><td>Airtel Mobile Commerce Nigeria Limited</td></tr><tr><td>8</td><td>Indo Teleports Limited</td><td>43</td><td>Bharti Airtel International (Mauritius) Investments Limited $^{*}$</td></tr><tr><td>9</td><td>Oneweb India Communications Private Limited $^{*}$</td><td>44</td><td>Airtel Mobile Commerce (Seychelles) B.V.</td></tr><tr><td>10</td><td>Bharti Airtel (France) SAS</td><td>45</td><td>Airtel Mobile Commerce Congo B.V.</td></tr><tr><td>11</td><td>Bharti Airtel (Hong Kong) Limited</td><td>46</td><td>Airtel Mobile Commerce Kenya B.V.</td></tr><tr><td>12</td><td>Bharti Airtel (Japan) Private Limited $^{**}$</td><td>47</td><td>Airtel Mobile Commerce Uganda Limited</td></tr><tr><td>13</td><td>Bharti Airtel (UK) Limited</td><td>48</td><td>Airtel Mobile Commerce Zambia Limited</td></tr><tr><td>14</td><td>Bharti Airtel (USA) Limited</td><td>49</td><td>Airtel Money RDC S.A.</td></tr><tr><td>15</td><td>Bharti Airtel International (Mauritius) Limited $^{*}$</td><td>50</td><td>Airtel Money Niger S.A.</td></tr><tr><td>16</td><td>Bharti Airtel International (Netherlands) B.V.</td><td>51</td><td>Airtel Money S.A.</td></tr><tr><td>17</td><td>Bharti Airtel Lanka (Private) Limited $^{**}$</td><td>52</td><td>Airtel Networks Kenya Limited</td></tr><tr><td>18</td><td>Bharti International (Singapore) Pte. Ltd.</td><td>53</td><td>Airtel Networks Limited</td></tr><tr><td>19</td><td>Network i2i Limited</td><td>54</td><td>Airtel Networks Zambia plc</td></tr><tr><td>20</td><td>Airtel (Seychelles) Limited</td><td>55</td><td>Airtel Rwanda Limited</td></tr><tr><td>21</td><td>Airtel Congo S.A.</td><td>56</td><td>Airtel Tanzania Public Limited Company</td></tr><tr><td>22</td><td>Airtel Gabon S.A.</td><td>57</td><td>Airtel Tchad S.A.</td></tr><tr><td>23</td><td>Airtel Madagascar S.A.</td><td>58</td><td>Airtel Uganda Limited</td></tr><tr><td>24</td><td>Airtel Malawi Public Limited Company</td><td>59</td><td>Bharti Airtel Africa B.V.</td></tr><tr><td>25</td><td>Airtel Mobile Commerce B.V.</td><td>60</td><td>Bharti Airtel Chad Holdings B.V.</td></tr><tr><td>26</td><td>Airtel Mobile Commerce Holdings B.V.</td><td>61</td><td>Bharti Airtel Congo Holdings B.V.</td></tr><tr><td>27</td><td>Bharti Airtel Malawi Holdings B.V.</td><td>62</td><td>Bharti Airtel Developers Forum Limited</td></tr><tr><td>28</td><td>Bharti Airtel Mali Holdings B.V.</td><td>63</td><td>Bharti Airtel Gabon Holdings B.V.</td></tr><tr><td>29</td><td>Bharti Airtel Niger Holdings B.V.</td><td>64</td><td>Bharti Airtel Kenya B.V.</td></tr><tr><td>30</td><td>Bharti Airtel Nigeria B.V.</td><td>65</td><td>Bharti Airtel Madagascar Holdings B.V.</td></tr><tr><td>31</td><td>Bharti Airtel RDC Holdings B.V.</td><td>66</td><td>Airtel Africa Mauritius Limited</td></tr><tr><td>32</td><td>Airtel Mobile Commerce (Kenya) Limited</td><td>67</td><td>Bharti Airtel Holding (Mauritius) Limited</td></tr><tr><td>33</td><td>Airtel Mobile Commerce Limited</td><td>68</td><td>Bharti Airtel Overseas (Mauritius) Limited</td></tr><tr><td>34</td><td>Airtel Mobile Commerce Madagascar S.A.</td><td>69</td><td>Airtel Africa plc</td></tr><tr><td>35</td><td>Airtel Mobile Commerce Rwanda Limited</td><td>70</td><td>Airtel Mobile Commerce Nigeria B.V.</td></tr><tr><td>36</td><td>Airtel Mobile Commerce (Seychelles) Limited</td><td>71</td><td>Bharti Airtel Employees Welfare Trust skins</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Subsidiaries"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Services Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "37"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce (Tanzania) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Hexacom Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Tchad S.A."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Telemedia Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Rwanda Holdings Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Money Transfer Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nxtra Data Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Money Tanzania Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Xtelfy Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Nigeria Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indo Teleports Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel International (Mauritius) Investments Limited $^{*}$"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Oneweb India Communications Private Limited $^{*}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "44"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce (Seychelles) B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel (France) SAS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "45"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Congo B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel (Hong Kong) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Kenya B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel (Japan) Private Limited $^{**}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "47"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Uganda Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel (UK) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "48"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Zambia Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel (USA) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "49"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Money RDC S.A."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel International (Mauritius) Limited $^{*}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Money Niger S.A."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel International (Netherlands) B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Money S.A."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Lanka (Private) Limited $^{**}$"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Networks Kenya Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti International (Singapore) Pte. Ltd."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "53"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Networks Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Network i2i Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "54"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Networks Zambia plc"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel (Seychelles) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "55"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Rwanda Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Congo S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "56"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Tanzania Public Limited Company"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Gabon S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Tchad S.A."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Madagascar S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Uganda Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Malawi Public Limited Company"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "59"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Africa B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "60"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Chad Holdings B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "61"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Congo Holdings B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Malawi Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "62"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Developers Forum Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Mali Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "63"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Gabon Holdings B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Niger Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Kenya B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Nigeria B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "65"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Madagascar Holdings B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel RDC Holdings B.V."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Africa Mauritius Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce (Kenya) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "67"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Holding (Mauritius) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "68"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Overseas (Mauritius) Limited"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Madagascar S.A."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "69"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Africa plc"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "35"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Rwanda Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "70"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce Nigeria B.V."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Airtel Mobile Commerce (Seychelles) Limited"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "71"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bharti Airtel Employees Welfare Trust skins"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Annexure to Auditor's Report\nList of entities:\nBharat Intel Limited\nGvun\nDeloitte Haskins & Sells LLP\nDeloitte\nHaskins & Sells LLP\n1 | Bharti Airtel Limited |  | \n | Subsidiaries |  | \n2 | Bharti Airtel Services Limited | 37 | Airtel Mobile Commerce (Tanzania) Limited\n3 | Bharti Hexacom Limited | 38 | Airtel Mobile Commerce Tchad S.A.\n4 | Bharti Telemedia Limited | 39 | Bharti Airtel Rwanda Holdings Limited\n5 | Airtel Limited | 40 | Airtel Money Transfer Limited\n6 | Nxtra Data Limited | 41 | Airtel Money Tanzania Limited\n7 | Xtelfy Limited | 42 | Airtel Mobile Commerce Nigeria Limited\n8 | Indo Teleports Limited | 43 | Bharti Airtel International (Mauritius) Investments Limited $^{*}$\n9 | Oneweb India Communications Private Limited $^{*}$ | 44 | Airtel Mobile Commerce (Seychelles) B.V.\n10 | Bharti Airtel (France) SAS | 45 | Airtel Mobile Commerce Congo B.V.\n11 | Bharti Airtel (Hong Kong) Limited | 46 | Airtel Mobile Commerce Kenya B.V.\n12 | Bharti Airtel (Japan) Private Limited $^{**}$ | 47 | Airtel Mobile Commerce Uganda Limited\n13 | Bharti Airtel (UK) Limited | 48 | Airtel Mobile Commerce Zambia Limited\n14 | Bharti Airtel (USA) Limited | 49 | Airtel Money RDC S.A.\n15 | Bharti Airtel International (Mauritius) Limited $^{*}$ | 50 | Airtel Money Niger S.A.\n16 | Bharti Airtel International (Netherlands) B.V. | 51 | Airtel Money S.A.\n17 | Bharti Airtel Lanka (Private) Limited $^{**}$ | 52 | Airtel Networks Kenya Limited\n18 | Bharti International (Singapore) Pte. Ltd. | 53 | Airtel Networks Limited\n19 | Network i2i Limited | 54 | Airtel Networks Zambia plc\n20 | Airtel (Seychelles) Limited | 55 | Airtel Rwanda Limited\n21 | Airtel Congo S.A. | 56 | Airtel Tanzania Public Limited Company\n22 | Airtel Gabon S.A. | 57 | Airtel Tchad S.A.\n23 | Airtel Madagascar S.A. | 58 | Airtel Uganda Limited\n24 | Airtel Malawi Public Limited Company | 59 | Bharti Airtel Africa B.V.\n25 | Airtel Mobile Commerce B.V. | 60 | Bharti Airtel Chad Holdings B.V.\n26 | Airtel Mobile Commerce Holdings B.V. | 61 | Bharti Airtel Congo Holdings B.V.\n27 | Bharti Airtel Malawi Holdings B.V. | 62 | Bharti Airtel Developers Forum Limited\n28 | Bharti Airtel Mali Holdings B.V. | 63 | Bharti Airtel Gabon Holdings B.V.\n29 | Bharti Airtel Niger Holdings B.V. | 64 | Bharti Airtel Kenya B.V.\n30 | Bharti Airtel Nigeria B.V. | 65 | Bharti Airtel Madagascar Holdings B.V.\n31 | Bharti Airtel RDC Holdings B.V. | 66 | Airtel Africa Mauritius Limited\n32 | Airtel Mobile Commerce (Kenya) Limited | 67 | Bharti Airtel Holding (Mauritius) Limited\n33 | Airtel Mobile Commerce Limited | 68 | Bharti Airtel Overseas (Mauritius) Limited\n34 | Airtel Mobile Commerce Madagascar S.A. | 69 | Airtel Africa plc\n35 | Airtel Mobile Commerce Rwanda Limited | 70 | Airtel Mobile Commerce Nigeria B.V.\n36 | Airtel Mobile Commerce (Seychelles) Limited | 71 | Bharti Airtel Employees Welfare Trust skins\nPage 5 of 7"
+}

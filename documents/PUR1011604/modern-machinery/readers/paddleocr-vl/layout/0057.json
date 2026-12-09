@@ -1,0 +1,303 @@
+{
+ "answer_key": "4d7a2fb1063f334f121358ca2ea20b2b6372ea890d9c08c56e428b765f6b3ab4",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    9.36,
+    472.97,
+    85.68,
+    769.33
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Our Product Range\nFASTENERS"
+  },
+  {
+   "bbox": [
+    90.48,
+    627.75,
+    101.04,
+    769.81
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Tailor made items with rolled threads."
+  },
+  {
+   "bbox": [
+    303.12,
+    477.29,
+    326.4,
+    771.25
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "MACHINE PARTS & FORGINGS"
+  },
+  {
+   "bbox": [
+    332.88,
+    462.17,
+    355.44,
+    771.49
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Machined items out of Conventional machines, CNC Turning machines. Low carbon and Alloy Steel forging with / without machining (High Tensile Chain Links)."
+  },
+  {
+   "bbox": [
+    13.68,
+    75.59,
+    92.16,
+    372.43
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "Our Product Range\nGEARS & PINIONS"
+  },
+  {
+   "bbox": [
+    93.36,
+    264.92,
+    104.16,
+    372.67
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Gears & Pinions of En Series."
+  },
+  {
+   "bbox": [
+    305.76,
+    269.72,
+    328.8,
+    373.63
+   ],
+   "id": "p007",
+   "label": "paragraph_title",
+   "order": 7,
+   "text": "PRESS JOB"
+  },
+  {
+   "bbox": [
+    335.52,
+    236.13,
+    346.8,
+    374.35
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Tailor made item as per specification."
+  },
+  {
+   "bbox": [
+    111.6,
+    104.87,
+    266.88,
+    334.27
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    403.68,
+    108.22,
+    547.68,
+    334.75
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    107.52,
+    490.25,
+    268.08,
+    731.18
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    386.64,
+    500.81,
+    548.64,
+    732.14
+   ],
+   "id": "p012",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "efd8cc44fbabb15ded9da565d86b1784d3df4e84484b0bf4180584cc89492045",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    9.36,
+    472.97,
+    85.68,
+    769.33
+   ],
+   "label": "paragraph_title",
+   "score": 0.472
+  },
+  {
+   "bbox": [
+    90.48,
+    627.75,
+    101.04,
+    769.81
+   ],
+   "label": "text",
+   "score": 0.885
+  },
+  {
+   "bbox": [
+    107.52,
+    490.25,
+    268.08,
+    731.18
+   ],
+   "label": "image",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    303.12,
+    477.29,
+    326.4,
+    771.25
+   ],
+   "label": "paragraph_title",
+   "score": 0.836
+  },
+  {
+   "bbox": [
+    332.88,
+    462.17,
+    355.44,
+    771.49
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    386.64,
+    500.81,
+    548.64,
+    732.14
+   ],
+   "label": "image",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    13.68,
+    75.59,
+    92.16,
+    372.43
+   ],
+   "label": "paragraph_title",
+   "score": 0.491
+  },
+  {
+   "bbox": [
+    93.36,
+    264.92,
+    104.16,
+    372.67
+   ],
+   "label": "text",
+   "score": 0.89
+  },
+  {
+   "bbox": [
+    111.6,
+    104.87,
+    266.88,
+    334.27
+   ],
+   "label": "image",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    305.76,
+    269.72,
+    328.8,
+    373.63
+   ],
+   "label": "paragraph_title",
+   "score": 0.621
+  },
+  {
+   "bbox": [
+    335.52,
+    236.13,
+    346.8,
+    374.35
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    403.68,
+    108.22,
+    547.68,
+    334.75
+   ],
+   "label": "image",
+   "score": 0.885
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 57,
+ "page_id": "7605d34cd44d7082-p0057",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "Our Product Range\nFASTENERS\nTailor made items with rolled threads.\nMACHINE PARTS & FORGINGS\nMachined items out of Conventional machines, CNC Turning machines. Low carbon and Alloy Steel forging with / without machining (High Tensile Chain Links).\nOur Product Range\nGEARS & PINIONS\nGears & Pinions of En Series.\nPRESS JOB\nTailor made item as per specification.\n\n\n\n"
+}

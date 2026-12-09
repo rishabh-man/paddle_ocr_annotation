@@ -1,0 +1,492 @@
+{
+ "answer_key": "ceb171913052b5153fd264c854071cd150c61daf11ade6981d6b20a2dc034ed3",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    208.01,
+    746.74,
+    278.55,
+    821.36
+   ],
+   "id": "p001",
+   "label": "seal",
+   "order": 1,
+   "text": "i.e."
+  },
+  {
+   "bbox": [
+    274.95,
+    734.5,
+    359.88,
+    811.77
+   ],
+   "id": "p002",
+   "label": "seal",
+   "order": 2,
+   "text": "SHILPA PHARMA CO.,LTD\nPHC\nAD\nDEBRAT"
+  },
+  {
+   "bbox": [
+    10.32,
+    13.92,
+    576.05,
+    765.69
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": " | Clause under which of Sub section(1) of 92CE primary adjustments is made | Amount in Rs of primary adjustment | Whether the excess money available with associated enterprise is required to be repatriated to India as per the provision of sub section (2) of Section 92CE | Whether the Excess money has been repatriated within the prescribed time | Amount(Rs) of imputed interest income on such excess money which has not been repatriated within the prescribed time | Expected Date | Remarks\n30 | B | Whether the assessee has incurred one crore rupees as referred to in sub section (1) of section 94B | NA\n | Amount(in Rs) of interest or similar nature incurred | Earnings before interest, tax, depreciation on and amortization (EBITDA) during the previous year (In Rs) | Amount (In Rs) of expenditure by way of interest of similar nature as per (i) above which exceeds 30% of EBITDA as per (ii) above | Ass Year of interest expenditure brought forward as per sub section (4) of section 94B | Amount of interest expenditure brought forward as per sub section (4) of section 94B | Ass Year of interest expenditure carried forward carried forward as per sub section (4) of section 94-B | Amount of interest expenditure carried forward carried forward as per sub section (4) of section 94-B | Remarks if any:\n30 | C | Whether the assessee has entered into an impermissible avoidance arrangement, as referred to in section 96 during the previous year (This Clause is kept in abeyance till March,2022) | No\n | Nature of the impermissible avoidance arrangement | Amount (in Rs) of tax benefit in the previous year arising, in aggregate, to all parties to the arrangement | Remarks if any:\n31 | a) | Particulars of each loan or deposit in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year | \nName of the lender or depositor | Address of the lender or depositor | PAN of the lender or depositor | Aadhaar no | Amount of loan or deposit taken or accepted | Whether the loan/deposit was squared up during the Previous Year | Maximum amount outstanding in the account at any time during the Previous Year | whether the loan or deposit was taken or accepted by cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft.\nBORNALI PHUKAN DEKA | GOLAGHA T,ASSAM | AUUPD677 1D |  | 3200000 | No | 21900000 | Electronic clearing system | \nb) | Particulars of each specified sum in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year :- | Nil\nName of the person from whom specified sum is received | Address of the Name of the person from whom specified sum is received | PAN of the Name of the person from whom specified sum is received | Aadhaar no | Amount of specified sum taken or accepted | Whether the specified sum was taken or accepted by cheque or bank draft or use of electronic clearing system through a bank account | In case the specified sum was taken or accepted by a cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft."
+  },
+  {
+   "bbox": [
+    272.55,
+    796.41,
+    279.27,
+    815.13
+   ],
+   "id": "p004",
+   "label": "number",
+   "order": null,
+   "text": "ᠪᠠᠯᠠᠭᠠᠳ"
+  },
+  {
+   "bbox": [
+    469.76,
+    796.65,
+    557.81,
+    827.36
+   ],
+   "id": "p005",
+   "label": "footer",
+   "order": null,
+   "text": "Propnetor\nMrs Dipak Kumar Daka\nPurabangla, Lembulan\nGolaghat, Assam, TCHI"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "4031b1ad8c7000ebea30de8106e03a3c9dfc9ac75bb74db01d22e8cb733acdd9",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    10.32,
+    13.92,
+    576.05,
+    765.69
+   ],
+   "label": "table",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    208.01,
+    746.74,
+    278.55,
+    821.36
+   ],
+   "label": "seal",
+   "score": 0.618
+  },
+  {
+   "bbox": [
+    272.55,
+    796.41,
+    279.27,
+    815.13
+   ],
+   "label": "number",
+   "score": 0.387
+  },
+  {
+   "bbox": [
+    274.95,
+    734.5,
+    359.88,
+    811.77
+   ],
+   "label": "seal",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    498.79,
+    794.97,
+    534.54,
+    804.57
+   ],
+   "label": "footer",
+   "score": 0.508
+  },
+  {
+   "bbox": [
+    469.76,
+    796.65,
+    557.81,
+    827.36
+   ],
+   "label": "footer",
+   "score": 0.824
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 55,
+ "page_id": "85999b0380b67fee-p0055",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    10.32,
+    13.92,
+    576.05,
+    765.69
+   ],
+   "block": "p003",
+   "html": "<table><tr><td></td><td colspan=\"3\">Clause under which of Sub section(1) of 92CE primary adjustments is made</td><td>Amount in Rs of primary adjustment</td><td colspan=\"2\">Whether the excess money available with associated enterprise is required to be repatriated to India as per the provision of sub section (2) of Section 92CE</td><td>Whether the Excess money has been repatriated within the prescribed time</td><td>Amount(Rs) of imputed interest income on such excess money which has not been repatriated within the prescribed time</td><td>Expected Date</td><td>Remarks</td></tr><tr><td>30</td><td>B</td><td colspan=\"5\">Whether the assessee has incurred one crore rupees as referred to in sub section (1) of section 94B</td><td colspan=\"4\">NA</td></tr><tr><td></td><td colspan=\"2\">Amount(in Rs) of interest or similar nature incurred</td><td>Earnings before interest, tax, depreciation on and amortization (EBITDA) during the previous year (In Rs)</td><td>Amount (In Rs) of expenditure by way of interest of similar nature as per (i) above which exceeds 30% of EBITDA as per (ii) above</td><td>Ass Year of interest expenditure brought forward as per sub section (4) of section 94B</td><td>Amount of interest expenditure brought forward as per sub section (4) of section 94B</td><td>Ass Year of interest expenditure carried forward carried forward as per sub section (4) of section 94-B</td><td>Amount of interest expenditure carried forward carried forward as per sub section (4) of section 94-B</td><td colspan=\"2\">Remarks if any:</td></tr><tr><td>30</td><td>C</td><td colspan=\"5\">Whether the assessee has entered into an impermissible avoidance arrangement, as referred to in section 96 during the previous year (This Clause is kept in abeyance till March,2022)</td><td colspan=\"4\">No</td></tr><tr><td></td><td colspan=\"5\">Nature of the impermissible avoidance arrangement</td><td>Amount (in Rs) of tax benefit in the previous year arising, in aggregate, to all parties to the arrangement</td><td colspan=\"4\">Remarks if any:</td></tr><tr><td rowspan=\"3\">31</td><td rowspan=\"3\">a)</td><td colspan=\"5\">Particulars of each loan or deposit in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year</td><td colspan=\"4\"></td></tr><tr><td>Name of the lender or depositor</td><td>Address of the lender or depositor</td><td>PAN of the lender or depositor</td><td>Aadhaar no</td><td>Amount of loan or deposit taken or accepted</td><td>Whether the loan/deposit was squared up during the Previous Year</td><td>Maximum amount outstanding in the account at any time during the Previous Year</td><td colspan=\"2\">whether the loan or deposit was taken or accepted by cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft.</td></tr><tr><td>BORNALI PHUKAN DEKA</td><td>GOLAGHA T,ASSAM</td><td>AUUPD677 1D</td><td></td><td>3200000</td><td>No</td><td>21900000</td><td>Electronic clearing system</td><td></td></tr><tr><td rowspan=\"2\">b)</td><td colspan=\"6\">Particulars of each specified sum in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year :-</td><td colspan=\"4\">Nil</td></tr><tr><td colspan=\"2\">Name of the person from whom specified sum is received</td><td colspan=\"2\">Address of the Name of the person from whom specified sum is received</td><td colspan=\"2\">PAN of the Name of the person from whom specified sum is received</td><td>Aadhaar no</td><td>Amount of specified sum taken or accepted</td><td>Whether the specified sum was taken or accepted by cheque or bank draft or use of electronic clearing system through a bank account</td><td>In case the specified sum was taken or accepted by a cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Clause under which of Sub section(1) of 92CE primary adjustments is made"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount in Rs of primary adjustment"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Whether the excess money available with associated enterprise is required to be repatriated to India as per the provision of sub section (2) of Section 92CE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the Excess money has been repatriated within the prescribed time"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount(Rs) of imputed interest income on such excess money which has not been repatriated within the prescribed time"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Expected Date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Remarks"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether the assessee has incurred one crore rupees as referred to in sub section (1) of section 94B"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "NA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Amount(in Rs) of interest or similar nature incurred"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Earnings before interest, tax, depreciation on and amortization (EBITDA) during the previous year (In Rs)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (In Rs) of expenditure by way of interest of similar nature as per (i) above which exceeds 30% of EBITDA as per (ii) above"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ass Year of interest expenditure brought forward as per sub section (4) of section 94B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of interest expenditure brought forward as per sub section (4) of section 94B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ass Year of interest expenditure carried forward carried forward as per sub section (4) of section 94-B"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of interest expenditure carried forward carried forward as per sub section (4) of section 94-B"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "C"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Whether the assessee has entered into an impermissible avoidance arrangement, as referred to in section 96 during the previous year (This Clause is kept in abeyance till March,2022)"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Nature of the impermissible avoidance arrangement"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount (in Rs) of tax benefit in the previous year arising, in aggregate, to all parties to the arrangement"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Remarks if any:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "a)"
+     },
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Particulars of each loan or deposit in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the lender or depositor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address of the lender or depositor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN of the lender or depositor"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of loan or deposit taken or accepted"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the loan/deposit was squared up during the Previous Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Maximum amount outstanding in the account at any time during the Previous Year"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "whether the loan or deposit was taken or accepted by cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BORNALI PHUKAN DEKA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GOLAGHA T,ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AUUPD677 1D"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3200000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21900000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electronic clearing system"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "b)"
+     },
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Particulars of each specified sum in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year :-"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Nil"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Name of the person from whom specified sum is received"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Address of the Name of the person from whom specified sum is received"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "PAN of the Name of the person from whom specified sum is received"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Aadhaar no"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount of specified sum taken or accepted"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Whether the specified sum was taken or accepted by cheque or bank draft or use of electronic clearing system through a bank account"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "In case the specified sum was taken or accepted by a cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "i.e.\nSHILPA PHARMA CO.,LTD\nPHC\nAD\nDEBRAT\n | Clause under which of Sub section(1) of 92CE primary adjustments is made | Amount in Rs of primary adjustment | Whether the excess money available with associated enterprise is required to be repatriated to India as per the provision of sub section (2) of Section 92CE | Whether the Excess money has been repatriated within the prescribed time | Amount(Rs) of imputed interest income on such excess money which has not been repatriated within the prescribed time | Expected Date | Remarks\n30 | B | Whether the assessee has incurred one crore rupees as referred to in sub section (1) of section 94B | NA\n | Amount(in Rs) of interest or similar nature incurred | Earnings before interest, tax, depreciation on and amortization (EBITDA) during the previous year (In Rs) | Amount (In Rs) of expenditure by way of interest of similar nature as per (i) above which exceeds 30% of EBITDA as per (ii) above | Ass Year of interest expenditure brought forward as per sub section (4) of section 94B | Amount of interest expenditure brought forward as per sub section (4) of section 94B | Ass Year of interest expenditure carried forward carried forward as per sub section (4) of section 94-B | Amount of interest expenditure carried forward carried forward as per sub section (4) of section 94-B | Remarks if any:\n30 | C | Whether the assessee has entered into an impermissible avoidance arrangement, as referred to in section 96 during the previous year (This Clause is kept in abeyance till March,2022) | No\n | Nature of the impermissible avoidance arrangement | Amount (in Rs) of tax benefit in the previous year arising, in aggregate, to all parties to the arrangement | Remarks if any:\n31 | a) | Particulars of each loan or deposit in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year | \nName of the lender or depositor | Address of the lender or depositor | PAN of the lender or depositor | Aadhaar no | Amount of loan or deposit taken or accepted | Whether the loan/deposit was squared up during the Previous Year | Maximum amount outstanding in the account at any time during the Previous Year | whether the loan or deposit was taken or accepted by cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft.\nBORNALI PHUKAN DEKA | GOLAGHA T,ASSAM | AUUPD677 1D |  | 3200000 | No | 21900000 | Electronic clearing system | \nb) | Particulars of each specified sum in an amount exceeding the limit specified in section 269SS taken or accepted during the previous year :- | Nil\nName of the person from whom specified sum is received | Address of the Name of the person from whom specified sum is received | PAN of the Name of the person from whom specified sum is received | Aadhaar no | Amount of specified sum taken or accepted | Whether the specified sum was taken or accepted by cheque or bank draft or use of electronic clearing system through a bank account | In case the specified sum was taken or accepted by a cheque or bank draft, whether the same was taken or accepted by an account payee cheque or an account payee bank draft.\nᠪᠠᠯᠠᠭᠠᠳ\nPropnetor\nMrs Dipak Kumar Daka\nPurabangla, Lembulan\nGolaghat, Assam, TCHI"
+}

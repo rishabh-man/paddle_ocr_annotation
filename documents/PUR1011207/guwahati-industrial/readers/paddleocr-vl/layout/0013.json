@@ -1,0 +1,321 @@
+{
+ "answer_key": "6c7f7764ced35f69c176eaa369e9a2c1cb4873de8084d6c2b4e8af8546456ae5",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    38.16,
+    70.08,
+    500.64,
+    95.28
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "VI. The successful bidder shall not be allowed to sub-contract works to any contractor from a country which shares a land border with India unless such contractor is registered with “Competent Authority”."
+  },
+  {
+   "bbox": [
+    37.92,
+    104.16,
+    454.32,
+    117.84
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "VII. The registration shall be valid at the time of submission of bid and at the time of acceptance of bid."
+  },
+  {
+   "bbox": [
+    37.68,
+    127.44,
+    500.88,
+    152.16
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "VIII. If the bidder was validly registered at the time of acceptance / placement of order, registration shall not be a relevant consideration during contract execution."
+  },
+  {
+   "bbox": [
+    37.44,
+    161.76,
+    503.52,
+    208.56
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "IX. Bidder mandatorily requires to submit “Certificate of Compliance” in the enclosed Form: A. This certificate need to be submitted in the Company’s Letter Head and should be sealed and signed by the authorized signatory on behalf of the bidder. Non-submission of Form A may lead to disqualification for Techno-Commercial evaluation of the submitted bid."
+  },
+  {
+   "bbox": [
+    37.92,
+    219.12,
+    501.84,
+    265.92
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "In case at any stage pre or post order placement it is found that that the certification furnished is false their bid shall be summarily rejected or order terminated as applicable. NRL may at its discretion initiate penal action against such bidders which may include Black Listing Holiday Listing the party /encashment of EMD or PBG submitted as per contractual provision etc."
+  },
+  {
+   "bbox": [
+    37.44,
+    286.56,
+    504.24,
+    312.24
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Note I: For better clarity and to obtain information in detail bidders are requested to go through the Govt Circular issued by the Department of Expenditure Govt of India to this effect."
+  },
+  {
+   "bbox": [
+    396.48,
+    320.16,
+    522.48,
+    377.76
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    368.88,
+    379.68,
+    537.84,
+    392.88
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "SURAJIT MAHANTA,PROPREITOR"
+  },
+  {
+   "bbox": [
+    366.72,
+    402.48,
+    537.6,
+    415.44
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "M/S- GUWAHATI INDUSTRIAL ART"
+  },
+  {
+   "bbox": [
+    463.2,
+    425.76,
+    538.32,
+    438.96
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Name of Bidder"
+  },
+  {
+   "bbox": [
+    526.08,
+    1.68,
+    563.76,
+    55.2
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3475,
+  "sha256": "9e5a6ba80cd340adcf460ad982d65c912685c73c14e89b909f647ea21bdeca35",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    526.08,
+    1.68,
+    563.76,
+    55.2
+   ],
+   "label": "header_image",
+   "score": 0.627
+  },
+  {
+   "bbox": [
+    38.16,
+    70.08,
+    500.64,
+    95.28
+   ],
+   "label": "text",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    37.92,
+    104.16,
+    454.32,
+    117.84
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    37.68,
+    127.44,
+    500.88,
+    152.16
+   ],
+   "label": "text",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    37.44,
+    161.76,
+    503.52,
+    208.56
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    37.92,
+    219.12,
+    501.84,
+    265.92
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    37.44,
+    286.56,
+    504.24,
+    312.24
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    396.24,
+    319.44,
+    521.28,
+    344.4
+   ],
+   "label": "text",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    396.48,
+    320.16,
+    522.48,
+    377.76
+   ],
+   "label": "text",
+   "score": 0.673
+  },
+  {
+   "bbox": [
+    421.2,
+    338.16,
+    499.2,
+    350.64
+   ],
+   "label": "text",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    404.88,
+    349.44,
+    514.32,
+    364.32
+   ],
+   "label": "text",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    409.44,
+    360.96,
+    511.44,
+    376.08
+   ],
+   "label": "text",
+   "score": 0.411
+  },
+  {
+   "bbox": [
+    368.88,
+    379.68,
+    537.84,
+    392.88
+   ],
+   "label": "text",
+   "score": 0.929
+  },
+  {
+   "bbox": [
+    366.72,
+    402.48,
+    537.6,
+    415.44
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    463.2,
+    425.76,
+    538.32,
+    438.96
+   ],
+   "label": "text",
+   "score": 0.956
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 13,
+ "page_id": "54a05e0e1699993a-p0013",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "VI. The successful bidder shall not be allowed to sub-contract works to any contractor from a country which shares a land border with India unless such contractor is registered with “Competent Authority”.\nVII. The registration shall be valid at the time of submission of bid and at the time of acceptance of bid.\nVIII. If the bidder was validly registered at the time of acceptance / placement of order, registration shall not be a relevant consideration during contract execution.\nIX. Bidder mandatorily requires to submit “Certificate of Compliance” in the enclosed Form: A. This certificate need to be submitted in the Company’s Letter Head and should be sealed and signed by the authorized signatory on behalf of the bidder. Non-submission of Form A may lead to disqualification for Techno-Commercial evaluation of the submitted bid.\nIn case at any stage pre or post order placement it is found that that the certification furnished is false their bid shall be summarily rejected or order terminated as applicable. NRL may at its discretion initiate penal action against such bidders which may include Black Listing Holiday Listing the party /encashment of EMD or PBG submitted as per contractual provision etc.\nNote I: For better clarity and to obtain information in detail bidders are requested to go through the Govt Circular issued by the Department of Expenditure Govt of India to this effect.\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\nSURAJIT MAHANTA,PROPREITOR\nM/S- GUWAHATI INDUSTRIAL ART\nName of Bidder\n"
+}

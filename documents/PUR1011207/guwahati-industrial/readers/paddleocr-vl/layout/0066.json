@@ -1,0 +1,837 @@
+{
+ "answer_key": "cdc929c499f665884ea2e08fe4a2b94f876e3e64cff69385144943383b6422ce",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    98.61,
+    59.27,
+    388.2,
+    71.98
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT"
+  },
+  {
+   "bbox": [
+    40.07,
+    72.22,
+    446.51,
+    98.38
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "[Where the data of the Return of Income in Form ITR-1(SAHA), ITR-2, ITR-3, ITR-4(SUGAM), ITR-5, ITR-6, ITR-7 filed and verified]\n(Please see Rule 12 of the Income-tax Rules, 1962)\nAssessment\nYear"
+  },
+  {
+   "bbox": [
+    463.06,
+    62.87,
+    520.16,
+    84.94
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    471.46,
+    87.1,
+    512.25,
+    98.14
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "2024-25"
+  },
+  {
+   "bbox": [
+    44.15,
+    551.16,
+    514.88,
+    600.59
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Income Tax Return electronically transmitted on 31-Jul-2024 17:37:52 from IP address 106.222.227.75\nand verified by SURAJIT MAHANTA having PAN AIGPM1020J on 31-Jul-2024 using\npaper ITR-Verification Form /Electronic Verification Code TUL9E5V9CI generated through Aadhaar OTP\nmode"
+  },
+  {
+   "bbox": [
+    58.54,
+    618.11,
+    130.28,
+    628.42
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "System Generated"
+  },
+  {
+   "bbox": [
+    58.54,
+    634.9,
+    126.2,
+    644.98
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Barcode/QR Code"
+  },
+  {
+   "bbox": [
+    179.23,
+    645.22,
+    518.96,
+    656.5
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "A1\nGPM\n102\n0J\n04\n308\n766\n750\n310\n724\nbd\n369\n737\ndd\n983\n421\nc64\ncd\ncb\n8ed\n985\n6b\n612\n6b3\nbb9"
+  },
+  {
+   "bbox": [
+    150.19,
+    662.74,
+    412.2,
+    674.25
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "DO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU"
+  },
+  {
+   "bbox": [
+    425.87,
+    724.16,
+    551.11,
+    774.31
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  },
+  {
+   "bbox": [
+    533.84,
+    14.16,
+    574.15,
+    69.11
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    31.43,
+    32.39,
+    265.84,
+    43.91
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "Acknowledgement Number:308766750310724"
+  },
+  {
+   "bbox": [
+    397.32,
+    33.11,
+    531.68,
+    44.63
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "Date of filing : 31-Jul-2024"
+  },
+  {
+   "bbox": [
+    35.99,
+    108.7,
+    527.84,
+    213.31
+   ],
+   "id": "p014",
+   "label": "table",
+   "order": null,
+   "text": "PAN | AIGPM1020J\nName | SURAJIT, MAHANTA\nAddress | GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP, Silpukhuri S.O, 04-Assam, 91-INDIA, 781003\nStatus | Individual | Form Number | ITR-4\nFiled u/s | 139(1)-On or before due date | e-Filing Acknowledgement Number | 308766750310724"
+  },
+  {
+   "bbox": [
+    40.31,
+    172.28,
+    532.16,
+    545.88
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "Status | Individual | Form Number | ITR-4\nFiled u/s | 139(1)-On or before due date | e-Filing Acknowledgement Number | 308766750310724\nTaxable Income and Tax Details | Current Year business loss, if any | 1 | 0\nTotal Income | 2 | 6,92,470\nBook Profit under MAT, where applicable | 3 | 0\nAdjusted Total Income under AMT, where applicable | 4 | 0\nNet tax payable | 5 | 0\nInterest and Fee Payable | 6 | 0\nTotal tax, interest and Fee payable | 7 | 0\nTaxes Paid | 8 | 12,315\n(+) Tax Payable /(-) Refundable (7-8) | 9 | (-) 12,320\nAccreted Income and Tax Detail | Accreted Income as per section 115TD | 10 | 0\nAdditional Tax payable u/s 115TD | 11 | 0\nInterest payable u/s 115TE | 12 | 0\nAdditional Tax and interest payable | 13 | 0\nTax and interest paid | 14 | 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 | 0"
+  },
+  {
+   "bbox": [
+    186.9,
+    613.79,
+    341.18,
+    642.82
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    473.14,
+    690.57,
+    521.84,
+    727.76
+   ],
+   "id": "p017",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3477,
+  "sha256": "a4c44253ec08b79e8003c24d8409014f1224b9d54ab51e3a678f8ad77089bd4d",
+  "variant": "original",
+  "width_px": 2487
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    42.71,
+    246.43,
+    53.98,
+    378.4
+   ],
+   "label": "aside_text",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    31.43,
+    32.39,
+    265.84,
+    43.91
+   ],
+   "label": "header",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    397.32,
+    33.11,
+    531.68,
+    44.63
+   ],
+   "label": "header",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    533.84,
+    14.16,
+    574.15,
+    69.11
+   ],
+   "label": "header_image",
+   "score": 0.509
+  },
+  {
+   "bbox": [
+    98.61,
+    59.27,
+    388.2,
+    71.98
+   ],
+   "label": "doc_title",
+   "score": 0.785
+  },
+  {
+   "bbox": [
+    40.07,
+    72.22,
+    446.51,
+    98.38
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    463.06,
+    62.87,
+    520.16,
+    84.94
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    471.46,
+    87.1,
+    512.25,
+    98.14
+   ],
+   "label": "text",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    35.99,
+    108.7,
+    527.84,
+    213.31
+   ],
+   "label": "table",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    40.31,
+    172.28,
+    532.16,
+    545.88
+   ],
+   "label": "table",
+   "score": 0.804
+  },
+  {
+   "bbox": [
+    44.15,
+    551.16,
+    514.88,
+    600.59
+   ],
+   "label": "text",
+   "score": 0.776
+  },
+  {
+   "bbox": [
+    58.54,
+    618.11,
+    130.28,
+    628.42
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    58.54,
+    634.9,
+    126.2,
+    644.98
+   ],
+   "label": "text",
+   "score": 0.941
+  },
+  {
+   "bbox": [
+    186.9,
+    613.79,
+    341.18,
+    642.82
+   ],
+   "label": "image",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    179.23,
+    645.22,
+    518.96,
+    656.5
+   ],
+   "label": "text",
+   "score": 0.609
+  },
+  {
+   "bbox": [
+    150.19,
+    662.74,
+    412.2,
+    674.25
+   ],
+   "label": "text",
+   "score": 0.666
+  },
+  {
+   "bbox": [
+    473.14,
+    690.57,
+    521.84,
+    727.76
+   ],
+   "label": "image",
+   "score": 0.665
+  },
+  {
+   "bbox": [
+    425.87,
+    724.16,
+    551.11,
+    774.31
+   ],
+   "label": "text",
+   "score": 0.663
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 66,
+ "page_id": "54a05e0e1699993a-p0066",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    35.99,
+    108.7,
+    527.84,
+    213.31
+   ],
+   "block": "p014",
+   "html": "<table><tr><td>PAN</td><td colspan=\"3\">AIGPM1020J</td></tr><tr><td>Name</td><td colspan=\"3\">SURAJIT, MAHANTA</td></tr><tr><td>Address</td><td colspan=\"3\">GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP, Silpukhuri S.O, 04-Assam, 91-INDIA, 781003</td></tr><tr><td>Status</td><td>Individual</td><td>Form Number</td><td>ITR-4</td></tr><tr><td>Filed u/s</td><td>139(1)-On or before due date</td><td>e-Filing Acknowledgement Number</td><td>308766750310724</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "AIGPM1020J"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "SURAJIT, MAHANTA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP, Silpukhuri S.O, 04-Assam, 91-INDIA, 781003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Individual"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Form Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR-4"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Filed u/s"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "139(1)-On or before due date"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "e-Filing Acknowledgement Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "308766750310724"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    40.31,
+    172.28,
+    532.16,
+    545.88
+   ],
+   "block": "p015",
+   "html": "<table><tr><td colspan=\"2\">Status</td><td>Individual</td><td colspan=\"3\">Form Number</td><td>ITR-4</td></tr><tr><td colspan=\"2\">Filed u/s</td><td>139(1)-On or before due date</td><td colspan=\"3\">e-Filing Acknowledgement Number</td><td>308766750310724</td></tr><tr><td rowspan=\"9\">Taxable Income and Tax Details</td><td colspan=\"3\">Current Year business loss, if any</td><td colspan=\"2\">1</td><td>0</td></tr><tr><td colspan=\"3\">Total Income</td><td colspan=\"2\">2</td><td>6,92,470</td></tr><tr><td colspan=\"3\">Book Profit under MAT, where applicable</td><td colspan=\"2\">3</td><td>0</td></tr><tr><td colspan=\"3\">Adjusted Total Income under AMT, where applicable</td><td colspan=\"2\">4</td><td>0</td></tr><tr><td colspan=\"3\">Net tax payable</td><td colspan=\"2\">5</td><td>0</td></tr><tr><td colspan=\"3\">Interest and Fee Payable</td><td colspan=\"2\">6</td><td>0</td></tr><tr><td colspan=\"3\">Total tax, interest and Fee payable</td><td colspan=\"2\">7</td><td>0</td></tr><tr><td colspan=\"3\">Taxes Paid</td><td colspan=\"2\">8</td><td>12,315</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (7-8)</td><td colspan=\"2\">9</td><td>(-) 12,320</td></tr><tr><td rowspan=\"6\">Accreted Income and Tax Detail</td><td colspan=\"3\">Accreted Income as per section 115TD</td><td colspan=\"2\">10</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax payable u/s 115TD</td><td colspan=\"2\">11</td><td>0</td></tr><tr><td colspan=\"3\">Interest payable u/s 115TE</td><td colspan=\"2\">12</td><td>0</td></tr><tr><td colspan=\"3\">Additional Tax and interest payable</td><td colspan=\"2\">13</td><td>0</td></tr><tr><td colspan=\"3\">Tax and interest paid</td><td colspan=\"2\">14</td><td>0</td></tr><tr><td colspan=\"3\">(+) Tax Payable /(-) Refundable (13-14)</td><td colspan=\"2\">15</td><td>0</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Individual"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Form Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ITR-4"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Filed u/s"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "139(1)-On or before due date"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "e-Filing Acknowledgement Number"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "308766750310724"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 9,
+      "text": "Taxable Income and Tax Details"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Current Year business loss, if any"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6,92,470"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Book Profit under MAT, where applicable"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Adjusted Total Income under AMT, where applicable"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Net tax payable"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest and Fee Payable"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total tax, interest and Fee payable"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Taxes Paid"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12,315"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (7-8)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(-) 12,320"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 6,
+      "text": "Accreted Income and Tax Detail"
+     },
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Accreted Income as per section 115TD"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax payable u/s 115TD"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Interest payable u/s 115TE"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Additional Tax and interest payable"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Tax and interest paid"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "(+) Tax Payable /(-) Refundable (13-14)"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "INDIAN INCOME TAX RETURN ACKNOWLEDGEMENT\n[Where the data of the Return of Income in Form ITR-1(SAHA), ITR-2, ITR-3, ITR-4(SUGAM), ITR-5, ITR-6, ITR-7 filed and verified]\n(Please see Rule 12 of the Income-tax Rules, 1962)\nAssessment\nYear\n\n2024-25\nIncome Tax Return electronically transmitted on 31-Jul-2024 17:37:52 from IP address 106.222.227.75\nand verified by SURAJIT MAHANTA having PAN AIGPM1020J on 31-Jul-2024 using\npaper ITR-Verification Form /Electronic Verification Code TUL9E5V9CI generated through Aadhaar OTP\nmode\nSystem Generated\nBarcode/QR Code\nA1\nGPM\n102\n0J\n04\n308\n766\n750\n310\n724\nbd\n369\n737\ndd\n983\n421\nc64\ncd\ncb\n8ed\n985\n6b\n612\n6b3\nbb9\nDO NOT SEND THIS ACKNOWLEDGEMENT TO CPC, BENGALURU\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003\n\nAcknowledgement Number:308766750310724\nDate of filing : 31-Jul-2024\nPAN | AIGPM1020J\nName | SURAJIT, MAHANTA\nAddress | GUWAHATI INDUSTRIAL ART, G N B ROAD, Guwahati, KAMRUP, Silpukhuri S.O, 04-Assam, 91-INDIA, 781003\nStatus | Individual | Form Number | ITR-4\nFiled u/s | 139(1)-On or before due date | e-Filing Acknowledgement Number | 308766750310724\nStatus | Individual | Form Number | ITR-4\nFiled u/s | 139(1)-On or before due date | e-Filing Acknowledgement Number | 308766750310724\nTaxable Income and Tax Details | Current Year business loss, if any | 1 | 0\nTotal Income | 2 | 6,92,470\nBook Profit under MAT, where applicable | 3 | 0\nAdjusted Total Income under AMT, where applicable | 4 | 0\nNet tax payable | 5 | 0\nInterest and Fee Payable | 6 | 0\nTotal tax, interest and Fee payable | 7 | 0\nTaxes Paid | 8 | 12,315\n(+) Tax Payable /(-) Refundable (7-8) | 9 | (-) 12,320\nAccreted Income and Tax Detail | Accreted Income as per section 115TD | 10 | 0\nAdditional Tax payable u/s 115TD | 11 | 0\nInterest payable u/s 115TE | 12 | 0\nAdditional Tax and interest payable | 13 | 0\nTax and interest paid | 14 | 0\n(+) Tax Payable /(-) Refundable (13-14) | 15 | 0\n\n"
+}

@@ -1,0 +1,733 @@
+{
+ "answer_key": "522339325f9a874d3367d5c709a1ef71fbd51384080e35e26515ff0ce1f52cd9",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    62.4,
+    558.88,
+    539.28,
+    588.4
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Tax Amount (in words) : Indian Rupees Forty Three Thousand Four Hundred Eighty One and Seventy Six paise Only"
+  },
+  {
+   "bbox": [
+    61.44,
+    647.43,
+    237.36,
+    660.39
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Company's PAN : AAEFM 9702F"
+  },
+  {
+   "bbox": [
+    61.44,
+    661.83,
+    105.36,
+    671.9
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Declaration"
+  },
+  {
+   "bbox": [
+    60.72,
+    671.18,
+    290.4,
+    703.34
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "We declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details"
+  },
+  {
+   "bbox": [
+    305.28,
+    610.95,
+    405.84,
+    621.99
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": ""
+  },
+  {
+   "bbox": [
+    305.52,
+    621.99,
+    495.84,
+    633.99
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "A/c Holder's Name : Modern Machinery Mart"
+  },
+  {
+   "bbox": [
+    305.52,
+    633.27,
+    476.88,
+    644.31
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Bank Name : State Bank of India"
+  },
+  {
+   "bbox": [
+    305.52,
+    643.83,
+    450.0,
+    654.39
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "A/c No. : 30057174127"
+  },
+  {
+   "bbox": [
+    305.28,
+    653.43,
+    498.72,
+    665.19
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Branch & IFS Code : CHETLA & SBIN0003691"
+  },
+  {
+   "bbox": [
+    368.88,
+    665.91,
+    545.76,
+    677.66
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "for Modern Machinery Mart - (from 1-Apr-24)"
+  },
+  {
+   "bbox": [
+    427.2,
+    667.58,
+    493.44,
+    730.46
+   ],
+   "id": "p011",
+   "label": "seal",
+   "order": 11,
+   "text": "MART\nKO\nMOD\nER"
+  },
+  {
+   "bbox": [
+    467.76,
+    698.3,
+    545.28,
+    709.58
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    419.76,
+    21.84,
+    547.44,
+    33.6
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "(TRIPLICATE FOR SUPPLIER)"
+  },
+  {
+   "bbox": [
+    271.2,
+    22.08,
+    338.88,
+    35.27
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "Tax Invoice"
+  },
+  {
+   "bbox": [
+    61.68,
+    44.15,
+    552.24,
+    566.56
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "Modern Machinery Mart - (from 1-Apr-24) 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com | Invoice No. MM/173/2024-25 | Dated 30-Jan-25\nDelivery Note | Mode/Terms of Payment\nReference No. & Date. | Other References\nConsignee (Ship to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18 | Buyer's Order No. GEMC-511687741373331 SAP PO 70503697 | Dated 14-Nov-24\nDispatch Doc No. 233724665 DT 31.01.2025 | Delivery Note Date\nDispatched through TCI FREIGHT-FREIGHT PAID | Destination IOCL GUWAHATI REFINERY STORES\nBuyer (Bill to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18 Place of Supply : Assam | Terms of Delivery FOR DESTINATION\nDescription of Goods | HSN/SAC | Quantity | Rate | per\nVALVE KEY TYPE S 6INCH S TYPE VALVE KEY 6 INCH | 8487 | 642 NOS | 376.27 | NOS\nIGST SALES Rounded Off |  |  | 18 | %\nTotal |  | 642 NOS |  | \nAmount Chargeable (in words) | ₹ 2,85,048.00\nIndian Rupees Two Lakh Eighty Five Thousand Forty Eight Only | E. & O.E\nTaxable Value | IGST | Total\nRate | Amount | Tax Amount\n2,41,565.34 | 18% | 43,481.76 | 43,481.76\nTotal: 2,41,565.34 | 43,481.76 | 43,481.76"
+  },
+  {
+   "bbox": [
+    223.44,
+    711.5,
+    376.56,
+    723.5
+   ],
+   "id": "p016",
+   "label": "footer",
+   "order": null,
+   "text": "This is a Computer Generated Invoice"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "5c338610b3e71c59f4e8831ca5973de1e9a80f0418a91945efaa92204b9d2619",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    271.2,
+    22.08,
+    338.88,
+    35.27
+   ],
+   "label": "header",
+   "score": 0.739
+  },
+  {
+   "bbox": [
+    419.76,
+    21.84,
+    547.44,
+    33.6
+   ],
+   "label": "header",
+   "score": 0.886
+  },
+  {
+   "bbox": [
+    61.68,
+    44.15,
+    552.24,
+    566.56
+   ],
+   "label": "table",
+   "score": 0.871
+  },
+  {
+   "bbox": [
+    61.92,
+    283.88,
+    548.16,
+    546.4
+   ],
+   "label": "table",
+   "score": 0.409
+  },
+  {
+   "bbox": [
+    60.96,
+    509.45,
+    547.2,
+    557.92
+   ],
+   "label": "table",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    62.4,
+    558.88,
+    539.28,
+    588.4
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    61.44,
+    647.43,
+    129.36,
+    658.95
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    61.44,
+    647.43,
+    237.36,
+    660.39
+   ],
+   "label": "text",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    61.44,
+    661.83,
+    105.36,
+    671.9
+   ],
+   "label": "text",
+   "score": 0.659
+  },
+  {
+   "bbox": [
+    60.72,
+    671.18,
+    290.4,
+    703.34
+   ],
+   "label": "text",
+   "score": 0.652
+  },
+  {
+   "bbox": [
+    305.28,
+    610.95,
+    405.84,
+    621.99
+   ],
+   "label": "text",
+   "score": 0.64
+  },
+  {
+   "bbox": [
+    305.52,
+    621.99,
+    495.84,
+    633.99
+   ],
+   "label": "text",
+   "score": 0.796
+  },
+  {
+   "bbox": [
+    305.52,
+    633.27,
+    476.88,
+    644.31
+   ],
+   "label": "text",
+   "score": 0.774
+  },
+  {
+   "bbox": [
+    305.52,
+    643.83,
+    450.0,
+    654.39
+   ],
+   "label": "text",
+   "score": 0.691
+  },
+  {
+   "bbox": [
+    305.28,
+    653.43,
+    498.72,
+    665.19
+   ],
+   "label": "text",
+   "score": 0.746
+  },
+  {
+   "bbox": [
+    368.88,
+    665.91,
+    545.76,
+    677.66
+   ],
+   "label": "text",
+   "score": 0.771
+  },
+  {
+   "bbox": [
+    427.2,
+    667.58,
+    493.44,
+    730.46
+   ],
+   "label": "seal",
+   "score": 0.77
+  },
+  {
+   "bbox": [
+    467.76,
+    698.3,
+    545.28,
+    709.58
+   ],
+   "label": "text",
+   "score": 0.572
+  },
+  {
+   "bbox": [
+    223.44,
+    711.5,
+    376.56,
+    723.5
+   ],
+   "label": "footer",
+   "score": 0.899
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 8,
+ "page_id": "7605d34cd44d7082-p0008",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    61.68,
+    44.15,
+    552.24,
+    566.56
+   ],
+   "block": "p015",
+   "html": "<table><tr><td rowspan=\"3\">Modern Machinery Mart - (from 1-Apr-24) 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com</td><td colspan=\"2\">Invoice No. MM/173/2024-25</td><td colspan=\"2\">Dated 30-Jan-25</td></tr><tr><td colspan=\"2\">Delivery Note</td><td colspan=\"2\">Mode/Terms of Payment</td></tr><tr><td colspan=\"2\">Reference No. &amp; Date.</td><td colspan=\"2\">Other References</td></tr><tr><td rowspan=\"3\">Consignee (Ship to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18</td><td colspan=\"2\">Buyer&#x27;s Order No. GEMC-511687741373331 SAP PO 70503697</td><td colspan=\"2\">Dated 14-Nov-24</td></tr><tr><td colspan=\"2\">Dispatch Doc No. 233724665 DT 31.01.2025</td><td colspan=\"2\">Delivery Note Date</td></tr><tr><td colspan=\"2\">Dispatched through TCI FREIGHT-FREIGHT PAID</td><td colspan=\"2\">Destination IOCL GUWAHATI REFINERY STORES</td></tr><tr><td>Buyer (Bill to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18 Place of Supply : Assam</td><td colspan=\"4\">Terms of Delivery FOR DESTINATION</td></tr><tr><td>Description of Goods</td><td>HSN/SAC</td><td>Quantity</td><td>Rate</td><td>per</td></tr><tr><td>VALVE KEY TYPE S 6INCH S TYPE VALVE KEY 6 INCH</td><td>8487</td><td>642 NOS</td><td>376.27</td><td>NOS</td></tr><tr><td>IGST SALES Rounded Off</td><td></td><td></td><td>18</td><td>%</td></tr><tr><td>Total</td><td></td><td>642 NOS</td><td></td><td></td></tr><tr><td colspan=\"4\">Amount Chargeable (in words)</td><td>₹ 2,85,048.00</td></tr><tr><td colspan=\"4\">Indian Rupees Two Lakh Eighty Five Thousand Forty Eight Only</td><td>E. &amp; O.E</td></tr><tr><td rowspan=\"2\" colspan=\"2\">Taxable Value</td><td colspan=\"2\">IGST</td><td>Total</td></tr><tr><td>Rate</td><td>Amount</td><td>Tax Amount</td></tr><tr><td colspan=\"2\">2,41,565.34</td><td>18%</td><td>43,481.76</td><td>43,481.76</td></tr><tr><td colspan=\"3\">Total: 2,41,565.34</td><td>43,481.76</td><td>43,481.76</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "Modern Machinery Mart - (from 1-Apr-24) 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Invoice No. MM/173/2024-25"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Dated 30-Jan-25"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Delivery Note"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Mode/Terms of Payment"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Reference No. & Date."
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Other References"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 3,
+      "text": "Consignee (Ship to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Buyer's Order No. GEMC-511687741373331 SAP PO 70503697"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Dated 14-Nov-24"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Dispatch Doc No. 233724665 DT 31.01.2025"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Delivery Note Date"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Dispatched through TCI FREIGHT-FREIGHT PAID"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Destination IOCL GUWAHATI REFINERY STORES"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Buyer (Bill to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18 Place of Supply : Assam"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Terms of Delivery FOR DESTINATION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Description of Goods"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HSN/SAC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Quantity"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "per"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "VALVE KEY TYPE S 6INCH S TYPE VALVE KEY 6 INCH"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8487"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "642 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "376.27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "IGST SALES Rounded Off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "%"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "642 NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Amount Chargeable (in words)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "₹ 2,85,048.00"
+     }
+    ],
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Indian Rupees Two Lakh Eighty Five Thousand Forty Eight Only"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E. & O.E"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 2,
+      "text": "Taxable Value"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "IGST"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rate"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "2,41,565.34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,481.76"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,481.76"
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Total: 2,41,565.34"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,481.76"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,481.76"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "Tax Amount (in words) : Indian Rupees Forty Three Thousand Four Hundred Eighty One and Seventy Six paise Only\nCompany's PAN : AAEFM 9702F\nDeclaration\nWe declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.\nCompany's Bank Details\n\nA/c Holder's Name : Modern Machinery Mart\nBank Name : State Bank of India\nA/c No. : 30057174127\nBranch & IFS Code : CHETLA & SBIN0003691\nfor Modern Machinery Mart - (from 1-Apr-24)\nMART\nKO\nMOD\nER\nAuthorised Signatory\n(TRIPLICATE FOR SUPPLIER)\nTax Invoice\nModern Machinery Mart - (from 1-Apr-24) 18,Netaji Subhas Road UDYAM-WB-10-0007504 GSTIN/UIN: 19AAEFM9702F1Z8 State Name : West Bengal, Code : 19 Contact : 9831713982,9830145540 E-Mail : mm_mart@rediffmail.com | Invoice No. MM/173/2024-25 | Dated 30-Jan-25\nDelivery Note | Mode/Terms of Payment\nReference No. & Date. | Other References\nConsignee (Ship to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18 | Buyer's Order No. GEMC-511687741373331 SAP PO 70503697 | Dated 14-Nov-24\nDispatch Doc No. 233724665 DT 31.01.2025 | Delivery Note Date\nDispatched through TCI FREIGHT-FREIGHT PAID | Destination IOCL GUWAHATI REFINERY STORES\nBuyer (Bill to) INDIAN OIL CORPORATION LTD GUWAHATI REFINERY GUWAHATI REFINERY, NOONMATI 781020 GSTIN/UIN : 18AAACI1681G1ZO State Name : Assam, Code : 18 Place of Supply : Assam | Terms of Delivery FOR DESTINATION\nDescription of Goods | HSN/SAC | Quantity | Rate | per\nVALVE KEY TYPE S 6INCH S TYPE VALVE KEY 6 INCH | 8487 | 642 NOS | 376.27 | NOS\nIGST SALES Rounded Off |  |  | 18 | %\nTotal |  | 642 NOS |  | \nAmount Chargeable (in words) | ₹ 2,85,048.00\nIndian Rupees Two Lakh Eighty Five Thousand Forty Eight Only | E. & O.E\nTaxable Value | IGST | Total\nRate | Amount | Tax Amount\n2,41,565.34 | 18% | 43,481.76 | 43,481.76\nTotal: 2,41,565.34 | 43,481.76 | 43,481.76\nThis is a Computer Generated Invoice"
+}

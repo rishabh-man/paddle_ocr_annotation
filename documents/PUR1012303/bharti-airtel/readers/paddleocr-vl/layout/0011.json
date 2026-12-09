@@ -1,0 +1,833 @@
+{
+ "answer_key": "10e4b7a425ef2d94570b3290d2012c82fde3dd474ddf51a62b99207b46a689a0",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    65.52,
+    120.24,
+    85.2,
+    130.32
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Bond"
+  },
+  {
+   "bbox": [
+    226.32,
+    112.32,
+    381.84,
+    142.08
+   ],
+   "id": "p002",
+   "label": "doc_title",
+   "order": 2,
+   "text": "Indian-Non Judicial Stamp\nHaryana Government"
+  },
+  {
+   "bbox": [
+    278.16,
+    145.2,
+    326.4,
+    152.16
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    447.84,
+    132.0,
+    527.04,
+    143.04
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Date : 22/07/2025"
+  },
+  {
+   "bbox": [
+    69.12,
+    162.0,
+    208.56,
+    174.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Certificate No. G0V2025G2703"
+  },
+  {
+   "bbox": [
+    69.12,
+    185.04,
+    190.08,
+    197.04
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "GRN No. 136981788"
+  },
+  {
+   "bbox": [
+    280.08,
+    206.4,
+    331.2,
+    218.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Deponent"
+  },
+  {
+   "bbox": [
+    390.96,
+    157.68,
+    491.04,
+    168.48
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Stamp Duty Paid : ₹ 101"
+  },
+  {
+   "bbox": [
+    391.68,
+    175.92,
+    416.4,
+    184.56
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "(Rs. Only)"
+  },
+  {
+   "bbox": [
+    392.16,
+    188.16,
+    477.12,
+    198.72
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Penalty ₹ 0"
+  },
+  {
+   "bbox": [
+    391.92,
+    201.6,
+    425.52,
+    210.0
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "(Rs Zero Only)"
+  },
+  {
+   "bbox": [
+    61.2,
+    222.72,
+    192.96,
+    234.0
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Name : Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    61.92,
+    236.88,
+    443.52,
+    249.12
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "H.No/Floor : 16\nSector/Ward : Na\nLandmark : Udyog vihar phase 4"
+  },
+  {
+   "bbox": [
+    61.44,
+    251.28,
+    274.8,
+    263.76
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "City/Village : Gurugram District : Gurugram"
+  },
+  {
+   "bbox": [
+    61.92,
+    265.44,
+    156.72,
+    276.96
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "Phone : 85*****95"
+  },
+  {
+   "bbox": [
+    328.8,
+    253.44,
+    396.48,
+    263.52
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "i\nState : Haryana"
+  },
+  {
+   "bbox": [
+    63.6,
+    312.96,
+    237.6,
+    324.96
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Purpose : GPA to be submitted at Others"
+  },
+  {
+   "bbox": [
+    91.92,
+    358.32,
+    513.84,
+    369.36
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "The authenticity of this document can be verified by scanning this QrCode Through smart phone or on the website https://egrashry.nic.in"
+  },
+  {
+   "bbox": [
+    242.64,
+    428.88,
+    348.24,
+    440.16
+   ],
+   "id": "p019",
+   "label": "paragraph_title",
+   "order": 19,
+   "text": "POWER OF ATTORNEY"
+  },
+  {
+   "bbox": [
+    56.4,
+    450.48,
+    533.52,
+    552.0
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "KNOW ALL MEN BY THESE PRESENTS THAT I, Mr. Soumen Ray, Chief Financial Officer of Bharti Airtel Limited, a company incorporated under the Companies Act 1956 and its registered office at Airtel Center, Plot No. 16, Udyog Vihar, Phase IV, Gurugram - 122015, Haryana, India (hereinafter referred to as \"the Company\") pursuant to a Power of Attorney dated 22nd May 2023, hereby nominate, constitute and appoint, Mr. Abhishek Maheshwari, Senior Vice President as true and lawful attorney of the Company (hereinafter referred to as \"the Attorney\") to do, execute and perform, or and on behalf of the Company, all or any of the following acts, deeds, matters and things namely:"
+  },
+  {
+   "bbox": [
+    73.68,
+    560.16,
+    532.56,
+    602.16
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "1. To pay all taxes, rates, assessments, charges and outgoings whatsoever due and payable or to become due and payable on account of the Company to any Statutory Authorities and to receive refunds thereof."
+  },
+  {
+   "bbox": [
+    72.96,
+    603.84,
+    533.52,
+    689.04
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "2. To file the appropriate returns and to sign all documents as may be required for the purpose of Service Tax, Income Tax, Sales Tax, Octroi duty, Customs duty or any other duties, taxes and levies whatsoever and to appear before all Service Tax, Income Tax, Sales Tax, Customs and Excise Authorities, Controller of Imports and Exports and other officers and authorities and represent the case of the Company before them and make all petitions, applications in regard to any of the matters enumerated herein."
+  },
+  {
+   "bbox": [
+    72.24,
+    689.76,
+    532.32,
+    755.52
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "3. To make and submit applications/forms/papers and documents for compliance of all applicable\nlegislations and to comply with various applicable Statutory enactments such as Gratuity Act,\nProvident Fund Act, Shops and Establishment Act, Contract Labour (Abolition) Act 1970, TRAI Act,\nIndian Telegraph Act 1885, Employees/State Insurance Act 1948, The Standards of Weights &\nGURUGRAM"
+  },
+  {
+   "bbox": [
+    201.6,
+    725.04,
+    302.64,
+    806.16
+   ],
+   "id": "p024",
+   "label": "seal",
+   "order": 24,
+   "text": "RAM WASH\nSTake\nGURUGRAM\nRegn. No. 8224\nGOVT. OF INDIA"
+  },
+  {
+   "bbox": [
+    388.32,
+    104.16,
+    420.0,
+    143.52
+   ],
+   "id": "p025",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    187.92,
+    104.64,
+    219.84,
+    143.52
+   ],
+   "id": "p026",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    228.96,
+    159.6,
+    317.28,
+    177.12
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    229.92,
+    185.52,
+    297.84,
+    203.04
+   ],
+   "id": "p028",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    396.48,
+    266.88,
+    442.56,
+    312.48
+   ],
+   "id": "p029",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    97.44,
+    758.64,
+    127.92,
+    802.8
+   ],
+   "id": "p030",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    511.92,
+    776.88,
+    541.68,
+    802.8
+   ],
+   "id": "p031",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    420.0,
+    797.04,
+    464.64,
+    832.08
+   ],
+   "id": "p032",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "992ea29f33d88aa2c9cba08d8bfe8c677cdeba44fb0bc6f655bb6134116435cc",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    65.52,
+    120.24,
+    85.2,
+    130.32
+   ],
+   "label": "text",
+   "score": 0.83
+  },
+  {
+   "bbox": [
+    187.92,
+    104.64,
+    219.84,
+    143.52
+   ],
+   "label": "image",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    226.32,
+    112.32,
+    381.84,
+    142.08
+   ],
+   "label": "doc_title",
+   "score": 0.909
+  },
+  {
+   "bbox": [
+    278.16,
+    145.2,
+    326.4,
+    152.16
+   ],
+   "label": "text",
+   "score": 0.91
+  },
+  {
+   "bbox": [
+    388.32,
+    104.16,
+    420.0,
+    143.52
+   ],
+   "label": "image",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    447.84,
+    132.0,
+    527.04,
+    143.04
+   ],
+   "label": "text",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    69.36,
+    162.48,
+    127.68,
+    173.52
+   ],
+   "label": "text",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    69.12,
+    162.0,
+    208.56,
+    174.0
+   ],
+   "label": "text",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    142.56,
+    162.24,
+    207.84,
+    173.52
+   ],
+   "label": "text",
+   "score": 0.377
+  },
+  {
+   "bbox": [
+    69.12,
+    185.04,
+    190.08,
+    197.04
+   ],
+   "label": "text",
+   "score": 0.895
+  },
+  {
+   "bbox": [
+    228.96,
+    159.6,
+    317.28,
+    177.12
+   ],
+   "label": "image",
+   "score": 0.901
+  },
+  {
+   "bbox": [
+    144.0,
+    185.28,
+    189.12,
+    196.56
+   ],
+   "label": "text",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    229.92,
+    185.52,
+    297.84,
+    203.04
+   ],
+   "label": "image",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    280.08,
+    206.4,
+    331.2,
+    218.16
+   ],
+   "label": "text",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    390.96,
+    157.68,
+    491.04,
+    168.48
+   ],
+   "label": "text",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    391.68,
+    175.92,
+    416.4,
+    184.56
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    392.16,
+    188.16,
+    477.12,
+    198.72
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    391.92,
+    201.6,
+    425.52,
+    210.0
+   ],
+   "label": "text",
+   "score": 0.932
+  },
+  {
+   "bbox": [
+    61.2,
+    222.72,
+    192.96,
+    234.0
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    61.92,
+    237.6,
+    127.92,
+    248.64
+   ],
+   "label": "text",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    61.92,
+    236.88,
+    443.52,
+    249.12
+   ],
+   "label": "text",
+   "score": 0.36
+  },
+  {
+   "bbox": [
+    61.68,
+    236.88,
+    257.28,
+    248.88
+   ],
+   "label": "text",
+   "score": 0.597
+  },
+  {
+   "bbox": [
+    184.56,
+    237.6,
+    257.04,
+    248.4
+   ],
+   "label": "text",
+   "score": 0.389
+  },
+  {
+   "bbox": [
+    61.92,
+    251.04,
+    156.48,
+    263.04
+   ],
+   "label": "text",
+   "score": 0.524
+  },
+  {
+   "bbox": [
+    61.44,
+    251.28,
+    274.8,
+    263.76
+   ],
+   "label": "text",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    312.48,
+    238.08,
+    443.52,
+    248.88
+   ],
+   "label": "text",
+   "score": 0.747
+  },
+  {
+   "bbox": [
+    61.92,
+    265.44,
+    156.72,
+    276.96
+   ],
+   "label": "text",
+   "score": 0.878
+  },
+  {
+   "bbox": [
+    192.0,
+    252.48,
+    275.04,
+    263.28
+   ],
+   "label": "text",
+   "score": 0.475
+  },
+  {
+   "bbox": [
+    328.8,
+    253.44,
+    396.48,
+    263.52
+   ],
+   "label": "text",
+   "score": 0.776
+  },
+  {
+   "bbox": [
+    396.48,
+    266.88,
+    442.56,
+    312.48
+   ],
+   "label": "image",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    63.6,
+    312.96,
+    237.6,
+    324.96
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    91.92,
+    358.32,
+    513.84,
+    369.36
+   ],
+   "label": "text",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    242.64,
+    428.88,
+    348.24,
+    440.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    56.4,
+    450.48,
+    533.52,
+    552.0
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    73.68,
+    560.16,
+    532.56,
+    602.16
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    72.96,
+    603.84,
+    533.52,
+    689.04
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    72.24,
+    689.76,
+    532.32,
+    755.52
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    97.44,
+    758.64,
+    127.92,
+    802.8
+   ],
+   "label": "image",
+   "score": 0.549
+  },
+  {
+   "bbox": [
+    201.6,
+    725.04,
+    302.64,
+    806.16
+   ],
+   "label": "seal",
+   "score": 0.692
+  },
+  {
+   "bbox": [
+    420.0,
+    797.04,
+    464.64,
+    832.08
+   ],
+   "label": "footer_image",
+   "score": 0.686
+  },
+  {
+   "bbox": [
+    511.92,
+    776.88,
+    541.68,
+    802.8
+   ],
+   "label": "footer_image",
+   "score": 0.677
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 11,
+ "page_id": "c5fbca510b61714a-p0011",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Bond\nIndian-Non Judicial Stamp\nHaryana Government\n\nDate : 22/07/2025\nCertificate No. G0V2025G2703\nGRN No. 136981788\nDeponent\nStamp Duty Paid : ₹ 101\n(Rs. Only)\nPenalty ₹ 0\n(Rs Zero Only)\nName : Bharti Airtel Limited\nH.No/Floor : 16\nSector/Ward : Na\nLandmark : Udyog vihar phase 4\nCity/Village : Gurugram District : Gurugram\nPhone : 85*****95\ni\nState : Haryana\nPurpose : GPA to be submitted at Others\nThe authenticity of this document can be verified by scanning this QrCode Through smart phone or on the website https://egrashry.nic.in\nPOWER OF ATTORNEY\nKNOW ALL MEN BY THESE PRESENTS THAT I, Mr. Soumen Ray, Chief Financial Officer of Bharti Airtel Limited, a company incorporated under the Companies Act 1956 and its registered office at Airtel Center, Plot No. 16, Udyog Vihar, Phase IV, Gurugram - 122015, Haryana, India (hereinafter referred to as \"the Company\") pursuant to a Power of Attorney dated 22nd May 2023, hereby nominate, constitute and appoint, Mr. Abhishek Maheshwari, Senior Vice President as true and lawful attorney of the Company (hereinafter referred to as \"the Attorney\") to do, execute and perform, or and on behalf of the Company, all or any of the following acts, deeds, matters and things namely:\n1. To pay all taxes, rates, assessments, charges and outgoings whatsoever due and payable or to become due and payable on account of the Company to any Statutory Authorities and to receive refunds thereof.\n2. To file the appropriate returns and to sign all documents as may be required for the purpose of Service Tax, Income Tax, Sales Tax, Octroi duty, Customs duty or any other duties, taxes and levies whatsoever and to appear before all Service Tax, Income Tax, Sales Tax, Customs and Excise Authorities, Controller of Imports and Exports and other officers and authorities and represent the case of the Company before them and make all petitions, applications in regard to any of the matters enumerated herein.\n3. To make and submit applications/forms/papers and documents for compliance of all applicable\nlegislations and to comply with various applicable Statutory enactments such as Gratuity Act,\nProvident Fund Act, Shops and Establishment Act, Contract Labour (Abolition) Act 1970, TRAI Act,\nIndian Telegraph Act 1885, Employees/State Insurance Act 1948, The Standards of Weights &\nGURUGRAM\nRAM WASH\nSTake\nGURUGRAM\nRegn. No. 8224\nGOVT. OF INDIA\n\n\n\n\n\n\n\n"
+}

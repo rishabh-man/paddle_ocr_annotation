@@ -1,0 +1,881 @@
+{
+ "answer_key": "10ae31947609718746086c87fca7a4f00cdf2a7ed3354acd60aea00717a514dc",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    79.68,
+    102.96,
+    120.0,
+    113.76
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Non Judicial"
+  },
+  {
+   "bbox": [
+    236.64,
+    96.72,
+    385.68,
+    124.8
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Indian-Non Judicial Stamp\nHaryana Government"
+  },
+  {
+   "bbox": [
+    446.64,
+    107.52,
+    522.0,
+    119.28
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Date : 04/06/2026"
+  },
+  {
+   "bbox": [
+    82.08,
+    146.16,
+    216.0,
+    176.4
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Certificate No. G0D2026F2023\nGRN No. 152831590"
+  },
+  {
+   "bbox": [
+    244.08,
+    182.4,
+    362.4,
+    195.36
+   ],
+   "id": "p005",
+   "label": "paragraph_title",
+   "order": 5,
+   "text": "Seller / First Party Detail"
+  },
+  {
+   "bbox": [
+    390.48,
+    145.92,
+    487.68,
+    159.84
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Stamp Duty Paid : ₹ 101\n(Rs. Only)"
+  },
+  {
+   "bbox": [
+    391.68,
+    161.76,
+    480.96,
+    173.76
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Penalty : ₹ 0"
+  },
+  {
+   "bbox": [
+    391.44,
+    176.4,
+    424.8,
+    184.8
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "(R. Zoro Ony.)"
+  },
+  {
+   "bbox": [
+    81.12,
+    197.28,
+    210.24,
+    209.04
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Name: Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    81.6,
+    210.72,
+    391.68,
+    223.44
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "H.No/Floor : Na Sector/Ward : Na LandMark : Na"
+  },
+  {
+   "bbox": [
+    81.36,
+    224.88,
+    291.84,
+    236.4
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "City/Village : Gurugram                      District : Gurugram\nState : Haryana"
+  },
+  {
+   "bbox": [
+    340.32,
+    225.12,
+    412.8,
+    235.92
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": ""
+  },
+  {
+   "bbox": [
+    234.48,
+    269.76,
+    368.4,
+    282.72
+   ],
+   "id": "p013",
+   "label": "paragraph_title",
+   "order": 13,
+   "text": "Buyer / Second Party Detail"
+  },
+  {
+   "bbox": [
+    81.84,
+    286.8,
+    240.96,
+    298.56
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Name : Numaligarh refinery Limited"
+  },
+  {
+   "bbox": [
+    81.84,
+    300.0,
+    391.92,
+    312.24
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "H.No/Floor : Na          Sector/Ward : Na          LandMark : Na"
+  },
+  {
+   "bbox": [
+    83.04,
+    314.16,
+    391.92,
+    327.36
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "City/Village: Na District : Na State : Na"
+  },
+  {
+   "bbox": [
+    82.32,
+    327.12,
+    174.72,
+    338.88
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "Phone : 96******28"
+  },
+  {
+   "bbox": [
+    82.08,
+    358.08,
+    150.24,
+    369.84
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "Purpose : POA"
+  },
+  {
+   "bbox": [
+    108.24,
+    408.0,
+    511.68,
+    418.56
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "The authenticity of this document can be verified by scanning this QrCode Through smart phone or on the website https://egrashry.nic.in"
+  },
+  {
+   "bbox": [
+    261.84,
+    449.04,
+    358.8,
+    460.32
+   ],
+   "id": "p020",
+   "label": "paragraph_title",
+   "order": 20,
+   "text": "POWER OF ATTORNEY"
+  },
+  {
+   "bbox": [
+    69.12,
+    470.16,
+    551.04,
+    535.2
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "KNOW ALL MEN BY THESE PRESENTS THAT I, Abhishek Maheshwari, Senior Vice-President of Bharti Airtel Limited, a company incorporated under The Companies Act, 1956 and having its registered office at Airtel Center, Plot No. 16, Udyog Vihar, Phase IV, Gurugram – 122015, Haryana (hereinafter referred to as “The Company”) hereby nominate, constitute and appoint Vipanchy Das, Sr. Manager – Govt. Business of the company, as its true and lawful Attorney (hereinafter referred to as “The Attorney) to do, execute and perform, for and on behalf of the Company, all or any of the following acts, deeds, matters and things namely:"
+  },
+  {
+   "bbox": [
+    86.88,
+    543.84,
+    546.72,
+    567.84
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "1. To sign all the Documents related to the  $ \\underline{\\text{GEM/2026/B/7541016 dated 14.05.2026}} $ and also for fulfilling pre bid and post bid related activities for the aforementioned tender of Numaligarh Refinery Limited"
+  },
+  {
+   "bbox": [
+    86.4,
+    574.56,
+    550.8,
+    632.88
+   ],
+   "id": "p023",
+   "label": "text",
+   "order": 23,
+   "text": "2. The Attorney by virtue of these presents shall have the power for the purpose(s) mentioned in this in this Power of Attorney to sign, make, negotiate, execute and do on behalf and in the name of the Company all contracts, agreements, deeds, transfers, assignments, instruments and other things, whatsoever, and shall also have the power to renew, vary and discharge all such contracts and agreements and do all things for obtaining a renewal variation and discharge thereof."
+  },
+  {
+   "bbox": [
+    69.12,
+    650.4,
+    549.6,
+    683.76
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "AND the company does hereby agree that all acts, deeds and things lawfully done by my said Attorney shall be construed as acts, deeds and things done by me and I understand to ratify and confirm all whatsoever that my said Attorney has done from the date of assuming charge and shall lawfully do or cause to be done for me by virtue of the power hereby given.\nThis Power of Attorney is valid for One year from the date of signature."
+  },
+  {
+   "bbox": [
+    69.6,
+    692.64,
+    344.64,
+    704.64
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": ""
+  },
+  {
+   "bbox": [
+    201.12,
+    88.32,
+    232.56,
+    126.48
+   ],
+   "id": "p026",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    390.24,
+    88.56,
+    421.2,
+    126.48
+   ],
+   "id": "p027",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    234.96,
+    142.08,
+    319.92,
+    178.8
+   ],
+   "id": "p028",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    399.84,
+    242.4,
+    444.24,
+    287.04
+   ],
+   "id": "p029",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    446.16,
+    701.28,
+    512.16,
+    747.84
+   ],
+   "id": "p030",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    284.88,
+    743.52,
+    336.48,
+    755.76
+   ],
+   "id": "p031",
+   "label": "number",
+   "order": null,
+   "text": "i Page 1 of 2"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "0236c5681a289021e80a79bda806ead493aefd82a07f581948c7259a15d42165",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    79.68,
+    102.96,
+    120.0,
+    113.76
+   ],
+   "label": "text",
+   "score": 0.674
+  },
+  {
+   "bbox": [
+    201.12,
+    88.32,
+    232.56,
+    126.48
+   ],
+   "label": "image",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    236.64,
+    96.72,
+    385.68,
+    124.8
+   ],
+   "label": "paragraph_title",
+   "score": 0.737
+  },
+  {
+   "bbox": [
+    390.24,
+    88.56,
+    421.2,
+    126.48
+   ],
+   "label": "image",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    446.64,
+    107.52,
+    522.0,
+    119.28
+   ],
+   "label": "text",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    83.28,
+    146.88,
+    216.72,
+    159.6
+   ],
+   "label": "text",
+   "score": 0.74
+  },
+  {
+   "bbox": [
+    82.08,
+    146.16,
+    216.0,
+    176.4
+   ],
+   "label": "text",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    83.28,
+    162.96,
+    200.64,
+    175.68
+   ],
+   "label": "text",
+   "score": 0.733
+  },
+  {
+   "bbox": [
+    234.96,
+    142.08,
+    319.92,
+    178.8
+   ],
+   "label": "image",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    244.08,
+    182.4,
+    362.4,
+    195.36
+   ],
+   "label": "paragraph_title",
+   "score": 0.509
+  },
+  {
+   "bbox": [
+    390.48,
+    145.92,
+    487.68,
+    159.84
+   ],
+   "label": "text",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    391.92,
+    162.96,
+    426.48,
+    173.52
+   ],
+   "label": "text",
+   "score": 0.363
+  },
+  {
+   "bbox": [
+    391.68,
+    161.76,
+    480.96,
+    173.76
+   ],
+   "label": "text",
+   "score": 0.75
+  },
+  {
+   "bbox": [
+    391.44,
+    176.4,
+    424.8,
+    184.8
+   ],
+   "label": "text",
+   "score": 0.721
+  },
+  {
+   "bbox": [
+    81.12,
+    197.28,
+    210.24,
+    209.04
+   ],
+   "label": "text",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    81.6,
+    211.68,
+    150.48,
+    222.96
+   ],
+   "label": "text",
+   "score": 0.422
+  },
+  {
+   "bbox": [
+    81.6,
+    210.72,
+    391.68,
+    223.44
+   ],
+   "label": "text",
+   "score": 0.449
+  },
+  {
+   "bbox": [
+    81.12,
+    210.96,
+    270.72,
+    223.2
+   ],
+   "label": "text",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    198.0,
+    212.16,
+    270.24,
+    222.72
+   ],
+   "label": "text",
+   "score": 0.383
+  },
+  {
+   "bbox": [
+    328.8,
+    211.68,
+    392.16,
+    222.48
+   ],
+   "label": "text",
+   "score": 0.73
+  },
+  {
+   "bbox": [
+    82.08,
+    224.88,
+    175.68,
+    237.12
+   ],
+   "label": "text",
+   "score": 0.445
+  },
+  {
+   "bbox": [
+    81.36,
+    224.88,
+    291.84,
+    236.4
+   ],
+   "label": "text",
+   "score": 0.426
+  },
+  {
+   "bbox": [
+    212.4,
+    225.12,
+    292.32,
+    235.92
+   ],
+   "label": "text",
+   "score": 0.515
+  },
+  {
+   "bbox": [
+    340.32,
+    225.12,
+    412.8,
+    235.92
+   ],
+   "label": "text",
+   "score": 0.762
+  },
+  {
+   "bbox": [
+    234.48,
+    269.76,
+    368.4,
+    282.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    399.84,
+    242.4,
+    444.24,
+    287.04
+   ],
+   "label": "image",
+   "score": 0.975
+  },
+  {
+   "bbox": [
+    81.84,
+    286.8,
+    240.96,
+    298.56
+   ],
+   "label": "text",
+   "score": 0.791
+  },
+  {
+   "bbox": [
+    82.08,
+    300.48,
+    148.56,
+    312.24
+   ],
+   "label": "text",
+   "score": 0.321
+  },
+  {
+   "bbox": [
+    81.84,
+    300.0,
+    391.92,
+    312.24
+   ],
+   "label": "text",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    81.6,
+    299.76,
+    270.48,
+    312.48
+   ],
+   "label": "text",
+   "score": 0.461
+  },
+  {
+   "bbox": [
+    328.32,
+    300.72,
+    391.2,
+    312.0
+   ],
+   "label": "text",
+   "score": 0.467
+  },
+  {
+   "bbox": [
+    82.56,
+    313.68,
+    151.68,
+    325.68
+   ],
+   "label": "text",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    81.84,
+    314.16,
+    266.88,
+    326.88
+   ],
+   "label": "text",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    83.04,
+    314.16,
+    391.92,
+    327.36
+   ],
+   "label": "text",
+   "score": 0.376
+  },
+  {
+   "bbox": [
+    212.16,
+    314.88,
+    265.92,
+    325.92
+   ],
+   "label": "text",
+   "score": 0.406
+  },
+  {
+   "bbox": [
+    339.6,
+    314.64,
+    391.44,
+    325.68
+   ],
+   "label": "text",
+   "score": 0.512
+  },
+  {
+   "bbox": [
+    82.32,
+    327.12,
+    174.72,
+    338.88
+   ],
+   "label": "text",
+   "score": 0.636
+  },
+  {
+   "bbox": [
+    82.08,
+    358.08,
+    150.24,
+    369.84
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    108.24,
+    408.0,
+    511.68,
+    418.56
+   ],
+   "label": "text",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    261.84,
+    449.04,
+    358.8,
+    460.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    69.12,
+    470.16,
+    551.04,
+    535.2
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    86.88,
+    543.84,
+    546.72,
+    567.84
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    86.4,
+    574.56,
+    550.8,
+    632.88
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    69.12,
+    650.4,
+    549.6,
+    683.76
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    69.6,
+    692.64,
+    344.64,
+    704.64
+   ],
+   "label": "text",
+   "score": 0.962
+  },
+  {
+   "bbox": [
+    284.88,
+    743.52,
+    336.48,
+    755.76
+   ],
+   "label": "number",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    446.16,
+    701.28,
+    512.16,
+    747.84
+   ],
+   "label": "footer_image",
+   "score": 0.842
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 1,
+ "page_id": "c5fbca510b61714a-p0001",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "Non Judicial\nIndian-Non Judicial Stamp\nHaryana Government\nDate : 04/06/2026\nCertificate No. G0D2026F2023\nGRN No. 152831590\nSeller / First Party Detail\nStamp Duty Paid : ₹ 101\n(Rs. Only)\nPenalty : ₹ 0\n(R. Zoro Ony.)\nName: Bharti Airtel Limited\nH.No/Floor : Na Sector/Ward : Na LandMark : Na\nCity/Village : Gurugram                      District : Gurugram\nState : Haryana\n\nBuyer / Second Party Detail\nName : Numaligarh refinery Limited\nH.No/Floor : Na          Sector/Ward : Na          LandMark : Na\nCity/Village: Na District : Na State : Na\nPhone : 96******28\nPurpose : POA\nThe authenticity of this document can be verified by scanning this QrCode Through smart phone or on the website https://egrashry.nic.in\nPOWER OF ATTORNEY\nKNOW ALL MEN BY THESE PRESENTS THAT I, Abhishek Maheshwari, Senior Vice-President of Bharti Airtel Limited, a company incorporated under The Companies Act, 1956 and having its registered office at Airtel Center, Plot No. 16, Udyog Vihar, Phase IV, Gurugram – 122015, Haryana (hereinafter referred to as “The Company”) hereby nominate, constitute and appoint Vipanchy Das, Sr. Manager – Govt. Business of the company, as its true and lawful Attorney (hereinafter referred to as “The Attorney) to do, execute and perform, for and on behalf of the Company, all or any of the following acts, deeds, matters and things namely:\n1. To sign all the Documents related to the  $ \\underline{\\text{GEM/2026/B/7541016 dated 14.05.2026}} $ and also for fulfilling pre bid and post bid related activities for the aforementioned tender of Numaligarh Refinery Limited\n2. The Attorney by virtue of these presents shall have the power for the purpose(s) mentioned in this in this Power of Attorney to sign, make, negotiate, execute and do on behalf and in the name of the Company all contracts, agreements, deeds, transfers, assignments, instruments and other things, whatsoever, and shall also have the power to renew, vary and discharge all such contracts and agreements and do all things for obtaining a renewal variation and discharge thereof.\nAND the company does hereby agree that all acts, deeds and things lawfully done by my said Attorney shall be construed as acts, deeds and things done by me and I understand to ratify and confirm all whatsoever that my said Attorney has done from the date of assuming charge and shall lawfully do or cause to be done for me by virtue of the power hereby given.\nThis Power of Attorney is valid for One year from the date of signature.\n\n\n\n\n\n\ni Page 1 of 2"
+}

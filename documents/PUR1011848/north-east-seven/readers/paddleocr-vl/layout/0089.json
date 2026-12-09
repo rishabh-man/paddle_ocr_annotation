@@ -1,0 +1,388 @@
+{
+ "answer_key": "1cb920313291910aa83c158d48ec791870f9b1e819869d8a8fdc0c71b449bbbc",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    32.87,
+    484.3,
+    249.78,
+    497.98
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "SIGNATURE OF AUTHORISED SIGNATORY:"
+  },
+  {
+   "bbox": [
+    336.4,
+    464.38,
+    468.85,
+    478.54
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "North East Seven Sisters Const. Co"
+  },
+  {
+   "bbox": [
+    378.63,
+    476.38,
+    425.18,
+    492.7
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "(2)"
+  },
+  {
+   "bbox": [
+    281.93,
+    487.9,
+    445.58,
+    501.82
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Authorised Signatory"
+  },
+  {
+   "bbox": [
+    33.59,
+    516.7,
+    462.61,
+    532.54
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "NAME OF AUTHORISED SIGNATORY WITH DESIGNATION: Naitik Borgohain, Partner"
+  },
+  {
+   "bbox": [
+    32.63,
+    549.34,
+    494.52,
+    567.1
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "NAME OF BIDDING FIRM / COMPANY/AGENCY: M/S North East Seven Sisters Construction Co."
+  },
+  {
+   "bbox": [
+    32.63,
+    587.5,
+    274.02,
+    602.86
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "COMPANY SEAL :"
+  },
+  {
+   "bbox": [
+    33.59,
+    618.94,
+    272.34,
+    636.22
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "DATE : 17-06-2026"
+  },
+  {
+   "bbox": [
+    40.79,
+    35.52,
+    559.79,
+    451.9
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "R | POLICIES IN WEBSITE: I have read the following documents available on the NRL website (links of which are given below) and hereby confirm my understanding and acceptance of the same. • Links: Holiday Listing Policy (w.e.f. 26.05.2025) nrl.co.in > Tenders > Download Manuals > Holiday Listing Policy (w.e.f. 26.05.2025) • Links: General Conditions of Contracts w.e.f. 09.09.2024 nrl.co.in > Tenders > Download Manuals > General Conditions of Contracts w.e.f. 09.09.2024 • Links: Contractors’ Performance Evaluation Procedure w.e.f. 01.08.2021 nrl.co.in > Tenders > Download Manuals > Contractors’ Performance Evaluation Procedure • Links: Circular of Wages for Contract Workmen w.e.f 01.01.2024 for the Refinery nrl.co.in > Tenders > Download Manuals > Circular of Wages for Contract Workmen w.e.f. 01.01.2024 for the Refinery | Noted & Confirmed\nS | Bid Security Declaration (for EMD exempted bidders): Bidders must submit a Bid Security Declaration as per format enclosed as Annexure-14.1 on Bidder’s Letterhead in lieu of Earnest Money Deposit (EMD). This declaration must be submitted by only those bidders WHO ARE ELIGIBLE for any exemption from EMD that may be applicable (as per stated policy). | Noted & Confirmed\nT | PRICE BID UNDERTAKING: 1. I have submitted the Priced Bid for the above mentioned work and related activities as envisaged in the Bid document. 2. I have thoroughly examined and understood all the terms and conditions as contained in the Bid document and agree to abide by them. 3. I offer to work at the rates indicated in the price Bid, inclusive of all applicable taxes except GST. | Confirmed & Submitted\nU | All other terms and conditions shall be as per NRL's 'General Condition of Contracts'. | Noted & Confirmed"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "398168297b43f05b74e51779ec0e91ca889a71d94e8e3443b1bf609ae67cc770",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    40.79,
+    35.52,
+    559.79,
+    451.9
+   ],
+   "label": "table",
+   "score": 0.996
+  },
+  {
+   "bbox": [
+    32.87,
+    484.3,
+    249.78,
+    497.98
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    336.4,
+    464.38,
+    468.85,
+    478.54
+   ],
+   "label": "text",
+   "score": 0.865
+  },
+  {
+   "bbox": [
+    378.63,
+    476.38,
+    425.18,
+    492.7
+   ],
+   "label": "text",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    281.93,
+    487.9,
+    445.58,
+    501.82
+   ],
+   "label": "text",
+   "score": 0.706
+  },
+  {
+   "bbox": [
+    365.91,
+    489.58,
+    444.14,
+    501.34
+   ],
+   "label": "text",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    33.59,
+    516.7,
+    462.61,
+    532.54
+   ],
+   "label": "text",
+   "score": 0.907
+  },
+  {
+   "bbox": [
+    343.84,
+    515.02,
+    462.37,
+    529.9
+   ],
+   "label": "text",
+   "score": 0.401
+  },
+  {
+   "bbox": [
+    33.35,
+    553.18,
+    266.1,
+    567.34
+   ],
+   "label": "text",
+   "score": 0.566
+  },
+  {
+   "bbox": [
+    32.63,
+    549.34,
+    494.52,
+    567.1
+   ],
+   "label": "text",
+   "score": 0.678
+  },
+  {
+   "bbox": [
+    282.17,
+    548.62,
+    494.76,
+    563.74
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    33.35,
+    587.98,
+    118.77,
+    601.66
+   ],
+   "label": "text",
+   "score": 0.37
+  },
+  {
+   "bbox": [
+    32.63,
+    587.5,
+    274.02,
+    602.86
+   ],
+   "label": "text",
+   "score": 0.635
+  },
+  {
+   "bbox": [
+    33.59,
+    623.5,
+    66.22,
+    636.22
+   ],
+   "label": "text",
+   "score": 0.431
+  },
+  {
+   "bbox": [
+    33.59,
+    618.94,
+    272.34,
+    636.22
+   ],
+   "label": "text",
+   "score": 0.652
+  },
+  {
+   "bbox": [
+    217.87,
+    618.46,
+    271.86,
+    631.9
+   ],
+   "label": "text",
+   "score": 0.452
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 89,
+ "page_id": "0c73f69a697c5f2a-p0089",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    40.79,
+    35.52,
+    559.79,
+    451.9
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>R</td><td>POLICIES IN WEBSITE: I have read the following documents available on the NRL website (links of which are given below) and hereby confirm my understanding and acceptance of the same.\n• Links: Holiday Listing Policy (w.e.f. 26.05.2025)\nnrl.co.in &gt; Tenders &gt; Download Manuals &gt; Holiday Listing Policy (w.e.f. 26.05.2025)\n• Links: General Conditions of Contracts w.e.f. 09.09.2024\nnrl.co.in &gt; Tenders &gt; Download Manuals &gt; General Conditions of Contracts w.e.f. 09.09.2024\n• Links: Contractors’ Performance Evaluation Procedure w.e.f. 01.08.2021\nnrl.co.in &gt; Tenders &gt; Download Manuals &gt; Contractors’ Performance Evaluation Procedure\n• Links: Circular of Wages for Contract Workmen w.e.f 01.01.2024 for the Refinery\nnrl.co.in &gt; Tenders &gt; Download Manuals &gt; Circular of Wages for Contract Workmen w.e.f. 01.01.2024 for the Refinery</td><td>Noted &amp; Confirmed</td></tr><tr><td>S</td><td>Bid Security Declaration (for EMD exempted bidders):\nBidders must submit a Bid Security Declaration as per format enclosed as Annexure-14.1 on Bidder’s Letterhead in lieu of Earnest Money Deposit (EMD). This declaration must be submitted by only those bidders WHO ARE ELIGIBLE for any exemption from EMD that may be applicable (as per stated policy).</td><td>Noted &amp; Confirmed</td></tr><tr><td>T</td><td>PRICE BID UNDERTAKING:\n1. I have submitted the Priced Bid for the above mentioned work and related activities as envisaged in the Bid document.\n2. I have thoroughly examined and understood all the terms and conditions as contained in the Bid document and agree to abide by them.\n3. I offer to work at the rates indicated in the price Bid, inclusive of all applicable taxes except GST.</td><td>Confirmed &amp;\nSubmitted</td></tr><tr><td>U</td><td>All other terms and conditions shall be as per NRL&#x27;s &#x27;General Condition of Contracts&#x27;.</td><td>Noted &amp; Confirmed</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "R"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "POLICIES IN WEBSITE: I have read the following documents available on the NRL website (links of which are given below) and hereby confirm my understanding and acceptance of the same. • Links: Holiday Listing Policy (w.e.f. 26.05.2025) nrl.co.in > Tenders > Download Manuals > Holiday Listing Policy (w.e.f. 26.05.2025) • Links: General Conditions of Contracts w.e.f. 09.09.2024 nrl.co.in > Tenders > Download Manuals > General Conditions of Contracts w.e.f. 09.09.2024 • Links: Contractors’ Performance Evaluation Procedure w.e.f. 01.08.2021 nrl.co.in > Tenders > Download Manuals > Contractors’ Performance Evaluation Procedure • Links: Circular of Wages for Contract Workmen w.e.f 01.01.2024 for the Refinery nrl.co.in > Tenders > Download Manuals > Circular of Wages for Contract Workmen w.e.f. 01.01.2024 for the Refinery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bid Security Declaration (for EMD exempted bidders): Bidders must submit a Bid Security Declaration as per format enclosed as Annexure-14.1 on Bidder’s Letterhead in lieu of Earnest Money Deposit (EMD). This declaration must be submitted by only those bidders WHO ARE ELIGIBLE for any exemption from EMD that may be applicable (as per stated policy)."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PRICE BID UNDERTAKING: 1. I have submitted the Priced Bid for the above mentioned work and related activities as envisaged in the Bid document. 2. I have thoroughly examined and understood all the terms and conditions as contained in the Bid document and agree to abide by them. 3. I offer to work at the rates indicated in the price Bid, inclusive of all applicable taxes except GST."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Confirmed & Submitted"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "U"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "All other terms and conditions shall be as per NRL's 'General Condition of Contracts'."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & Confirmed"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "SIGNATURE OF AUTHORISED SIGNATORY:\nNorth East Seven Sisters Const. Co\n(2)\nAuthorised Signatory\nNAME OF AUTHORISED SIGNATORY WITH DESIGNATION: Naitik Borgohain, Partner\nNAME OF BIDDING FIRM / COMPANY/AGENCY: M/S North East Seven Sisters Construction Co.\nCOMPANY SEAL :\nDATE : 17-06-2026\nR | POLICIES IN WEBSITE: I have read the following documents available on the NRL website (links of which are given below) and hereby confirm my understanding and acceptance of the same. • Links: Holiday Listing Policy (w.e.f. 26.05.2025) nrl.co.in > Tenders > Download Manuals > Holiday Listing Policy (w.e.f. 26.05.2025) • Links: General Conditions of Contracts w.e.f. 09.09.2024 nrl.co.in > Tenders > Download Manuals > General Conditions of Contracts w.e.f. 09.09.2024 • Links: Contractors’ Performance Evaluation Procedure w.e.f. 01.08.2021 nrl.co.in > Tenders > Download Manuals > Contractors’ Performance Evaluation Procedure • Links: Circular of Wages for Contract Workmen w.e.f 01.01.2024 for the Refinery nrl.co.in > Tenders > Download Manuals > Circular of Wages for Contract Workmen w.e.f. 01.01.2024 for the Refinery | Noted & Confirmed\nS | Bid Security Declaration (for EMD exempted bidders): Bidders must submit a Bid Security Declaration as per format enclosed as Annexure-14.1 on Bidder’s Letterhead in lieu of Earnest Money Deposit (EMD). This declaration must be submitted by only those bidders WHO ARE ELIGIBLE for any exemption from EMD that may be applicable (as per stated policy). | Noted & Confirmed\nT | PRICE BID UNDERTAKING: 1. I have submitted the Priced Bid for the above mentioned work and related activities as envisaged in the Bid document. 2. I have thoroughly examined and understood all the terms and conditions as contained in the Bid document and agree to abide by them. 3. I offer to work at the rates indicated in the price Bid, inclusive of all applicable taxes except GST. | Confirmed & Submitted\nU | All other terms and conditions shall be as per NRL's 'General Condition of Contracts'. | Noted & Confirmed"
+}

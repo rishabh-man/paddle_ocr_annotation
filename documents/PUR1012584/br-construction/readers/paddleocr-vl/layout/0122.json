@@ -1,0 +1,1003 @@
+{
+ "answer_key": "c286080e3955e929aa7b28faf28660e1c9d68e1f3811616cafffb2172ca28343",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    198.48,
+    74.88,
+    289.2,
+    110.16
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "M/S B.R. CONSTRUCTION\nP.O. BOKAKHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    127.68,
+    119.52,
+    357.6,
+    132.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "TRADING ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH 2022"
+  },
+  {
+   "bbox": [
+    47.28,
+    590.88,
+    106.8,
+    604.8
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Place : Golaghat"
+  },
+  {
+   "bbox": [
+    47.04,
+    602.64,
+    115.44,
+    617.76
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Dated : 16-09-2022"
+  },
+  {
+   "bbox": [
+    47.28,
+    611.52,
+    155.04,
+    630.96
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "UDIN :22094610ASTNBD3111"
+  },
+  {
+   "bbox": [
+    277.44,
+    564.96,
+    429.84,
+    584.16
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Signed in terms of attached report on even date"
+  },
+  {
+   "bbox": [
+    356.64,
+    581.76,
+    427.44,
+    626.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "IVAAR & ASSOCIATES\nChartered Accountants\nFrom R. A. de C. G. de\nBrithand\nC. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C."
+  },
+  {
+   "bbox": [
+    56.88,
+    679.2,
+    162.24,
+    724.32
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "M/S B.R. CONSTRUCTION\nGarnay Aقل\nPARTNER"
+  },
+  {
+   "bbox": [
+    250.32,
+    644.64,
+    391.68,
+    690.24
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "ATTESTED ☒ 06/9/2024"
+  },
+  {
+   "bbox": [
+    286.8,
+    666.48,
+    460.32,
+    734.64
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "RAJ PRAKHAN\nNOTARY PUBLIC, Bokakha\nRegd. No: BKT-01\nScanned with CamScanner"
+  },
+  {
+   "bbox": [
+    19.68,
+    29.28,
+    34.32,
+    49.92
+   ],
+   "id": "p011",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    45.6,
+    38.16,
+    173.28,
+    62.64
+   ],
+   "id": "p012",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & ASSOCIATES\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    345.6,
+    43.2,
+    434.4,
+    65.28
+   ],
+   "id": "p013",
+   "label": "header",
+   "order": null,
+   "text": "G. F. Road, Bengenakhowa Golaghat. Ph no. 283136"
+  },
+  {
+   "bbox": [
+    206.16,
+    143.76,
+    285.6,
+    152.88
+   ],
+   "id": "p014",
+   "label": "figure_title",
+   "order": null,
+   "text": "CONTRACT ACCOUNT"
+  },
+  {
+   "bbox": [
+    46.32,
+    148.08,
+    438.0,
+    247.68
+   ],
+   "id": "p015",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Works-in-Progress | 1,15,54,850.00 | By Receipts from Contract | 3,77,65,184.59\nTo Materials | 2,87,51,956.51 | - Works Contract\nTo Labour Wages & Salary | 1,10,28,580.06 | By Work in Progress | 1,74,56,500.00\nTo Gross Profit | 38,86,298.02\nTOTAL : | 5,52,21,684.59 | TOTAL : | 5,52,21,684.59"
+  },
+  {
+   "bbox": [
+    118.08,
+    267.12,
+    371.76,
+    280.32
+   ],
+   "id": "p016",
+   "label": "figure_title",
+   "order": null,
+   "text": "PROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2021"
+  },
+  {
+   "bbox": [
+    46.56,
+    276.72,
+    446.64,
+    583.44
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "PARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Audit Fee | 25,000.00 | By Gross Profit from Trading A/c | 38,86,298.02\nTo Bank Charges | 2,658.79\nTo EPF | 9,13,843.00 | By Sweep & FD Interest Receipt BY Rounded Off | 3,86,593.23\nTo Accounting Charges | 36,000.00 | 106.94\nTo Depriciation | 1,00,303.00 | \nTo Electric Expenses | 5,103.00 | \nTo Fuel & Diesel | 1,37,565.00 | \nTo GST Late Fees | 16,950.00 | \nTo GST Interest | 63,633.00 | \nTo Insurance Exp | 67,934.33 | \nTo Interest on TDS | 65,318.00 | \nTo Labour Welfare | 1,65,046.00 | \nTo Printing & Stationery | 1,093.11 | \nTo Office Rent | 43,407.00 | \nTo Repairing & Maintenance | 38,519.15 | \nTo Site Expenses | 20,610.00 | \nTo TDS Late Fees | 58,000.00 | \nTo Telephone Bill | 15,603.00 | \nTo Travelling Exp. | 39,829.00 | \nTo Tool Gate Expenses | 1,528.32 | \nTo Net Profit | 24,55,054.49 | \nTOTAL : | 42,72,998.19 | TOTAL : | 42,72,998.19"
+  },
+  {
+   "bbox": [
+    203.28,
+    597.12,
+    284.4,
+    636.24
+   ],
+   "id": "p018",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "2deca1807954dab22ab51ed25a1805364da764b1f12a3410c4361d192f91d2a9",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    19.68,
+    29.28,
+    34.32,
+    49.92
+   ],
+   "label": "header_image",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    45.6,
+    38.16,
+    173.28,
+    62.64
+   ],
+   "label": "header",
+   "score": 0.969
+  },
+  {
+   "bbox": [
+    345.6,
+    43.2,
+    434.4,
+    65.28
+   ],
+   "label": "header",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    198.48,
+    74.88,
+    289.2,
+    110.16
+   ],
+   "label": "paragraph_title",
+   "score": 0.531
+  },
+  {
+   "bbox": [
+    127.68,
+    119.52,
+    357.6,
+    132.0
+   ],
+   "label": "text",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    206.16,
+    143.76,
+    285.6,
+    152.88
+   ],
+   "label": "figure_title",
+   "score": 0.734
+  },
+  {
+   "bbox": [
+    46.32,
+    148.08,
+    438.0,
+    247.68
+   ],
+   "label": "table",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    118.08,
+    267.12,
+    371.76,
+    280.32
+   ],
+   "label": "figure_title",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    46.56,
+    276.72,
+    446.64,
+    583.44
+   ],
+   "label": "table",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    47.28,
+    590.88,
+    106.8,
+    604.8
+   ],
+   "label": "text",
+   "score": 0.935
+  },
+  {
+   "bbox": [
+    47.04,
+    602.64,
+    115.44,
+    617.76
+   ],
+   "label": "text",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    47.28,
+    611.52,
+    155.04,
+    630.96
+   ],
+   "label": "text",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    277.44,
+    564.96,
+    429.84,
+    584.16
+   ],
+   "label": "text",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    203.28,
+    597.12,
+    284.4,
+    636.24
+   ],
+   "label": "image",
+   "score": 0.844
+  },
+  {
+   "bbox": [
+    356.64,
+    581.76,
+    427.44,
+    626.4
+   ],
+   "label": "text",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    61.2,
+    680.64,
+    158.88,
+    695.04
+   ],
+   "label": "text",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    56.88,
+    679.2,
+    162.24,
+    724.32
+   ],
+   "label": "text",
+   "score": 0.866
+  },
+  {
+   "bbox": [
+    250.32,
+    644.64,
+    391.68,
+    690.24
+   ],
+   "label": "text",
+   "score": 0.812
+  },
+  {
+   "bbox": [
+    323.52,
+    645.6,
+    391.92,
+    682.08
+   ],
+   "label": "text",
+   "score": 0.38
+  },
+  {
+   "bbox": [
+    286.8,
+    666.48,
+    460.32,
+    734.64
+   ],
+   "label": "text",
+   "score": 0.921
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 122,
+ "page_id": "8da967d430e3c03d-p0122",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    46.32,
+    148.08,
+    438.0,
+    247.68
+   ],
+   "block": "p015",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Works-in-Progress</td><td>1,15,54,850.00</td><td>By Receipts from Contract</td><td rowspan=\"2\">3,77,65,184.59</td></tr><tr><td>To Materials</td><td>2,87,51,956.51</td><td>- Works Contract</td></tr><tr><td>To Labour Wages &amp; Salary</td><td>1,10,28,580.06</td><td rowspan=\"2\">By Work in Progress</td><td rowspan=\"2\">1,74,56,500.00</td></tr><tr><td>To Gross Profit</td><td>38,86,298.02</td></tr><tr><td>TOTAL :</td><td>5,52,21,684.59</td><td>TOTAL :</td><td>5,52,21,684.59</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Works-in-Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,15,54,850.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "By Receipts from Contract"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "3,77,65,184.59"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Materials"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,87,51,956.51"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "- Works Contract"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Labour Wages & Salary"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,10,28,580.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "By Work in Progress"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "1,74,56,500.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Gross Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38,86,298.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,52,21,684.59"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,52,21,684.59"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    46.56,
+    276.72,
+    446.64,
+    583.44
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>PARTICULARS</td><td>AMOUNT(Rs.)</td><td>PARTICULARS</td><td>AMOUNT(Rs.)</td></tr><tr><td>To Audit Fee</td><td>25,000.00</td><td rowspan=\"2\">By Gross Profit from Trading A/c</td><td rowspan=\"2\">38,86,298.02</td></tr><tr><td>To Bank Charges</td><td>2,658.79</td></tr><tr><td>To EPF</td><td>9,13,843.00</td><td rowspan=\"19\">By Sweep &amp; FD Interest Receipt BY Rounded Off</td><td>3,86,593.23</td></tr><tr><td>To Accounting Charges</td><td>36,000.00</td><td>106.94</td></tr><tr><td>To Depriciation</td><td>1,00,303.00</td><td></td></tr><tr><td>To Electric Expenses</td><td>5,103.00</td><td></td></tr><tr><td>To Fuel &amp; Diesel</td><td>1,37,565.00</td><td></td></tr><tr><td>To GST Late Fees</td><td>16,950.00</td><td></td></tr><tr><td>To GST Interest</td><td>63,633.00</td><td></td></tr><tr><td>To Insurance Exp</td><td>67,934.33</td><td></td></tr><tr><td>To Interest on TDS</td><td>65,318.00</td><td></td></tr><tr><td>To Labour Welfare</td><td>1,65,046.00</td><td></td></tr><tr><td>To Printing &amp; Stationery</td><td>1,093.11</td><td></td></tr><tr><td>To Office Rent</td><td>43,407.00</td><td></td></tr><tr><td>To Repairing &amp; Maintenance</td><td>38,519.15</td><td></td></tr><tr><td>To Site Expenses</td><td>20,610.00</td><td></td></tr><tr><td>To TDS Late Fees</td><td>58,000.00</td><td></td></tr><tr><td>To Telephone Bill</td><td>15,603.00</td><td></td></tr><tr><td>To Travelling Exp.</td><td>39,829.00</td><td></td></tr><tr><td>To Tool Gate Expenses</td><td>1,528.32</td><td></td></tr><tr><td>To Net Profit</td><td>24,55,054.49</td><td></td></tr><tr><td>TOTAL :</td><td>42,72,998.19</td><td>TOTAL :</td><td>42,72,998.19</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTICULARS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT(Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Audit Fee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "By Gross Profit from Trading A/c"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "38,86,298.02"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Bank Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2,658.79"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To EPF"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9,13,843.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 19,
+      "text": "By Sweep & FD Interest Receipt BY Rounded Off"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,86,593.23"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Accounting Charges"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "36,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "106.94"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Depriciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,00,303.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Electric Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,103.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Fuel & Diesel"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,37,565.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To GST Late Fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,950.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To GST Interest"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "63,633.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Insurance Exp"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "67,934.33"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Interest on TDS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "65,318.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Labour Welfare"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,65,046.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Printing & Stationery"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,093.11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Office Rent"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "43,407.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Repairing & Maintenance"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "38,519.15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Site Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,610.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To TDS Late Fees"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "58,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Telephone Bill"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15,603.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Travelling Exp."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "39,829.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Tool Gate Expenses"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1,528.32"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "To Net Profit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24,55,054.49"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,72,998.19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "42,72,998.19"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "M/S B.R. CONSTRUCTION\nP.O. BOKAKHAT\nGOLAGHAT :: ASSAM\nTRADING ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH 2022\nPlace : Golaghat\nDated : 16-09-2022\nUDIN :22094610ASTNBD3111\nSigned in terms of attached report on even date\nIVAAR & ASSOCIATES\nChartered Accountants\nFrom R. A. de C. G. de\nBrithand\nC. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C. C.\nM/S B.R. CONSTRUCTION\nGarnay Aقل\nPARTNER\nATTESTED ☒ 06/9/2024\nRAJ PRAKHAN\nNOTARY PUBLIC, Bokakha\nRegd. No: BKT-01\nScanned with CamScanner\n\nP V A R & ASSOCIATES\nChartered Accountants\nG. F. Road, Bengenakhowa Golaghat. Ph no. 283136\nCONTRACT ACCOUNT\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Works-in-Progress | 1,15,54,850.00 | By Receipts from Contract | 3,77,65,184.59\nTo Materials | 2,87,51,956.51 | - Works Contract\nTo Labour Wages & Salary | 1,10,28,580.06 | By Work in Progress | 1,74,56,500.00\nTo Gross Profit | 38,86,298.02\nTOTAL : | 5,52,21,684.59 | TOTAL : | 5,52,21,684.59\nPROFIT & LOSS ACCOUNT FOR THE YEAR ENDED ON 31ST MARCH'2021\nPARTICULARS | AMOUNT(Rs.) | PARTICULARS | AMOUNT(Rs.)\nTo Audit Fee | 25,000.00 | By Gross Profit from Trading A/c | 38,86,298.02\nTo Bank Charges | 2,658.79\nTo EPF | 9,13,843.00 | By Sweep & FD Interest Receipt BY Rounded Off | 3,86,593.23\nTo Accounting Charges | 36,000.00 | 106.94\nTo Depriciation | 1,00,303.00 | \nTo Electric Expenses | 5,103.00 | \nTo Fuel & Diesel | 1,37,565.00 | \nTo GST Late Fees | 16,950.00 | \nTo GST Interest | 63,633.00 | \nTo Insurance Exp | 67,934.33 | \nTo Interest on TDS | 65,318.00 | \nTo Labour Welfare | 1,65,046.00 | \nTo Printing & Stationery | 1,093.11 | \nTo Office Rent | 43,407.00 | \nTo Repairing & Maintenance | 38,519.15 | \nTo Site Expenses | 20,610.00 | \nTo TDS Late Fees | 58,000.00 | \nTo Telephone Bill | 15,603.00 | \nTo Travelling Exp. | 39,829.00 | \nTo Tool Gate Expenses | 1,528.32 | \nTo Net Profit | 24,55,054.49 | \nTOTAL : | 42,72,998.19 | TOTAL : | 42,72,998.19\n"
+}

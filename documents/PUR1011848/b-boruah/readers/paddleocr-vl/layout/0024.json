@@ -1,0 +1,447 @@
+{
+ "answer_key": "bf72bb6ed3ac867d9546ba8a9d84de5fae7e8456c60178c11aca01fa090842bc",
+ "backend": "mlx",
+ "bid_id": "b-boruah",
+ "blocks": [
+  {
+   "bbox": [
+    38.63,
+    156.71,
+    215.95,
+    168.95
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Our Reference: Tender No. PUR1011848"
+  },
+  {
+   "bbox": [
+    487.33,
+    156.71,
+    563.15,
+    168.47
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Date: 10-06-2026"
+  },
+  {
+   "bbox": [
+    34.55,
+    171.11,
+    559.55,
+    197.03
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Tender document for the job:- Piping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)"
+  },
+  {
+   "bbox": [
+    34.31,
+    206.15,
+    543.23,
+    242.87
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Subject job is a works contract and is not covered under the Public Procurement policy for MSE and 'Start Up' bidders, including relaxation pertaining to 'average annual turnover' and 'past experience', are not applicable in this tender.\nDear Sirs,"
+  },
+  {
+   "bbox": [
+    34.07,
+    251.99,
+    554.27,
+    277.19
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Online offers in Two Part Bid is invited from competent and experienced domestic (Indian) bidders by Numaligarh Refinery Ltd. for the job as detailed below:"
+  },
+  {
+   "bbox": [
+    228.91,
+    36.0,
+    365.43,
+    47.52
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "NOTICE INVITING TENDER"
+  },
+  {
+   "bbox": [
+    36.71,
+    59.52,
+    572.27,
+    145.19
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "Contact Persons for this tender:\nFor Commercial Related Matters: | For Technical Related Matters:\nName: Designation: E-mail ID: Mobile Number: | Dipu Kumar Bhatta Manager (Commercial) dipu.bhatta@nrl.co.in 9435150677 | Name: Designation: E-mail ID: Mobile Number: | Devraj Sonowal SR. OFFICER (MECHANICAL) devraj.sonowal@nrl.co.in 6002934070"
+  },
+  {
+   "bbox": [
+    39.59,
+    296.15,
+    571.31,
+    795.33
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": "1. | Earnest Money Deposit | Rs. 89,000.00 (Rupees Eighty-Nine Thousand only) The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD.\n2. | Contract Period | 12 Months from the date of site handover. Contract Validity: 12 Months from date of PO/WO\n3. | Place of submission of Bid | Online in the e-tender portal i.e., http://eprocure.gov.in/eprocure/app Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered.\n4(a) | Online Bid & EMD Submission: | Before 11.00 AM of 23.06.2026 | Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice.\n4(b) | Bid Opening date & time | After 11.00 AM of 24.06.2026\n5 | Bidder queries, if any / Site Visit: | Latest by 16.06.2026 Queries raised after the above date may not be entertained by NRL.\nCLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Contract, Scope of Work, Technical Specifications and Drawings which have been compiled with all reasonable care, it is the Bidder’s responsibility to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, discrepancy, ambiguity, error or omission is observed, Bidder may request information/ clarification of the Bidding Document in writing through E-mail so as to reach office of NRL not later than 07 days prior to the last date for submission of bids mentioned above. (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR)."
+  },
+  {
+   "bbox": [
+    350.8,
+    791.01,
+    478.69,
+    836.13
+   ],
+   "id": "p009",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "8426775bcedad096cfe1674bcd530c4ff207400983e61395935adb3cf6a06966",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    228.91,
+    36.0,
+    365.43,
+    47.52
+   ],
+   "label": "header",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    234.42,
+    62.88,
+    374.31,
+    73.92
+   ],
+   "label": "figure_title",
+   "score": 0.578
+  },
+  {
+   "bbox": [
+    36.71,
+    59.52,
+    572.27,
+    145.19
+   ],
+   "label": "table",
+   "score": 0.961
+  },
+  {
+   "bbox": [
+    38.63,
+    156.71,
+    215.95,
+    168.95
+   ],
+   "label": "text",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    487.33,
+    156.71,
+    563.15,
+    168.47
+   ],
+   "label": "text",
+   "score": 0.831
+  },
+  {
+   "bbox": [
+    34.55,
+    171.11,
+    559.55,
+    197.03
+   ],
+   "label": "text",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    34.31,
+    206.15,
+    543.23,
+    242.87
+   ],
+   "label": "text",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    34.07,
+    251.99,
+    554.27,
+    277.19
+   ],
+   "label": "text",
+   "score": 0.948
+  },
+  {
+   "bbox": [
+    39.59,
+    296.15,
+    571.31,
+    795.33
+   ],
+   "label": "table",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    350.8,
+    791.97,
+    476.29,
+    810.93
+   ],
+   "label": "footer",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    350.8,
+    791.01,
+    478.69,
+    836.13
+   ],
+   "label": "footer_image",
+   "score": 0.704
+  },
+  {
+   "bbox": [
+    404.06,
+    797.01,
+    478.69,
+    835.17
+   ],
+   "label": "footer_image",
+   "score": 0.356
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 24,
+ "page_id": "ce8bcfc7c4a76e97-p0024",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    36.71,
+    59.52,
+    572.27,
+    145.19
+   ],
+   "block": "p007",
+   "html": "<table><tr><td colspan=\"4\">Contact Persons for this tender:</td></tr><tr><td colspan=\"2\">For Commercial Related Matters:</td><td colspan=\"2\">For Technical Related Matters:</td></tr><tr><td>Name: Designation: E-mail ID: Mobile Number:</td><td>Dipu Kumar Bhatta Manager (Commercial) dipu.bhatta@nrl.co.in 9435150677</td><td>Name: Designation: E-mail ID: Mobile Number:</td><td>Devraj Sonowal SR. OFFICER (MECHANICAL) devraj.sonowal@nrl.co.in 6002934070</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Contact Persons for this tender:"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "For Commercial Related Matters:"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "For Technical Related Matters:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name: Designation: E-mail ID: Mobile Number:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dipu Kumar Bhatta Manager (Commercial) dipu.bhatta@nrl.co.in 9435150677"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name: Designation: E-mail ID: Mobile Number:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Devraj Sonowal SR. OFFICER (MECHANICAL) devraj.sonowal@nrl.co.in 6002934070"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    39.59,
+    296.15,
+    571.31,
+    795.33
+   ],
+   "block": "p008",
+   "html": "<table><tr><td>1.</td><td>Earnest Money Deposit</td><td colspan=\"2\">Rs. 89,000.00 (Rupees Eighty-Nine Thousand only) The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD.</td></tr><tr><td>2.</td><td>Contract Period</td><td colspan=\"2\">12 Months from the date of site handover. Contract Validity: 12 Months from date of PO/WO</td></tr><tr><td>3.</td><td>Place of submission of Bid</td><td colspan=\"2\">Online in the e-tender portal i.e., http://eprocure.gov.in/eprocure/app Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered.</td></tr><tr><td>4(a)</td><td>Online Bid &amp; EMD Submission:</td><td>Before 11.00 AM of 23.06.2026</td><td rowspan=\"2\">Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice.</td></tr><tr><td>4(b)</td><td>Bid Opening date &amp; time</td><td>After 11.00 AM of 24.06.2026</td></tr><tr><td rowspan=\"2\">5</td><td>Bidder queries, if any / Site Visit:</td><td colspan=\"2\">Latest by 16.06.2026 Queries raised after the above date may not be entertained by NRL.</td></tr><tr><td colspan=\"3\">CLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Contract, Scope of Work, Technical Specifications and Drawings which have been compiled with all reasonable care, it is the Bidder’s responsibility to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, discrepancy, ambiguity, error or omission is observed, Bidder may request information/ clarification of the Bidding Document in writing through E-mail so as to reach office of NRL not later than 07 days prior to the last date for submission of bids mentioned above. (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR).</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Earnest Money Deposit"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Rs. 89,000.00 (Rupees Eighty-Nine Thousand only) The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract Period"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "12 Months from the date of site handover. Contract Validity: 12 Months from date of PO/WO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Place of submission of Bid"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Online in the e-tender portal i.e., http://eprocure.gov.in/eprocure/app Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4(a)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Online Bid & EMD Submission:"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Before 11.00 AM of 23.06.2026"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4(b)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bid Opening date & time"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "After 11.00 AM of 24.06.2026"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder queries, if any / Site Visit:"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Latest by 16.06.2026 Queries raised after the above date may not be entertained by NRL."
+     }
+    ],
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "CLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Contract, Scope of Work, Technical Specifications and Drawings which have been compiled with all reasonable care, it is the Bidder’s responsibility to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, discrepancy, ambiguity, error or omission is observed, Bidder may request information/ clarification of the Bidding Document in writing through E-mail so as to reach office of NRL not later than 07 days prior to the last date for submission of bids mentioned above. (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR)."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Our Reference: Tender No. PUR1011848\nDate: 10-06-2026\nTender document for the job:- Piping and other ancillary work of EBMS blending system in Numaligarh Refinery Marketing Terminal (NRMT)\nSubject job is a works contract and is not covered under the Public Procurement policy for MSE and 'Start Up' bidders, including relaxation pertaining to 'average annual turnover' and 'past experience', are not applicable in this tender.\nDear Sirs,\nOnline offers in Two Part Bid is invited from competent and experienced domestic (Indian) bidders by Numaligarh Refinery Ltd. for the job as detailed below:\nNOTICE INVITING TENDER\nContact Persons for this tender:\nFor Commercial Related Matters: | For Technical Related Matters:\nName: Designation: E-mail ID: Mobile Number: | Dipu Kumar Bhatta Manager (Commercial) dipu.bhatta@nrl.co.in 9435150677 | Name: Designation: E-mail ID: Mobile Number: | Devraj Sonowal SR. OFFICER (MECHANICAL) devraj.sonowal@nrl.co.in 6002934070\n1. | Earnest Money Deposit | Rs. 89,000.00 (Rupees Eighty-Nine Thousand only) The EMD must be submitted online on the portal of IndusInd bank (instructions at Annexure 14 below) and its receipt must be uploaded along with the offer. If the EMD is not received along with the offer, the offer shall not be accepted. However, MSE bidders are exempted from submission of EMD. MSE bidders are required to upload a valid MSE registration certificate (as explained in Annexure 3), instead of the EMD deposit receipt, with the bid. Start-ups, as recognized by the Department for Promotion of Industry and Internal Trade (DPIIT) are also exempted from submission of EMD. Valid start-up certification in lieu of the EMD deposit receipt should be uploaded with the bid. In addition, such exempted bidders must submit a Bid Security Declaration as per format enclosed as Annexure 14.1 on Bidder’s Letterhead in lieu of EMD.\n2. | Contract Period | 12 Months from the date of site handover. Contract Validity: 12 Months from date of PO/WO\n3. | Place of submission of Bid | Online in the e-tender portal i.e., http://eprocure.gov.in/eprocure/app Bids received by any other way of Post, Courier, Fax, Telex or Telegram or Email or in open condition etc. shall not be considered.\n4(a) | Online Bid & EMD Submission: | Before 11.00 AM of 23.06.2026 | Please also keep a track of the tender portal / NRL website for any subsequent corrigendum / extension notice.\n4(b) | Bid Opening date & time | After 11.00 AM of 24.06.2026\n5 | Bidder queries, if any / Site Visit: | Latest by 16.06.2026 Queries raised after the above date may not be entertained by NRL.\nCLARIFICATION OF BIDDING DOCUMENT 1. Although the details presented in this Bidding document `consisting of Conditions of Contract, Scope of Work, Technical Specifications and Drawings which have been compiled with all reasonable care, it is the Bidder’s responsibility to ensure that the information provided is adequate and clearly understood. 2. Clarification on bidding conditions: a) Bidder shall examine the Bidding document thoroughly in all respect and if any conflict, discrepancy, ambiguity, error or omission is observed, Bidder may request information/ clarification of the Bidding Document in writing through E-mail so as to reach office of NRL not later than 07 days prior to the last date for submission of bids mentioned above. (b) Where there is disqualification of bidder on non-meeting techno-commercial requirement, bidder may submit any representation within 48 hours from the date of uploading technical recommendation (TR).\n"
+}

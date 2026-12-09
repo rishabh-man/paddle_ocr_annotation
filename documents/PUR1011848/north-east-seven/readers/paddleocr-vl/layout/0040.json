@@ -1,0 +1,411 @@
+{
+ "answer_key": "2ec4f8466fdf08636cb6551db92e4cebf2a65d65a7ff3b40233853de74516db6",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    35.52,
+    287.74,
+    129.36,
+    317.25
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "Thanking You"
+  },
+  {
+   "bbox": [
+    36.0,
+    319.17,
+    142.56,
+    350.13
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Yours faithfully,\nFor Numaligarh Refinery Limited"
+  },
+  {
+   "bbox": [
+    35.76,
+    350.37,
+    249.12,
+    390.45
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": ""
+  },
+  {
+   "bbox": [
+    46.08,
+    383.97,
+    137.28,
+    409.65
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Validity unknown"
+  },
+  {
+   "bbox": [
+    49.2,
+    401.01,
+    310.08,
+    442.76
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Digitally signed by PRANAB JYOTI SARMA"
+  },
+  {
+   "bbox": [
+    49.44,
+    415.17,
+    234.0,
+    448.28
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Date: 2017.05.22 17:58:10"
+  },
+  {
+   "bbox": [
+    37.92,
+    429.81,
+    271.92,
+    470.36
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "For General Manager (Commercial)"
+  },
+  {
+   "bbox": [
+    612.96,
+    36.96,
+    680.4,
+    73.91
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "Page\n16 OF 19"
+  },
+  {
+   "bbox": [
+    471.12,
+    63.59,
+    717.84,
+    126.71
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "WO number/date\n4300050485-SAR/22.05.2017"
+  },
+  {
+   "bbox": [
+    31.44,
+    81.11,
+    719.52,
+    322.29
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "Item No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n |  |  |  |  | \nTotal Value( Exc. Taxes ) : (INR) | 8,986,873.00\nTotal Amount (in words): EIGHTY NINE LAC EIGHTY SIX THOUSAND EIGHT HUNDRED SEVENTY THREE only"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 4167,
+  "sha256": "b5681008878b6e1a392d863bff656505104c16df043f416a572f775c6f843d4a",
+  "variant": "original",
+  "width_px": 3300
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    614.88,
+    36.96,
+    644.4,
+    54.0
+   ],
+   "label": "header",
+   "score": 0.305
+  },
+  {
+   "bbox": [
+    612.96,
+    36.96,
+    680.4,
+    73.91
+   ],
+   "label": "header",
+   "score": 0.745
+  },
+  {
+   "bbox": [
+    471.12,
+    63.59,
+    717.84,
+    126.71
+   ],
+   "label": "table",
+   "score": 0.674
+  },
+  {
+   "bbox": [
+    29.28,
+    83.99,
+    717.84,
+    194.86
+   ],
+   "label": "table",
+   "score": 0.444
+  },
+  {
+   "bbox": [
+    31.44,
+    81.11,
+    719.52,
+    322.29
+   ],
+   "label": "table",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    32.88,
+    207.82,
+    717.84,
+    319.65
+   ],
+   "label": "text",
+   "score": 0.389
+  },
+  {
+   "bbox": [
+    35.52,
+    287.74,
+    129.36,
+    317.25
+   ],
+   "label": "paragraph_title",
+   "score": 0.934
+  },
+  {
+   "bbox": [
+    36.0,
+    319.17,
+    142.56,
+    350.13
+   ],
+   "label": "text",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    35.76,
+    350.37,
+    249.12,
+    390.45
+   ],
+   "label": "text",
+   "score": 0.918
+  },
+  {
+   "bbox": [
+    46.08,
+    383.97,
+    137.28,
+    409.65
+   ],
+   "label": "text",
+   "score": 0.881
+  },
+  {
+   "bbox": [
+    49.2,
+    401.01,
+    310.08,
+    442.76
+   ],
+   "label": "text",
+   "score": 0.843
+  },
+  {
+   "bbox": [
+    49.44,
+    415.17,
+    234.0,
+    448.28
+   ],
+   "label": "text",
+   "score": 0.842
+  },
+  {
+   "bbox": [
+    37.92,
+    429.81,
+    271.92,
+    470.36
+   ],
+   "label": "text",
+   "score": 0.897
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 40,
+ "page_id": "0c73f69a697c5f2a-p0040",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    471.12,
+    63.59,
+    717.84,
+    126.71
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>WO number/date</td></tr><tr><td>4300050485-SAR/22.05.2017</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "WO number/date"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300050485-SAR/22.05.2017"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    31.44,
+    81.11,
+    719.52,
+    322.29
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>Item No.</td><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit</td><td>Total value</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"5\">Total Value( Exc. Taxes ) : (INR)</td><td>8,986,873.00</td></tr><tr><td colspan=\"6\">Total Amount (in words): EIGHTY NINE LAC EIGHTY SIX THOUSAND EIGHT HUNDRED SEVENTY THREE only</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 5,
+      "rowspan": 1,
+      "text": "Total Value( Exc. Taxes ) : (INR)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8,986,873.00"
+     }
+    ],
+    [
+     {
+      "colspan": 6,
+      "rowspan": 1,
+      "text": "Total Amount (in words): EIGHTY NINE LAC EIGHTY SIX THOUSAND EIGHT HUNDRED SEVENTY THREE only"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "Thanking You\nYours faithfully,\nFor Numaligarh Refinery Limited\n\nValidity unknown\nDigitally signed by PRANAB JYOTI SARMA\nDate: 2017.05.22 17:58:10\nFor General Manager (Commercial)\nPage\n16 OF 19\nWO number/date\n4300050485-SAR/22.05.2017\nItem No. | Service Code Description | Order qty. | Unit | Price per unit | Total value\n |  |  |  |  | \nTotal Value( Exc. Taxes ) : (INR) | 8,986,873.00\nTotal Amount (in words): EIGHTY NINE LAC EIGHTY SIX THOUSAND EIGHT HUNDRED SEVENTY THREE only"
+}

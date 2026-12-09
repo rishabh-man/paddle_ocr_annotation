@@ -1,0 +1,756 @@
+{
+ "answer_key": "24ab492018236076949f89d5e1120db9146c5af11953c87e42d0a225490f7e25",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    71.04,
+    57.36,
+    438.96,
+    724.08
+   ],
+   "id": "p001",
+   "label": "table",
+   "order": null,
+   "text": "SL NO | NAME OF CLIENT | JOB NAME | ORDER NO./DATE | ORDER VALUE (Rs.) | EXECUTED VALUE (Rs.) | DATE OF COMMENCEMENT | ACTUAL DATE OF COMPLETION | REMARKS\n1 | Balmer Lawrie & Co. Ltd. Consultant : EIL | Supply & Installation of Electrical System for Numaligarh Despatch Terminal of M/S Oil India Ltd. | ETS/205/05/24A/448/23.04.2007 | 6699229.30 | 9248630.00 | 23.04.07 | 25.05.08 | Job Value & Time has been extended by the requirement of Owner.\n2 | Numaligarh Refinery Ltd | Electrical Maintenance Contract for Buildings at NRL Township | CRPO/005977/MPS/23.12.04 Amended w.o. 430000220 / 26.06.07 | 1064476.29 | 1313973.85 | 26.12.04 | 25.04.06 | Job Value & Time has been extended by the requirement of Client.\n3 | Numaligarh Refinery Ltd | Cable Trench for additional 24 C-Type Quarters. | 4300007531-ACB/02.05.07 | 248140.68 | 234848.90 | 04.05.07 | 23.05.07 | Job has been completed within the time.\n4 | Numaligarh Refinery Ltd | External electrification works for 24 additional 'C' Type Qtrs. at NRL Township (1578) | 4300006207-ACB/09.01.07 | 2294705.00 | 2294705.00 | 09.01.07 | 09.07.07 | Final Bill has been under process. Completion Certificate has not issued.\n5 | Numaligarh Refinery Ltd | Sub-Station and Spur Line installation in Retail Outlets of Numaligarh Refinery Ltd. | 4300003687-ASA/29.05.06 | 4718400.00 | 52% job has been Executed | 29.05.06 | 29.05.07 | 52% job has been Executed. Final bill has been under process. Completion Certificate not issued.\n6 | Numaligarh Refinery Ltd | External electrification for 24 additional 'C' Type Qtrs. at NRL Township (1080) | 4300000733/12.09.05 | 1498166.56 | 1498166.56 | 12.09.05 | 12.03.06 | Job has been completed within schedule time.\n7 | Numaligarh Refinery Ltd | Miscellaneous Electrical work for CPF for MSP | RPO/004118/JBS/12.06.03 Amended w.o. 4300000499 / 31.07.05 | 1480160.25 | 1442953.00 | 27.06.03 | 12.06.06 | Time has been extended by the requirement of Client.\n8 | Larsen & toubro Ltd. Consultant : TOYO | Electrical works at Numaligarh Refinery Ltd. | LTECCD/KKRO/E&I/RS/NRL-SC/001/05.07.05 | NILL | 3500000.00 | 05.07.05 | 31.10.05 | Executed Value Approximate Rs.3500000.00\n9 | Numaligarh Refinery Ltd | Additional Lighting Works at NRMT | CRPO/005588/MPS/20.09.04 | 882068.60 | 837390.40 | 20.09.04 | 03.01.05 | Time has been extended due to Site had not Clearance."
+  },
+  {
+   "bbox": [
+    29.52,
+    339.36,
+    44.16,
+    425.04
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "PAST EXPERIENCE"
+  },
+  {
+   "bbox": [
+    445.2,
+    396.24,
+    521.04,
+    519.12
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "ATTESTED\nG01912\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC. Bokakhal\nRegd. No: BKT-01\nRnakkhal, Dist. Golaghat (Assarn"
+  },
+  {
+   "bbox": [
+    33.84,
+    536.64,
+    50.16,
+    725.04
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "NAME OF CONTRACTOR : M/S B.R.CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    496.56,
+    585.12,
+    504.72,
+    593.76
+   ],
+   "id": "p005",
+   "label": "number",
+   "order": null,
+   "text": "52"
+  },
+  {
+   "bbox": [
+    466.32,
+    615.84,
+    509.04,
+    713.52
+   ],
+   "id": "p006",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    15.36,
+    699.12,
+    46.32,
+    751.44
+   ],
+   "id": "p007",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "d1aab349c2701d38f7de692b605994a114546e19ede37c18cbaac8d35eaee3b3",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    15.36,
+    699.12,
+    46.32,
+    751.44
+   ],
+   "label": "header_image",
+   "score": 0.465
+  },
+  {
+   "bbox": [
+    33.84,
+    536.64,
+    50.16,
+    725.04
+   ],
+   "label": "header",
+   "score": 0.782
+  },
+  {
+   "bbox": [
+    29.52,
+    339.36,
+    44.16,
+    425.04
+   ],
+   "label": "header",
+   "score": 0.62
+  },
+  {
+   "bbox": [
+    71.04,
+    57.36,
+    438.96,
+    724.08
+   ],
+   "label": "table",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    467.28,
+    618.0,
+    477.12,
+    711.36
+   ],
+   "label": "footer",
+   "score": 0.417
+  },
+  {
+   "bbox": [
+    466.32,
+    615.84,
+    509.04,
+    713.52
+   ],
+   "label": "footer_image",
+   "score": 0.597
+  },
+  {
+   "bbox": [
+    494.16,
+    617.04,
+    503.52,
+    653.76
+   ],
+   "label": "footer",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    496.56,
+    585.12,
+    504.72,
+    593.76
+   ],
+   "label": "number",
+   "score": 0.476
+  },
+  {
+   "bbox": [
+    443.04,
+    425.28,
+    461.76,
+    498.96
+   ],
+   "label": "text",
+   "score": 0.482
+  },
+  {
+   "bbox": [
+    445.2,
+    396.24,
+    521.04,
+    519.12
+   ],
+   "label": "footer",
+   "score": 0.478
+  },
+  {
+   "bbox": [
+    460.56,
+    412.32,
+    473.28,
+    480.24
+   ],
+   "label": "text",
+   "score": 0.436
+  },
+  {
+   "bbox": [
+    472.32,
+    406.8,
+    484.8,
+    504.24
+   ],
+   "label": "footer",
+   "score": 0.429
+  },
+  {
+   "bbox": [
+    484.08,
+    400.56,
+    496.56,
+    509.04
+   ],
+   "label": "text",
+   "score": 0.307
+  },
+  {
+   "bbox": [
+    496.32,
+    420.72,
+    507.84,
+    488.88
+   ],
+   "label": "footer",
+   "score": 0.406
+  },
+  {
+   "bbox": [
+    507.6,
+    393.36,
+    520.32,
+    520.08
+   ],
+   "label": "footer",
+   "score": 0.435
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 86,
+ "page_id": "8da967d430e3c03d-p0086",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    71.04,
+    57.36,
+    438.96,
+    724.08
+   ],
+   "block": "p001",
+   "html": "<table><tr><td>SL NO</td><td>NAME OF CLIENT</td><td>JOB NAME</td><td>ORDER NO./DATE</td><td>ORDER VALUE (Rs.)</td><td>EXECUTED VALUE (Rs.)</td><td>DATE OF COMMENCEMENT</td><td>ACTUAL DATE OF COMPLETION</td><td>REMARKS</td></tr><tr><td>1</td><td>Balmer Lawrie &amp; Co. Ltd. Consultant : EIL</td><td>Supply &amp; Installation of Electrical System for Numaligarh Despatch Terminal of M/S Oil India Ltd.</td><td>ETS/205/05/24A/448/23.04.2007</td><td>6699229.30</td><td>9248630.00</td><td>23.04.07</td><td>25.05.08</td><td>Job Value &amp; Time has been extended by the requirement of Owner.</td></tr><tr><td>2</td><td>Numaligarh Refinery Ltd</td><td>Electrical Maintenance Contract for Buildings at NRL Township</td><td>CRPO/005977/MPS/23.12.04 Amended w.o. 430000220 / 26.06.07</td><td>1064476.29</td><td>1313973.85</td><td>26.12.04</td><td>25.04.06</td><td>Job Value &amp; Time has been extended by the requirement of Client.</td></tr><tr><td>3</td><td>Numaligarh Refinery Ltd</td><td>Cable Trench for additional 24 C-Type Quarters.</td><td>4300007531-ACB/02.05.07</td><td>248140.68</td><td>234848.90</td><td>04.05.07</td><td>23.05.07</td><td>Job has been completed within the time.</td></tr><tr><td>4</td><td>Numaligarh Refinery Ltd</td><td>External electrification works for 24 additional &#x27;C&#x27; Type Qtrs. at NRL Township (1578)</td><td>4300006207-ACB/09.01.07</td><td>2294705.00</td><td>2294705.00</td><td>09.01.07</td><td>09.07.07</td><td>Final Bill has been under process. Completion Certificate has not issued.</td></tr><tr><td>5</td><td>Numaligarh Refinery Ltd</td><td>Sub-Station and Spur Line installation in Retail Outlets of Numaligarh Refinery Ltd.</td><td>4300003687-ASA/29.05.06</td><td>4718400.00</td><td>52% job has been Executed</td><td>29.05.06</td><td>29.05.07</td><td>52% job has been Executed. Final bill has been under process. Completion Certificate not issued.</td></tr><tr><td>6</td><td>Numaligarh Refinery Ltd</td><td>External electrification for 24 additional &#x27;C&#x27; Type Qtrs. at NRL Township (1080)</td><td>4300000733/12.09.05</td><td>1498166.56</td><td>1498166.56</td><td>12.09.05</td><td>12.03.06</td><td>Job has been completed within schedule time.</td></tr><tr><td>7</td><td>Numaligarh Refinery Ltd</td><td>Miscellaneous Electrical work for CPF for MSP</td><td>RPO/004118/JBS/12.06.03 Amended w.o. 4300000499 / 31.07.05</td><td>1480160.25</td><td>1442953.00</td><td>27.06.03</td><td>12.06.06</td><td>Time has been extended by the requirement of Client.</td></tr><tr><td>8</td><td>Larsen &amp; toubro Ltd. Consultant : TOYO</td><td>Electrical works at Numaligarh Refinery Ltd.</td><td>LTECCD/KKRO/E&amp;I/RS/NRL-SC/001/05.07.05</td><td>NILL</td><td>3500000.00</td><td>05.07.05</td><td>31.10.05</td><td>Executed Value Approximate Rs.3500000.00</td></tr><tr><td>9</td><td>Numaligarh Refinery Ltd</td><td>Additional Lighting Works at NRMT</td><td>CRPO/005588/MPS/20.09.04</td><td>882068.60</td><td>837390.40</td><td>20.09.04</td><td>03.01.05</td><td>Time has been extended due to Site had not Clearance.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SL NO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF CLIENT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "JOB NAME"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ORDER NO./DATE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ORDER VALUE (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EXECUTED VALUE (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "DATE OF COMMENCEMENT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ACTUAL DATE OF COMPLETION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "REMARKS"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Balmer Lawrie & Co. Ltd. Consultant : EIL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Supply & Installation of Electrical System for Numaligarh Despatch Terminal of M/S Oil India Ltd."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ETS/205/05/24A/448/23.04.2007"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6699229.30"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9248630.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23.04.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25.05.08"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job Value & Time has been extended by the requirement of Owner."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical Maintenance Contract for Buildings at NRL Township"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CRPO/005977/MPS/23.12.04 Amended w.o. 430000220 / 26.06.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1064476.29"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1313973.85"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "26.12.04"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25.04.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job Value & Time has been extended by the requirement of Client."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cable Trench for additional 24 C-Type Quarters."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300007531-ACB/02.05.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "248140.68"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "234848.90"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "04.05.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23.05.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been completed within the time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "External electrification works for 24 additional 'C' Type Qtrs. at NRL Township (1578)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300006207-ACB/09.01.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2294705.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2294705.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09.01.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "09.07.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Final Bill has been under process. Completion Certificate has not issued."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sub-Station and Spur Line installation in Retail Outlets of Numaligarh Refinery Ltd."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300003687-ASA/29.05.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4718400.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52% job has been Executed"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29.05.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29.05.07"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52% job has been Executed. Final bill has been under process. Completion Certificate not issued."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "6"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "External electrification for 24 additional 'C' Type Qtrs. at NRL Township (1080)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4300000733/12.09.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1498166.56"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1498166.56"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.09.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.03.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job has been completed within schedule time."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Miscellaneous Electrical work for CPF for MSP"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "RPO/004118/JBS/12.06.03 Amended w.o. 4300000499 / 31.07.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1480160.25"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1442953.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "27.06.03"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12.06.06"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Time has been extended by the requirement of Client."
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "8"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Larsen & toubro Ltd. Consultant : TOYO"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Electrical works at Numaligarh Refinery Ltd."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LTECCD/KKRO/E&I/RS/NRL-SC/001/05.07.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NILL"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3500000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "05.07.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31.10.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Executed Value Approximate Rs.3500000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Numaligarh Refinery Ltd"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Additional Lighting Works at NRMT"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CRPO/005588/MPS/20.09.04"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "882068.60"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "837390.40"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20.09.04"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "03.01.05"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Time has been extended due to Site had not Clearance."
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "SL NO | NAME OF CLIENT | JOB NAME | ORDER NO./DATE | ORDER VALUE (Rs.) | EXECUTED VALUE (Rs.) | DATE OF COMMENCEMENT | ACTUAL DATE OF COMPLETION | REMARKS\n1 | Balmer Lawrie & Co. Ltd. Consultant : EIL | Supply & Installation of Electrical System for Numaligarh Despatch Terminal of M/S Oil India Ltd. | ETS/205/05/24A/448/23.04.2007 | 6699229.30 | 9248630.00 | 23.04.07 | 25.05.08 | Job Value & Time has been extended by the requirement of Owner.\n2 | Numaligarh Refinery Ltd | Electrical Maintenance Contract for Buildings at NRL Township | CRPO/005977/MPS/23.12.04 Amended w.o. 430000220 / 26.06.07 | 1064476.29 | 1313973.85 | 26.12.04 | 25.04.06 | Job Value & Time has been extended by the requirement of Client.\n3 | Numaligarh Refinery Ltd | Cable Trench for additional 24 C-Type Quarters. | 4300007531-ACB/02.05.07 | 248140.68 | 234848.90 | 04.05.07 | 23.05.07 | Job has been completed within the time.\n4 | Numaligarh Refinery Ltd | External electrification works for 24 additional 'C' Type Qtrs. at NRL Township (1578) | 4300006207-ACB/09.01.07 | 2294705.00 | 2294705.00 | 09.01.07 | 09.07.07 | Final Bill has been under process. Completion Certificate has not issued.\n5 | Numaligarh Refinery Ltd | Sub-Station and Spur Line installation in Retail Outlets of Numaligarh Refinery Ltd. | 4300003687-ASA/29.05.06 | 4718400.00 | 52% job has been Executed | 29.05.06 | 29.05.07 | 52% job has been Executed. Final bill has been under process. Completion Certificate not issued.\n6 | Numaligarh Refinery Ltd | External electrification for 24 additional 'C' Type Qtrs. at NRL Township (1080) | 4300000733/12.09.05 | 1498166.56 | 1498166.56 | 12.09.05 | 12.03.06 | Job has been completed within schedule time.\n7 | Numaligarh Refinery Ltd | Miscellaneous Electrical work for CPF for MSP | RPO/004118/JBS/12.06.03 Amended w.o. 4300000499 / 31.07.05 | 1480160.25 | 1442953.00 | 27.06.03 | 12.06.06 | Time has been extended by the requirement of Client.\n8 | Larsen & toubro Ltd. Consultant : TOYO | Electrical works at Numaligarh Refinery Ltd. | LTECCD/KKRO/E&I/RS/NRL-SC/001/05.07.05 | NILL | 3500000.00 | 05.07.05 | 31.10.05 | Executed Value Approximate Rs.3500000.00\n9 | Numaligarh Refinery Ltd | Additional Lighting Works at NRMT | CRPO/005588/MPS/20.09.04 | 882068.60 | 837390.40 | 20.09.04 | 03.01.05 | Time has been extended due to Site had not Clearance.\nPAST EXPERIENCE\nATTESTED\nG01912\nRAJ PRAKASH JAISWAL\nNOTARY PUBLIC. Bokakhal\nRegd. No: BKT-01\nRnakkhal, Dist. Golaghat (Assarn\nNAME OF CONTRACTOR : M/S B.R.CONSTRUCTION\n52\n\n"
+}

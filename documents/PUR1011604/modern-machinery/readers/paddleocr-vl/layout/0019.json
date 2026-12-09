@@ -1,0 +1,425 @@
+{
+ "answer_key": "2a7aa1dfb7e1316d0afe1766453ae05290a31c5a4219b89d33d62a69132aa482",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    242.88,
+    104.39,
+    326.4,
+    164.38
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "NUMALIGARH\nREFINERY\nLIMITED"
+  },
+  {
+   "bbox": [
+    202.8,
+    161.98,
+    326.16,
+    172.3
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "A GOVERNMENT OF INDIA ENTERPRISE"
+  },
+  {
+   "bbox": [
+    62.88,
+    176.61,
+    533.76,
+    227.25
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "NRL Invites online bids through GeM Portal in two-part bid (Part-I: Techno-Commercial part & Part-II: Priced part) from eligible bidders as per the Scope of supply mentioned in the tender document. Corrigendum / addendum (if any) shall be published in GeM Portal Only. Bids received by way of post, courier, fax, telegram, or email or in open condition shall not be considered."
+  },
+  {
+   "bbox": [
+    181.92,
+    605.19,
+    417.12,
+    652.47
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Prepared & issued by\nNUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)"
+  },
+  {
+   "bbox": [
+    496.32,
+    39.83,
+    538.8,
+    81.35
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    64.56,
+    79.19,
+    222.48,
+    91.91
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    332.88,
+    106.06,
+    406.08,
+    172.06
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    140.88,
+    110.86,
+    180.24,
+    154.3
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    85.92,
+    236.61,
+    516.96,
+    510.89
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Domestic Competitive Bidding (GeM)\nNRL Tender Ref. No. | PUR1011604\nE-File ref. | PUR-OPRNS-1011604\nJob Name | Purchase of Forged Wheel Keys for Operation Department\nContact Person for the tender | For Commercial Related Matters:To: Bhaskarnil HazarikaDesignation: SR. MANGR(COMMERCIAL)Email: bhaskarnilh@nrl.co.inMob: 7896757020For Technical Related Matters:To: Nayanjyoti SaikiaDesignation: CM(Ops)Email: nayanjyoti.saikia@nrl.co.inMob: 9531001289"
+  },
+  {
+   "bbox": [
+    283.2,
+    566.32,
+    316.56,
+    598.71
+   ],
+   "id": "p010",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    413.52,
+    711.26,
+    490.08,
+    768.85
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    357.6,
+    766.93,
+    556.8,
+    781.57
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    26.16,
+    800.77,
+    64.8,
+    813.0
+   ],
+   "id": "p013",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    435.6,
+    804.37,
+    572.64,
+    816.84
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 1 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "e64cff57adc04f4c62062205e7266d0a66bf8eb37d2f323c98eb3b97076c3813",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    64.56,
+    79.19,
+    222.48,
+    91.91
+   ],
+   "label": "header",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    496.32,
+    39.83,
+    538.8,
+    81.35
+   ],
+   "label": "header_image",
+   "score": 0.979
+  },
+  {
+   "bbox": [
+    140.88,
+    110.86,
+    180.24,
+    154.3
+   ],
+   "label": "image",
+   "score": 0.35
+  },
+  {
+   "bbox": [
+    242.88,
+    104.39,
+    326.4,
+    164.38
+   ],
+   "label": "paragraph_title",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    202.8,
+    161.98,
+    326.16,
+    172.3
+   ],
+   "label": "text",
+   "score": 0.385
+  },
+  {
+   "bbox": [
+    332.88,
+    106.06,
+    406.08,
+    172.06
+   ],
+   "label": "image",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    62.88,
+    176.61,
+    533.76,
+    227.25
+   ],
+   "label": "text",
+   "score": 0.973
+  },
+  {
+   "bbox": [
+    85.92,
+    236.61,
+    516.96,
+    510.89
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    283.2,
+    566.32,
+    316.56,
+    598.71
+   ],
+   "label": "image",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    181.92,
+    605.19,
+    417.12,
+    652.47
+   ],
+   "label": "text",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    413.52,
+    711.26,
+    490.08,
+    768.85
+   ],
+   "label": "image",
+   "score": 0.425
+  },
+  {
+   "bbox": [
+    357.6,
+    766.93,
+    556.8,
+    781.57
+   ],
+   "label": "footer",
+   "score": 0.768
+  },
+  {
+   "bbox": [
+    26.16,
+    800.77,
+    64.8,
+    813.0
+   ],
+   "label": "footer",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    435.6,
+    804.37,
+    572.64,
+    816.84
+   ],
+   "label": "footer",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    519.6,
+    805.09,
+    571.44,
+    817.8
+   ],
+   "label": "number",
+   "score": 0.404
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 19,
+ "page_id": "7605d34cd44d7082-p0019",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    85.92,
+    236.61,
+    516.96,
+    510.89
+   ],
+   "block": "p009",
+   "html": "<table><tr><td colspan=\"2\">Domestic Competitive Bidding (GeM)</td></tr><tr><td>NRL Tender Ref. No.</td><td>PUR1011604</td></tr><tr><td>E-File ref.</td><td>PUR-OPRNS-1011604</td></tr><tr><td>Job Name</td><td>Purchase of Forged Wheel Keys for Operation Department</td></tr><tr><td>Contact Person for the tender</td><td>For Commercial Related Matters:To: Bhaskarnil HazarikaDesignation: SR. MANGR(COMMERCIAL)Email: bhaskarnilh@nrl.co.inMob: 7896757020For Technical Related Matters:To: Nayanjyoti SaikiaDesignation: CM(Ops)Email: nayanjyoti.saikia@nrl.co.inMob: 9531001289</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Domestic Competitive Bidding (GeM)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL Tender Ref. No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PUR1011604"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "E-File ref."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PUR-OPRNS-1011604"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Job Name"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Purchase of Forged Wheel Keys for Operation Department"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person for the tender"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "For Commercial Related Matters:To: Bhaskarnil HazarikaDesignation: SR. MANGR(COMMERCIAL)Email: bhaskarnilh@nrl.co.inMob: 7896757020For Technical Related Matters:To: Nayanjyoti SaikiaDesignation: CM(Ops)Email: nayanjyoti.saikia@nrl.co.inMob: 9531001289"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "NUMALIGARH\nREFINERY\nLIMITED\nA GOVERNMENT OF INDIA ENTERPRISE\nNRL Invites online bids through GeM Portal in two-part bid (Part-I: Techno-Commercial part & Part-II: Priced part) from eligible bidders as per the Scope of supply mentioned in the tender document. Corrigendum / addendum (if any) shall be published in GeM Portal Only. Bids received by way of post, courier, fax, telegram, or email or in open condition shall not be considered.\nPrepared & issued by\nNUMALIGARH REFINERY LIMITED\n(A Govt. of India Enterprise)\n\nNRL Tender Ref. No: PUR1011604\n\n\nDomestic Competitive Bidding (GeM)\nNRL Tender Ref. No. | PUR1011604\nE-File ref. | PUR-OPRNS-1011604\nJob Name | Purchase of Forged Wheel Keys for Operation Department\nContact Person for the tender | For Commercial Related Matters:To: Bhaskarnil HazarikaDesignation: SR. MANGR(COMMERCIAL)Email: bhaskarnilh@nrl.co.inMob: 7896757020For Technical Related Matters:To: Nayanjyoti SaikiaDesignation: CM(Ops)Email: nayanjyoti.saikia@nrl.co.inMob: 9531001289\n\n\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nTender: PUR1011604 Page 1 of 76"
+}

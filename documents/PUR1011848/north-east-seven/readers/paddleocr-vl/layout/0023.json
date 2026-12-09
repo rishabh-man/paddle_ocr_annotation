@@ -1,0 +1,916 @@
+{
+ "answer_key": "1425a1a6f03ba5215b3dbf4587a9ef7a497c8ba5789e99dfd09f384617d5430b",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    1127.0,
+    471.0,
+    2108.0,
+    617.0
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM : KANAIGHAT\nGOLAGHAT :: ASSAM"
+  },
+  {
+   "bbox": [
+    281.0,
+    1821.0,
+    607.0,
+    1919.0
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "H40404.2013"
+  },
+  {
+   "bbox": [
+    728.0,
+    1916.0,
+    1189.0,
+    2374.0
+   ],
+   "id": "p003",
+   "label": "seal",
+   "order": 3,
+   "text": "NORTH FEST SEVEN SISTERS CONST. 00\nTELGRAM"
+  },
+  {
+   "bbox": [
+    1292.0,
+    1850.0,
+    1713.0,
+    2255.0
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "PVARI ASSOCIATES\nGOLAGHAT"
+  },
+  {
+   "bbox": [
+    2263.0,
+    1833.0,
+    2933.0,
+    1880.0
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "As per final Balance Produced before 03."
+  },
+  {
+   "bbox": [
+    2550.0,
+    1924.0,
+    3109.0,
+    2282.0
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "For P. V. A. R & ASSOCIA...\nChartered Accountants\nFirm Rogg. No.: 005223C\nDothan\nU. S. Prichant (Partner)\nM. No. 94610"
+  },
+  {
+   "bbox": [
+    309.0,
+    268.0,
+    902.0,
+    392.0
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "P V A R & Associates\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    2432.0,
+    294.0,
+    2936.0,
+    447.0
+   ],
+   "id": "p008",
+   "label": "header",
+   "order": null,
+   "text": "G F.Roac : Bergenakhowa\nGelaghal Assam\nP5 No. 03774-283136"
+  },
+  {
+   "bbox": [
+    1301.0,
+    650.0,
+    1938.0,
+    695.0
+   ],
+   "id": "p009",
+   "label": "figure_title",
+   "order": null,
+   "text": "BALANCE SHEET AS ON 31-03-2012"
+  },
+  {
+   "bbox": [
+    289.0,
+    686.0,
+    2942.0,
+    1791.0
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "LIABILITIES | SC | AMOUNT (Rs.) | ASSETS | SC | AMOUNT (Rs.)\nPARTNER'S CAPITAL A/C | 1 |  | FIXED ASSETS |  | \nBined Baruch |  | 412,220.00 | Grinding Machine |  | 171,237.00\nNatik Borgohain |  | 285,450.00 | Less : Depreciation |  | 25,586.00\nNandeswar borar |  | 410,520.00 | Tools & Equipment |  | 213,732.00\nCURRENT LIABILITIES & PROVISION |  |  | Less : Depreciation |  | 32,060.00\nCreditors for Service |  |  | Welding Machine |  | 350,063.00\nAccounting Charges Payble |  |  | Less : Depreciation |  | 52,099.00\n |  |  | LOANS & ADVANCES |  | \n |  |  | Security Deposits |  | 382,150.00\n |  |  | TDS |  | 131,209.00\n |  |  | CURRENT ASSETS |  | \n |  |  | Cash & Bank Balances |  | \n |  |  | Axis Drink, Betaghint |  | 5,424.73\n |  |  | Cash in Hand |  | 489,838.27\n |  |  |  |  | \nTOTAL : |  |  | TOTAL : |  | "
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "pixels of the image the server read (3509 x 2480)",
+ "image": {
+  "dpi": 300,
+  "height_px": 2480,
+  "sha256": "4869a79b51dca5638d474c1be1d8081be3c3e63b91987915bac6c4726154dcf1",
+  "variant": "original",
+  "width_px": 3509
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    309.0,
+    268.0,
+    902.0,
+    392.0
+   ],
+   "label": "header",
+   "score": 0.94
+  },
+  {
+   "bbox": [
+    479.0,
+    345.0,
+    896.0,
+    390.0
+   ],
+   "label": "header",
+   "score": 0.338
+  },
+  {
+   "bbox": [
+    2434.0,
+    295.0,
+    2932.0,
+    344.0
+   ],
+   "label": "header",
+   "score": 0.657
+  },
+  {
+   "bbox": [
+    2432.0,
+    294.0,
+    2936.0,
+    447.0
+   ],
+   "label": "header",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    2570.0,
+    355.0,
+    2928.0,
+    396.0
+   ],
+   "label": "header",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    2519.0,
+    400.0,
+    2931.0,
+    445.0
+   ],
+   "label": "header",
+   "score": 0.43
+  },
+  {
+   "bbox": [
+    1127.0,
+    471.0,
+    2108.0,
+    617.0
+   ],
+   "label": "doc_title",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    1301.0,
+    650.0,
+    1938.0,
+    695.0
+   ],
+   "label": "figure_title",
+   "score": 0.545
+  },
+  {
+   "bbox": [
+    289.0,
+    686.0,
+    2942.0,
+    1791.0
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    281.0,
+    1821.0,
+    607.0,
+    1919.0
+   ],
+   "label": "text",
+   "score": 0.827
+  },
+  {
+   "bbox": [
+    287.0,
+    1872.0,
+    594.0,
+    1918.0
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    728.0,
+    1916.0,
+    1189.0,
+    2374.0
+   ],
+   "label": "seal",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    1292.0,
+    1850.0,
+    1713.0,
+    2255.0
+   ],
+   "label": "seal",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    2263.0,
+    1833.0,
+    2933.0,
+    1880.0
+   ],
+   "label": "text",
+   "score": 0.879
+  },
+  {
+   "bbox": [
+    2557.0,
+    1923.0,
+    3049.0,
+    1982.0
+   ],
+   "label": "text",
+   "score": 0.314
+  },
+  {
+   "bbox": [
+    2554.0,
+    1924.0,
+    3109.0,
+    2079.0
+   ],
+   "label": "text",
+   "score": 0.617
+  },
+  {
+   "bbox": [
+    2550.0,
+    1924.0,
+    3109.0,
+    2282.0
+   ],
+   "label": "text",
+   "score": 0.601
+  },
+  {
+   "bbox": [
+    2719.0,
+    2082.0,
+    3023.0,
+    2163.0
+   ],
+   "label": "text",
+   "score": 0.469
+  },
+  {
+   "bbox": [
+    2693.0,
+    2164.0,
+    3088.0,
+    2282.0
+   ],
+   "label": "text",
+   "score": 0.67
+  },
+  {
+   "bbox": [
+    2839.0,
+    2219.0,
+    3082.0,
+    2264.0
+   ],
+   "label": "text",
+   "score": 0.341
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 23,
+ "page_id": "0c73f69a697c5f2a-p0023",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    289.0,
+    686.0,
+    2942.0,
+    1791.0
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>LIABILITIES</td><td>SC</td><td>AMOUNT (Rs.)</td><td>ASSETS</td><td>SC</td><td>AMOUNT (Rs.)</td></tr><tr><td>PARTNER&#x27;S CAPITAL A/C</td><td>1</td><td></td><td>FIXED ASSETS</td><td></td><td></td></tr><tr><td>Bined Baruch</td><td></td><td>412,220.00</td><td>Grinding Machine</td><td></td><td>171,237.00</td></tr><tr><td>Natik Borgohain</td><td></td><td>285,450.00</td><td>Less : Depreciation</td><td></td><td>25,586.00</td></tr><tr><td>Nandeswar borar</td><td></td><td>410,520.00</td><td>Tools &amp; Equipment</td><td></td><td>213,732.00</td></tr><tr><td>CURRENT LIABILITIES &amp; PROVISION</td><td></td><td></td><td>Less : Depreciation</td><td></td><td>32,060.00</td></tr><tr><td>Creditors for Service</td><td></td><td></td><td>Welding Machine</td><td></td><td>350,063.00</td></tr><tr><td>Accounting Charges Payble</td><td></td><td></td><td>Less : Depreciation</td><td></td><td>52,099.00</td></tr><tr><td></td><td></td><td></td><td>LOANS &amp; ADVANCES</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Security Deposits</td><td></td><td>382,150.00</td></tr><tr><td></td><td></td><td></td><td>TDS</td><td></td><td>131,209.00</td></tr><tr><td></td><td></td><td></td><td>CURRENT ASSETS</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Cash &amp; Bank Balances</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>Axis Drink, Betaghint</td><td></td><td>5,424.73</td></tr><tr><td></td><td></td><td></td><td>Cash in Hand</td><td></td><td>489,838.27</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>TOTAL :</td><td></td><td></td><td>TOTAL :</td><td></td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LIABILITIES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT (Rs.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AMOUNT (Rs.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PARTNER'S CAPITAL A/C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIXED ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bined Baruch"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "412,220.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Grinding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "171,237.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Natik Borgohain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "285,450.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less : Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "25,586.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nandeswar borar"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "410,520.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tools & Equipment"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "213,732.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CURRENT LIABILITIES & PROVISION"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less : Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "32,060.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Creditors for Service"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Welding Machine"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "350,063.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Accounting Charges Payble"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Less : Depreciation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52,099.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "LOANS & ADVANCES"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Security Deposits"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "382,150.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TDS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "131,209.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CURRENT ASSETS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash & Bank Balances"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Axis Drink, Betaghint"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "5,424.73"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash in Hand"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "489,838.27"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TOTAL :"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011848",
+ "text": "M/S NORTH EAST SEVEN SISTERS CONSTRUCTION CO.\nTELGARAM : KANAIGHAT\nGOLAGHAT :: ASSAM\nH40404.2013\nNORTH FEST SEVEN SISTERS CONST. 00\nTELGRAM\nPVARI ASSOCIATES\nGOLAGHAT\nAs per final Balance Produced before 03.\nFor P. V. A. R & ASSOCIA...\nChartered Accountants\nFirm Rogg. No.: 005223C\nDothan\nU. S. Prichant (Partner)\nM. No. 94610\nP V A R & Associates\nChartered Accountants\nG F.Roac : Bergenakhowa\nGelaghal Assam\nP5 No. 03774-283136\nBALANCE SHEET AS ON 31-03-2012\nLIABILITIES | SC | AMOUNT (Rs.) | ASSETS | SC | AMOUNT (Rs.)\nPARTNER'S CAPITAL A/C | 1 |  | FIXED ASSETS |  | \nBined Baruch |  | 412,220.00 | Grinding Machine |  | 171,237.00\nNatik Borgohain |  | 285,450.00 | Less : Depreciation |  | 25,586.00\nNandeswar borar |  | 410,520.00 | Tools & Equipment |  | 213,732.00\nCURRENT LIABILITIES & PROVISION |  |  | Less : Depreciation |  | 32,060.00\nCreditors for Service |  |  | Welding Machine |  | 350,063.00\nAccounting Charges Payble |  |  | Less : Depreciation |  | 52,099.00\n |  |  | LOANS & ADVANCES |  | \n |  |  | Security Deposits |  | 382,150.00\n |  |  | TDS |  | 131,209.00\n |  |  | CURRENT ASSETS |  | \n |  |  | Cash & Bank Balances |  | \n |  |  | Axis Drink, Betaghint |  | 5,424.73\n |  |  | Cash in Hand |  | 489,838.27\n |  |  |  |  | \nTOTAL : |  |  | TOTAL : |  | "
+}

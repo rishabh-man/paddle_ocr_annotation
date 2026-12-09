@@ -1,0 +1,340 @@
+{
+ "answer_key": "96ca0a84450a5aba427eba2e924760f288aabb75c9e9f5f1cf4fc1155c3cc976",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    61.92,
+    84.71,
+    311.52,
+    98.63
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "C. AGREED TERMS AND CONDITIONS (ATC)"
+  },
+  {
+   "bbox": [
+    49.92,
+    109.9,
+    526.32,
+    146.14
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "\"Duly filled, signed & stamped copy of this pre-filled \"questionnaire / ATC\" along with required certificates / declarations shall be enclosed with bidder's unpriced bid without any deviations. Submitting incomplete replies may lead to rejection of bidder's quotation\"."
+  },
+  {
+   "bbox": [
+    50.4,
+    155.02,
+    177.36,
+    167.26
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "NRL Tender No: PUR1011604"
+  },
+  {
+   "bbox": [
+    430.08,
+    701.66,
+    505.68,
+    763.57
+   ],
+   "id": "p004",
+   "label": "seal",
+   "order": 4,
+   "text": "CHINERY MARTMOO"
+  },
+  {
+   "bbox": [
+    484.32,
+    22.32,
+    525.84,
+    63.83
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    50.4,
+    63.35,
+    208.56,
+    75.59
+   ],
+   "id": "p006",
+   "label": "header",
+   "order": null,
+   "text": "NRL Tender Ref. No: PUR1011604"
+  },
+  {
+   "bbox": [
+    54.72,
+    177.81,
+    536.16,
+    731.42
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "SN | Terms & Conditions of the tender | Bidder’s compliance\n1 | Submission of Bid:Valid Power of Attorney in the name / details of signatory of bid needs to be furnished with unpriced offer.Power of Attorney to be issued by the bidder in favour of the authorised employee(s), for purpose of signing the documents including bid, all subsequent communications, agreements, documents etc. pertaining to the tender/tender(s) and to act and take any and all decision on behalf of the bidder. Any consequence resulting due to such signing shall be binding on the Bidder. The Power of Attorney shall be issued as per the constitution of the bidder as follows: -a) In case of Proprietorship: by Proprietor.b) In case of Partnership: by all Partners or Managing Partner.c) In case of Limited Liability Partnership: by any bidder’s employee authorized in terms of Deed of LLP.d) In case of Public / Limited Company: Power of Attorney in favour of authorized employee(s) by Board of Directors through Board Resolution or by the designated officer authorized by Board to do so. Such Board Resolution should be duly countersigned by Company Secretary / MD / CMD / CEO.The Power of Attorney should be valid till award of contract / order to successful Bidder. | Noted & confirmed\n2 | Contract performance Security (CPS): ApplicableThe Contract performance security (CPS) shall be 3% of the GeM Contract value (as indicated in e-BG field in the GeM tender) to be submitted by successful bidder within 10 days of GeM Contract placement / award.This shall be submitted in the CPS format or an Insurance Surety Bond (ISB) format attached or through as annexure with this tender or online transfer to the designated bank account of NRL. (Refer Annexures section)CPS should remain valid for a period of 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any).Failure in submission of CPS on the part of the successful bidder may lead to breach of contractual obligations, termination of the award and subsequent holiday listing as per NRL policy, as applicable.For details on submission of CPS, kindly refer Clause 29(A) of attached NRL GPC (General Purchase conditions -2024). | Noted & confirmed\n3 | Warranty Bank Guarantee (WBG): ApplicableThe Warranty Bank Guarantee (WBG) shall be 7% (in addition to CPS) of the GeM Contract value to be submitted by the successful bidder.Warranty Bank Guarantee (in addition to CPS) is required to be submitted in the prescribed format (attached in annexure), in the currency of the contract, valid for 03 (three) months beyond the Guarantee/Warranty period.Further, contractor may at his option submit a Contract Performance Security (CPS) covering also the WBG value (where WBG is applicable), valid for a period | Noted & confirmed"
+  },
+  {
+   "bbox": [
+    347.04,
+    753.01,
+    546.96,
+    766.69
+   ],
+   "id": "p008",
+   "label": "footer",
+   "order": null,
+   "text": "Signed & Sealed by Authorised Signatory of bidder"
+  },
+  {
+   "bbox": [
+    14.16,
+    787.81,
+    53.04,
+    799.09
+   ],
+   "id": "p009",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    425.52,
+    789.25,
+    563.04,
+    801.97
+   ],
+   "id": "p010",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 6 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "53349685378d5aad29d2bc833343b6b23c08be5e517416515b665086512be95a",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    50.4,
+    63.35,
+    208.56,
+    75.59
+   ],
+   "label": "header",
+   "score": 0.959
+  },
+  {
+   "bbox": [
+    484.32,
+    22.32,
+    525.84,
+    63.83
+   ],
+   "label": "header_image",
+   "score": 0.976
+  },
+  {
+   "bbox": [
+    61.92,
+    84.71,
+    311.52,
+    98.63
+   ],
+   "label": "paragraph_title",
+   "score": 0.835
+  },
+  {
+   "bbox": [
+    49.92,
+    109.9,
+    526.32,
+    146.14
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    50.4,
+    155.02,
+    177.36,
+    167.26
+   ],
+   "label": "paragraph_title",
+   "score": 0.631
+  },
+  {
+   "bbox": [
+    54.72,
+    177.81,
+    536.16,
+    731.42
+   ],
+   "label": "table",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    430.08,
+    701.66,
+    505.68,
+    763.57
+   ],
+   "label": "seal",
+   "score": 0.872
+  },
+  {
+   "bbox": [
+    347.04,
+    753.01,
+    546.96,
+    766.69
+   ],
+   "label": "footer",
+   "score": 0.71
+  },
+  {
+   "bbox": [
+    14.16,
+    787.81,
+    53.04,
+    799.09
+   ],
+   "label": "footer",
+   "score": 0.859
+  },
+  {
+   "bbox": [
+    425.52,
+    789.25,
+    563.04,
+    801.97
+   ],
+   "label": "footer",
+   "score": 0.953
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 25,
+ "page_id": "7605d34cd44d7082-p0025",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    54.72,
+    177.81,
+    536.16,
+    731.42
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>SN</td><td>Terms &amp; Conditions of the tender</td><td>Bidder’s compliance</td></tr><tr><td>1</td><td>Submission of Bid:Valid Power of Attorney in the name / details of signatory of bid needs to be furnished with unpriced offer.Power of Attorney to be issued by the bidder in favour of the authorised employee(s), for purpose of signing the documents including bid, all subsequent communications, agreements, documents etc. pertaining to the tender/tender(s) and to act and take any and all decision on behalf of the bidder. Any consequence resulting due to such signing shall be binding on the Bidder. The Power of Attorney shall be issued as per the constitution of the bidder as follows: -a) In case of Proprietorship: by Proprietor.b) In case of Partnership: by all Partners or Managing Partner.c) In case of Limited Liability Partnership: by any bidder’s employee authorized in terms of Deed of LLP.d) In case of Public / Limited Company: Power of Attorney in favour of authorized employee(s) by Board of Directors through Board Resolution or by the designated officer authorized by Board to do so. Such Board Resolution should be duly countersigned by Company Secretary / MD / CMD / CEO.The Power of Attorney should be valid till award of contract / order to successful Bidder.</td><td>Noted &amp; confirmed</td></tr><tr><td>2</td><td>Contract performance Security (CPS): ApplicableThe Contract performance security (CPS) shall be 3% of the GeM Contract value (as indicated in e-BG field in the GeM tender) to be submitted by successful bidder within 10 days of GeM Contract placement / award.This shall be submitted in the CPS format or an Insurance Surety Bond (ISB) format attached or through as annexure with this tender or online transfer to the designated bank account of NRL. (Refer Annexures section)CPS should remain valid for a period of 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any).Failure in submission of CPS on the part of the successful bidder may lead to breach of contractual obligations, termination of the award and subsequent holiday listing as per NRL policy, as applicable.For details on submission of CPS, kindly refer Clause 29(A) of attached NRL GPC (General Purchase conditions -2024).</td><td>Noted &amp; confirmed</td></tr><tr><td>3</td><td>Warranty Bank Guarantee (WBG): ApplicableThe Warranty Bank Guarantee (WBG) shall be 7% (in addition to CPS) of the GeM Contract value to be submitted by the successful bidder.Warranty Bank Guarantee (in addition to CPS) is required to be submitted in the prescribed format (attached in annexure), in the currency of the contract, valid for 03 (three) months beyond the Guarantee/Warranty period.Further, contractor may at his option submit a Contract Performance Security (CPS) covering also the WBG value (where WBG is applicable), valid for a period</td><td>Noted &amp; confirmed</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Terms & Conditions of the tender"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder’s compliance"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Submission of Bid:Valid Power of Attorney in the name / details of signatory of bid needs to be furnished with unpriced offer.Power of Attorney to be issued by the bidder in favour of the authorised employee(s), for purpose of signing the documents including bid, all subsequent communications, agreements, documents etc. pertaining to the tender/tender(s) and to act and take any and all decision on behalf of the bidder. Any consequence resulting due to such signing shall be binding on the Bidder. The Power of Attorney shall be issued as per the constitution of the bidder as follows: -a) In case of Proprietorship: by Proprietor.b) In case of Partnership: by all Partners or Managing Partner.c) In case of Limited Liability Partnership: by any bidder’s employee authorized in terms of Deed of LLP.d) In case of Public / Limited Company: Power of Attorney in favour of authorized employee(s) by Board of Directors through Board Resolution or by the designated officer authorized by Board to do so. Such Board Resolution should be duly countersigned by Company Secretary / MD / CMD / CEO.The Power of Attorney should be valid till award of contract / order to successful Bidder."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contract performance Security (CPS): ApplicableThe Contract performance security (CPS) shall be 3% of the GeM Contract value (as indicated in e-BG field in the GeM tender) to be submitted by successful bidder within 10 days of GeM Contract placement / award.This shall be submitted in the CPS format or an Insurance Surety Bond (ISB) format attached or through as annexure with this tender or online transfer to the designated bank account of NRL. (Refer Annexures section)CPS should remain valid for a period of 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any).Failure in submission of CPS on the part of the successful bidder may lead to breach of contractual obligations, termination of the award and subsequent holiday listing as per NRL policy, as applicable.For details on submission of CPS, kindly refer Clause 29(A) of attached NRL GPC (General Purchase conditions -2024)."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Warranty Bank Guarantee (WBG): ApplicableThe Warranty Bank Guarantee (WBG) shall be 7% (in addition to CPS) of the GeM Contract value to be submitted by the successful bidder.Warranty Bank Guarantee (in addition to CPS) is required to be submitted in the prescribed format (attached in annexure), in the currency of the contract, valid for 03 (three) months beyond the Guarantee/Warranty period.Further, contractor may at his option submit a Contract Performance Security (CPS) covering also the WBG value (where WBG is applicable), valid for a period"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Noted & confirmed"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "C. AGREED TERMS AND CONDITIONS (ATC)\n\"Duly filled, signed & stamped copy of this pre-filled \"questionnaire / ATC\" along with required certificates / declarations shall be enclosed with bidder's unpriced bid without any deviations. Submitting incomplete replies may lead to rejection of bidder's quotation\".\nNRL Tender No: PUR1011604\nCHINERY MARTMOO\n\nNRL Tender Ref. No: PUR1011604\nSN | Terms & Conditions of the tender | Bidder’s compliance\n1 | Submission of Bid:Valid Power of Attorney in the name / details of signatory of bid needs to be furnished with unpriced offer.Power of Attorney to be issued by the bidder in favour of the authorised employee(s), for purpose of signing the documents including bid, all subsequent communications, agreements, documents etc. pertaining to the tender/tender(s) and to act and take any and all decision on behalf of the bidder. Any consequence resulting due to such signing shall be binding on the Bidder. The Power of Attorney shall be issued as per the constitution of the bidder as follows: -a) In case of Proprietorship: by Proprietor.b) In case of Partnership: by all Partners or Managing Partner.c) In case of Limited Liability Partnership: by any bidder’s employee authorized in terms of Deed of LLP.d) In case of Public / Limited Company: Power of Attorney in favour of authorized employee(s) by Board of Directors through Board Resolution or by the designated officer authorized by Board to do so. Such Board Resolution should be duly countersigned by Company Secretary / MD / CMD / CEO.The Power of Attorney should be valid till award of contract / order to successful Bidder. | Noted & confirmed\n2 | Contract performance Security (CPS): ApplicableThe Contract performance security (CPS) shall be 3% of the GeM Contract value (as indicated in e-BG field in the GeM tender) to be submitted by successful bidder within 10 days of GeM Contract placement / award.This shall be submitted in the CPS format or an Insurance Surety Bond (ISB) format attached or through as annexure with this tender or online transfer to the designated bank account of NRL. (Refer Annexures section)CPS should remain valid for a period of 03 (three) months beyond the date of completion of all contractual obligations of the contractor, including warranty / guarantee period (if any).Failure in submission of CPS on the part of the successful bidder may lead to breach of contractual obligations, termination of the award and subsequent holiday listing as per NRL policy, as applicable.For details on submission of CPS, kindly refer Clause 29(A) of attached NRL GPC (General Purchase conditions -2024). | Noted & confirmed\n3 | Warranty Bank Guarantee (WBG): ApplicableThe Warranty Bank Guarantee (WBG) shall be 7% (in addition to CPS) of the GeM Contract value to be submitted by the successful bidder.Warranty Bank Guarantee (in addition to CPS) is required to be submitted in the prescribed format (attached in annexure), in the currency of the contract, valid for 03 (three) months beyond the Guarantee/Warranty period.Further, contractor may at his option submit a Contract Performance Security (CPS) covering also the WBG value (where WBG is applicable), valid for a period | Noted & confirmed\nSigned & Sealed by Authorised Signatory of bidder\nSys. Gen.\nTender: PUR1011604 Page 6 of 76"
+}

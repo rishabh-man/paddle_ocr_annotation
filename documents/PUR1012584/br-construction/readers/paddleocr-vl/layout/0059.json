@@ -1,0 +1,1047 @@
+{
+ "answer_key": "fc931628b1a62c301d870b042cce0250f30586cb8aa355cede864d6a6dbebb5e",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    82.8,
+    749.52,
+    255.36,
+    767.52
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "KISHORE KUMAR DUTTA"
+  },
+  {
+   "bbox": [
+    309.36,
+    699.36,
+    392.16,
+    746.4
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "MIS D.R. CONSTRUCTION\nGroup of 1st Parties"
+  },
+  {
+   "bbox": [
+    446.88,
+    716.64,
+    480.0,
+    728.64
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "-"
+  },
+  {
+   "bbox": [
+    341.76,
+    77.76,
+    408.96,
+    99.6
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "24076719\n12.01.2017"
+  },
+  {
+   "bbox": [
+    69.36,
+    78.24,
+    191.76,
+    99.84
+   ],
+   "id": "p005",
+   "label": "header",
+   "order": null,
+   "text": "Tender de 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    64.56,
+    131.04,
+    482.4,
+    719.28
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "00870 CEL0200602 | 100.000 | M | 111.41 | 11,141.00\n10 MM |  |  | Rs.ONE HUNDRED | Rs.ELEVEN\n |  |  | ELEVEN & PAISE | THOUSAND ONE\n |  |  | FORTY-ONE ONLY | HUNDRED\n |  |  |  | FORTY-ONE ONLY\n00880 |  |  |  | \nEarth Pit Construction |  |  |  | \n00890 | 18.000 | EA | 14,624.00 | 263,232.00\nConstruction of earth pits chamber as per technical specification alongwith supply 12Mtr earth electrode (100MM GI) and accessories forconnecting to the electrical equipments lead distance of 10meters(approx). |  |  | THOUSAND SIX HUNDRED | SIXTY-THREE THOUSAND TWO HUNDRED\n |  |  | TWENTY-FOUR ONLY | THIXTY-TWO ONLY\n00900 CEL02001XX |  |  |  | \nEARIHING BUS BARSupply and fixing of earth bus bar of GI flat of following size onwall etc. with a clearance of 6 mm from the wall with spacinginsulator GI rack bolts wherever necessary including drilling 6 mm diaholes at about 25 mm apart complete with double nuts, washers Gimachine tools etc. all complete with labour and materials as perdirection of the Engineer-in-Charge. |  |  |  | \n00910 CEL0200103 | 50.000 | M | 210.27 | 10,513.50\n50 X 6 MM GI Flat |  |  | Rs.TWO HUNDRED | Rs.TEN THOUSAND\n |  |  | TEN & PAISE | FIVE HUNDRED\n |  |  | TWENTY-SEVEN | THIRTEEN &\n |  |  | ONLY | PAISE FIFTY ONLY\n00920 |  |  |  | \nCapital Overhauling of Transformer |  |  |  | \n00930 | 2.000 | EA | 20,905.65 | 41,811.30\nServicing / Maintenance of Transformer at site for Transformers up to2500kVA. Scope of work:a) Opening of HT & LT terminal Box.b) Taking of IR Value.c) Cleaning of terminal Box including insulator, bus bar.d) Checking of Tightness of connections.e) Supply & Replacement of HT & LT Terminal Box |  |  | Rs.TINENTY THOUSAND NINE | Rs.FORTY-ONE THOUSAND EIGHT\n |  |  | HUNDRED FIVE & PAISE | HUNDRED ELEVEN & PAISE THIRTY\n |  |  | SIXTY-FIVE ONLY | ONLY"
+  },
+  {
+   "bbox": [
+    131.04,
+    717.36,
+    194.88,
+    745.2
+   ],
+   "id": "p007",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "896f065aadb17804d2a49c69edd09e89e902d8e2647efeda55ddc37918b8ad88",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    69.84,
+    78.96,
+    140.4,
+    89.04
+   ],
+   "label": "header",
+   "score": 0.489
+  },
+  {
+   "bbox": [
+    69.36,
+    78.24,
+    191.76,
+    99.84
+   ],
+   "label": "header",
+   "score": 0.86
+  },
+  {
+   "bbox": [
+    341.76,
+    77.76,
+    408.96,
+    99.6
+   ],
+   "label": "header",
+   "score": 0.839
+  },
+  {
+   "bbox": [
+    69.12,
+    139.68,
+    469.68,
+    170.16
+   ],
+   "label": "table",
+   "score": 0.607
+  },
+  {
+   "bbox": [
+    64.56,
+    131.04,
+    482.4,
+    719.28
+   ],
+   "label": "table",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    69.12,
+    193.2,
+    474.48,
+    250.8
+   ],
+   "label": "table",
+   "score": 0.681
+  },
+  {
+   "bbox": [
+    70.56,
+    260.64,
+    100.08,
+    272.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.465
+  },
+  {
+   "bbox": [
+    69.84,
+    259.44,
+    185.76,
+    284.4
+   ],
+   "label": "text",
+   "score": 0.476
+  },
+  {
+   "bbox": [
+    70.8,
+    272.16,
+    184.8,
+    283.92
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    69.12,
+    292.8,
+    269.52,
+    371.76
+   ],
+   "label": "text",
+   "score": 0.744
+  },
+  {
+   "bbox": [
+    66.96,
+    288.48,
+    477.36,
+    571.68
+   ],
+   "label": "table",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    70.8,
+    380.64,
+    155.52,
+    391.68
+   ],
+   "label": "paragraph_title",
+   "score": 0.428
+  },
+  {
+   "bbox": [
+    68.64,
+    388.08,
+    267.84,
+    501.84
+   ],
+   "label": "text",
+   "score": 0.593
+  },
+  {
+   "bbox": [
+    69.84,
+    509.28,
+    159.6,
+    533.76
+   ],
+   "label": "text",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    281.04,
+    291.84,
+    475.44,
+    360.0
+   ],
+   "label": "table",
+   "score": 0.586
+  },
+  {
+   "bbox": [
+    69.6,
+    506.64,
+    475.44,
+    567.36
+   ],
+   "label": "table",
+   "score": 0.488
+  },
+  {
+   "bbox": [
+    283.44,
+    507.12,
+    474.96,
+    566.64
+   ],
+   "label": "text",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    378.0,
+    509.52,
+    474.0,
+    565.68
+   ],
+   "label": "text",
+   "score": 0.332
+  },
+  {
+   "bbox": [
+    70.8,
+    574.8,
+    100.08,
+    585.6
+   ],
+   "label": "paragraph_title",
+   "score": 0.558
+  },
+  {
+   "bbox": [
+    70.32,
+    576.72,
+    245.52,
+    599.04
+   ],
+   "label": "text",
+   "score": 0.596
+  },
+  {
+   "bbox": [
+    70.8,
+    607.68,
+    100.08,
+    618.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.361
+  },
+  {
+   "bbox": [
+    69.12,
+    614.4,
+    263.76,
+    707.28
+   ],
+   "label": "text",
+   "score": 0.877
+  },
+  {
+   "bbox": [
+    283.2,
+    606.0,
+    475.44,
+    676.32
+   ],
+   "label": "table",
+   "score": 0.381
+  },
+  {
+   "bbox": [
+    292.32,
+    615.12,
+    375.84,
+    673.68
+   ],
+   "label": "text",
+   "score": 0.55
+  },
+  {
+   "bbox": [
+    389.04,
+    610.8,
+    473.76,
+    673.2
+   ],
+   "label": "text",
+   "score": 0.588
+  },
+  {
+   "bbox": [
+    131.04,
+    717.36,
+    194.88,
+    745.2
+   ],
+   "label": "image",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    82.8,
+    749.52,
+    255.36,
+    767.52
+   ],
+   "label": "paragraph_title",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    309.36,
+    699.36,
+    392.16,
+    746.4
+   ],
+   "label": "text",
+   "score": 0.798
+  },
+  {
+   "bbox": [
+    446.88,
+    716.64,
+    480.0,
+    728.64
+   ],
+   "label": "text",
+   "score": 0.631
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 59,
+ "page_id": "8da967d430e3c03d-p0059",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    64.56,
+    131.04,
+    482.4,
+    719.28
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>00870 CEL0200602</td><td>100.000</td><td>M</td><td>111.41</td><td>11,141.00</td></tr><tr><td>10 MM</td><td></td><td></td><td>Rs.ONE HUNDRED</td><td>Rs.ELEVEN</td></tr><tr><td></td><td></td><td></td><td>ELEVEN &amp; PAISE</td><td>THOUSAND ONE</td></tr><tr><td></td><td></td><td></td><td>FORTY-ONE ONLY</td><td>HUNDRED</td></tr><tr><td></td><td></td><td></td><td></td><td>FORTY-ONE ONLY</td></tr><tr><td>00880</td><td></td><td></td><td></td><td></td></tr><tr><td>Earth Pit Construction</td><td></td><td></td><td></td><td></td></tr><tr><td>00890</td><td>18.000</td><td>EA</td><td>14,624.00</td><td>263,232.00</td></tr><tr><td>Construction of earth pits chamber as per technical specification alongwith supply 12Mtr earth electrode (100MM GI) and accessories forconnecting to the electrical equipments lead distance of 10meters(approx).</td><td></td><td></td><td>THOUSAND SIX HUNDRED</td><td>SIXTY-THREE THOUSAND TWO HUNDRED</td></tr><tr><td></td><td></td><td></td><td>TWENTY-FOUR ONLY</td><td>THIXTY-TWO ONLY</td></tr><tr><td>00900 CEL02001XX</td><td></td><td></td><td></td><td></td></tr><tr><td>EARIHING BUS BARSupply and fixing of earth bus bar of GI flat of following size onwall etc. with a clearance of 6 mm from the wall with spacinginsulator GI rack bolts wherever necessary including drilling 6 mm diaholes at about 25 mm apart complete with double nuts, washers Gimachine tools etc. all complete with labour and materials as perdirection of the Engineer-in-Charge.</td><td></td><td></td><td></td><td></td></tr><tr><td>00910 CEL0200103</td><td>50.000</td><td>M</td><td>210.27</td><td>10,513.50</td></tr><tr><td>50 X 6 MM GI Flat</td><td></td><td></td><td>Rs.TWO HUNDRED</td><td>Rs.TEN THOUSAND</td></tr><tr><td></td><td></td><td></td><td>TEN &amp; PAISE</td><td>FIVE HUNDRED</td></tr><tr><td></td><td></td><td></td><td>TWENTY-SEVEN</td><td>THIRTEEN &amp;</td></tr><tr><td></td><td></td><td></td><td>ONLY</td><td>PAISE FIFTY ONLY</td></tr><tr><td>00920</td><td></td><td></td><td></td><td></td></tr><tr><td>Capital Overhauling of Transformer</td><td></td><td></td><td></td><td></td></tr><tr><td>00930</td><td>2.000</td><td>EA</td><td>20,905.65</td><td>41,811.30</td></tr><tr><td>Servicing / Maintenance of Transformer at site for Transformers up to2500kVA. Scope of work:a) Opening of HT &amp; LT terminal Box.b) Taking of IR Value.c) Cleaning of terminal Box including insulator, bus bar.d) Checking of Tightness of connections.e) Supply &amp; Replacement of HT &amp; LT Terminal Box</td><td></td><td></td><td>Rs.TINENTY THOUSAND NINE</td><td>Rs.FORTY-ONE THOUSAND EIGHT</td></tr><tr><td></td><td></td><td></td><td>HUNDRED FIVE &amp; PAISE</td><td>HUNDRED ELEVEN &amp; PAISE THIRTY</td></tr><tr><td></td><td></td><td></td><td>SIXTY-FIVE ONLY</td><td>ONLY</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00870 CEL0200602"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "100.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "111.41"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11,141.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10 MM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ONE HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.ELEVEN"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ELEVEN & PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND ONE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FORTY-ONE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FORTY-ONE ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00880"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Earth Pit Construction"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00890"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14,624.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "263,232.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Construction of earth pits chamber as per technical specification alongwith supply 12Mtr earth electrode (100MM GI) and accessories forconnecting to the electrical equipments lead distance of 10meters(approx)."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THOUSAND SIX HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SIXTY-THREE THOUSAND TWO HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-FOUR ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THIXTY-TWO ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00900 CEL02001XX"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EARIHING BUS BARSupply and fixing of earth bus bar of GI flat of following size onwall etc. with a clearance of 6 mm from the wall with spacinginsulator GI rack bolts wherever necessary including drilling 6 mm diaholes at about 25 mm apart complete with double nuts, washers Gimachine tools etc. all complete with labour and materials as perdirection of the Engineer-in-Charge."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00910 CEL0200103"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "210.27"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,513.50"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "50 X 6 MM GI Flat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TWO HUNDRED"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TEN THOUSAND"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TEN & PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "FIVE HUNDRED"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TWENTY-SEVEN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "THIRTEEN &"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAISE FIFTY ONLY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00920"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Capital Overhauling of Transformer"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "00930"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2.000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "EA"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20,905.65"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "41,811.30"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Servicing / Maintenance of Transformer at site for Transformers up to2500kVA. Scope of work:a) Opening of HT & LT terminal Box.b) Taking of IR Value.c) Cleaning of terminal Box including insulator, bus bar.d) Checking of Tightness of connections.e) Supply & Replacement of HT & LT Terminal Box"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.TINENTY THOUSAND NINE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Rs.FORTY-ONE THOUSAND EIGHT"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED FIVE & PAISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "HUNDRED ELEVEN & PAISE THIRTY"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SIXTY-FIVE ONLY"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ONLY"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "KISHORE KUMAR DUTTA\nMIS D.R. CONSTRUCTION\nGroup of 1st Parties\n-\n24076719\n12.01.2017\nTender de 11106446\nContractor Name: B.R. CONSTRUCTION\n00870 CEL0200602 | 100.000 | M | 111.41 | 11,141.00\n10 MM |  |  | Rs.ONE HUNDRED | Rs.ELEVEN\n |  |  | ELEVEN & PAISE | THOUSAND ONE\n |  |  | FORTY-ONE ONLY | HUNDRED\n |  |  |  | FORTY-ONE ONLY\n00880 |  |  |  | \nEarth Pit Construction |  |  |  | \n00890 | 18.000 | EA | 14,624.00 | 263,232.00\nConstruction of earth pits chamber as per technical specification alongwith supply 12Mtr earth electrode (100MM GI) and accessories forconnecting to the electrical equipments lead distance of 10meters(approx). |  |  | THOUSAND SIX HUNDRED | SIXTY-THREE THOUSAND TWO HUNDRED\n |  |  | TWENTY-FOUR ONLY | THIXTY-TWO ONLY\n00900 CEL02001XX |  |  |  | \nEARIHING BUS BARSupply and fixing of earth bus bar of GI flat of following size onwall etc. with a clearance of 6 mm from the wall with spacinginsulator GI rack bolts wherever necessary including drilling 6 mm diaholes at about 25 mm apart complete with double nuts, washers Gimachine tools etc. all complete with labour and materials as perdirection of the Engineer-in-Charge. |  |  |  | \n00910 CEL0200103 | 50.000 | M | 210.27 | 10,513.50\n50 X 6 MM GI Flat |  |  | Rs.TWO HUNDRED | Rs.TEN THOUSAND\n |  |  | TEN & PAISE | FIVE HUNDRED\n |  |  | TWENTY-SEVEN | THIRTEEN &\n |  |  | ONLY | PAISE FIFTY ONLY\n00920 |  |  |  | \nCapital Overhauling of Transformer |  |  |  | \n00930 | 2.000 | EA | 20,905.65 | 41,811.30\nServicing / Maintenance of Transformer at site for Transformers up to2500kVA. Scope of work:a) Opening of HT & LT terminal Box.b) Taking of IR Value.c) Cleaning of terminal Box including insulator, bus bar.d) Checking of Tightness of connections.e) Supply & Replacement of HT & LT Terminal Box |  |  | Rs.TINENTY THOUSAND NINE | Rs.FORTY-ONE THOUSAND EIGHT\n |  |  | HUNDRED FIVE & PAISE | HUNDRED ELEVEN & PAISE THIRTY\n |  |  | SIXTY-FIVE ONLY | ONLY\n"
+}

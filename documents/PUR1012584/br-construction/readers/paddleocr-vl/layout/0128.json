@@ -1,0 +1,799 @@
+{
+ "answer_key": "ccb700f81f59af7af9d133e839d5dac94fe07b5892f9a5a1ff4434323d1f47b1",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    138.24,
+    141.36,
+    408.48,
+    184.32
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "UDYAM REGISTRATION CERTIFICATE"
+  },
+  {
+   "bbox": [
+    150.96,
+    217.92,
+    233.76,
+    240.72
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "Our small hands to make you LARGE"
+  },
+  {
+   "bbox": [
+    321.12,
+    498.0,
+    361.92,
+    510.24
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "01/01/2012"
+  },
+  {
+   "bbox": [
+    33.36,
+    525.6,
+    152.64,
+    544.56
+   ],
+   "id": "p004",
+   "label": "paragraph_title",
+   "order": 4,
+   "text": "DATE OF COMMENCEMENT OF PRODUCTION/BUSINESS"
+  },
+  {
+   "bbox": [
+    37.2,
+    54.96,
+    146.16,
+    126.96
+   ],
+   "id": "p005",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    429.36,
+    60.48,
+    509.76,
+    100.8
+   ],
+   "id": "p006",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    157.92,
+    62.16,
+    391.68,
+    121.68
+   ],
+   "id": "p007",
+   "label": "header",
+   "order": null,
+   "text": "भारत सरकार\nGovernment of India\nसूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय\nMinistry of Micro, Small and Medium Enterprises"
+  },
+  {
+   "bbox": [
+    18.24,
+    188.88,
+    136.08,
+    266.16
+   ],
+   "id": "p008",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    235.92,
+    189.6,
+    516.72,
+    267.84
+   ],
+   "id": "p009",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    21.84,
+    272.88,
+    517.92,
+    489.12
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "UDYAM REGISTRATION NUMBER | UDYAM-AS-12-0000874\nNAME OF ENTERPRISE | M/S B R CONSTRUCTION\nTYPE OF ENTERPRISE | MICRO\nMAJOR ACTIVITY | SERVICES\nSOCIAL CATEGORY OF ENTREPRENEUR | GENERAL\nNAME OF UNIT(S) | S.No. | Utyeg Andhaar Memorandum | Unit(s) Name\n1 | AS12F0000121 | B.R. Construction\nOFFICIAL ADDRESS OF ENTERPRISE | First Door/Block No. | 0 | Name of Premises/Building | B.R. Construction\nVillage Town | Bokakhat | Block | Ward No.1\nRoad Street/Lane | Bokakhat | City | Bokakhat\nState | ASSAM | District | GOLAGHAT, Pia 785812\nMobile | 9133151514 | Email | bc.construction1@gmail.com"
+  },
+  {
+   "bbox": [
+    320.88,
+    528.96,
+    362.4,
+    540.24
+   ],
+   "id": "p011",
+   "label": "figure_title",
+   "order": null,
+   "text": "01/01/2012"
+  },
+  {
+   "bbox": [
+    163.2,
+    550.32,
+    517.92,
+    730.08
+   ],
+   "id": "p012",
+   "label": "table",
+   "order": null,
+   "text": "SNo. | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit | Activity\n1 | 17-Manufacture of paper and paper products | 1702-Manufacture of corrugated paper and paperboard and containers of paper and paperboard | 17022-Manufacture of corrugated paper board containers | Manufacturing\n2 | 18-Printing and reproduction of recorded media | 1811-Printing | 18115-Printing directly onto textiles, flesographic plastic, glass, metal, wood and ceramics | Manufacturing\n3 | 20-Manufacture of chemicals and chemical products | 2012-Manufacture of fertilizers and nitrogen compounds | 20123-Manufacture of associated nitrogen products (nitric and sulphonitric acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium) | Manufacturing\n4 | 22-Manufacture | 2220-Manufacture | 22201-Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, cartons | Manufacturing"
+  },
+  {
+   "bbox": [
+    81.12,
+    738.24,
+    180.48,
+    779.76
+   ],
+   "id": "p013",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "6df3e9f9b8cb5985157dbd2255b706a8290e4c06d824db16b9f1502a9c39c7d8",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    40.08,
+    62.88,
+    72.24,
+    114.0
+   ],
+   "label": "header_image",
+   "score": 0.623
+  },
+  {
+   "bbox": [
+    37.2,
+    54.96,
+    146.16,
+    126.96
+   ],
+   "label": "header_image",
+   "score": 0.448
+  },
+  {
+   "bbox": [
+    245.04,
+    64.8,
+    300.0,
+    77.28
+   ],
+   "label": "header",
+   "score": 0.362
+  },
+  {
+   "bbox": [
+    223.92,
+    64.56,
+    324.96,
+    91.68
+   ],
+   "label": "header",
+   "score": 0.487
+  },
+  {
+   "bbox": [
+    157.92,
+    62.16,
+    391.68,
+    121.68
+   ],
+   "label": "header",
+   "score": 0.792
+  },
+  {
+   "bbox": [
+    204.72,
+    92.64,
+    343.92,
+    106.56
+   ],
+   "label": "header",
+   "score": 0.427
+  },
+  {
+   "bbox": [
+    158.88,
+    107.76,
+    390.48,
+    120.96
+   ],
+   "label": "header",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    429.36,
+    60.48,
+    509.76,
+    100.8
+   ],
+   "label": "header_image",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    138.24,
+    141.36,
+    408.48,
+    184.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    18.24,
+    188.88,
+    136.08,
+    266.16
+   ],
+   "label": "image",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    150.96,
+    217.92,
+    233.76,
+    240.72
+   ],
+   "label": "paragraph_title",
+   "score": 0.435
+  },
+  {
+   "bbox": [
+    243.12,
+    188.88,
+    401.04,
+    267.84
+   ],
+   "label": "image",
+   "score": 0.742
+  },
+  {
+   "bbox": [
+    235.92,
+    189.6,
+    516.72,
+    267.84
+   ],
+   "label": "image",
+   "score": 0.391
+  },
+  {
+   "bbox": [
+    409.2,
+    192.48,
+    516.72,
+    267.6
+   ],
+   "label": "image",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    22.08,
+    274.08,
+    516.96,
+    394.08
+   ],
+   "label": "table",
+   "score": 0.418
+  },
+  {
+   "bbox": [
+    21.84,
+    272.88,
+    517.92,
+    489.12
+   ],
+   "label": "table",
+   "score": 0.66
+  },
+  {
+   "bbox": [
+    23.28,
+    399.6,
+    517.92,
+    487.92
+   ],
+   "label": "table",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    321.12,
+    498.0,
+    361.92,
+    510.24
+   ],
+   "label": "text",
+   "score": 0.675
+  },
+  {
+   "bbox": [
+    33.36,
+    525.6,
+    152.64,
+    544.56
+   ],
+   "label": "paragraph_title",
+   "score": 0.3
+  },
+  {
+   "bbox": [
+    320.88,
+    528.96,
+    362.4,
+    540.24
+   ],
+   "label": "figure_title",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    163.2,
+    550.32,
+    517.92,
+    730.08
+   ],
+   "label": "table",
+   "score": 0.848
+  },
+  {
+   "bbox": [
+    84.0,
+    738.0,
+    177.6,
+    753.6
+   ],
+   "label": "text",
+   "score": 0.403
+  },
+  {
+   "bbox": [
+    81.12,
+    738.24,
+    180.48,
+    779.76
+   ],
+   "label": "footer_image",
+   "score": 0.594
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 128,
+ "page_id": "8da967d430e3c03d-p0128",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    21.84,
+    272.88,
+    517.92,
+    489.12
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>UDYAM REGISTRATION NUMBER</td><td colspan=\"4\">UDYAM-AS-12-0000874</td></tr><tr><td>NAME OF ENTERPRISE</td><td colspan=\"4\">M/S B R CONSTRUCTION</td></tr><tr><td>TYPE OF ENTERPRISE</td><td colspan=\"4\">MICRO</td></tr><tr><td>MAJOR ACTIVITY</td><td colspan=\"4\">SERVICES</td></tr><tr><td>SOCIAL CATEGORY OF ENTREPRENEUR</td><td colspan=\"4\">GENERAL</td></tr><tr><td rowspan=\"2\">NAME OF UNIT(S)</td><td>S.No.</td><td>Utyeg Andhaar Memorandum</td><td colspan=\"2\">Unit(s) Name</td></tr><tr><td>1</td><td>AS12F0000121</td><td colspan=\"2\">B.R. Construction</td></tr><tr><td rowspan=\"5\">OFFICIAL ADDRESS OF ENTERPRISE</td><td>First Door/Block No.</td><td>0</td><td>Name of Premises/Building</td><td>B.R. Construction</td></tr><tr><td>Village Town</td><td>Bokakhat</td><td>Block</td><td>Ward No.1</td></tr><tr><td>Road Street/Lane</td><td>Bokakhat</td><td>City</td><td>Bokakhat</td></tr><tr><td>State</td><td>ASSAM</td><td>District</td><td>GOLAGHAT, Pia 785812</td></tr><tr><td>Mobile</td><td>9133151514</td><td>Email</td><td>bc.construction1@gmail.com</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM REGISTRATION NUMBER"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "UDYAM-AS-12-0000874"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF ENTERPRISE"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "M/S B R CONSTRUCTION"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "TYPE OF ENTERPRISE"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "MICRO"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "MAJOR ACTIVITY"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "SERVICES"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SOCIAL CATEGORY OF ENTREPRENEUR"
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "GENERAL"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "NAME OF UNIT(S)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Utyeg Andhaar Memorandum"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Unit(s) Name"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AS12F0000121"
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "B.R. Construction"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 5,
+      "text": "OFFICIAL ADDRESS OF ENTERPRISE"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "First Door/Block No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "0"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of Premises/Building"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "B.R. Construction"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Village Town"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bokakhat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Block"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Ward No.1"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Road Street/Lane"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bokakhat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "City"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bokakhat"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "State"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ASSAM"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "District"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GOLAGHAT, Pia 785812"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mobile"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "9133151514"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Email"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "bc.construction1@gmail.com"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    163.2,
+    550.32,
+    517.92,
+    730.08
+   ],
+   "block": "p012",
+   "html": "<table><tr><td>SNo.</td><td>NIC 2 Digit</td><td>NIC 4 Digit</td><td>NIC 5 Digit</td><td>Activity</td></tr><tr><td>1</td><td>17-Manufacture of paper and paper products</td><td>1702-Manufacture of corrugated paper and paperboard and containers of paper and paperboard</td><td>17022-Manufacture of corrugated paper board containers</td><td>Manufacturing</td></tr><tr><td>2</td><td>18-Printing and reproduction of recorded media</td><td>1811-Printing</td><td>18115-Printing directly onto textiles, flesographic plastic, glass, metal, wood and ceramics</td><td>Manufacturing</td></tr><tr><td>3</td><td>20-Manufacture of chemicals and chemical products</td><td>2012-Manufacture of fertilizers and nitrogen compounds</td><td>20123-Manufacture of associated nitrogen products (nitric and sulphonitric acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium)</td><td>Manufacturing</td></tr><tr><td>4</td><td>22-Manufacture</td><td>2220-Manufacture</td><td>22201-Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, cartons</td><td>Manufacturing</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SNo."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 2 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 4 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NIC 5 Digit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Activity"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17-Manufacture of paper and paper products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1702-Manufacture of corrugated paper and paperboard and containers of paper and paperboard"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17022-Manufacture of corrugated paper board containers"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18-Printing and reproduction of recorded media"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1811-Printing"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18115-Printing directly onto textiles, flesographic plastic, glass, metal, wood and ceramics"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20-Manufacture of chemicals and chemical products"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2012-Manufacture of fertilizers and nitrogen compounds"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20123-Manufacture of associated nitrogen products (nitric and sulphonitric acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22-Manufacture"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2220-Manufacture"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22201-Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, cartons"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Manufacturing"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "UDYAM REGISTRATION CERTIFICATE\nOur small hands to make you LARGE\n01/01/2012\nDATE OF COMMENCEMENT OF PRODUCTION/BUSINESS\n\n\nभारत सरकार\nGovernment of India\nसूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय\nMinistry of Micro, Small and Medium Enterprises\n\n\nUDYAM REGISTRATION NUMBER | UDYAM-AS-12-0000874\nNAME OF ENTERPRISE | M/S B R CONSTRUCTION\nTYPE OF ENTERPRISE | MICRO\nMAJOR ACTIVITY | SERVICES\nSOCIAL CATEGORY OF ENTREPRENEUR | GENERAL\nNAME OF UNIT(S) | S.No. | Utyeg Andhaar Memorandum | Unit(s) Name\n1 | AS12F0000121 | B.R. Construction\nOFFICIAL ADDRESS OF ENTERPRISE | First Door/Block No. | 0 | Name of Premises/Building | B.R. Construction\nVillage Town | Bokakhat | Block | Ward No.1\nRoad Street/Lane | Bokakhat | City | Bokakhat\nState | ASSAM | District | GOLAGHAT, Pia 785812\nMobile | 9133151514 | Email | bc.construction1@gmail.com\n01/01/2012\nSNo. | NIC 2 Digit | NIC 4 Digit | NIC 5 Digit | Activity\n1 | 17-Manufacture of paper and paper products | 1702-Manufacture of corrugated paper and paperboard and containers of paper and paperboard | 17022-Manufacture of corrugated paper board containers | Manufacturing\n2 | 18-Printing and reproduction of recorded media | 1811-Printing | 18115-Printing directly onto textiles, flesographic plastic, glass, metal, wood and ceramics | Manufacturing\n3 | 20-Manufacture of chemicals and chemical products | 2012-Manufacture of fertilizers and nitrogen compounds | 20123-Manufacture of associated nitrogen products (nitric and sulphonitric acids, ammonia, ammonium chloride, ammonium carbonate, nitrites and nitrates of potassium) | Manufacturing\n4 | 22-Manufacture | 2220-Manufacture | 22201-Manufacture of plastic articles for the packing of goods (plastic bags, sacks, containers, boxes, cases, cartons | Manufacturing\n"
+}

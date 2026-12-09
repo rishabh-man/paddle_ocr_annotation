@@ -1,0 +1,416 @@
+{
+ "answer_key": "64dc8c27f1f2e4a8fcb86e89eb8917cec0a9608d90b07bb50160c4289973b1b5",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    62.4,
+    67.44,
+    198.48,
+    81.12
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "NRL Tender No. :PUR1011207"
+  },
+  {
+   "bbox": [
+    449.04,
+    80.88,
+    512.4,
+    94.32
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Annexure-2"
+  },
+  {
+   "bbox": [
+    525.84,
+    17.04,
+    554.88,
+    51.12
+   ],
+   "id": "p003",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    62.16,
+    42.24,
+    488.4,
+    70.32
+   ],
+   "id": "p004",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township."
+  },
+  {
+   "bbox": [
+    277.2,
+    94.08,
+    353.28,
+    107.52
+   ],
+   "id": "p005",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bidder Details"
+  },
+  {
+   "bbox": [
+    77.04,
+    117.36,
+    549.6,
+    734.88
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Name of the Bidder | M/S- GUWAHATI INDUSTRIAL ART\nAddress- Registered Office (& website, if available) | GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003\nContact Person for bid | Name & designation: SURAJIT MAHANTA,PROPREITOR Email ID: gyindart@gm.ai.com Mobile:9864357777\nNature of Business | SALES 7 SUPPLY OF SPORTS GOODS & SERVICES\nConstitution / Legal status | PROPREITOR\nNRL Vendor Code | (if available)\nPAN | AIGPM1020\nGSTN | 18AIGPM1020J1ZI\nCIN | (if available #)\nPF regn. | (if registered #)\nESIC regn. | (if registered #)\nBANK A/C & IFSC | 31359202103 IFSC SBIN0012259 STATE BANK OF INDIA\nUDYAM (MSME) | No. :UDYAM-AS-03-0007229 (if available #) Micro ✓ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: SURAJIT MAHANTA,PROPREITOR Date:26.05.2026 Place :GUWAHATI (SIGNATURE)"
+  },
+  {
+   "bbox": [
+    75.84,
+    734.64,
+    217.92,
+    759.6
+   ],
+   "id": "p007",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "# Attach copy\n## Attach cancelled cheque copy"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3475,
+  "sha256": "75ad29c7549b42330a9803cf0dc352f7b406a75274cc3e2b6413e92fffc16d78",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    62.4,
+    44.4,
+    111.12,
+    57.12
+   ],
+   "label": "header",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    62.16,
+    42.24,
+    488.4,
+    70.32
+   ],
+   "label": "header",
+   "score": 0.604
+  },
+  {
+   "bbox": [
+    525.84,
+    17.04,
+    554.88,
+    51.12
+   ],
+   "label": "header_image",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    62.4,
+    67.44,
+    198.48,
+    81.12
+   ],
+   "label": "text",
+   "score": 0.536
+  },
+  {
+   "bbox": [
+    449.04,
+    80.88,
+    512.4,
+    94.32
+   ],
+   "label": "text",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    277.2,
+    94.08,
+    353.28,
+    107.52
+   ],
+   "label": "figure_title",
+   "score": 0.72
+  },
+  {
+   "bbox": [
+    77.04,
+    117.36,
+    549.6,
+    734.88
+   ],
+   "label": "table",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    76.8,
+    734.16,
+    137.52,
+    746.4
+   ],
+   "label": "vision_footnote",
+   "score": 0.416
+  },
+  {
+   "bbox": [
+    75.84,
+    734.64,
+    217.92,
+    759.6
+   ],
+   "label": "vision_footnote",
+   "score": 0.571
+  },
+  {
+   "bbox": [
+    76.32,
+    745.68,
+    217.44,
+    759.12
+   ],
+   "label": "vision_footnote",
+   "score": 0.411
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 6,
+ "page_id": "54a05e0e1699993a-p0006",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    77.04,
+    117.36,
+    549.6,
+    734.88
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Name of the Bidder</td><td>M/S- GUWAHATI INDUSTRIAL ART</td></tr><tr><td>Address- Registered Office (&amp; website, if available)</td><td>GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003</td></tr><tr><td>Address- Place of business (Office from where GST invoice will be raised if different from above)</td><td>GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003</td></tr><tr><td>Contact Person for bid</td><td>Name &amp; designation: SURAJIT MAHANTA,PROPREITOR Email ID: gyindart@gm.ai.com Mobile:9864357777</td></tr><tr><td>Nature of Business</td><td>SALES 7 SUPPLY OF SPORTS GOODS &amp; SERVICES</td></tr><tr><td>Constitution / Legal status</td><td>PROPREITOR</td></tr><tr><td>NRL Vendor Code</td><td>(if available)</td></tr><tr><td>PAN</td><td>AIGPM1020</td></tr><tr><td>GSTN</td><td>18AIGPM1020J1ZI</td></tr><tr><td>CIN</td><td>(if available #)</td></tr><tr><td>PF regn.</td><td>(if registered #)</td></tr><tr><td>ESIC regn.</td><td>(if registered #)</td></tr><tr><td>BANK A/C &amp; IFSC</td><td>31359202103 IFSC SBIN0012259 STATE BANK OF INDIA</td></tr><tr><td>UDYAM (MSME)</td><td>No. :UDYAM-AS-03-0007229 (if available #) Micro ✓ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐</td></tr><tr><td>Authorised Signatory / Attorney</td><td>Name &amp; designation: SURAJIT MAHANTA,PROPREITOR Date:26.05.2026 Place :GUWAHATI (SIGNATURE)</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Bidder"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S- GUWAHATI INDUSTRIAL ART"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Registered Office (& website, if available)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Place of business (Office from where GST invoice will be raised if different from above)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person for bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: SURAJIT MAHANTA,PROPREITOR Email ID: gyindart@gm.ai.com Mobile:9864357777"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SALES 7 SUPPLY OF SPORTS GOODS & SERVICES"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution / Legal status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PROPREITOR"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL Vendor Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AIGPM1020"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18AIGPM1020J1ZI"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESIC regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BANK A/C & IFSC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31359202103 IFSC SBIN0012259 STATE BANK OF INDIA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM (MSME)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. :UDYAM-AS-03-0007229 (if available #) Micro ✓ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Authorised Signatory / Attorney"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation: SURAJIT MAHANTA,PROPREITOR Date:26.05.2026 Place :GUWAHATI (SIGNATURE)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011207",
+ "text": "NRL Tender No. :PUR1011207\nAnnexure-2\n\nJob Name : Supply and application of Acrylic Synthetic Surface Layers for Tennis Court at Dhansiri Nagar, NRL Township.\nBidder Details\nName of the Bidder | M/S- GUWAHATI INDUSTRIAL ART\nAddress- Registered Office (& website, if available) | GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | GROUND ,2,G.N.B. ROAD,GAUHATI CLUB, KAMRUP METROPOLITIAN ASSAM PIN:781003\nContact Person for bid | Name & designation: SURAJIT MAHANTA,PROPREITOR Email ID: gyindart@gm.ai.com Mobile:9864357777\nNature of Business | SALES 7 SUPPLY OF SPORTS GOODS & SERVICES\nConstitution / Legal status | PROPREITOR\nNRL Vendor Code | (if available)\nPAN | AIGPM1020\nGSTN | 18AIGPM1020J1ZI\nCIN | (if available #)\nPF regn. | (if registered #)\nESIC regn. | (if registered #)\nBANK A/C & IFSC | 31359202103 IFSC SBIN0012259 STATE BANK OF INDIA\nUDYAM (MSME) | No. :UDYAM-AS-03-0007229 (if available #) Micro ✓ / Small ☐ / Medium ☐ Service ☐ / Manufacturing ☐ / Trading ☐\nAuthorised Signatory / Attorney | Name & designation: SURAJIT MAHANTA,PROPREITOR Date:26.05.2026 Place :GUWAHATI (SIGNATURE)\n# Attach copy\n## Attach cancelled cheque copy"
+}

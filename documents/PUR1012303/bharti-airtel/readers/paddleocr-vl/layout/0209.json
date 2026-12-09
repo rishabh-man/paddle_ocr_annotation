@@ -1,0 +1,409 @@
+{
+ "answer_key": "fa41c8164085a6c2771d47d04be42e761537655dc6484e5cd8fb3fecd1637083",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    179.52,
+    93.36,
+    436.8,
+    177.6
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "सत्यमेव जयते\nGOVERNMENT OF INDIA\nMINISTRY OF CORPORATE AFFAIRS\nOffice of the Registrar of Companies\n4th Floor, IFCI Tower 61, New Delhi, Delhi, India, 110019"
+  },
+  {
+   "bbox": [
+    18.0,
+    210.24,
+    282.0,
+    224.4
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Corporate Identity Number: L74899HR1995PLC095967"
+  },
+  {
+   "bbox": [
+    114.96,
+    239.76,
+    472.56,
+    275.28
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "SECTION 13(5) OF THE COMPANIES ACT, 2013\nCertificate of Registration of Regional Director order for Change of State"
+  },
+  {
+   "bbox": [
+    17.52,
+    288.96,
+    590.4,
+    325.68
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "M/s BHARTI AIRTEL LIMITED having by special resolution altered the provisions of its Memorandum of Association with respect to the place of the Registered Office by changing it from the state of Delhi to the Haryana and such alteration having been confirmed by an order of Regional Director bearing the date 18/03/2021."
+  },
+  {
+   "bbox": [
+    17.28,
+    355.68,
+    383.28,
+    369.6
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "I hereby certify that a certified copy of the said order has this day been registered."
+  },
+  {
+   "bbox": [
+    17.52,
+    378.24,
+    407.76,
+    391.44
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Given under my hand at New Delhi this Thirtieth day of June Two thousand twenty-one."
+  },
+  {
+   "bbox": [
+    528.0,
+    445.92,
+    592.32,
+    457.44
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Sachin Yadav"
+  },
+  {
+   "bbox": [
+    477.84,
+    473.52,
+    594.24,
+    502.56
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Registrar of Companies\nRoC - Delhi"
+  },
+  {
+   "bbox": [
+    19.44,
+    532.32,
+    140.16,
+    545.28
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "BHARTI AIRTEL LIMITED"
+  },
+  {
+   "bbox": [
+    262.8,
+    22.8,
+    343.68,
+    94.08
+   ],
+   "id": "p010",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    493.44,
+    410.64,
+    591.12,
+    441.6
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    18.48,
+    513.84,
+    334.32,
+    527.52
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": "Mailing Address as per record available in Registrar of Companies office:"
+  },
+  {
+   "bbox": [
+    545.52,
+    544.56,
+    581.28,
+    578.64
+   ],
+   "id": "p013",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    18.72,
+    554.4,
+    343.92,
+    580.56
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Airtel Center, Plot No. 16, Udyog Vihar,, Phase-IV,, Gurugram, Gurgaon, Haryana, India, 122015"
+  },
+  {
+   "bbox": [
+    296.64,
+    725.04,
+    364.8,
+    774.48
+   ],
+   "id": "p015",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3300,
+  "sha256": "3aa2fef35fe6f7ce13d8aa44bca7b5c6c7794c905293e9f5c256106f3e4a207c",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    262.8,
+    22.8,
+    343.68,
+    94.08
+   ],
+   "label": "header_image",
+   "score": 0.842
+  },
+  {
+   "bbox": [
+    179.52,
+    93.36,
+    436.8,
+    177.6
+   ],
+   "label": "doc_title",
+   "score": 0.462
+  },
+  {
+   "bbox": [
+    18.0,
+    210.24,
+    282.0,
+    224.4
+   ],
+   "label": "text",
+   "score": 0.883
+  },
+  {
+   "bbox": [
+    164.64,
+    240.96,
+    423.36,
+    254.88
+   ],
+   "label": "paragraph_title",
+   "score": 0.504
+  },
+  {
+   "bbox": [
+    114.96,
+    239.76,
+    472.56,
+    275.28
+   ],
+   "label": "text",
+   "score": 0.524
+  },
+  {
+   "bbox": [
+    114.72,
+    260.16,
+    472.32,
+    275.04
+   ],
+   "label": "text",
+   "score": 0.526
+  },
+  {
+   "bbox": [
+    17.52,
+    288.96,
+    590.4,
+    325.68
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    17.28,
+    355.68,
+    383.28,
+    369.6
+   ],
+   "label": "text",
+   "score": 0.968
+  },
+  {
+   "bbox": [
+    17.52,
+    378.24,
+    407.76,
+    391.44
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    493.44,
+    410.64,
+    591.12,
+    441.6
+   ],
+   "label": "image",
+   "score": 0.824
+  },
+  {
+   "bbox": [
+    528.0,
+    445.92,
+    592.32,
+    457.44
+   ],
+   "label": "text",
+   "score": 0.874
+  },
+  {
+   "bbox": [
+    478.08,
+    473.52,
+    594.24,
+    487.2
+   ],
+   "label": "text",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    477.84,
+    473.52,
+    594.24,
+    502.56
+   ],
+   "label": "text",
+   "score": 0.838
+  },
+  {
+   "bbox": [
+    538.56,
+    490.08,
+    593.04,
+    501.84
+   ],
+   "label": "text",
+   "score": 0.523
+  },
+  {
+   "bbox": [
+    18.48,
+    513.84,
+    334.32,
+    527.52
+   ],
+   "label": "footer",
+   "score": 0.684
+  },
+  {
+   "bbox": [
+    19.44,
+    532.32,
+    140.16,
+    545.28
+   ],
+   "label": "text",
+   "score": 0.785
+  },
+  {
+   "bbox": [
+    18.72,
+    554.4,
+    343.92,
+    580.56
+   ],
+   "label": "footer",
+   "score": 0.554
+  },
+  {
+   "bbox": [
+    545.52,
+    544.56,
+    581.28,
+    578.64
+   ],
+   "label": "footer_image",
+   "score": 0.847
+  },
+  {
+   "bbox": [
+    296.64,
+    725.04,
+    364.8,
+    774.48
+   ],
+   "label": "footer_image",
+   "score": 0.865
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 209,
+ "page_id": "c5fbca510b61714a-p0209",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012303",
+ "text": "सत्यमेव जयते\nGOVERNMENT OF INDIA\nMINISTRY OF CORPORATE AFFAIRS\nOffice of the Registrar of Companies\n4th Floor, IFCI Tower 61, New Delhi, Delhi, India, 110019\nCorporate Identity Number: L74899HR1995PLC095967\nSECTION 13(5) OF THE COMPANIES ACT, 2013\nCertificate of Registration of Regional Director order for Change of State\nM/s BHARTI AIRTEL LIMITED having by special resolution altered the provisions of its Memorandum of Association with respect to the place of the Registered Office by changing it from the state of Delhi to the Haryana and such alteration having been confirmed by an order of Regional Director bearing the date 18/03/2021.\nI hereby certify that a certified copy of the said order has this day been registered.\nGiven under my hand at New Delhi this Thirtieth day of June Two thousand twenty-one.\nSachin Yadav\nRegistrar of Companies\nRoC - Delhi\nBHARTI AIRTEL LIMITED\n\n\nMailing Address as per record available in Registrar of Companies office:\n\nAirtel Center, Plot No. 16, Udyog Vihar,, Phase-IV,, Gurugram, Gurgaon, Haryana, India, 122015\n"
+}

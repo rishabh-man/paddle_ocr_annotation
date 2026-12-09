@@ -1,0 +1,363 @@
+{
+ "answer_key": "962a9dbfd91cd5ccea7e77bec74188685b754f0322aeb2f6a738ae0528737ebe",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    39.35,
+    770.25,
+    338.05,
+    784.41
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "(a). जेम की शर्तों के अनुसार ईएमडी छूट के इच्छुक बिडर को संबंधित केटेगरी के लिए"
+  },
+  {
+   "bbox": [
+    36.95,
+    54.95,
+    557.09,
+    749.62
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "बिड विवरण/Bid Details\nक्या आप निविदाकरों द्वारा अपलोड किए गए दस्तावेज़ों को निविदा में भाग लेने वाले सभी निविदाकरों को दिखाना चाहते हैं? संदर्भ मेनू है/Do you want to show documents uploaded by bidders to all bidders participated in bid? | Yes (Documents submitted as part of a clarification or representation during the tender/bid process will also be displayed to other participated bidders after log in)\nबिड लगाने की समय सीमा स्वतः नहीं बढ़ाने के लिए आवश्यक बिड की संख्या। / Minimum number of bids required to disable automatic bid extension | 3\nदिनों की संख्या, जिनके लिए बिड लगाने की समय-सीमा बढ़ाई जाएगी। / Number of days for which Bid would be auto-extended | 7\nआंटो एक्सटेंशन अधिकतम कितनी बार किया जाना है। / Number of Auto Extension count | 2\nबिड से रिवर्स नीलामी सक्रिय किया/Bid to RA enabled | No\nबिड का प्रकार/Type of Bid | Two Packet Bid\nतकनीकी मूल्यांकन के दौरान तकनीकी स्पष्टीकरण हेतु अनुमत समय /Time allowed for Technical Clarifications during technical evaluation | 2 Days\nPayment Timelines | Payments shall be made to the Seller within 30 days of issue of service delivery acceptance certificate (SDAC) and on-line submission of bills (This is in supersession of 10 days time as provided in clause 12 of GeM GTC)\nमूल्यांकन पद्धति/Evaluation Method | Total value wise evaluation\nमूल्य दर्शाने वाला वित्तीय दस्तावेज़ ब्रेकअप आवश्यक है / Financial Document Indicating Price Breakup Required | Yes\nमध्यस्थता खंड/Arbitration Clause | No\nसुलह खंड/Mediation Clause | No\nईएमडी विवरण/EMD Detail\nएडवाईजरी बैंक/Advisory Bank | Indusind bank\nईएमडी राशि/EMD Amount | 172000\nईपीबीजी विवरण /ePBG Detail\nआवश्यकता/Required | No"
+  },
+  {
+   "bbox": [
+    413.62,
+    770.01,
+    551.81,
+    784.41
+   ],
+   "id": "p003",
+   "label": "footer",
+   "order": null,
+   "text": "थैत दस्तावेज प्रस्तुत करने है। एमएसई"
+  },
+  {
+   "bbox": [
+    346.92,
+    772.65,
+    404.5,
+    822.8
+   ],
+   "id": "p004",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    551.33,
+    812.73,
+    566.45,
+    820.16
+   ],
+   "id": "p005",
+   "label": "number",
+   "order": null,
+   "text": "2 / 8"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "56abc32143ffd3211c70a9ee82ab5626d1c1ca05deb1b5b2d8eaa15dac6391e9",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    36.95,
+    54.95,
+    557.09,
+    749.62
+   ],
+   "label": "table",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    39.35,
+    770.25,
+    338.05,
+    784.41
+   ],
+   "label": "text",
+   "score": 0.443
+  },
+  {
+   "bbox": [
+    346.92,
+    772.65,
+    404.5,
+    822.8
+   ],
+   "label": "footer_image",
+   "score": 0.838
+  },
+  {
+   "bbox": [
+    413.62,
+    770.01,
+    551.81,
+    784.41
+   ],
+   "label": "footer",
+   "score": 0.496
+  },
+  {
+   "bbox": [
+    551.33,
+    812.73,
+    566.45,
+    820.16
+   ],
+   "label": "number",
+   "score": 0.771
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 15,
+ "page_id": "c5fbca510b61714a-p0015",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    36.95,
+    54.95,
+    557.09,
+    749.62
+   ],
+   "block": "p002",
+   "html": "<table><tr><td colspan=\"2\">बिड विवरण/Bid Details</td></tr><tr><td>क्या आप निविदाकरों द्वारा अपलोड किए गए दस्तावेज़ों को निविदा में भाग लेने वाले सभी निविदाकरों को दिखाना चाहते हैं? संदर्भ मेनू है/Do you want to show documents uploaded by bidders to all bidders participated in bid?</td><td>Yes (Documents submitted as part of a clarification or representation during the tender/bid process will also be displayed to other participated bidders after log in)</td></tr><tr><td>बिड लगाने की समय सीमा स्वतः नहीं बढ़ाने के लिए आवश्यक बिड की संख्या। / Minimum number of bids required to disable automatic bid extension</td><td>3</td></tr><tr><td>दिनों की संख्या, जिनके लिए बिड लगाने की समय-सीमा बढ़ाई जाएगी। / Number of days for which Bid would be auto-extended</td><td>7</td></tr><tr><td>आंटो एक्सटेंशन अधिकतम कितनी बार किया जाना है। / Number of Auto Extension count</td><td>2</td></tr><tr><td>बिड से रिवर्स नीलामी सक्रिय किया/Bid to RA enabled</td><td>No</td></tr><tr><td>बिड का प्रकार/Type of Bid</td><td>Two Packet Bid</td></tr><tr><td>तकनीकी मूल्यांकन के दौरान तकनीकी स्पष्टीकरण हेतु अनुमत समय /Time allowed for Technical Clarifications during technical evaluation</td><td>2 Days</td></tr><tr><td>Payment Timelines</td><td>Payments shall be made to the Seller within 30 days of issue of service delivery acceptance certificate (SDAC) and on-line submission of bills (This is in supersession of 10 days time as provided in clause 12 of GeM GTC)</td></tr><tr><td>मूल्यांकन पद्धति/Evaluation Method</td><td>Total value wise evaluation</td></tr><tr><td>मूल्य दर्शाने वाला वित्तीय दस्तावेज़ ब्रेकअप आवश्यक है / Financial Document Indicating Price Breakup Required</td><td>Yes</td></tr><tr><td>मध्यस्थता खंड/Arbitration Clause</td><td>No</td></tr><tr><td>सुलह खंड/Mediation Clause</td><td>No</td></tr><tr><td colspan=\"2\">ईएमडी विवरण/EMD Detail</td></tr><tr><td>एडवाईजरी बैंक/Advisory Bank</td><td>Indusind bank</td></tr><tr><td>ईएमडी राशि/EMD Amount</td><td>172000</td></tr><tr><td colspan=\"2\">ईपीबीजी विवरण /ePBG Detail</td></tr><tr><td>आवश्यकता/Required</td><td>No</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "बिड विवरण/Bid Details"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "क्या आप निविदाकरों द्वारा अपलोड किए गए दस्तावेज़ों को निविदा में भाग लेने वाले सभी निविदाकरों को दिखाना चाहते हैं? संदर्भ मेनू है/Do you want to show documents uploaded by bidders to all bidders participated in bid?"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes (Documents submitted as part of a clarification or representation during the tender/bid process will also be displayed to other participated bidders after log in)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिड लगाने की समय सीमा स्वतः नहीं बढ़ाने के लिए आवश्यक बिड की संख्या। / Minimum number of bids required to disable automatic bid extension"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "दिनों की संख्या, जिनके लिए बिड लगाने की समय-सीमा बढ़ाई जाएगी। / Number of days for which Bid would be auto-extended"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आंटो एक्सटेंशन अधिकतम कितनी बार किया जाना है। / Number of Auto Extension count"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिड से रिवर्स नीलामी सक्रिय किया/Bid to RA enabled"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "बिड का प्रकार/Type of Bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Two Packet Bid"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "तकनीकी मूल्यांकन के दौरान तकनीकी स्पष्टीकरण हेतु अनुमत समय /Time allowed for Technical Clarifications during technical evaluation"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2 Days"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment Timelines"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payments shall be made to the Seller within 30 days of issue of service delivery acceptance certificate (SDAC) and on-line submission of bills (This is in supersession of 10 days time as provided in clause 12 of GeM GTC)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्यांकन पद्धति/Evaluation Method"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value wise evaluation"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मूल्य दर्शाने वाला वित्तीय दस्तावेज़ ब्रेकअप आवश्यक है / Financial Document Indicating Price Breakup Required"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Yes"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "मध्यस्थता खंड/Arbitration Clause"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "सुलह खंड/Mediation Clause"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "ईएमडी विवरण/EMD Detail"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "एडवाईजरी बैंक/Advisory Bank"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Indusind bank"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ईएमडी राशि/EMD Amount"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "172000"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "ईपीबीजी विवरण /ePBG Detail"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "आवश्यकता/Required"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "(a). जेम की शर्तों के अनुसार ईएमडी छूट के इच्छुक बिडर को संबंधित केटेगरी के लिए\nबिड विवरण/Bid Details\nक्या आप निविदाकरों द्वारा अपलोड किए गए दस्तावेज़ों को निविदा में भाग लेने वाले सभी निविदाकरों को दिखाना चाहते हैं? संदर्भ मेनू है/Do you want to show documents uploaded by bidders to all bidders participated in bid? | Yes (Documents submitted as part of a clarification or representation during the tender/bid process will also be displayed to other participated bidders after log in)\nबिड लगाने की समय सीमा स्वतः नहीं बढ़ाने के लिए आवश्यक बिड की संख्या। / Minimum number of bids required to disable automatic bid extension | 3\nदिनों की संख्या, जिनके लिए बिड लगाने की समय-सीमा बढ़ाई जाएगी। / Number of days for which Bid would be auto-extended | 7\nआंटो एक्सटेंशन अधिकतम कितनी बार किया जाना है। / Number of Auto Extension count | 2\nबिड से रिवर्स नीलामी सक्रिय किया/Bid to RA enabled | No\nबिड का प्रकार/Type of Bid | Two Packet Bid\nतकनीकी मूल्यांकन के दौरान तकनीकी स्पष्टीकरण हेतु अनुमत समय /Time allowed for Technical Clarifications during technical evaluation | 2 Days\nPayment Timelines | Payments shall be made to the Seller within 30 days of issue of service delivery acceptance certificate (SDAC) and on-line submission of bills (This is in supersession of 10 days time as provided in clause 12 of GeM GTC)\nमूल्यांकन पद्धति/Evaluation Method | Total value wise evaluation\nमूल्य दर्शाने वाला वित्तीय दस्तावेज़ ब्रेकअप आवश्यक है / Financial Document Indicating Price Breakup Required | Yes\nमध्यस्थता खंड/Arbitration Clause | No\nसुलह खंड/Mediation Clause | No\nईएमडी विवरण/EMD Detail\nएडवाईजरी बैंक/Advisory Bank | Indusind bank\nईएमडी राशि/EMD Amount | 172000\nईपीबीजी विवरण /ePBG Detail\nआवश्यकता/Required | No\nथैत दस्तावेज प्रस्तुत करने है। एमएसई\n\n2 / 8"
+}

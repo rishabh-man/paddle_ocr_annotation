@@ -1,0 +1,919 @@
+{
+ "answer_key": "2b0cdf9993cd20e47e7cfa9866be7f175798de3f63c7cdbcbe1991b86a3e1d1e",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    38.39,
+    526.46,
+    304.22,
+    613.08
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Tax calculation on Normal income of Rs 1668350/-\nExemption Limit :250000\nTax on (500000 -250000) = 250000 @5% = 12500\nTax on 500001 To 1000000 = 500000 @20% = 100000\nTax on 1000001 to 1668350 = 668350 @30% = 200505\nTotal Tax = 313005"
+  },
+  {
+   "bbox": [
+    39.11,
+    21.12,
+    548.94,
+    86.62
+   ],
+   "id": "p002",
+   "label": "table",
+   "order": null,
+   "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G | Code : DIPAKDE\n | 97504\n | 202496"
+  },
+  {
+   "bbox": [
+    37.43,
+    91.9,
+    552.29,
+    117.58
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Income from Other Sources (Chapter IV F) | 637467"
+  },
+  {
+   "bbox": [
+    37.91,
+    122.38,
+    471.2,
+    174.69
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Interest From Saving Bank A/c(as per Annexure) | 22228\nInterest on F.D.R.(as per Annexure) | 615239\n | 637467"
+  },
+  {
+   "bbox": [
+    36.71,
+    178.29,
+    551.57,
+    207.8
+   ],
+   "id": "p005",
+   "label": "table",
+   "order": null,
+   "text": "Gross Total Income | 1981970"
+  },
+  {
+   "bbox": [
+    37.67,
+    213.8,
+    548.7,
+    268.51
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Less: Deductions (Chapter VI-A)\nu/s 80C | \nL.I.P. | 101125"
+  },
+  {
+   "bbox": [
+    37.91,
+    259.87,
+    548.94,
+    307.62
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "w/s BOTTA (Interest From Saving Bank Account.) | 101125 | \n10000 | \n |  | 111125"
+  },
+  {
+   "bbox": [
+    37.91,
+    301.14,
+    549.66,
+    366.17
+   ],
+   "id": "p008",
+   "label": "table",
+   "order": null,
+   "text": " | 111129\nTotal Income | 1870845\nRound off u/s 288 A | 1870850\nIncome Exempt u/s 10 | 18750\nAdjusted total income (ATI) is not more than Rs. 20 lakh hence AMT not applicable."
+  },
+  {
+   "bbox": [
+    37.67,
+    388.01,
+    443.85,
+    514.94
+   ],
+   "id": "p009",
+   "label": "table",
+   "order": null,
+   "text": "Tax Due | 313005\nTax on Long Term Capital Gain | 40499\nTotal Tax | 353504\nHealth & Education Cess (HEC) @ 4.00% | 14140\n | 367644\nT.D.S./T.C.S | 414376\n | -46732\nRefundable (Round off u/s 288B) | 46730"
+  },
+  {
+   "bbox": [
+    37.19,
+    638.28,
+    266.07,
+    689.63
+   ],
+   "id": "p010",
+   "label": "table",
+   "order": null,
+   "text": "T.D.S./T.C.S. From | \nNon-Salary(as per Annexure) | 348253\nT.C.S.(as per Annexure) | 66123"
+  },
+  {
+   "bbox": [
+    37.19,
+    697.07,
+    463.76,
+    751.3
+   ],
+   "id": "p011",
+   "label": "table",
+   "order": null,
+   "text": "Details of Exempt Income\nS.No. | Particulars | Amount\n1 | 10(10D)-Sum received under a life insurance policy | 18750"
+  },
+  {
+   "bbox": [
+    247.36,
+    755.14,
+    343.08,
+    780.57
+   ],
+   "id": "p012",
+   "label": "footer",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    499.51,
+    759.7,
+    532.62,
+    772.41
+   ],
+   "id": "p013",
+   "label": "number",
+   "order": null,
+   "text": "Page 2"
+  },
+  {
+   "bbox": [
+    383.15,
+    819.44,
+    479.6,
+    830.96
+   ],
+   "id": "p014",
+   "label": "footer",
+   "order": null,
+   "text": "Scanned with CamScanner"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "7e2ab97c7d54706db0aa4769cb6c6bda3c59ddbc740ebaa6d3ca88a00f91f4ff",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    39.11,
+    21.12,
+    548.94,
+    86.62
+   ],
+   "label": "table",
+   "score": 0.676
+  },
+  {
+   "bbox": [
+    37.43,
+    91.9,
+    552.29,
+    117.58
+   ],
+   "label": "table",
+   "score": 0.577
+  },
+  {
+   "bbox": [
+    37.91,
+    122.38,
+    471.2,
+    174.69
+   ],
+   "label": "table",
+   "score": 0.84
+  },
+  {
+   "bbox": [
+    36.71,
+    178.29,
+    551.57,
+    207.8
+   ],
+   "label": "table",
+   "score": 0.575
+  },
+  {
+   "bbox": [
+    37.67,
+    213.8,
+    548.7,
+    268.51
+   ],
+   "label": "table",
+   "score": 0.494
+  },
+  {
+   "bbox": [
+    37.91,
+    259.87,
+    548.94,
+    307.62
+   ],
+   "label": "table",
+   "score": 0.507
+  },
+  {
+   "bbox": [
+    37.91,
+    301.14,
+    549.66,
+    366.17
+   ],
+   "label": "table",
+   "score": 0.674
+  },
+  {
+   "bbox": [
+    39.59,
+    347.69,
+    429.46,
+    368.81
+   ],
+   "label": "vision_footnote",
+   "score": 0.562
+  },
+  {
+   "bbox": [
+    37.67,
+    388.01,
+    443.85,
+    514.94
+   ],
+   "label": "table",
+   "score": 0.603
+  },
+  {
+   "bbox": [
+    36.71,
+    464.55,
+    443.37,
+    516.86
+   ],
+   "label": "table",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    36.95,
+    491.91,
+    440.73,
+    515.9
+   ],
+   "label": "table",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    38.15,
+    523.58,
+    288.62,
+    541.1
+   ],
+   "label": "text",
+   "score": 0.346
+  },
+  {
+   "bbox": [
+    38.39,
+    526.46,
+    304.22,
+    613.08
+   ],
+   "label": "text",
+   "score": 0.503
+  },
+  {
+   "bbox": [
+    37.19,
+    638.28,
+    266.07,
+    689.63
+   ],
+   "label": "table",
+   "score": 0.869
+  },
+  {
+   "bbox": [
+    37.19,
+    697.07,
+    463.76,
+    751.3
+   ],
+   "label": "table",
+   "score": 0.749
+  },
+  {
+   "bbox": [
+    39.59,
+    727.54,
+    308.54,
+    748.66
+   ],
+   "label": "text",
+   "score": 0.317
+  },
+  {
+   "bbox": [
+    499.51,
+    759.7,
+    532.62,
+    772.41
+   ],
+   "label": "number",
+   "score": 0.928
+  },
+  {
+   "bbox": [
+    247.36,
+    755.14,
+    343.08,
+    780.57
+   ],
+   "label": "footer",
+   "score": 0.472
+  },
+  {
+   "bbox": [
+    383.15,
+    819.44,
+    479.6,
+    830.96
+   ],
+   "label": "footer",
+   "score": 0.892
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 9,
+ "page_id": "85999b0380b67fee-p0009",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    39.11,
+    21.12,
+    548.94,
+    86.62
+   ],
+   "block": "p002",
+   "html": "<table><tr><td>NAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G</td><td>Code : DIPAKDE</td></tr><tr><td></td><td>97504</td></tr><tr><td></td><td>202496</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Code : DIPAKDE"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "97504"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "202496"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.43,
+    91.9,
+    552.29,
+    117.58
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Income from Other Sources (Chapter IV F)</td><td>637467</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income from Other Sources (Chapter IV F)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "637467"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.91,
+    122.38,
+    471.2,
+    174.69
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Interest From Saving Bank A/c(as per Annexure)</td><td>22228</td></tr><tr><td>Interest on F.D.R.(as per Annexure)</td><td>615239</td></tr><tr><td></td><td>637467</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest From Saving Bank A/c(as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22228"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest on F.D.R.(as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "615239"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "637467"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    36.71,
+    178.29,
+    551.57,
+    207.8
+   ],
+   "block": "p005",
+   "html": "<table><tr><td>Gross Total Income</td><td>1981970</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gross Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1981970"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.67,
+    213.8,
+    548.7,
+    268.51
+   ],
+   "block": "p006",
+   "html": "<table><tr><td colspan=\"2\">Less: Deductions (Chapter VI-A)</td></tr><tr><td>u/s 80C</td><td></td></tr><tr><td>L.I.P.</td><td>101125</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Less: Deductions (Chapter VI-A)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "u/s 80C"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "L.I.P."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "101125"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.91,
+    259.87,
+    548.94,
+    307.62
+   ],
+   "block": "p007",
+   "html": "<table><tr><td rowspan=\"2\">w/s BOTTA (Interest From Saving Bank Account.)</td><td>101125</td><td></td></tr><tr><td>10000</td><td></td></tr><tr><td></td><td></td><td>111125</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "w/s BOTTA (Interest From Saving Bank Account.)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "101125"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "111125"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.91,
+    301.14,
+    549.66,
+    366.17
+   ],
+   "block": "p008",
+   "html": "<table><tr><td></td><td>111129</td></tr><tr><td>Total Income</td><td>1870845</td></tr><tr><td>Round off u/s 288 A</td><td>1870850</td></tr><tr><td>Income Exempt u/s 10</td><td>18750</td></tr><tr><td colspan=\"2\">Adjusted total income (ATI) is not more than Rs. 20 lakh hence AMT not applicable.</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "111129"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Income"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1870845"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Round off u/s 288 A"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1870850"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Income Exempt u/s 10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18750"
+     }
+    ],
+    [
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "Adjusted total income (ATI) is not more than Rs. 20 lakh hence AMT not applicable."
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.67,
+    388.01,
+    443.85,
+    514.94
+   ],
+   "block": "p009",
+   "html": "<table><tr><td>Tax Due</td><td>313005</td></tr><tr><td>Tax on Long Term Capital Gain</td><td>40499</td></tr><tr><td>Total Tax</td><td>353504</td></tr><tr><td>Health &amp; Education Cess (HEC) @ 4.00%</td><td>14140</td></tr><tr><td></td><td>367644</td></tr><tr><td>T.D.S./T.C.S</td><td>414376</td></tr><tr><td></td><td>-46732</td></tr><tr><td>Refundable (Round off u/s 288B)</td><td>46730</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax Due"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "313005"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Tax on Long Term Capital Gain"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "40499"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total Tax"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "353504"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Health & Education Cess (HEC) @ 4.00%"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14140"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "367644"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.D.S./T.C.S"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "414376"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-46732"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Refundable (Round off u/s 288B)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "46730"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.19,
+    638.28,
+    266.07,
+    689.63
+   ],
+   "block": "p010",
+   "html": "<table><tr><td>T.D.S./T.C.S. From</td><td></td></tr><tr><td>Non-Salary(as per Annexure)</td><td>348253</td></tr><tr><td>T.C.S.(as per Annexure)</td><td>66123</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.D.S./T.C.S. From"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Non-Salary(as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "348253"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "T.C.S.(as per Annexure)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "66123"
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    37.19,
+    697.07,
+    463.76,
+    751.3
+   ],
+   "block": "p011",
+   "html": "<table><tr><td colspan=\"3\">Details of Exempt Income</td></tr><tr><td>S.No.</td><td>Particulars</td><td>Amount</td></tr><tr><td>1</td><td>10(10D)-Sum received under a life insurance policy</td><td>18750</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 3,
+      "rowspan": 1,
+      "text": "Details of Exempt Income"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "S.No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Particulars"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Amount"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10(10D)-Sum received under a life insurance policy"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18750"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Tax calculation on Normal income of Rs 1668350/-\nExemption Limit :250000\nTax on (500000 -250000) = 250000 @5% = 12500\nTax on 500001 To 1000000 = 500000 @20% = 100000\nTax on 1000001 to 1668350 = 668350 @30% = 200505\nTotal Tax = 313005\nNAME OF ASSESSEE : DIPAK KUMAR DEKA A.Y. 2023-2024 PAN : AGFPD5109G | Code : DIPAKDE\n | 97504\n | 202496\nIncome from Other Sources (Chapter IV F) | 637467\nInterest From Saving Bank A/c(as per Annexure) | 22228\nInterest on F.D.R.(as per Annexure) | 615239\n | 637467\nGross Total Income | 1981970\nLess: Deductions (Chapter VI-A)\nu/s 80C | \nL.I.P. | 101125\nw/s BOTTA (Interest From Saving Bank Account.) | 101125 | \n10000 | \n |  | 111125\n | 111129\nTotal Income | 1870845\nRound off u/s 288 A | 1870850\nIncome Exempt u/s 10 | 18750\nAdjusted total income (ATI) is not more than Rs. 20 lakh hence AMT not applicable.\nTax Due | 313005\nTax on Long Term Capital Gain | 40499\nTotal Tax | 353504\nHealth & Education Cess (HEC) @ 4.00% | 14140\n | 367644\nT.D.S./T.C.S | 414376\n | -46732\nRefundable (Round off u/s 288B) | 46730\nT.D.S./T.C.S. From | \nNon-Salary(as per Annexure) | 348253\nT.C.S.(as per Annexure) | 66123\nDetails of Exempt Income\nS.No. | Particulars | Amount\n1 | 10(10D)-Sum received under a life insurance policy | 18750\n\nPage 2\nScanned with CamScanner"
+}

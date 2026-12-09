@@ -1,0 +1,445 @@
+{
+ "answer_key": "a35fe7691a51a86a1be6737b1cfcf1fa58e90d31196b43678efcc6ca3ef4e43f",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    66.48,
+    156.72,
+    157.68,
+    168.48
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "1. Schedule Of Rates"
+  },
+  {
+   "bbox": [
+    66.24,
+    166.8,
+    149.04,
+    177.36
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "2.Tender Document"
+  },
+  {
+   "bbox": [
+    67.68,
+    222.48,
+    106.32,
+    231.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "COPY TO,"
+  },
+  {
+   "bbox": [
+    67.92,
+    231.84,
+    187.44,
+    242.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "1. DGM (Proj) / CPJM /PJM"
+  },
+  {
+   "bbox": [
+    67.68,
+    240.0,
+    444.24,
+    263.76
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "2. EIC - Shri S K Sarkar, CPJM - Please ensure compliance of all the above clauses & conditions."
+  },
+  {
+   "bbox": [
+    69.12,
+    259.2,
+    406.8,
+    274.32
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "3. SPM :  Vendor's PAN No : AALFB4612N. Please accept ISD as per this LCA."
+  },
+  {
+   "bbox": [
+    69.12,
+    269.52,
+    105.36,
+    278.16
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "4. CERM"
+  },
+  {
+   "bbox": [
+    69.12,
+    278.16,
+    145.92,
+    288.0
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "5.Concerned file"
+  },
+  {
+   "bbox": [
+    343.68,
+    407.04,
+    409.68,
+    422.16
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "ATTESTED"
+  },
+  {
+   "bbox": [
+    333.36,
+    441.12,
+    421.68,
+    451.92
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "RAIPRAKASH JAISWAL"
+  },
+  {
+   "bbox": [
+    330.96,
+    452.64,
+    426.0,
+    462.96
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "NOTARY PUBLIC, Bokakhal"
+  },
+  {
+   "bbox": [
+    347.52,
+    461.76,
+    409.68,
+    472.08
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Regd. No: BKT-01"
+  },
+  {
+   "bbox": [
+    324.24,
+    471.84,
+    423.36,
+    481.92
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Bababhat Dici Galachat/Age"
+  },
+  {
+   "bbox": [
+    65.04,
+    120.0,
+    177.36,
+    141.84
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "Vendor No. 11106446\nContractor Name: B.R. CONSTRUCTION"
+  },
+  {
+   "bbox": [
+    315.36,
+    126.0,
+    376.56,
+    144.72
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "w.o. mo.. 24976712\nDate:12.01.2017"
+  },
+  {
+   "bbox": [
+    363.6,
+    423.12,
+    419.76,
+    442.56
+   ],
+   "id": "p016",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    409.68,
+    636.96,
+    431.52,
+    645.36
+   ],
+   "id": "p017",
+   "label": "number",
+   "order": null,
+   "text": "page 4"
+  },
+  {
+   "bbox": [
+    63.84,
+    709.68,
+    163.2,
+    760.32
+   ],
+   "id": "p018",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "efe3d68d614138606a4fb1ecca45399706d5f72460630abc331a42407212d290",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    65.04,
+    120.0,
+    177.36,
+    141.84
+   ],
+   "label": "header",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    315.36,
+    126.0,
+    376.56,
+    144.72
+   ],
+   "label": "header",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    66.48,
+    156.72,
+    157.68,
+    168.48
+   ],
+   "label": "text",
+   "score": 0.923
+  },
+  {
+   "bbox": [
+    66.24,
+    166.8,
+    149.04,
+    177.36
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    67.68,
+    222.48,
+    106.32,
+    231.84
+   ],
+   "label": "text",
+   "score": 0.882
+  },
+  {
+   "bbox": [
+    67.92,
+    231.84,
+    187.44,
+    242.64
+   ],
+   "label": "text",
+   "score": 0.938
+  },
+  {
+   "bbox": [
+    67.68,
+    240.0,
+    444.24,
+    263.76
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    68.64,
+    250.56,
+    128.64,
+    260.16
+   ],
+   "label": "text",
+   "score": 0.645
+  },
+  {
+   "bbox": [
+    69.12,
+    259.2,
+    406.8,
+    274.32
+   ],
+   "label": "text",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    69.12,
+    269.52,
+    105.36,
+    278.16
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    69.12,
+    278.16,
+    145.92,
+    288.0
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    343.68,
+    407.04,
+    409.68,
+    422.16
+   ],
+   "label": "text",
+   "score": 0.675
+  },
+  {
+   "bbox": [
+    363.6,
+    423.12,
+    419.76,
+    442.56
+   ],
+   "label": "image",
+   "score": 0.611
+  },
+  {
+   "bbox": [
+    333.36,
+    441.12,
+    421.68,
+    451.92
+   ],
+   "label": "text",
+   "score": 0.867
+  },
+  {
+   "bbox": [
+    330.96,
+    452.64,
+    426.0,
+    462.96
+   ],
+   "label": "text",
+   "score": 0.845
+  },
+  {
+   "bbox": [
+    347.52,
+    461.76,
+    409.68,
+    472.08
+   ],
+   "label": "text",
+   "score": 0.783
+  },
+  {
+   "bbox": [
+    324.24,
+    471.84,
+    423.36,
+    481.92
+   ],
+   "label": "text",
+   "score": 0.889
+  },
+  {
+   "bbox": [
+    409.68,
+    636.96,
+    431.52,
+    645.36
+   ],
+   "label": "number",
+   "score": 0.952
+  },
+  {
+   "bbox": [
+    63.84,
+    709.68,
+    163.2,
+    760.32
+   ],
+   "label": "footer_image",
+   "score": 0.917
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 32,
+ "page_id": "8da967d430e3c03d-p0032",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1012584",
+ "text": "1. Schedule Of Rates\n2.Tender Document\nCOPY TO,\n1. DGM (Proj) / CPJM /PJM\n2. EIC - Shri S K Sarkar, CPJM - Please ensure compliance of all the above clauses & conditions.\n3. SPM :  Vendor's PAN No : AALFB4612N. Please accept ISD as per this LCA.\n4. CERM\n5.Concerned file\nATTESTED\nRAIPRAKASH JAISWAL\nNOTARY PUBLIC, Bokakhal\nRegd. No: BKT-01\nBababhat Dici Galachat/Age\nVendor No. 11106446\nContractor Name: B.R. CONSTRUCTION\nw.o. mo.. 24976712\nDate:12.01.2017\n\npage 4\n"
+}

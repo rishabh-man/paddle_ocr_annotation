@@ -1,0 +1,794 @@
+{
+ "answer_key": "3afc6598710d8fe85a1df27f408a515e47053734a54632a4a09588c7b660ad8f",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    90.48,
+    365.04,
+    148.08,
+    376.32
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "#Refer note 4(i)"
+  },
+  {
+   "bbox": [
+    89.76,
+    385.68,
+    510.96,
+    407.52
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "*Cash flows towards spectrum acquisitions are based on the timing of payouts to Department of Telecommunications ('DoT') (viz. upfront / deferred)."
+  },
+  {
+   "bbox": [
+    89.52,
+    414.0,
+    508.08,
+    435.84
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "The above Statement of Cash Flows has been prepared under the 'indirect method' as set out in Ind AS 7 'Statement of Cash Flows'."
+  },
+  {
+   "bbox": [
+    89.52,
+    442.56,
+    505.68,
+    466.32
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Please refer note 36(1)(vi), for reconciliation of liabilities whose cash flow movements are disclosed as part of financing activities in the Statement of Cash Flows."
+  },
+  {
+   "bbox": [
+    89.76,
+    474.0,
+    511.44,
+    495.84
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Please refer note 36(1)(vii) for non-cash investing and financing transactions that are excluded from Statement of Cash Flows."
+  },
+  {
+   "bbox": [
+    90.24,
+    517.68,
+    428.4,
+    529.2
+   ],
+   "id": "p006",
+   "label": "paragraph_title",
+   "order": 6,
+   "text": "The accompanying notes 1 to 43 form an integral part of these Standalone Financial Statements."
+  },
+  {
+   "bbox": [
+    90.48,
+    551.04,
+    234.0,
+    597.6
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "As per our report of even date\nFor Deloitte Haskins & Sells LLP\nChartered Accountants\n(Firm's Registration No: 117366W / W-100018)"
+  },
+  {
+   "bbox": [
+    87.84,
+    609.12,
+    183.6,
+    658.08
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Vinyss"
+  },
+  {
+   "bbox": [
+    90.48,
+    658.32,
+    156.96,
+    688.32
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Vijay Agarwal\nPartner\nMembership No: 094468\nDate: May 16, 2023\nPlace: New Delhi"
+  },
+  {
+   "bbox": [
+    90.48,
+    697.44,
+    144.0,
+    719.04
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": ""
+  },
+  {
+   "bbox": [
+    199.2,
+    631.92,
+    244.08,
+    654.48
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Chartered Accountants"
+  },
+  {
+   "bbox": [
+    259.92,
+    606.96,
+    316.8,
+    632.88
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Sunil Bharti Mittal\nChairman\nDHI.00042401"
+  },
+  {
+   "bbox": [
+    260.64,
+    669.6,
+    328.08,
+    699.12
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Soumen Ray\nChief Financial Officer\n(India & South Asia)"
+  },
+  {
+   "bbox": [
+    402.0,
+    668.88,
+    461.76,
+    689.52
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "Pankaj Tewari\nCompany Secretary"
+  },
+  {
+   "bbox": [
+    453.12,
+    88.8,
+    483.6,
+    115.92
+   ],
+   "id": "p015",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    90.48,
+    105.36,
+    269.04,
+    147.12
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "Bharti Airtel Limited\nBharti Airtel Limited\nStandalone Statement of Cash Flows\n(All amounts are in millions of Indian Rupees)"
+  },
+  {
+   "bbox": [
+    90.96,
+    157.92,
+    511.44,
+    355.44
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": " | For the year ended\nMarch 31, 2023 | March 31, 2022*\nCash flows from financing activities |  | \nNet Proceeds for issue of shares (refer note 4(ii) and 4(vii)) | 52,242 | 52,226\nProceeds from borrowings | 57,383 | 106,613\nRepayment of borrowings | (68,124) | (111,389)\nPayment of lease liabilities | (44,499) | (49,845)\n(Repayment of) / Proceeds from short-term borrowings (net) | (69,501) | 64,824\nInterest and other finance charges paid | (34,878) | (104,427)\nProceeds from exercise of share options | 3 | 7\nDividend paid to shareholders | (16,984) | -\nDividend paid | (646) | (898)\nNet cash used in financing activities (c) | (125,004) | (42,889)\nNet increase / (decrease) in cash and cash equivalents during the year (a+b+c) | 10,759 | (7,042)\nAdd : Cash and cash equivalents as at the beginning of the year | 3,102 | 10,144\nCash and cash equivalents as at the end of the year (refer note 14) | 13,861 | 3,102"
+  },
+  {
+   "bbox": [
+    87.6,
+    543.12,
+    495.6,
+    762.0
+   ],
+   "id": "p018",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    261.12,
+    550.32,
+    452.64,
+    562.08
+   ],
+   "id": "p019",
+   "label": "figure_title",
+   "order": null,
+   "text": "For and on behalf of the Board of Directors of Bharti Airtel Limited"
+  },
+  {
+   "bbox": [
+    452.16,
+    694.56,
+    529.2,
+    770.16
+   ],
+   "id": "p020",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "5130fd952802dc387aa65ce5ce10ca4d552fb7a665eefe85fd75674138c1c4e0",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    92.16,
+    105.84,
+    184.56,
+    117.36
+   ],
+   "label": "header",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    453.12,
+    88.8,
+    483.6,
+    115.92
+   ],
+   "label": "header_image",
+   "score": 0.894
+  },
+  {
+   "bbox": [
+    90.48,
+    105.36,
+    269.04,
+    147.12
+   ],
+   "label": "header",
+   "score": 0.452
+  },
+  {
+   "bbox": [
+    90.96,
+    157.92,
+    511.44,
+    355.44
+   ],
+   "label": "table",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    90.48,
+    365.04,
+    148.08,
+    376.32
+   ],
+   "label": "paragraph_title",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    89.76,
+    385.68,
+    510.96,
+    407.52
+   ],
+   "label": "text",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    89.52,
+    414.0,
+    508.08,
+    435.84
+   ],
+   "label": "text",
+   "score": 0.972
+  },
+  {
+   "bbox": [
+    89.52,
+    442.56,
+    505.68,
+    466.32
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    89.76,
+    474.0,
+    511.44,
+    495.84
+   ],
+   "label": "text",
+   "score": 0.978
+  },
+  {
+   "bbox": [
+    90.24,
+    517.68,
+    428.4,
+    529.2
+   ],
+   "label": "paragraph_title",
+   "score": 0.717
+  },
+  {
+   "bbox": [
+    90.48,
+    551.04,
+    234.0,
+    597.6
+   ],
+   "label": "text",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    87.84,
+    609.12,
+    183.6,
+    658.08
+   ],
+   "label": "text",
+   "score": 0.496
+  },
+  {
+   "bbox": [
+    90.48,
+    658.32,
+    156.96,
+    688.32
+   ],
+   "label": "text",
+   "score": 0.771
+  },
+  {
+   "bbox": [
+    90.48,
+    697.44,
+    144.0,
+    719.04
+   ],
+   "label": "text",
+   "score": 0.697
+  },
+  {
+   "bbox": [
+    199.2,
+    631.92,
+    244.08,
+    654.48
+   ],
+   "label": "text",
+   "score": 0.329
+  },
+  {
+   "bbox": [
+    180.0,
+    601.92,
+    261.36,
+    689.04
+   ],
+   "label": "image",
+   "score": 0.437
+  },
+  {
+   "bbox": [
+    261.12,
+    550.32,
+    452.64,
+    562.08
+   ],
+   "label": "figure_title",
+   "score": 0.319
+  },
+  {
+   "bbox": [
+    87.6,
+    543.12,
+    495.6,
+    762.0
+   ],
+   "label": "image",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    259.92,
+    606.96,
+    316.8,
+    632.88
+   ],
+   "label": "text",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    260.64,
+    669.6,
+    328.08,
+    699.12
+   ],
+   "label": "text",
+   "score": 0.386
+  },
+  {
+   "bbox": [
+    388.56,
+    567.6,
+    479.52,
+    669.84
+   ],
+   "label": "image",
+   "score": 0.349
+  },
+  {
+   "bbox": [
+    402.0,
+    668.88,
+    461.76,
+    689.52
+   ],
+   "label": "text",
+   "score": 0.393
+  },
+  {
+   "bbox": [
+    259.44,
+    709.44,
+    339.36,
+    773.52
+   ],
+   "label": "image",
+   "score": 0.436
+  },
+  {
+   "bbox": [
+    452.16,
+    694.56,
+    529.2,
+    770.16
+   ],
+   "label": "footer_image",
+   "score": 0.432
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 87,
+ "page_id": "c5fbca510b61714a-p0087",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    90.96,
+    157.92,
+    511.44,
+    355.44
+   ],
+   "block": "p017",
+   "html": "<table><tr><td rowspan=\"2\"></td><td colspan=\"2\">For the year ended</td></tr><tr><td>March 31, 2023</td><td>March 31, 2022*</td></tr><tr><td>Cash flows from financing activities</td><td></td><td></td></tr><tr><td>Net Proceeds for issue of shares (refer note 4(ii) and 4(vii))</td><td>52,242</td><td>52,226</td></tr><tr><td>Proceeds from borrowings</td><td>57,383</td><td>106,613</td></tr><tr><td>Repayment of borrowings</td><td>(68,124)</td><td>(111,389)</td></tr><tr><td>Payment of lease liabilities</td><td>(44,499)</td><td>(49,845)</td></tr><tr><td>(Repayment of) / Proceeds from short-term borrowings (net)</td><td>(69,501)</td><td>64,824</td></tr><tr><td>Interest and other finance charges paid</td><td>(34,878)</td><td>(104,427)</td></tr><tr><td>Proceeds from exercise of share options</td><td>3</td><td>7</td></tr><tr><td>Dividend paid to shareholders</td><td>(16,984)</td><td>-</td></tr><tr><td>Dividend paid</td><td>(646)</td><td>(898)</td></tr><tr><td>Net cash used in financing activities (c)</td><td>(125,004)</td><td>(42,889)</td></tr><tr><td>Net increase / (decrease) in cash and cash equivalents during the year (a+b+c)</td><td>10,759</td><td>(7,042)</td></tr><tr><td>Add : Cash and cash equivalents as at the beginning of the year</td><td>3,102</td><td>10,144</td></tr><tr><td>Cash and cash equivalents as at the end of the year (refer note 14)</td><td>13,861</td><td>3,102</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": ""
+     },
+     {
+      "colspan": 2,
+      "rowspan": 1,
+      "text": "For the year ended"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "March 31, 2022*"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash flows from financing activities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net Proceeds for issue of shares (refer note 4(ii) and 4(vii))"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52,242"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "52,226"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proceeds from borrowings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "57,383"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "106,613"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Repayment of borrowings"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(68,124)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(111,389)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Payment of lease liabilities"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(44,499)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(49,845)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Repayment of) / Proceeds from short-term borrowings (net)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(69,501)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,824"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Interest and other finance charges paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(34,878)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(104,427)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Proceeds from exercise of share options"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "7"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dividend paid to shareholders"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(16,984)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "-"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Dividend paid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(646)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(898)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net cash used in financing activities (c)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(125,004)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(42,889)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Net increase / (decrease) in cash and cash equivalents during the year (a+b+c)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,759"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(7,042)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Add : Cash and cash equivalents as at the beginning of the year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,102"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10,144"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Cash and cash equivalents as at the end of the year (refer note 14)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13,861"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "3,102"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "#Refer note 4(i)\n*Cash flows towards spectrum acquisitions are based on the timing of payouts to Department of Telecommunications ('DoT') (viz. upfront / deferred).\nThe above Statement of Cash Flows has been prepared under the 'indirect method' as set out in Ind AS 7 'Statement of Cash Flows'.\nPlease refer note 36(1)(vi), for reconciliation of liabilities whose cash flow movements are disclosed as part of financing activities in the Statement of Cash Flows.\nPlease refer note 36(1)(vii) for non-cash investing and financing transactions that are excluded from Statement of Cash Flows.\nThe accompanying notes 1 to 43 form an integral part of these Standalone Financial Statements.\nAs per our report of even date\nFor Deloitte Haskins & Sells LLP\nChartered Accountants\n(Firm's Registration No: 117366W / W-100018)\nVinyss\nVijay Agarwal\nPartner\nMembership No: 094468\nDate: May 16, 2023\nPlace: New Delhi\n\nChartered Accountants\nSunil Bharti Mittal\nChairman\nDHI.00042401\nSoumen Ray\nChief Financial Officer\n(India & South Asia)\nPankaj Tewari\nCompany Secretary\n\nBharti Airtel Limited\nBharti Airtel Limited\nStandalone Statement of Cash Flows\n(All amounts are in millions of Indian Rupees)\n | For the year ended\nMarch 31, 2023 | March 31, 2022*\nCash flows from financing activities |  | \nNet Proceeds for issue of shares (refer note 4(ii) and 4(vii)) | 52,242 | 52,226\nProceeds from borrowings | 57,383 | 106,613\nRepayment of borrowings | (68,124) | (111,389)\nPayment of lease liabilities | (44,499) | (49,845)\n(Repayment of) / Proceeds from short-term borrowings (net) | (69,501) | 64,824\nInterest and other finance charges paid | (34,878) | (104,427)\nProceeds from exercise of share options | 3 | 7\nDividend paid to shareholders | (16,984) | -\nDividend paid | (646) | (898)\nNet cash used in financing activities (c) | (125,004) | (42,889)\nNet increase / (decrease) in cash and cash equivalents during the year (a+b+c) | 10,759 | (7,042)\nAdd : Cash and cash equivalents as at the beginning of the year | 3,102 | 10,144\nCash and cash equivalents as at the end of the year (refer note 14) | 13,861 | 3,102\n\nFor and on behalf of the Board of Directors of Bharti Airtel Limited\n"
+}

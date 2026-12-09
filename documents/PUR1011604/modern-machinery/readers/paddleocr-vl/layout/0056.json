@@ -1,0 +1,421 @@
+{
+ "answer_key": "d0d2eae188e8c1443279bf09d207c150ae086306b1021a5cd0c718f9e17848e2",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    62.16,
+    580.48,
+    80.4,
+    662.55
+   ],
+   "id": "p001",
+   "label": "paragraph_title",
+   "order": 1,
+   "text": "ABOUT US"
+  },
+  {
+   "bbox": [
+    87.84,
+    486.41,
+    152.64,
+    758.05
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Modern Machinery Mart established since 1963\nis a manufacturer of engineering item, Company\ntrading and supplying to various industries\nthroughout India."
+  },
+  {
+   "bbox": [
+    155.04,
+    487.37,
+    220.56,
+    758.77
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "We are capable of producing and supplying varied\ntailor made engineering products as components\nor in sub-assembled condition as per the drawings\nand design of customers."
+  },
+  {
+   "bbox": [
+    223.92,
+    487.61,
+    305.76,
+    758.77
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "Beside our own manufacturing and assembly shop, we have the select list of partner vendor units, who support us and produce the items under our supervision and as per our specific requirements."
+  },
+  {
+   "bbox": [
+    308.4,
+    488.09,
+    372.96,
+    759.01
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "We are supplying these components after\nstagewise inspection by third party agency namely\nLLOYDS, MECON, PDIL, DNV, SGS, TUV\n(South Asia), etc."
+  },
+  {
+   "bbox": [
+    376.32,
+    489.53,
+    425.28,
+    760.45
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "The consignments are supplied to various Industries like Refineries, Coal Mines, Power Sector, Cement & Paper etc."
+  },
+  {
+   "bbox": [
+    428.4,
+    489.29,
+    493.68,
+    761.41
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "The present supply range covers Steel Fabricated parts, Pressed parts, Machined components, Fasteners as per ASTM, DIN, IS Specification, Casting Ferrous & Non-Ferrous etc."
+  },
+  {
+   "bbox": [
+    512.88,
+    495.29,
+    578.16,
+    760.69
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "18, NETAJI SUBHAS ROAD\nPOST BOX NO. 290, KOLKATA - 700 001\nPhone : +91-033 - 2230 1765, 4001 1765\nMobile : 98301 45540, 98317 13982, 91638 25539\nE-mail : mm_mart@rediffmail.com"
+  },
+  {
+   "bbox": [
+    499.44,
+    61.43,
+    581.28,
+    397.38
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Modern Machinery Mart\nSSI, MSME, NSIC Regd. Unit\nMANUFACTURER & FABRICATORS :\nFASTENERS, FORGINGS, MACHINED, CASTING AND PRESS JOB ITEMS"
+  },
+  {
+   "bbox": [
+    34.32,
+    7.2,
+    39.12,
+    13.92
+   ],
+   "id": "p010",
+   "label": "number",
+   "order": null,
+   "text": "4"
+  },
+  {
+   "bbox": [
+    0.0,
+    25.2,
+    595.92,
+    427.38
+   ],
+   "id": "p011",
+   "label": "image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "479d2bafcdcc0db612dddc1078a567c96dd3d684ccae7658ec5d9d0256a75907",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    525.6,
+    513.77,
+    540.96,
+    739.09
+   ],
+   "label": "text",
+   "score": 0.353
+  },
+  {
+   "bbox": [
+    539.52,
+    514.25,
+    552.96,
+    735.02
+   ],
+   "label": "text",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    62.16,
+    580.48,
+    80.4,
+    662.55
+   ],
+   "label": "paragraph_title",
+   "score": 0.946
+  },
+  {
+   "bbox": [
+    87.84,
+    486.41,
+    152.64,
+    758.05
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    155.04,
+    487.37,
+    220.56,
+    758.77
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    223.92,
+    487.61,
+    305.76,
+    758.77
+   ],
+   "label": "text",
+   "score": 0.992
+  },
+  {
+   "bbox": [
+    308.4,
+    488.09,
+    372.96,
+    759.01
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    376.32,
+    489.53,
+    425.28,
+    760.45
+   ],
+   "label": "text",
+   "score": 0.987
+  },
+  {
+   "bbox": [
+    428.4,
+    489.29,
+    493.68,
+    761.41
+   ],
+   "label": "text",
+   "score": 0.981
+  },
+  {
+   "bbox": [
+    512.88,
+    495.29,
+    578.16,
+    760.69
+   ],
+   "label": "text",
+   "score": 0.825
+  },
+  {
+   "bbox": [
+    16.8,
+    182.13,
+    101.76,
+    364.27
+   ],
+   "label": "image",
+   "score": 0.33
+  },
+  {
+   "bbox": [
+    2.64,
+    24.0,
+    348.48,
+    424.5
+   ],
+   "label": "image",
+   "score": 0.371
+  },
+  {
+   "bbox": [
+    7.92,
+    155.74,
+    203.28,
+    419.7
+   ],
+   "label": "image",
+   "score": 0.474
+  },
+  {
+   "bbox": [
+    0.0,
+    25.2,
+    595.92,
+    427.38
+   ],
+   "label": "image",
+   "score": 0.584
+  },
+  {
+   "bbox": [
+    5.28,
+    26.4,
+    105.84,
+    114.46
+   ],
+   "label": "image",
+   "score": 0.63
+  },
+  {
+   "bbox": [
+    113.04,
+    28.08,
+    212.64,
+    136.78
+   ],
+   "label": "image",
+   "score": 0.722
+  },
+  {
+   "bbox": [
+    241.2,
+    298.52,
+    336.72,
+    410.58
+   ],
+   "label": "image",
+   "score": 0.739
+  },
+  {
+   "bbox": [
+    209.04,
+    122.62,
+    342.0,
+    277.88
+   ],
+   "label": "image",
+   "score": 0.794
+  },
+  {
+   "bbox": [
+    373.2,
+    167.98,
+    493.92,
+    290.6
+   ],
+   "label": "image",
+   "score": 0.971
+  },
+  {
+   "bbox": [
+    499.2,
+    63.59,
+    548.64,
+    391.14
+   ],
+   "label": "text",
+   "score": 0.512
+  },
+  {
+   "bbox": [
+    499.44,
+    61.43,
+    581.28,
+    397.38
+   ],
+   "label": "text",
+   "score": 0.476
+  },
+  {
+   "bbox": [
+    529.44,
+    131.74,
+    547.2,
+    324.67
+   ],
+   "label": "text",
+   "score": 0.313
+  },
+  {
+   "bbox": [
+    553.44,
+    143.74,
+    566.88,
+    316.04
+   ],
+   "label": "text",
+   "score": 0.337
+  },
+  {
+   "bbox": [
+    553.68,
+    60.23,
+    581.76,
+    399.06
+   ],
+   "label": "text",
+   "score": 0.505
+  },
+  {
+   "bbox": [
+    34.32,
+    7.2,
+    39.12,
+    13.92
+   ],
+   "label": "number",
+   "score": 0.339
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 56,
+ "page_id": "7605d34cd44d7082-p0056",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011604",
+ "text": "ABOUT US\nModern Machinery Mart established since 1963\nis a manufacturer of engineering item, Company\ntrading and supplying to various industries\nthroughout India.\nWe are capable of producing and supplying varied\ntailor made engineering products as components\nor in sub-assembled condition as per the drawings\nand design of customers.\nBeside our own manufacturing and assembly shop, we have the select list of partner vendor units, who support us and produce the items under our supervision and as per our specific requirements.\nWe are supplying these components after\nstagewise inspection by third party agency namely\nLLOYDS, MECON, PDIL, DNV, SGS, TUV\n(South Asia), etc.\nThe consignments are supplied to various Industries like Refineries, Coal Mines, Power Sector, Cement & Paper etc.\nThe present supply range covers Steel Fabricated parts, Pressed parts, Machined components, Fasteners as per ASTM, DIN, IS Specification, Casting Ferrous & Non-Ferrous etc.\n18, NETAJI SUBHAS ROAD\nPOST BOX NO. 290, KOLKATA - 700 001\nPhone : +91-033 - 2230 1765, 4001 1765\nMobile : 98301 45540, 98317 13982, 91638 25539\nE-mail : mm_mart@rediffmail.com\nModern Machinery Mart\nSSI, MSME, NSIC Regd. Unit\nMANUFACTURER & FABRICATORS :\nFASTENERS, FORGINGS, MACHINED, CASTING AND PRESS JOB ITEMS\n4\n"
+}

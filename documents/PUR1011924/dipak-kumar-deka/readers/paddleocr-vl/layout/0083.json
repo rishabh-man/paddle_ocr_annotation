@@ -1,0 +1,484 @@
+{
+ "answer_key": "046b43dc4b4d4c9e7ef4203b3fae209d20f8872f7f95be0a6c52c0f030e8dd33",
+ "backend": "mlx",
+ "bid_id": "dipak-kumar-deka",
+ "blocks": [
+  {
+   "bbox": [
+    220.01,
+    176.85,
+    327.97,
+    191.72
+   ],
+   "id": "p001",
+   "label": "doc_title",
+   "order": 1,
+   "text": "Annexure to Form 3CB"
+  },
+  {
+   "bbox": [
+    156.19,
+    179.25,
+    390.11,
+    205.64
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "Annexure to Form 3CB\n[Forming part of our Audit Report in Form No. 3CB of even date]"
+  },
+  {
+   "bbox": [
+    17.99,
+    245.95,
+    284.78,
+    265.87
+   ],
+   "id": "p003",
+   "label": "paragraph_title",
+   "order": 3,
+   "text": "A. Responsibility Statement in terms of SA-700 issued by the ICAI:"
+  },
+  {
+   "bbox": [
+    17.99,
+    267.79,
+    521.82,
+    313.14
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "The scope of our audit is confined to the books of accounts of the business concern M/S Dipak Kumar Deka(Prop: Dipak Kumar Deka) which are maintained by the auditee at its head office at , Usha Amrit Complex, Pura Bangla, Letekujan Golaghat-785613 (Assam), and its Nil Branch Office(s)."
+  },
+  {
+   "bbox": [
+    18.47,
+    310.26,
+    521.82,
+    363.29
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "We conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. We are independent of the entity in accordance with the ethical requirements that are relevant to our audit of the financial statements in India, and we have fulfilled our other ethical responsibilities in accordance with these requirements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis of our opinion."
+  },
+  {
+   "bbox": [
+    19.67,
+    364.01,
+    456.57,
+    382.73
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Responsibilities of Auditee / Its Management and Those Charged with Governance for the Financial Statements"
+  },
+  {
+   "bbox": [
+    19.91,
+    385.61,
+    523.98,
+    466.23
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "The Auditee / Its Management is responsible for the preparation and fair presentation of the financial statements in accordance with Generally Accepted Accounting Principles and consistently followed accounting policies, and for such internal control as the management determines is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. In preparing the financial statements, the management is responsible for assessing the entity's ability to continue as a going concern, disclosing as applicable, matters related to going concern and using the going concern basis of accounting unless the management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so. Those charged with governance are responsible for overseeing the entity's financial reporting process."
+  },
+  {
+   "bbox": [
+    21.35,
+    470.07,
+    525.9,
+    537.98
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "The Auditee / Its Management is also responsible for the preparation of Statement of Particulars required to be furnished under section 44AB of the Income Tax Act, 1961 annexed herewith in Form No. 3CD read with Rule 6G(2) of Income Tax Rules, 1962 that give true and correct particulars as per the provisions of the Income Tax Act, 1961 read with Rules, Notifications, Circulars etc. This responsibility also includes designing, implementing and maintaining internal controls, that are relevant and operating effectively for the preparation and presentation of the particulars furnished in Form No. 3CD that are free from material misstatement, whether due to fraud or error."
+  },
+  {
+   "bbox": [
+    23.51,
+    543.26,
+    291.02,
+    556.45
+   ],
+   "id": "p009",
+   "label": "paragraph_title",
+   "order": 9,
+   "text": "Auditor's Responsibilities for the Audit of the Financial Statements"
+  },
+  {
+   "bbox": [
+    22.31,
+    564.37,
+    528.78,
+    630.12
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Our objectives are to obtain reasonable assurance about whether the financial statements and the particulars furnished in Form No. 3CD as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements."
+  },
+  {
+   "bbox": [
+    22.79,
+    638.28,
+    531.18,
+    704.99
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "We are also responsible for verifying the statement of particulars required to be furnished under section 44AB of the Income Tax Act. 1961 annexed herewith in Form No. 3CD read with Rule 6G(2) of Income Tax Rules, 1962. Further, in terms of circular no. 387 dated 06th July, 1984, the scope and effect of audit under section 44AB does not extend to investigational aspects of a case. We have conducted our verification of the statement in accordance with Guidance Note on Tax Audit under section 44AB of the Income Tax Act, 1961, issued by the ICAI which includes test checks and concept of materiality, and also requires that we comply with the ethical requirements of the code of ethics issued by the ICAI."
+  },
+  {
+   "bbox": [
+    23.75,
+    711.94,
+    532.86,
+    758.02
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "As part of an audit in accordance with SAs, we exercise professional judgement and maintain professional skepticism throughout the audit. We evaluate the appropriateness of accounting policies used and the reasonableness of the accounting estimates and related disclosures made by the auditee / its management as well as evaluate the overall presentation, structure and content of the information."
+  },
+  {
+   "bbox": [
+    299.42,
+    750.34,
+    378.11,
+    825.92
+   ],
+   "id": "p013",
+   "label": "seal",
+   "order": 13,
+   "text": "CHINESE ACOUATION\nPHG LOAD\nDERG"
+  },
+  {
+   "bbox": [
+    9.84,
+    48.95,
+    186.42,
+    90.22
+   ],
+   "id": "p014",
+   "label": "header",
+   "order": null,
+   "text": "MAYANK SOMANI & CO\nChartered Accountants"
+  },
+  {
+   "bbox": [
+    247.36,
+    58.55,
+    316.45,
+    116.86
+   ],
+   "id": "p015",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    320.05,
+    59.99,
+    515.83,
+    118.54
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "Phg Road Ward No-4, Dergaon Assam 785614\nAddl Office:- Room No-214, Royal Arcade, Gar Ali, Jorhat -785001 (Assam)\nE-mail : camayanksomani@gmail.com\nM No- 9954478561,9101317923"
+  },
+  {
+   "bbox": [
+    32.63,
+    200.84,
+    502.15,
+    250.51
+   ],
+   "id": "p017",
+   "label": "table",
+   "order": null,
+   "text": "Name of the Auditee | M/S DIPAK KUMAR DEKA\nPAN | AGFPD5109G\nAssessment Year | 2025-26"
+  },
+  {
+   "bbox": [
+    503.11,
+    836.96,
+    525.9,
+    841.76
+   ],
+   "id": "p018",
+   "label": "number",
+   "order": null,
+   "text": " $ a^{2}+b^{2}=c^{2} $"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "97754ae886c2366deae5b1cf8125dd063f610815299d7eac46107c61bfd93fdb",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    9.84,
+    48.95,
+    186.42,
+    90.22
+   ],
+   "label": "header",
+   "score": 0.922
+  },
+  {
+   "bbox": [
+    247.36,
+    58.55,
+    316.45,
+    116.86
+   ],
+   "label": "header_image",
+   "score": 0.905
+  },
+  {
+   "bbox": [
+    320.05,
+    59.99,
+    515.83,
+    118.54
+   ],
+   "label": "header",
+   "score": 0.965
+  },
+  {
+   "bbox": [
+    220.01,
+    176.85,
+    327.97,
+    191.72
+   ],
+   "label": "doc_title",
+   "score": 0.39
+  },
+  {
+   "bbox": [
+    156.19,
+    179.25,
+    390.11,
+    205.64
+   ],
+   "label": "text",
+   "score": 0.585
+  },
+  {
+   "bbox": [
+    32.63,
+    200.84,
+    502.15,
+    250.51
+   ],
+   "label": "table",
+   "score": 0.974
+  },
+  {
+   "bbox": [
+    17.99,
+    245.95,
+    284.78,
+    265.87
+   ],
+   "label": "paragraph_title",
+   "score": 0.815
+  },
+  {
+   "bbox": [
+    17.99,
+    267.79,
+    521.82,
+    313.14
+   ],
+   "label": "text",
+   "score": 0.977
+  },
+  {
+   "bbox": [
+    18.47,
+    310.26,
+    521.82,
+    363.29
+   ],
+   "label": "text",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    19.67,
+    364.01,
+    456.57,
+    382.73
+   ],
+   "label": "text",
+   "score": 0.708
+  },
+  {
+   "bbox": [
+    19.91,
+    385.61,
+    523.98,
+    466.23
+   ],
+   "label": "text",
+   "score": 0.993
+  },
+  {
+   "bbox": [
+    21.35,
+    470.07,
+    525.9,
+    537.98
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    23.51,
+    543.26,
+    291.02,
+    556.45
+   ],
+   "label": "paragraph_title",
+   "score": 0.805
+  },
+  {
+   "bbox": [
+    22.31,
+    564.37,
+    528.78,
+    630.12
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    22.79,
+    638.28,
+    531.18,
+    704.99
+   ],
+   "label": "text",
+   "score": 0.989
+  },
+  {
+   "bbox": [
+    23.75,
+    711.94,
+    532.86,
+    758.02
+   ],
+   "label": "text",
+   "score": 0.982
+  },
+  {
+   "bbox": [
+    299.42,
+    750.34,
+    378.11,
+    825.92
+   ],
+   "label": "seal",
+   "score": 0.983
+  },
+  {
+   "bbox": [
+    503.11,
+    836.96,
+    525.9,
+    841.76
+   ],
+   "label": "number",
+   "score": 0.415
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 83,
+ "page_id": "85999b0380b67fee-p0083",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    32.63,
+    200.84,
+    502.15,
+    250.51
+   ],
+   "block": "p017",
+   "html": "<table><tr><td>Name of the Auditee</td><td>M/S DIPAK KUMAR DEKA</td></tr><tr><td>PAN</td><td>AGFPD5109G</td></tr><tr><td>Assessment Year</td><td>2025-26</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Auditee"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "M/S DIPAK KUMAR DEKA"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "AGFPD5109G"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assessment Year"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "2025-26"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011924",
+ "text": "Annexure to Form 3CB\nAnnexure to Form 3CB\n[Forming part of our Audit Report in Form No. 3CB of even date]\nA. Responsibility Statement in terms of SA-700 issued by the ICAI:\nThe scope of our audit is confined to the books of accounts of the business concern M/S Dipak Kumar Deka(Prop: Dipak Kumar Deka) which are maintained by the auditee at its head office at , Usha Amrit Complex, Pura Bangla, Letekujan Golaghat-785613 (Assam), and its Nil Branch Office(s).\nWe conducted our audit in accordance with the Standards on Auditing (SAs) issued by ICAI. We are independent of the entity in accordance with the ethical requirements that are relevant to our audit of the financial statements in India, and we have fulfilled our other ethical responsibilities in accordance with these requirements. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis of our opinion.\nResponsibilities of Auditee / Its Management and Those Charged with Governance for the Financial Statements\nThe Auditee / Its Management is responsible for the preparation and fair presentation of the financial statements in accordance with Generally Accepted Accounting Principles and consistently followed accounting policies, and for such internal control as the management determines is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. In preparing the financial statements, the management is responsible for assessing the entity's ability to continue as a going concern, disclosing as applicable, matters related to going concern and using the going concern basis of accounting unless the management either intends to liquidate the entity or to cease operations, or has no realistic alternative but to do so. Those charged with governance are responsible for overseeing the entity's financial reporting process.\nThe Auditee / Its Management is also responsible for the preparation of Statement of Particulars required to be furnished under section 44AB of the Income Tax Act, 1961 annexed herewith in Form No. 3CD read with Rule 6G(2) of Income Tax Rules, 1962 that give true and correct particulars as per the provisions of the Income Tax Act, 1961 read with Rules, Notifications, Circulars etc. This responsibility also includes designing, implementing and maintaining internal controls, that are relevant and operating effectively for the preparation and presentation of the particulars furnished in Form No. 3CD that are free from material misstatement, whether due to fraud or error.\nAuditor's Responsibilities for the Audit of the Financial Statements\nOur objectives are to obtain reasonable assurance about whether the financial statements and the particulars furnished in Form No. 3CD as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted with SAs will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements.\nWe are also responsible for verifying the statement of particulars required to be furnished under section 44AB of the Income Tax Act. 1961 annexed herewith in Form No. 3CD read with Rule 6G(2) of Income Tax Rules, 1962. Further, in terms of circular no. 387 dated 06th July, 1984, the scope and effect of audit under section 44AB does not extend to investigational aspects of a case. We have conducted our verification of the statement in accordance with Guidance Note on Tax Audit under section 44AB of the Income Tax Act, 1961, issued by the ICAI which includes test checks and concept of materiality, and also requires that we comply with the ethical requirements of the code of ethics issued by the ICAI.\nAs part of an audit in accordance with SAs, we exercise professional judgement and maintain professional skepticism throughout the audit. We evaluate the appropriateness of accounting policies used and the reasonableness of the accounting estimates and related disclosures made by the auditee / its management as well as evaluate the overall presentation, structure and content of the information.\nCHINESE ACOUATION\nPHG LOAD\nDERG\nMAYANK SOMANI & CO\nChartered Accountants\n\nPhg Road Ward No-4, Dergaon Assam 785614\nAddl Office:- Room No-214, Royal Arcade, Gar Ali, Jorhat -785001 (Assam)\nE-mail : camayanksomani@gmail.com\nM No- 9954478561,9101317923\nName of the Auditee | M/S DIPAK KUMAR DEKA\nPAN | AGFPD5109G\nAssessment Year | 2025-26\n $ a^{2}+b^{2}=c^{2} $"
+}

@@ -1,0 +1,633 @@
+{
+ "answer_key": "1ba4b0011947af0fe55a73d55b7b038b245dccb5422aaa3165206c965edc05c4",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    92.4,
+    420.72,
+    523.2,
+    480.72
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Whereas, Table shown here in above is subject to amendment for addition/ deletion of services and service areas in the event of grant of any further service authorization or revocation/surrender/termination of any of the service authorized under the license, in accordance with the terms and conditions contained in the schedule to the License."
+  },
+  {
+   "bbox": [
+    93.12,
+    489.84,
+    388.56,
+    504.0
+   ],
+   "id": "p002",
+   "label": "paragraph_title",
+   "order": 2,
+   "text": "NOW THIS AGREEMENT WITNESSETH AS FOLLOWS:"
+  },
+  {
+   "bbox": [
+    93.12,
+    513.84,
+    523.2,
+    603.36
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "1. In consideration of the payment of Entry Fee, License Fee and due performance of all the terms and conditions mentioned in the above stated Parts and Chapters of this Unified License on the part of the Licensee, the Licensor does, hereby grant under Section 4 of the Indian Telegraph Act, 1885 on a non-exclusive basis, this License to set up and operate the Service(s) in the service areas detailed and described above."
+  },
+  {
+   "bbox": [
+    93.36,
+    612.24,
+    523.92,
+    686.64
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "2. This License shall be valid for a period of 20 years from the effective date of this License unless revoked earlier for reasons as specified elsewhere in the document. Validity period for service(s) authorized under any Chapter of Part-II of this Unified License, at a later date, shall be co-terminus with the validity period of this Unified License."
+  },
+  {
+   "bbox": [
+    53.76,
+    704.16,
+    118.32,
+    763.92
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "5/10/2024"
+  },
+  {
+   "bbox": [
+    456.48,
+    725.52,
+    549.6,
+    807.6
+   ],
+   "id": "p006",
+   "label": "seal",
+   "order": 6,
+   "text": "BERTARTEEL UNITED"
+  },
+  {
+   "bbox": [
+    89.76,
+    67.44,
+    524.16,
+    407.52
+   ],
+   "id": "p007",
+   "label": "table",
+   "order": null,
+   "text": "10 | Access Services | Gujarat | Chapter-VIII | 28.09.2021\n11 | Access Services | Haryana | Chapter-VIII | 28.09.2021\n12 | Access Services | Madhya Pradesh | Chapter-VIII | 28.09.2021\n13 | Access Services | Maharashtra | Chapter-VIII | 28.09.2021\n14 | Access Services | Mumbai (Metro) | Chapter-VIII | 28.09.2021\n15 | Access Services | Uttar Pradesh (West) | Chapter-VIII | 28.09.2021\n16 | Access Services | Kerala | Chapter-VIII | 28.09.2021\n17 | NLD | National | Chapter-X | 29.11.2021\n18 | ILD | National | Chapter-XI | 14.03.2022\n19 | Access Services | Jammu & Kashmir | Chapter-VIII | 10.02.2024\n20 | Access Services | Assam | Chapter-VIII | 08.07.2024\n21 | Access Services | Uttar Pradesh (East) | Chapter-VIII | 10.02.2024\n22 | Access Services | Bihar | Chapter-VIII | 10.02.2024\n23 | Access Services | Orrisa | Chapter-VIII | 10.02.2024\n24 | Access Services | West Bengal | Chapter-VIII | 11.02.2024"
+  },
+  {
+   "bbox": [
+    254.4,
+    777.6,
+    323.04,
+    828.24
+   ],
+   "id": "p008",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3507,
+  "sha256": "d9ce0327172d9e7ad8f7a55edfdd529d0d347d1d72d46d9a92189869409c39ad",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    89.76,
+    67.44,
+    524.16,
+    407.52
+   ],
+   "label": "table",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    92.4,
+    420.72,
+    523.2,
+    480.72
+   ],
+   "label": "text",
+   "score": 0.991
+  },
+  {
+   "bbox": [
+    93.12,
+    489.84,
+    388.56,
+    504.0
+   ],
+   "label": "paragraph_title",
+   "score": 0.966
+  },
+  {
+   "bbox": [
+    93.12,
+    513.84,
+    523.2,
+    603.36
+   ],
+   "label": "text",
+   "score": 0.99
+  },
+  {
+   "bbox": [
+    93.36,
+    612.24,
+    523.92,
+    686.64
+   ],
+   "label": "text",
+   "score": 0.984
+  },
+  {
+   "bbox": [
+    53.76,
+    704.16,
+    118.32,
+    763.92
+   ],
+   "label": "text",
+   "score": 0.324
+  },
+  {
+   "bbox": [
+    254.4,
+    777.6,
+    323.04,
+    828.24
+   ],
+   "label": "footer_image",
+   "score": 0.572
+  },
+  {
+   "bbox": [
+    456.48,
+    725.52,
+    549.6,
+    807.6
+   ],
+   "label": "seal",
+   "score": 0.588
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 247,
+ "page_id": "c5fbca510b61714a-p0247",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    89.76,
+    67.44,
+    524.16,
+    407.52
+   ],
+   "block": "p007",
+   "html": "<table><tr><td>10</td><td>Access Services</td><td>Gujarat</td><td>Chapter-VIII</td><td>28.09.2021</td></tr><tr><td>11</td><td>Access Services</td><td>Haryana</td><td>Chapter-VIII</td><td>28.09.2021</td></tr><tr><td>12</td><td>Access Services</td><td>Madhya Pradesh</td><td>Chapter-VIII</td><td>28.09.2021</td></tr><tr><td>13</td><td>Access Services</td><td>Maharashtra</td><td>Chapter-VIII</td><td>28.09.2021</td></tr><tr><td>14</td><td>Access Services</td><td>Mumbai (Metro)</td><td>Chapter-VIII</td><td>28.09.2021</td></tr><tr><td>15</td><td>Access Services</td><td>Uttar Pradesh (West)</td><td>Chapter-VIII</td><td>28.09.2021</td></tr><tr><td>16</td><td>Access Services</td><td>Kerala</td><td>Chapter-VIII</td><td>28.09.2021</td></tr><tr><td>17</td><td>NLD</td><td>National</td><td>Chapter-X</td><td>29.11.2021</td></tr><tr><td>18</td><td>ILD</td><td>National</td><td>Chapter-XI</td><td>14.03.2022</td></tr><tr><td>19</td><td>Access Services</td><td>Jammu &amp; Kashmir</td><td>Chapter-VIII</td><td>10.02.2024</td></tr><tr><td>20</td><td>Access Services</td><td>Assam</td><td>Chapter-VIII</td><td>08.07.2024</td></tr><tr><td>21</td><td>Access Services</td><td>Uttar Pradesh (East)</td><td>Chapter-VIII</td><td>10.02.2024</td></tr><tr><td>22</td><td>Access Services</td><td>Bihar</td><td>Chapter-VIII</td><td>10.02.2024</td></tr><tr><td>23</td><td>Access Services</td><td>Orrisa</td><td>Chapter-VIII</td><td>10.02.2024</td></tr><tr><td>24</td><td>Access Services</td><td>West Bengal</td><td>Chapter-VIII</td><td>11.02.2024</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Gujarat"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Haryana"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Madhya Pradesh"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "13"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Maharashtra"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Mumbai (Metro)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "15"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Uttar Pradesh (West)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Kerala"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "28.09.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "17"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NLD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "National"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-X"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "29.11.2021"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "18"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ILD"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "National"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-XI"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "14.03.2022"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "19"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Jammu & Kashmir"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.02.2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "20"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Assam"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "08.07.2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "21"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Uttar Pradesh (East)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.02.2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "22"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bihar"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.02.2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "23"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Orrisa"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "10.02.2024"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "24"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Access Services"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "West Bengal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Chapter-VIII"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "11.02.2024"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Whereas, Table shown here in above is subject to amendment for addition/ deletion of services and service areas in the event of grant of any further service authorization or revocation/surrender/termination of any of the service authorized under the license, in accordance with the terms and conditions contained in the schedule to the License.\nNOW THIS AGREEMENT WITNESSETH AS FOLLOWS:\n1. In consideration of the payment of Entry Fee, License Fee and due performance of all the terms and conditions mentioned in the above stated Parts and Chapters of this Unified License on the part of the Licensee, the Licensor does, hereby grant under Section 4 of the Indian Telegraph Act, 1885 on a non-exclusive basis, this License to set up and operate the Service(s) in the service areas detailed and described above.\n2. This License shall be valid for a period of 20 years from the effective date of this License unless revoked earlier for reasons as specified elsewhere in the document. Validity period for service(s) authorized under any Chapter of Part-II of this Unified License, at a later date, shall be co-terminus with the validity period of this Unified License.\n5/10/2024\nBERTARTEEL UNITED\n10 | Access Services | Gujarat | Chapter-VIII | 28.09.2021\n11 | Access Services | Haryana | Chapter-VIII | 28.09.2021\n12 | Access Services | Madhya Pradesh | Chapter-VIII | 28.09.2021\n13 | Access Services | Maharashtra | Chapter-VIII | 28.09.2021\n14 | Access Services | Mumbai (Metro) | Chapter-VIII | 28.09.2021\n15 | Access Services | Uttar Pradesh (West) | Chapter-VIII | 28.09.2021\n16 | Access Services | Kerala | Chapter-VIII | 28.09.2021\n17 | NLD | National | Chapter-X | 29.11.2021\n18 | ILD | National | Chapter-XI | 14.03.2022\n19 | Access Services | Jammu & Kashmir | Chapter-VIII | 10.02.2024\n20 | Access Services | Assam | Chapter-VIII | 08.07.2024\n21 | Access Services | Uttar Pradesh (East) | Chapter-VIII | 10.02.2024\n22 | Access Services | Bihar | Chapter-VIII | 10.02.2024\n23 | Access Services | Orrisa | Chapter-VIII | 10.02.2024\n24 | Access Services | West Bengal | Chapter-VIII | 11.02.2024\n"
+}

@@ -1,0 +1,291 @@
+{
+ "answer_key": "5bd3a178fda4da94f8c408875d97bbd50c1d435a670d8f15a871624c6cb8d92b",
+ "backend": "mlx",
+ "bid_id": "north-east-seven",
+ "blocks": [
+  {
+   "bbox": [
+    384.35,
+    128.14,
+    514.15,
+    179.73
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "COVI. JH 7\nOIO TREASUR - FICER\nCOLMONT"
+  },
+  {
+   "bbox": [
+    387.23,
+    184.05,
+    513.43,
+    268.99
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "La juin 2023\nGuatemala (Aguama)\nSignatario al\n10"
+  },
+  {
+   "bbox": [
+    408.34,
+    308.82,
+    576.53,
+    449.19
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Nandeswar Beora\nH. Bhngeswar Beora\nTelgaram\nGolashat\nGolashat"
+  },
+  {
+   "bbox": [
+    453.45,
+    451.59,
+    525.66,
+    498.63
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "12/2123 خفسات\nSi"
+  },
+  {
+   "bbox": [
+    37.67,
+    223.88,
+    213.53,
+    386.09
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Nandeh-Sr. Barth.\nNandeh-Sr. Barth\nSuri-Prind. Barth.\nNandeh-Brg."
+  },
+  {
+   "bbox": [
+    43.19,
+    487.35,
+    172.74,
+    526.22
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Sui Atul gogoi"
+  },
+  {
+   "bbox": [
+    213.77,
+    420.64,
+    345.72,
+    566.05
+   ],
+   "id": "p007",
+   "label": "seal",
+   "order": 7,
+   "text": "OF THE BEAUOT"
+  },
+  {
+   "bbox": [
+    254.79,
+    486.39,
+    314.29,
+    513.98
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "A.N.L.\n181713"
+  },
+  {
+   "bbox": [
+    419.86,
+    583.81,
+    553.49,
+    622.44
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Nandeswar Bora"
+  },
+  {
+   "bbox": [
+    415.78,
+    633.0,
+    544.14,
+    727.06
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Atnl Gogoi\nlt. Prspak Gogoi\nMaidamoni\nGolaghat"
+  },
+  {
+   "bbox": [
+    454.41,
+    727.06,
+    517.51,
+    750.1
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": " $ \\frac{1}{101812} $"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3509,
+  "sha256": "bf4cbde75de97967974b13c5a4da7e5c708ab473d89d44b51041663651a19fe7",
+  "variant": "original",
+  "width_px": 2480
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    384.35,
+    128.14,
+    514.15,
+    179.73
+   ],
+   "label": "text",
+   "score": 0.775
+  },
+  {
+   "bbox": [
+    387.23,
+    184.05,
+    513.43,
+    268.99
+   ],
+   "label": "text",
+   "score": 0.71
+  },
+  {
+   "bbox": [
+    388.67,
+    237.31,
+    440.49,
+    263.95
+   ],
+   "label": "text",
+   "score": 0.359
+  },
+  {
+   "bbox": [
+    408.34,
+    308.82,
+    576.53,
+    449.19
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    453.45,
+    451.59,
+    525.66,
+    498.63
+   ],
+   "label": "text",
+   "score": 0.748
+  },
+  {
+   "bbox": [
+    37.67,
+    223.88,
+    213.53,
+    386.09
+   ],
+   "label": "text",
+   "score": 0.963
+  },
+  {
+   "bbox": [
+    43.19,
+    487.35,
+    172.74,
+    526.22
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    213.77,
+    420.64,
+    345.72,
+    566.05
+   ],
+   "label": "seal",
+   "score": 0.643
+  },
+  {
+   "bbox": [
+    254.79,
+    486.39,
+    314.29,
+    513.98
+   ],
+   "label": "text",
+   "score": 0.455
+  },
+  {
+   "bbox": [
+    419.86,
+    583.81,
+    553.49,
+    622.44
+   ],
+   "label": "text",
+   "score": 0.943
+  },
+  {
+   "bbox": [
+    415.78,
+    633.0,
+    544.14,
+    727.06
+   ],
+   "label": "text",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    454.41,
+    727.06,
+    517.51,
+    750.1
+   ],
+   "label": "text",
+   "score": 0.607
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 49,
+ "page_id": "0c73f69a697c5f2a-p0049",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011848",
+ "text": "COVI. JH 7\nOIO TREASUR - FICER\nCOLMONT\nLa juin 2023\nGuatemala (Aguama)\nSignatario al\n10\nNandeswar Beora\nH. Bhngeswar Beora\nTelgaram\nGolashat\nGolashat\n12/2123 خفسات\nSi\nNandeh-Sr. Barth.\nNandeh-Sr. Barth\nSuri-Prind. Barth.\nNandeh-Brg.\nSui Atul gogoi\nOF THE BEAUOT\nA.N.L.\n181713\nNandeswar Bora\nAtnl Gogoi\nlt. Prspak Gogoi\nMaidamoni\nGolaghat\n $ \\frac{1}{101812} $"
+}

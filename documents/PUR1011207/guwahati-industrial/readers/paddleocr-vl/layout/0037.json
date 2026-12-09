@@ -1,0 +1,1173 @@
+{
+ "answer_key": "fdc10906308fb670cdf9b86b50ae09f6266031352ace2047796a45b1e81374ec",
+ "backend": "mlx",
+ "bid_id": "guwahati-industrial",
+ "blocks": [
+  {
+   "bbox": [
+    81.6,
+    211.66,
+    222.48,
+    222.22
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Enrolment No.: 2711/81003/22303"
+  },
+  {
+   "bbox": [
+    61.2,
+    226.54,
+    86.4,
+    233.98
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "To"
+  },
+  {
+   "bbox": [
+    61.68,
+    232.78,
+    126.0,
+    240.7
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "ow Surajit Mahanta"
+  },
+  {
+   "bbox": [
+    61.68,
+    239.5,
+    133.2,
+    247.42
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": "C/O: Pahi Mahanta"
+  },
+  {
+   "bbox": [
+    61.68,
+    246.22,
+    127.92,
+    253.9
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "2A. SURUJ VILLA"
+  },
+  {
+   "bbox": [
+    61.92,
+    252.94,
+    135.84,
+    260.62
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "GOVT PRESS ROAD"
+  },
+  {
+   "bbox": [
+    61.92,
+    259.66,
+    127.68,
+    267.58
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "BAMUNIMAIDAN"
+  },
+  {
+   "bbox": [
+    62.16,
+    265.9,
+    165.84,
+    274.54
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "NEAR MADHUBAN NAMGHAR"
+  },
+  {
+   "bbox": [
+    62.64,
+    274.78,
+    124.32,
+    282.46
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Bamunimaidan"
+  },
+  {
+   "bbox": [
+    62.4,
+    279.82,
+    124.08,
+    287.98
+   ],
+   "id": "p010",
+   "label": "text",
+   "order": 10,
+   "text": "Bamunimaidan"
+  },
+  {
+   "bbox": [
+    62.64,
+    286.3,
+    170.88,
+    299.98
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "i019\nSammlungstät\nKamrup Metro Assam - 781021\n9864358658"
+  },
+  {
+   "bbox": [
+    62.16,
+    309.34,
+    69.6,
+    379.17
+   ],
+   "id": "p012",
+   "label": "vertical_text",
+   "order": 12,
+   "text": "Generation Date: 29/04/2019"
+  },
+  {
+   "bbox": [
+    48.48,
+    421.89,
+    243.6,
+    433.17
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "आपका आधार क्रमांक / Your Aadhaar No. :"
+  },
+  {
+   "bbox": [
+    98.88,
+    437.25,
+    202.8,
+    457.65
+   ],
+   "id": "p014",
+   "label": "text",
+   "order": 14,
+   "text": "3672 3725 3723\nVID : 9113892715093948"
+  },
+  {
+   "bbox": [
+    107.28,
+    489.32,
+    177.6,
+    504.68
+   ],
+   "id": "p015",
+   "label": "text",
+   "order": 15,
+   "text": "भारत सरकार\nGovernment of India"
+  },
+  {
+   "bbox": [
+    101.28,
+    512.36,
+    195.6,
+    535.4
+   ],
+   "id": "p016",
+   "label": "text",
+   "order": 16,
+   "text": "Surajit Mahanta\nDate of Birth/DOB:03/05/1966\nMale/ MALE"
+  },
+  {
+   "bbox": [
+    110.16,
+    596.12,
+    197.28,
+    609.32
+   ],
+   "id": "p017",
+   "label": "text",
+   "order": 17,
+   "text": "3672 3725 3723"
+  },
+  {
+   "bbox": [
+    77.76,
+    614.36,
+    222.48,
+    624.2
+   ],
+   "id": "p018",
+   "label": "text",
+   "order": 18,
+   "text": "मेरा आधार, मेरी पहचान"
+  },
+  {
+   "bbox": [
+    372.24,
+    154.55,
+    391.2,
+    163.91
+   ],
+   "id": "p019",
+   "label": "text",
+   "order": 19,
+   "text": "सूचना"
+  },
+  {
+   "bbox": [
+    287.04,
+    164.87,
+    426.72,
+    175.43
+   ],
+   "id": "p020",
+   "label": "text",
+   "order": 20,
+   "text": "■ आधार पहचान का प्रमाण है, नागरिकता का नहीं ।"
+  },
+  {
+   "bbox": [
+    287.28,
+    176.15,
+    451.2,
+    186.47
+   ],
+   "id": "p021",
+   "label": "text",
+   "order": 21,
+   "text": "■ पहचान का प्रमाण ऑनलाइन ऑथेन्टिकेशन द्वारा प्राप्त करें |"
+  },
+  {
+   "bbox": [
+    287.04,
+    187.19,
+    429.36,
+    197.75
+   ],
+   "id": "p022",
+   "label": "text",
+   "order": 22,
+   "text": "■ यह एक इलेक्ट्रॉनिक प्रक्रिया द्वारा बना हुआ पत्र है ।"
+  },
+  {
+   "bbox": [
+    350.4,
+    211.18,
+    413.04,
+    221.26
+   ],
+   "id": "p023",
+   "label": "paragraph_title",
+   "order": 23,
+   "text": "INFORMATION"
+  },
+  {
+   "bbox": [
+    287.04,
+    222.22,
+    476.88,
+    233.02
+   ],
+   "id": "p024",
+   "label": "text",
+   "order": 24,
+   "text": "■ Aadhaar is a proof of identity, not of citizenship."
+  },
+  {
+   "bbox": [
+    287.04,
+    233.5,
+    449.52,
+    243.34
+   ],
+   "id": "p025",
+   "label": "text",
+   "order": 25,
+   "text": "■ To establish identity, authenticate online."
+  },
+  {
+   "bbox": [
+    287.52,
+    244.3,
+    436.8,
+    254.38
+   ],
+   "id": "p026",
+   "label": "text",
+   "order": 26,
+   "text": "■ This is electronically generated letter."
+  },
+  {
+   "bbox": [
+    286.08,
+    275.02,
+    390.96,
+    286.78
+   ],
+   "id": "p027",
+   "label": "text",
+   "order": 27,
+   "text": "■ आधार देश भर में मान्य है ।"
+  },
+  {
+   "bbox": [
+    286.08,
+    291.58,
+    458.64,
+    314.38
+   ],
+   "id": "p028",
+   "label": "text",
+   "order": 28,
+   "text": "■ आधार भविष्य में सरकारी और गैर-सरकारी सेवाओं का लाभ उठाने में उपयोगी होगा ।"
+  },
+  {
+   "bbox": [
+    286.56,
+    318.94,
+    454.8,
+    329.98
+   ],
+   "id": "p029",
+   "label": "text",
+   "order": 29,
+   "text": "■ Aadhaar is valid throughout the country ."
+  },
+  {
+   "bbox": [
+    286.56,
+    331.66,
+    476.88,
+    352.77
+   ],
+   "id": "p030",
+   "label": "text",
+   "order": 30,
+   "text": "■ Aadhaar will be helpful in availing Government and Non-Government services in future ."
+  },
+  {
+   "bbox": [
+    274.56,
+    513.56,
+    393.6,
+    550.28
+   ],
+   "id": "p031",
+   "label": "text",
+   "order": 31,
+   "text": "Address:\nC/O:Pahi Mahanta, 2A. SURUJ VILLA,\nGOVT PRESS ROAD, NEAR MADHUBAN NAMGHAR, BAMUNIMAIDAN,\nBamunimaidan, Kamrup Metro,\nAssam - 781021"
+  },
+  {
+   "bbox": [
+    520.08,
+    19.2,
+    566.16,
+    70.31
+   ],
+   "id": "p032",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    39.6,
+    94.55,
+    263.76,
+    221.74
+   ],
+   "id": "p033",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    279.84,
+    95.03,
+    480.0,
+    140.39
+   ],
+   "id": "p034",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    281.52,
+    96.95,
+    325.92,
+    137.51
+   ],
+   "id": "p035",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    53.52,
+    98.63,
+    77.52,
+    138.95
+   ],
+   "id": "p036",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    61.2,
+    309.1,
+    148.8,
+    383.49
+   ],
+   "id": "p037",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    174.72,
+    336.7,
+    248.4,
+    409.65
+   ],
+   "id": "p038",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    254.4,
+    346.3,
+    261.36,
+    404.85
+   ],
+   "id": "p039",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "QR Code with Photograph"
+  },
+  {
+   "bbox": [
+    46.56,
+    421.41,
+    243.6,
+    475.65
+   ],
+   "id": "p040",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    39.84,
+    477.33,
+    262.8,
+    627.07
+   ],
+   "id": "p041",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    284.64,
+    485.01,
+    458.4,
+    507.56
+   ],
+   "id": "p042",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    404.64,
+    514.52,
+    478.56,
+    587.0
+   ],
+   "id": "p043",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    484.8,
+    520.52,
+    491.76,
+    577.4
+   ],
+   "id": "p044",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "QR Code with Photograph"
+  },
+  {
+   "bbox": [
+    298.56,
+    617.72,
+    314.16,
+    625.15
+   ],
+   "id": "p045",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    492.24,
+    693.31,
+    552.24,
+    728.83
+   ],
+   "id": "p046",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    443.04,
+    724.03,
+    565.2,
+    774.66
+   ],
+   "id": "p047",
+   "label": "footer",
+   "order": null,
+   "text": "Guwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3469,
+  "sha256": "1d75c9400baca29a236461e0f0d301cf9a5191f430987cda4438fbc3bf859180",
+  "variant": "original",
+  "width_px": 2485
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    53.52,
+    98.63,
+    77.52,
+    138.95
+   ],
+   "label": "header_image",
+   "score": 0.826
+  },
+  {
+   "bbox": [
+    520.08,
+    19.2,
+    566.16,
+    70.31
+   ],
+   "label": "header_image",
+   "score": 0.724
+  },
+  {
+   "bbox": [
+    187.2,
+    99.11,
+    248.64,
+    139.43
+   ],
+   "label": "image",
+   "score": 0.649
+  },
+  {
+   "bbox": [
+    39.6,
+    94.55,
+    263.76,
+    221.74
+   ],
+   "label": "image",
+   "score": 0.312
+  },
+  {
+   "bbox": [
+    40.08,
+    156.23,
+    261.36,
+    213.58
+   ],
+   "label": "image",
+   "score": 0.572
+  },
+  {
+   "bbox": [
+    81.6,
+    211.66,
+    222.48,
+    222.22
+   ],
+   "label": "text",
+   "score": 0.419
+  },
+  {
+   "bbox": [
+    61.2,
+    226.54,
+    86.4,
+    233.98
+   ],
+   "label": "text",
+   "score": 0.823
+  },
+  {
+   "bbox": [
+    61.68,
+    232.78,
+    126.0,
+    240.7
+   ],
+   "label": "text",
+   "score": 0.899
+  },
+  {
+   "bbox": [
+    61.68,
+    239.5,
+    133.2,
+    247.42
+   ],
+   "label": "text",
+   "score": 0.944
+  },
+  {
+   "bbox": [
+    61.68,
+    246.22,
+    127.92,
+    253.9
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    61.92,
+    252.94,
+    135.84,
+    260.62
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    61.92,
+    259.66,
+    127.68,
+    267.58
+   ],
+   "label": "text",
+   "score": 0.937
+  },
+  {
+   "bbox": [
+    62.16,
+    265.9,
+    165.84,
+    274.54
+   ],
+   "label": "text",
+   "score": 0.95
+  },
+  {
+   "bbox": [
+    62.64,
+    274.78,
+    124.32,
+    282.46
+   ],
+   "label": "text",
+   "score": 0.865
+  },
+  {
+   "bbox": [
+    62.4,
+    279.82,
+    124.08,
+    287.98
+   ],
+   "label": "text",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    62.64,
+    286.3,
+    170.88,
+    299.98
+   ],
+   "label": "text",
+   "score": 0.868
+  },
+  {
+   "bbox": [
+    62.16,
+    309.34,
+    69.6,
+    379.17
+   ],
+   "label": "vertical_text",
+   "score": 0.612
+  },
+  {
+   "bbox": [
+    61.2,
+    309.1,
+    148.8,
+    383.49
+   ],
+   "label": "image",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    95.52,
+    316.54,
+    146.4,
+    344.14
+   ],
+   "label": "image",
+   "score": 0.663
+  },
+  {
+   "bbox": [
+    174.72,
+    336.7,
+    248.4,
+    409.65
+   ],
+   "label": "image",
+   "score": 0.953
+  },
+  {
+   "bbox": [
+    254.4,
+    346.3,
+    261.36,
+    404.85
+   ],
+   "label": "vision_footnote",
+   "score": 0.8
+  },
+  {
+   "bbox": [
+    48.48,
+    421.89,
+    243.6,
+    433.17
+   ],
+   "label": "text",
+   "score": 0.409
+  },
+  {
+   "bbox": [
+    98.88,
+    437.25,
+    202.8,
+    457.65
+   ],
+   "label": "text",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    46.56,
+    421.41,
+    243.6,
+    475.65
+   ],
+   "label": "image",
+   "score": 0.412
+  },
+  {
+   "bbox": [
+    71.76,
+    461.49,
+    229.68,
+    475.89
+   ],
+   "label": "image",
+   "score": 0.345
+  },
+  {
+   "bbox": [
+    64.08,
+    484.05,
+    78.96,
+    506.84
+   ],
+   "label": "image",
+   "score": 0.365
+  },
+  {
+   "bbox": [
+    63.12,
+    482.85,
+    192.72,
+    507.08
+   ],
+   "label": "image",
+   "score": 0.513
+  },
+  {
+   "bbox": [
+    107.28,
+    489.32,
+    177.6,
+    504.68
+   ],
+   "label": "text",
+   "score": 0.32
+  },
+  {
+   "bbox": [
+    39.84,
+    477.33,
+    262.8,
+    627.07
+   ],
+   "label": "image",
+   "score": 0.302
+  },
+  {
+   "bbox": [
+    48.72,
+    511.4,
+    96.96,
+    568.28
+   ],
+   "label": "image",
+   "score": 0.764
+  },
+  {
+   "bbox": [
+    101.28,
+    512.36,
+    195.6,
+    535.4
+   ],
+   "label": "text",
+   "score": 0.473
+  },
+  {
+   "bbox": [
+    110.16,
+    596.12,
+    197.28,
+    609.32
+   ],
+   "label": "text",
+   "score": 0.339
+  },
+  {
+   "bbox": [
+    213.6,
+    569.96,
+    256.56,
+    611.24
+   ],
+   "label": "image",
+   "score": 0.887
+  },
+  {
+   "bbox": [
+    77.76,
+    614.36,
+    222.48,
+    624.2
+   ],
+   "label": "text",
+   "score": 0.356
+  },
+  {
+   "bbox": [
+    281.52,
+    96.95,
+    325.92,
+    137.51
+   ],
+   "label": "header_image",
+   "score": 0.546
+  },
+  {
+   "bbox": [
+    279.84,
+    95.03,
+    480.0,
+    140.39
+   ],
+   "label": "image",
+   "score": 0.398
+  },
+  {
+   "bbox": [
+    418.08,
+    98.39,
+    478.32,
+    137.75
+   ],
+   "label": "image",
+   "score": 0.517
+  },
+  {
+   "bbox": [
+    372.24,
+    154.55,
+    391.2,
+    163.91
+   ],
+   "label": "text",
+   "score": 0.512
+  },
+  {
+   "bbox": [
+    287.04,
+    164.87,
+    426.72,
+    175.43
+   ],
+   "label": "text",
+   "score": 0.925
+  },
+  {
+   "bbox": [
+    287.28,
+    176.15,
+    451.2,
+    186.47
+   ],
+   "label": "text",
+   "score": 0.93
+  },
+  {
+   "bbox": [
+    287.04,
+    187.19,
+    429.36,
+    197.75
+   ],
+   "label": "text",
+   "score": 0.96
+  },
+  {
+   "bbox": [
+    350.4,
+    211.18,
+    413.04,
+    221.26
+   ],
+   "label": "paragraph_title",
+   "score": 0.933
+  },
+  {
+   "bbox": [
+    287.04,
+    222.22,
+    476.88,
+    233.02
+   ],
+   "label": "text",
+   "score": 0.931
+  },
+  {
+   "bbox": [
+    287.04,
+    233.5,
+    449.52,
+    243.34
+   ],
+   "label": "text",
+   "score": 0.956
+  },
+  {
+   "bbox": [
+    287.52,
+    244.3,
+    436.8,
+    254.38
+   ],
+   "label": "text",
+   "score": 0.951
+  },
+  {
+   "bbox": [
+    286.08,
+    275.02,
+    390.96,
+    286.78
+   ],
+   "label": "text",
+   "score": 0.947
+  },
+  {
+   "bbox": [
+    286.08,
+    291.58,
+    458.64,
+    314.38
+   ],
+   "label": "text",
+   "score": 0.924
+  },
+  {
+   "bbox": [
+    286.56,
+    318.94,
+    454.8,
+    329.98
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    286.56,
+    331.66,
+    476.88,
+    352.77
+   ],
+   "label": "text",
+   "score": 0.958
+  },
+  {
+   "bbox": [
+    284.64,
+    485.01,
+    458.4,
+    507.56
+   ],
+   "label": "image",
+   "score": 0.536
+  },
+  {
+   "bbox": [
+    274.56,
+    513.56,
+    393.6,
+    550.28
+   ],
+   "label": "text",
+   "score": 0.567
+  },
+  {
+   "bbox": [
+    404.64,
+    514.52,
+    478.56,
+    587.0
+   ],
+   "label": "image",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    484.8,
+    520.52,
+    491.76,
+    577.4
+   ],
+   "label": "vision_footnote",
+   "score": 0.726
+  },
+  {
+   "bbox": [
+    298.56,
+    617.72,
+    314.16,
+    625.15
+   ],
+   "label": "image",
+   "score": 0.358
+  },
+  {
+   "bbox": [
+    492.24,
+    693.31,
+    552.24,
+    728.83
+   ],
+   "label": "footer_image",
+   "score": 0.696
+  },
+  {
+   "bbox": [
+    443.04,
+    724.03,
+    565.2,
+    774.66
+   ],
+   "label": "footer",
+   "score": 0.772
+  },
+  {
+   "bbox": [
+    466.08,
+    739.63,
+    542.88,
+    750.67
+   ],
+   "label": "footer",
+   "score": 0.445
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 37,
+ "page_id": "54a05e0e1699993a-p0037",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [],
+ "tender_no": "PUR1011207",
+ "text": "Enrolment No.: 2711/81003/22303\nTo\now Surajit Mahanta\nC/O: Pahi Mahanta\n2A. SURUJ VILLA\nGOVT PRESS ROAD\nBAMUNIMAIDAN\nNEAR MADHUBAN NAMGHAR\nBamunimaidan\nBamunimaidan\ni019\nSammlungstät\nKamrup Metro Assam - 781021\n9864358658\nGeneration Date: 29/04/2019\nआपका आधार क्रमांक / Your Aadhaar No. :\n3672 3725 3723\nVID : 9113892715093948\nभारत सरकार\nGovernment of India\nSurajit Mahanta\nDate of Birth/DOB:03/05/1966\nMale/ MALE\n3672 3725 3723\nमेरा आधार, मेरी पहचान\nसूचना\n■ आधार पहचान का प्रमाण है, नागरिकता का नहीं ।\n■ पहचान का प्रमाण ऑनलाइन ऑथेन्टिकेशन द्वारा प्राप्त करें |\n■ यह एक इलेक्ट्रॉनिक प्रक्रिया द्वारा बना हुआ पत्र है ।\nINFORMATION\n■ Aadhaar is a proof of identity, not of citizenship.\n■ To establish identity, authenticate online.\n■ This is electronically generated letter.\n■ आधार देश भर में मान्य है ।\n■ आधार भविष्य में सरकारी और गैर-सरकारी सेवाओं का लाभ उठाने में उपयोगी होगा ।\n■ Aadhaar is valid throughout the country .\n■ Aadhaar will be helpful in availing Government and Non-Government services in future .\nAddress:\nC/O:Pahi Mahanta, 2A. SURUJ VILLA,\nGOVT PRESS ROAD, NEAR MADHUBAN NAMGHAR, BAMUNIMAIDAN,\nBamunimaidan, Kamrup Metro,\nAssam - 781021\n\n\n\n\n\n\n\nQR Code with Photograph\n\n\n\n\nQR Code with Photograph\n\n\nGuwahati Industrial Art\nG. N. B. Road\nNear Guwahati Club\nGuwahati- 781003"
+}

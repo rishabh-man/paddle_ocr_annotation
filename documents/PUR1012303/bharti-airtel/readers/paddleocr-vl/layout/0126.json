@@ -1,0 +1,422 @@
+{
+ "answer_key": "7aaa192419ab26126ba7249359453c4314fc11ac31dea31ce93aea2b93ef6956",
+ "backend": "mlx",
+ "bid_id": "bharti-airtel",
+ "blocks": [
+  {
+   "bbox": [
+    39.11,
+    35.28,
+    417.26,
+    62.64
+   ],
+   "id": "p001",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\nNRL Tender No. : PUR1012303"
+  },
+  {
+   "bbox": [
+    498.12,
+    66.72,
+    560.51,
+    79.44
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "Annexure 2"
+  },
+  {
+   "bbox": [
+    259.14,
+    79.44,
+    335.92,
+    93.12
+   ],
+   "id": "p003",
+   "label": "figure_title",
+   "order": null,
+   "text": "Bidder Details"
+  },
+  {
+   "bbox": [
+    34.55,
+    103.44,
+    551.87,
+    707.49
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": "Name of the Bidder | PIN:\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | PIN:\nContact Person for bid | Name & designation:Email ID:Mobile:\nNature of Business | (Prop. / Co./PSU/Govt etc.)\nConstitution / Legal status | (if available)\nNRL Vendor Code | (if available)\nPAN | (mandatory #)\nGSTN | (if registered #)\nCIN | (if available #)\nPF regn. | (if registered #)\nESIC regn. | (if registered #)\nBANK A/C & IFSC | (##)\nUDYAM (MSME) | No. : (if available #)Micro □ / Small □ / Medium □Service □ / Manufacturing □ / Trading □\nAuthorised Signatory / Attorney | Name & designation:Date:Place : (SI"
+  },
+  {
+   "bbox": [
+    460.93,
+    667.9,
+    538.67,
+    726.21
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    34.55,
+    703.65,
+    176.84,
+    727.65
+   ],
+   "id": "p006",
+   "label": "vision_footnote",
+   "order": null,
+   "text": "# Attach copy\n## Attach cancelled cheque copy"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3508,
+  "sha256": "5dcb9b2cfb9bccc0e7c788733cf05b5250027f44f45df939004c737051a85c92",
+  "variant": "original",
+  "width_px": 2481
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    39.83,
+    36.0,
+    83.26,
+    47.28
+   ],
+   "label": "header",
+   "score": 0.631
+  },
+  {
+   "bbox": [
+    119.73,
+    35.04,
+    417.98,
+    48.24
+   ],
+   "label": "header",
+   "score": 0.654
+  },
+  {
+   "bbox": [
+    39.11,
+    35.28,
+    417.26,
+    62.64
+   ],
+   "label": "header",
+   "score": 0.545
+  },
+  {
+   "bbox": [
+    40.07,
+    50.64,
+    109.89,
+    62.64
+   ],
+   "label": "header",
+   "score": 0.303
+  },
+  {
+   "bbox": [
+    39.83,
+    50.64,
+    190.76,
+    62.88
+   ],
+   "label": "header",
+   "score": 0.699
+  },
+  {
+   "bbox": [
+    498.12,
+    66.72,
+    560.51,
+    79.44
+   ],
+   "label": "header",
+   "score": 0.639
+  },
+  {
+   "bbox": [
+    551.15,
+    67.68,
+    560.03,
+    78.72
+   ],
+   "label": "number",
+   "score": 0.354
+  },
+  {
+   "bbox": [
+    259.14,
+    79.44,
+    335.92,
+    93.12
+   ],
+   "label": "figure_title",
+   "score": 0.842
+  },
+  {
+   "bbox": [
+    34.55,
+    103.44,
+    551.87,
+    707.49
+   ],
+   "label": "table",
+   "score": 0.986
+  },
+  {
+   "bbox": [
+    35.03,
+    702.45,
+    95.5,
+    713.73
+   ],
+   "label": "vision_footnote",
+   "score": 0.335
+  },
+  {
+   "bbox": [
+    34.55,
+    703.65,
+    176.84,
+    727.65
+   ],
+   "label": "vision_footnote",
+   "score": 0.592
+  },
+  {
+   "bbox": [
+    35.03,
+    713.73,
+    176.36,
+    727.17
+   ],
+   "label": "vision_footnote",
+   "score": 0.309
+  },
+  {
+   "bbox": [
+    460.93,
+    667.9,
+    538.67,
+    726.21
+   ],
+   "label": "image",
+   "score": 0.833
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 126,
+ "page_id": "c5fbca510b61714a-p0126",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    34.55,
+    103.44,
+    551.87,
+    707.49
+   ],
+   "block": "p004",
+   "html": "<table><tr><td>Name of the Bidder</td><td>PIN:</td></tr><tr><td>Address- Place of business (Office from where GST invoice will be raised if different from above)</td><td>PIN:</td></tr><tr><td>Contact Person for bid</td><td>Name &amp; designation:Email ID:Mobile:</td></tr><tr><td>Nature of Business</td><td>(Prop. / Co./PSU/Govt etc.)</td></tr><tr><td>Constitution / Legal status</td><td>(if available)</td></tr><tr><td>NRL Vendor Code</td><td>(if available)</td></tr><tr><td>PAN</td><td>(mandatory #)</td></tr><tr><td>GSTN</td><td>(if registered #)</td></tr><tr><td>CIN</td><td>(if available #)</td></tr><tr><td>PF regn.</td><td>(if registered #)</td></tr><tr><td>ESIC regn.</td><td>(if registered #)</td></tr><tr><td>BANK A/C &amp; IFSC</td><td>(##)</td></tr><tr><td>UDYAM (MSME)</td><td>No. : (if available #)Micro □ / Small □ / Medium □Service □ / Manufacturing □ / Trading □</td></tr><tr><td>Authorised Signatory / Attorney</td><td>Name &amp; designation:Date:Place : (SI</td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name of the Bidder"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PIN:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Address- Place of business (Office from where GST invoice will be raised if different from above)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PIN:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Contact Person for bid"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation:Email ID:Mobile:"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Nature of Business"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(Prop. / Co./PSU/Govt etc.)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Constitution / Legal status"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NRL Vendor Code"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PAN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(mandatory #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "GSTN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "CIN"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if available #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "PF regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "ESIC regn."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(if registered #)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "BANK A/C & IFSC"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(##)"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "UDYAM (MSME)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "No. : (if available #)Micro □ / Small □ / Medium □Service □ / Manufacturing □ / Trading □"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Authorised Signatory / Attorney"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Name & designation:Date:Place : (SI"
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012303",
+ "text": "Job Name : Procurement of 1 Gbps ILL at Numaligarh Data Center for 60 Months\nNRL Tender No. : PUR1012303\nAnnexure 2\nBidder Details\nName of the Bidder | PIN:\nAddress- Place of business (Office from where GST invoice will be raised if different from above) | PIN:\nContact Person for bid | Name & designation:Email ID:Mobile:\nNature of Business | (Prop. / Co./PSU/Govt etc.)\nConstitution / Legal status | (if available)\nNRL Vendor Code | (if available)\nPAN | (mandatory #)\nGSTN | (if registered #)\nCIN | (if available #)\nPF regn. | (if registered #)\nESIC regn. | (if registered #)\nBANK A/C & IFSC | (##)\nUDYAM (MSME) | No. : (if available #)Micro □ / Small □ / Medium □Service □ / Manufacturing □ / Trading □\nAuthorised Signatory / Attorney | Name & designation:Date:Place : (SI\n\n# Attach copy\n## Attach cancelled cheque copy"
+}

@@ -1,0 +1,692 @@
+{
+ "answer_key": "c629db52bdd0987c58c324e472cfc3247d4277befa5efbf0c9d4fd65fd60a819",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    330.24,
+    120.72,
+    423.84,
+    149.52
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "Electrical Leverage (barrel)\nAurora"
+  },
+  {
+   "bbox": [
+    330.0,
+    147.84,
+    425.52,
+    189.6
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": ""
+  },
+  {
+   "bbox": [
+    114.0,
+    733.44,
+    217.92,
+    778.08
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "Gartner Agarvel\nPARTNER"
+  },
+  {
+   "bbox": [
+    95.04,
+    16.56,
+    478.32,
+    119.52
+   ],
+   "id": "p004",
+   "label": "table",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    151.68,
+    118.56,
+    233.04,
+    188.64
+   ],
+   "id": "p005",
+   "label": "image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    67.2,
+    188.88,
+    484.08,
+    728.16
+   ],
+   "id": "p006",
+   "label": "table",
+   "order": null,
+   "text": "Date of Renewal | Date of Expiry | Secretary's Initial\n | 31-12-2000 | \n1-1-2001 | 31-12-2001 | \n1-1-2002 | 31-12-2002 | \n1-1-2003 | 31-12-2003 | \n1-1-2004 | 31-12-2004 | \n1-1-2005 | 31-12-2005 | \n1-1-2006 | 31-12-2006 | \n1-1-2007 | 31-12-2007 | \n1-1-2008 | 31-12-2008 | \n1-1-2009 | 31-12-2009 | \n1-1-2010 | 31-12-2010 | \n1-1-2011 | 31-12-2011 | \n1-1-2012 | 31-12-2012 | \n01-01-2012 31 | 12-2013 | \n01-01-2014 | 31-12-2014 | \n01-01-2015 | 31-12-2015 | \n01-01-2016 | 31-12-2016 | \n01-01-2017 | 31-12-2017 | \n01-01-2018 | 31-12-2018 | \n01-01-2019 | 31-12-2019 | \n01-01-2020 | 31-12-2020 | \n01-01-2021 | 31-12-2021 | \n01-01-2022 | 31-12-2022 | \n01-01-2023 | 31-12-2023 | \nAll Types of Original Works Up to 33000 Volts |  | \n01-01-2024 | 31-12-2024 | "
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "450f26722e7b57c4a33274c38ffc9023be6d1c21f093afec749c4bf602d7e7e0",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    95.04,
+    16.56,
+    478.32,
+    119.52
+   ],
+   "label": "table",
+   "score": 0.717
+  },
+  {
+   "bbox": [
+    113.76,
+    92.4,
+    450.0,
+    115.44
+   ],
+   "label": "text",
+   "score": 0.424
+  },
+  {
+   "bbox": [
+    151.68,
+    118.56,
+    233.04,
+    188.64
+   ],
+   "label": "image",
+   "score": 0.892
+  },
+  {
+   "bbox": [
+    330.24,
+    120.72,
+    423.84,
+    149.52
+   ],
+   "label": "text",
+   "score": 0.817
+  },
+  {
+   "bbox": [
+    330.0,
+    147.84,
+    425.52,
+    189.6
+   ],
+   "label": "text",
+   "score": 0.752
+  },
+  {
+   "bbox": [
+    330.0,
+    164.16,
+    425.28,
+    189.36
+   ],
+   "label": "text",
+   "score": 0.526
+  },
+  {
+   "bbox": [
+    67.2,
+    188.88,
+    484.08,
+    728.16
+   ],
+   "label": "table",
+   "score": 0.954
+  },
+  {
+   "bbox": [
+    193.2,
+    432.48,
+    261.12,
+    477.84
+   ],
+   "label": "seal",
+   "score": 0.816
+  },
+  {
+   "bbox": [
+    114.0,
+    733.44,
+    217.92,
+    778.08
+   ],
+   "label": "text",
+   "score": 0.904
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 18,
+ "page_id": "8da967d430e3c03d-p0018",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    95.04,
+    16.56,
+    478.32,
+    119.52
+   ],
+   "block": "p004",
+   "html": "<table><tr><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  },
+  {
+   "bbox": [
+    67.2,
+    188.88,
+    484.08,
+    728.16
+   ],
+   "block": "p006",
+   "html": "<table><tr><td>Date of Renewal</td><td>Date of Expiry</td><td>Secretary&#x27;s Initial</td></tr><tr><td></td><td>31-12-2000</td><td></td></tr><tr><td>1-1-2001</td><td>31-12-2001</td><td></td></tr><tr><td>1-1-2002</td><td>31-12-2002</td><td></td></tr><tr><td>1-1-2003</td><td>31-12-2003</td><td></td></tr><tr><td>1-1-2004</td><td>31-12-2004</td><td></td></tr><tr><td>1-1-2005</td><td>31-12-2005</td><td></td></tr><tr><td>1-1-2006</td><td>31-12-2006</td><td></td></tr><tr><td>1-1-2007</td><td>31-12-2007</td><td></td></tr><tr><td>1-1-2008</td><td>31-12-2008</td><td></td></tr><tr><td>1-1-2009</td><td>31-12-2009</td><td></td></tr><tr><td>1-1-2010</td><td>31-12-2010</td><td></td></tr><tr><td>1-1-2011</td><td>31-12-2011</td><td></td></tr><tr><td>1-1-2012</td><td>31-12-2012</td><td></td></tr><tr><td>01-01-2012 <img src=\"imgs/img_in_seal_box_805_1802_1088_1991.jpg\" alt=\"Image\"\" />\n\n31\n\n</td><td>12-2013</td><td></td></tr><tr><td>01-01-2014</td><td>31-12-2014</td><td></td></tr><tr><td>01-01-2015</td><td>31-12-2015</td><td></td></tr><tr><td>01-01-2016</td><td>31-12-2016</td><td></td></tr><tr><td>01-01-2017</td><td>31-12-2017</td><td></td></tr><tr><td>01-01-2018</td><td>31-12-2018</td><td></td></tr><tr><td>01-01-2019</td><td>31-12-2019</td><td></td></tr><tr><td>01-01-2020</td><td>31-12-2020</td><td></td></tr><tr><td>01-01-2021</td><td>31-12-2021</td><td></td></tr><tr><td>01-01-2022</td><td>31-12-2022</td><td></td></tr><tr><td>01-01-2023</td><td>31-12-2023</td><td></td></tr><tr><td>All Types of Original Works Up to 33000 Volts</td><td></td><td></td></tr><tr><td>01-01-2024</td><td>31-12-2024</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Renewal"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Date of Expiry"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Secretary's Initial"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2000"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2001"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2001"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2002"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2002"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2003"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2003"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2004"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2004"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2005"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2005"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2006"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2006"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2007"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2007"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2008"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2008"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2009"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2010"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2011"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2011"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "1-1-2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2012"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2012 31"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "12-2013"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2014"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2015"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2015"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2016"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2016"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2017"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2018"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2018"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2019"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2019"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2020"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2020"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2021"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2021"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2022"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2023"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "All Types of Original Works Up to 33000 Volts"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "01-01-2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "31-12-2024"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "Electrical Leverage (barrel)\nAurora\n\nGartner Agarvel\nPARTNER\n\n\nDate of Renewal | Date of Expiry | Secretary's Initial\n | 31-12-2000 | \n1-1-2001 | 31-12-2001 | \n1-1-2002 | 31-12-2002 | \n1-1-2003 | 31-12-2003 | \n1-1-2004 | 31-12-2004 | \n1-1-2005 | 31-12-2005 | \n1-1-2006 | 31-12-2006 | \n1-1-2007 | 31-12-2007 | \n1-1-2008 | 31-12-2008 | \n1-1-2009 | 31-12-2009 | \n1-1-2010 | 31-12-2010 | \n1-1-2011 | 31-12-2011 | \n1-1-2012 | 31-12-2012 | \n01-01-2012 31 | 12-2013 | \n01-01-2014 | 31-12-2014 | \n01-01-2015 | 31-12-2015 | \n01-01-2016 | 31-12-2016 | \n01-01-2017 | 31-12-2017 | \n01-01-2018 | 31-12-2018 | \n01-01-2019 | 31-12-2019 | \n01-01-2020 | 31-12-2020 | \n01-01-2021 | 31-12-2021 | \n01-01-2022 | 31-12-2022 | \n01-01-2023 | 31-12-2023 | \nAll Types of Original Works Up to 33000 Volts |  | \n01-01-2024 | 31-12-2024 | "
+}

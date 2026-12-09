@@ -1,0 +1,668 @@
+{
+ "answer_key": "ed3d86b6d011a74ca0dea7a356d27f00e5e070c54cc079a258b5d27fd91186ff",
+ "backend": "mlx",
+ "bid_id": "modern-machinery",
+ "blocks": [
+  {
+   "bbox": [
+    96.48,
+    112.78,
+    358.56,
+    126.22
+   ],
+   "id": "p001",
+   "label": "text",
+   "order": 1,
+   "text": "ENGINEERS & MANUFACTURERS\nLetter Head)"
+  },
+  {
+   "bbox": [
+    48.0,
+    123.58,
+    62.16,
+    134.14
+   ],
+   "id": "p002",
+   "label": "text",
+   "order": 2,
+   "text": "To,"
+  },
+  {
+   "bbox": [
+    47.04,
+    127.9,
+    350.4,
+    166.06
+   ],
+   "id": "p003",
+   "label": "text",
+   "order": 3,
+   "text": "10, MSME & NSIC REGD. UNIT\nCGM (Commercial)\nSPECIALIST IN MINING & INDUSTRIALMACHINERIES\nNumaigarh Kellery Limited\n& THEIR COMPONENTS ETC.\nNumaligarh, Assam.\n18, Netaji Subhas Road\n3rd Floor\nPost Box No. 290\nKolkata - 700 001"
+  },
+  {
+   "bbox": [
+    419.04,
+    106.06,
+    536.64,
+    156.46
+   ],
+   "id": "p004",
+   "label": "text",
+   "order": 4,
+   "text": ""
+  },
+  {
+   "bbox": [
+    46.8,
+    177.33,
+    168.72,
+    190.53
+   ],
+   "id": "p005",
+   "label": "text",
+   "order": 5,
+   "text": "Sub: Certificate of Compliance"
+  },
+  {
+   "bbox": [
+    46.56,
+    194.37,
+    320.4,
+    214.77
+   ],
+   "id": "p006",
+   "label": "text",
+   "order": 6,
+   "text": "Bidder's Details: Modern Machinery Mant"
+  },
+  {
+   "bbox": [
+    44.4,
+    579.28,
+    135.84,
+    594.4
+   ],
+   "id": "p007",
+   "label": "text",
+   "order": 7,
+   "text": "Place: Collate"
+  },
+  {
+   "bbox": [
+    44.16,
+    601.11,
+    150.96,
+    619.11
+   ],
+   "id": "p008",
+   "label": "text",
+   "order": 8,
+   "text": "Date: 23/05/2026"
+  },
+  {
+   "bbox": [
+    243.12,
+    582.88,
+    394.08,
+    596.56
+   ],
+   "id": "p009",
+   "label": "text",
+   "order": 9,
+   "text": "Signature of Authorized Signatory :"
+  },
+  {
+   "bbox": [
+    394.56,
+    539.44,
+    470.4,
+    613.59
+   ],
+   "id": "p010",
+   "label": "seal",
+   "order": 10,
+   "text": "MODERN MACHINE ARMY"
+  },
+  {
+   "bbox": [
+    284.88,
+    604.47,
+    496.56,
+    618.87
+   ],
+   "id": "p011",
+   "label": "text",
+   "order": 11,
+   "text": "Name of Signatory : A.K. Daman"
+  },
+  {
+   "bbox": [
+    285.84,
+    624.63,
+    467.28,
+    641.91
+   ],
+   "id": "p012",
+   "label": "text",
+   "order": 12,
+   "text": "Designation : Parmen"
+  },
+  {
+   "bbox": [
+    285.84,
+    649.11,
+    393.12,
+    663.27
+   ],
+   "id": "p013",
+   "label": "text",
+   "order": 13,
+   "text": "Seal of the Company :"
+  },
+  {
+   "bbox": [
+    172.32,
+    20.16,
+    232.08,
+    78.71
+   ],
+   "id": "p014",
+   "label": "header_image",
+   "order": null,
+   "text": ""
+  },
+  {
+   "bbox": [
+    56.88,
+    29.76,
+    379.44,
+    68.87
+   ],
+   "id": "p015",
+   "label": "header",
+   "order": null,
+   "text": "Job Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1019004"
+  },
+  {
+   "bbox": [
+    407.04,
+    34.08,
+    564.0,
+    78.71
+   ],
+   "id": "p016",
+   "label": "header",
+   "order": null,
+   "text": "Phone : 033 - 4005 3026\nMobile : 98301 45540\n    : 98317 13982\nE-mail : mm_mart@rediffmail.com Annexure 6.1"
+  },
+  {
+   "bbox": [
+    52.08,
+    79.43,
+    350.4,
+    107.74
+   ],
+   "id": "p017",
+   "label": "header",
+   "order": null,
+   "text": "Modern Machinery MART"
+  },
+  {
+   "bbox": [
+    228.24,
+    102.71,
+    367.2,
+    114.46
+   ],
+   "id": "p018",
+   "label": "header",
+   "order": null,
+   "text": "CERTIFICATE OF COMPLIAN"
+  },
+  {
+   "bbox": [
+    51.36,
+    223.17,
+    557.52,
+    562.0
+   ],
+   "id": "p019",
+   "label": "table",
+   "order": null,
+   "text": "Sl. | Bidder's Undertaking | Please put Yes (✓) or No (X), as applicable\n1 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country\". | \n(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | \n2 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.\" | \n(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | \n3 | (A) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.\" | \n(B) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.\" [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | "
+  },
+  {
+   "bbox": [
+    27.84,
+    794.77,
+    66.72,
+    806.53
+   ],
+   "id": "p020",
+   "label": "footer",
+   "order": null,
+   "text": "Sys. Gen."
+  },
+  {
+   "bbox": [
+    434.4,
+    796.69,
+    576.72,
+    808.92
+   ],
+   "id": "p021",
+   "label": "footer",
+   "order": null,
+   "text": "Tender: PUR1011604 Page 31 of 76"
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3513,
+  "sha256": "1baa83c26274339c8d509298576d6cc87fe76517504e98e34ca72f7e07f35430",
+  "variant": "original",
+  "width_px": 2550
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    58.32,
+    34.8,
+    102.48,
+    46.55
+   ],
+   "label": "header",
+   "score": 0.546
+  },
+  {
+   "bbox": [
+    56.88,
+    29.76,
+    379.44,
+    68.87
+   ],
+   "label": "header",
+   "score": 0.343
+  },
+  {
+   "bbox": [
+    57.84,
+    49.67,
+    132.0,
+    62.63
+   ],
+   "label": "header",
+   "score": 0.367
+  },
+  {
+   "bbox": [
+    172.32,
+    20.16,
+    232.08,
+    78.71
+   ],
+   "label": "header_image",
+   "score": 0.82
+  },
+  {
+   "bbox": [
+    229.2,
+    35.75,
+    379.2,
+    49.43
+   ],
+   "label": "header",
+   "score": 0.69
+  },
+  {
+   "bbox": [
+    407.04,
+    34.08,
+    564.0,
+    78.71
+   ],
+   "label": "header",
+   "score": 0.911
+  },
+  {
+   "bbox": [
+    407.52,
+    65.99,
+    563.28,
+    79.19
+   ],
+   "label": "header",
+   "score": 0.756
+  },
+  {
+   "bbox": [
+    52.08,
+    79.43,
+    350.4,
+    107.74
+   ],
+   "label": "header",
+   "score": 0.656
+  },
+  {
+   "bbox": [
+    228.24,
+    102.71,
+    367.2,
+    114.46
+   ],
+   "label": "header",
+   "score": 0.375
+  },
+  {
+   "bbox": [
+    96.48,
+    112.78,
+    358.56,
+    126.22
+   ],
+   "label": "text",
+   "score": 0.493
+  },
+  {
+   "bbox": [
+    48.0,
+    123.58,
+    62.16,
+    134.14
+   ],
+   "label": "text",
+   "score": 0.457
+  },
+  {
+   "bbox": [
+    47.04,
+    127.9,
+    350.4,
+    166.06
+   ],
+   "label": "text",
+   "score": 0.81
+  },
+  {
+   "bbox": [
+    419.04,
+    106.06,
+    536.64,
+    156.46
+   ],
+   "label": "text",
+   "score": 0.967
+  },
+  {
+   "bbox": [
+    46.8,
+    177.33,
+    168.72,
+    190.53
+   ],
+   "label": "text",
+   "score": 0.903
+  },
+  {
+   "bbox": [
+    46.56,
+    194.37,
+    320.4,
+    214.77
+   ],
+   "label": "text",
+   "score": 0.904
+  },
+  {
+   "bbox": [
+    51.36,
+    223.17,
+    557.52,
+    562.0
+   ],
+   "label": "table",
+   "score": 0.988
+  },
+  {
+   "bbox": [
+    44.4,
+    579.28,
+    135.84,
+    594.4
+   ],
+   "label": "text",
+   "score": 0.875
+  },
+  {
+   "bbox": [
+    44.16,
+    601.11,
+    150.96,
+    619.11
+   ],
+   "label": "text",
+   "score": 0.92
+  },
+  {
+   "bbox": [
+    243.12,
+    582.88,
+    394.08,
+    596.56
+   ],
+   "label": "text",
+   "score": 0.915
+  },
+  {
+   "bbox": [
+    394.56,
+    539.44,
+    470.4,
+    613.59
+   ],
+   "label": "seal",
+   "score": 0.9
+  },
+  {
+   "bbox": [
+    284.88,
+    604.47,
+    496.56,
+    618.87
+   ],
+   "label": "text",
+   "score": 0.919
+  },
+  {
+   "bbox": [
+    286.56,
+    628.23,
+    335.76,
+    640.71
+   ],
+   "label": "text",
+   "score": 0.331
+  },
+  {
+   "bbox": [
+    285.84,
+    624.63,
+    467.28,
+    641.91
+   ],
+   "label": "text",
+   "score": 0.791
+  },
+  {
+   "bbox": [
+    285.84,
+    649.11,
+    393.12,
+    663.27
+   ],
+   "label": "text",
+   "score": 0.724
+  },
+  {
+   "bbox": [
+    27.84,
+    794.77,
+    66.72,
+    806.53
+   ],
+   "label": "footer",
+   "score": 0.916
+  },
+  {
+   "bbox": [
+    434.4,
+    796.69,
+    576.72,
+    808.92
+   ],
+   "label": "footer",
+   "score": 0.96
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 40,
+ "page_id": "7605d34cd44d7082-p0040",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    51.36,
+    223.17,
+    557.52,
+    562.0
+   ],
+   "block": "p019",
+   "html": "<table><tr><td>Sl.</td><td>Bidder&#x27;s Undertaking</td><td>Please put Yes (✓) or No (X), as applicable</td></tr><tr><td rowspan=\"2\">1</td><td>(A) &quot;I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country&quot;.</td><td></td></tr><tr><td>(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td></td></tr><tr><td rowspan=\"2\">2</td><td>(A) &quot;I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.&quot;</td><td></td></tr><tr><td>(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td></td></tr><tr><td rowspan=\"2\">3</td><td>(A) &quot;I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.&quot;</td><td></td></tr><tr><td>(B) &quot;I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.&quot; [If applicable, evidence of valid registration by the Competent Authority shall be attached.]</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Sl."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Bidder's Undertaking"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Please put Yes (✓) or No (X), as applicable"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "1"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country\"."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "2"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.\""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 2,
+      "text": "3"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(A) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.\""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "(B) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.\" [If applicable, evidence of valid registration by the Competent Authority shall be attached.]"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1011604",
+ "text": "ENGINEERS & MANUFACTURERS\nLetter Head)\nTo,\n10, MSME & NSIC REGD. UNIT\nCGM (Commercial)\nSPECIALIST IN MINING & INDUSTRIALMACHINERIES\nNumaigarh Kellery Limited\n& THEIR COMPONENTS ETC.\nNumaligarh, Assam.\n18, Netaji Subhas Road\n3rd Floor\nPost Box No. 290\nKolkata - 700 001\n\nSub: Certificate of Compliance\nBidder's Details: Modern Machinery Mant\nPlace: Collate\nDate: 23/05/2026\nSignature of Authorized Signatory :\nMODERN MACHINE ARMY\nName of Signatory : A.K. Daman\nDesignation : Parmen\nSeal of the Company :\n\nJob Name : Purchase of Forged Wheel Keys for Operation Department\nNRL Tender No.: PUR1019004\nPhone : 033 - 4005 3026\nMobile : 98301 45540\n    : 98317 13982\nE-mail : mm_mart@rediffmail.com Annexure 6.1\nModern Machinery MART\nCERTIFICATE OF COMPLIAN\nSl. | Bidder's Undertaking | Please put Yes (✓) or No (X), as applicable\n1 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India; I certify that this bidder is not from such a country\". | \n(B) Or, if from such a country, has been registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | \n2 | (A) \"I have read the clause regarding restrictions on procurement from a bidder of a country which shares a land border with India and on sub-contracting to contractors from such countries; I certify that this bidder is not from such a country and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority.\" | \n(B) Or, if from such a country, has been registered with the Competent Authority and will not sub-contract any work to a contractor from such countries unless such contractor is registered with the Competent Authority. I hereby certify that this bidder fulfills all requirements in this regard and is eligible to be considered. [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | \n3 | (A) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder does not have any ToT arrangement requiring registration with the competent authority.\" | \n(B) \"I have read the clause regarding restrictions on procurement from a bidder having Transfer of Technology (ToT) arrangement. I certify that this bidder has valid registration to participate in this procurement.\" [If applicable, evidence of valid registration by the Competent Authority shall be attached.] | \nSys. Gen.\nTender: PUR1011604 Page 31 of 76"
+}

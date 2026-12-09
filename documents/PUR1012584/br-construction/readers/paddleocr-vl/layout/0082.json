@@ -1,0 +1,265 @@
+{
+ "answer_key": "e5290fb383408aaeaf48273e0e28b3f2196279f0e1c8665c20048559d0da43f5",
+ "backend": "mlx",
+ "bid_id": "br-construction",
+ "blocks": [
+  {
+   "bbox": [
+    412.32,
+    67.44,
+    453.12,
+    86.4
+   ],
+   "id": "p001",
+   "label": "header",
+   "order": null,
+   "text": "17 OF 23"
+  },
+  {
+   "bbox": [
+    332.88,
+    93.36,
+    445.2,
+    114.72
+   ],
+   "id": "p002",
+   "label": "header",
+   "order": null,
+   "text": "4300067356-SKD/13.00.2021"
+  },
+  {
+   "bbox": [
+    64.08,
+    125.28,
+    477.12,
+    436.8
+   ],
+   "id": "p003",
+   "label": "table",
+   "order": null,
+   "text": "Item No. | Service Code Description | Order qty. | Unit | Price per unit. | Total value\n | server and integrated with the Android device for controlling various scenes. Equivalent Havells DMX Pro, Philips iPlayer 3 with data enablers and splitters as required. The Facade Lighting products and DMX controller should be of same / single make. (Quantity 1 Number) | \n350 | SITC Lop In-out Junction Box for Area L4 | NOS |  | 16,000.00 | 64,000.00\n | SITC Lop In-out Junction Box | \n | Supply Fitting fixing of IP 66 Thermoplastic Polycarbonate Junction Box which is dust proof, water tight, acid resistant, corrosion proof, insulated and shock proof & internally embedded gasket technology. Lid fasteners shall have captive type thermoplastic screws. The junction box shall fulfill the following standards IEC 60670-22: Particular requirements for connecting boxes and enclosures. IEC 60695 # 2 # 11: Flame # retardant & Self-extinguishing. Glow Wire tested at minimum 960 deg C. IEC 60525: IP 66 degree of protection. Weatherproof: UV resistant due to solar radiation, protected against rain water, temperature resistant. Halogen Free in accordance with IEC 60 754-2 Internal # 10 sq mm Terminal # 16 Nos 10 sq mm Earthing Terminal # 1 No | "
+  },
+  {
+   "bbox": [
+    324.0,
+    686.88,
+    421.2,
+    737.52
+   ],
+   "id": "p004",
+   "label": "footer_image",
+   "order": null,
+   "text": ""
+  }
+ ],
+ "confidence": "none: the reader gives no text confidence; layout boxes carry detection scores only",
+ "frame": "PDF points on the unrotated page, origin top-left",
+ "image": {
+  "dpi": 300,
+  "height_px": 3250,
+  "sha256": "8e678732678f111b3f8870565cff33c89935aed1b1623e3be0eed5f22525e142",
+  "variant": "original",
+  "width_px": 2250
+ },
+ "layout_boxes": [
+  {
+   "bbox": [
+    412.32,
+    67.44,
+    453.12,
+    86.4
+   ],
+   "label": "header",
+   "score": 0.826
+  },
+  {
+   "bbox": [
+    332.88,
+    93.36,
+    445.2,
+    114.72
+   ],
+   "label": "header",
+   "score": 0.602
+  },
+  {
+   "bbox": [
+    64.08,
+    125.28,
+    477.12,
+    436.8
+   ],
+   "label": "table",
+   "score": 0.589
+  },
+  {
+   "bbox": [
+    326.4,
+    687.6,
+    418.8,
+    702.72
+   ],
+   "label": "footer",
+   "score": 0.48
+  },
+  {
+   "bbox": [
+    324.0,
+    686.88,
+    421.2,
+    737.52
+   ],
+   "label": "footer_image",
+   "score": 0.762
+  }
+ ],
+ "lines": [],
+ "method": "PaddleOCR-VL-1.8 layout (mlx, local run on the user's laptop)",
+ "mode": "layout",
+ "mode_version": "1",
+ "model": "PaddleOCR-VL-1.8",
+ "orientation_angle": null,
+ "page": 82,
+ "page_id": "8da967d430e3c03d-p0082",
+ "reader": "paddleocr-vl",
+ "record_version": 1,
+ "settings": {
+  "temperature": 0,
+  "useChartRecognition": false,
+  "useDocOrientationClassify": false,
+  "useDocUnwarping": false,
+  "useLayoutDetection": true,
+  "useSealRecognition": true
+ },
+ "tables": [
+  {
+   "bbox": [
+    64.08,
+    125.28,
+    477.12,
+    436.8
+   ],
+   "block": "p003",
+   "html": "<table><tr><td>Item No.</td><td>Service Code Description</td><td>Order qty.</td><td>Unit</td><td>Price per unit.</td><td>Total value</td></tr><tr><td></td><td colspan=\"4\">server and integrated with the Android device for controlling various scenes. Equivalent Havells DMX Pro, Philips iPlayer 3 with data enablers and splitters as required. The Facade Lighting products and DMX controller should be of same / single make. (Quantity 1 Number)</td><td></td></tr><tr><td>350</td><td>SITC Lop In-out Junction Box for Area L4</td><td>NOS</td><td></td><td>16,000.00</td><td>64,000.00</td></tr><tr><td></td><td colspan=\"4\">SITC Lop In-out Junction Box</td><td></td></tr><tr><td></td><td colspan=\"4\">Supply Fitting fixing of IP 66 Thermoplastic Polycarbonate Junction Box which is dust proof, water tight, acid resistant, corrosion proof, insulated and shock proof &amp; internally embedded gasket technology. Lid fasteners shall have captive type thermoplastic screws. The junction box shall fulfill the following standards IEC 60670-22: Particular requirements for connecting boxes and enclosures. IEC 60695 # 2 # 11: Flame # retardant &amp; Self-extinguishing. Glow Wire tested at minimum 960 deg C. IEC 60525: IP 66 degree of protection. Weatherproof: UV resistant due to solar radiation, protected against rain water, temperature resistant. Halogen Free in accordance with IEC 60 754-2 Internal # 10 sq mm Terminal # 16 Nos 10 sq mm Earthing Terminal # 1 No</td><td></td></tr></table>",
+   "rows": [
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Item No."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Service Code Description"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Order qty."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Unit"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Price per unit."
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "Total value"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "server and integrated with the Android device for controlling various scenes. Equivalent Havells DMX Pro, Philips iPlayer 3 with data enablers and splitters as required. The Facade Lighting products and DMX controller should be of same / single make. (Quantity 1 Number)"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "350"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "SITC Lop In-out Junction Box for Area L4"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "NOS"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "16,000.00"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": "64,000.00"
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "SITC Lop In-out Junction Box"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ],
+    [
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     },
+     {
+      "colspan": 4,
+      "rowspan": 1,
+      "text": "Supply Fitting fixing of IP 66 Thermoplastic Polycarbonate Junction Box which is dust proof, water tight, acid resistant, corrosion proof, insulated and shock proof & internally embedded gasket technology. Lid fasteners shall have captive type thermoplastic screws. The junction box shall fulfill the following standards IEC 60670-22: Particular requirements for connecting boxes and enclosures. IEC 60695 # 2 # 11: Flame # retardant & Self-extinguishing. Glow Wire tested at minimum 960 deg C. IEC 60525: IP 66 degree of protection. Weatherproof: UV resistant due to solar radiation, protected against rain water, temperature resistant. Halogen Free in accordance with IEC 60 754-2 Internal # 10 sq mm Terminal # 16 Nos 10 sq mm Earthing Terminal # 1 No"
+     },
+     {
+      "colspan": 1,
+      "rowspan": 1,
+      "text": ""
+     }
+    ]
+   ]
+  }
+ ],
+ "tender_no": "PUR1012584",
+ "text": "17 OF 23\n4300067356-SKD/13.00.2021\nItem No. | Service Code Description | Order qty. | Unit | Price per unit. | Total value\n | server and integrated with the Android device for controlling various scenes. Equivalent Havells DMX Pro, Philips iPlayer 3 with data enablers and splitters as required. The Facade Lighting products and DMX controller should be of same / single make. (Quantity 1 Number) | \n350 | SITC Lop In-out Junction Box for Area L4 | NOS |  | 16,000.00 | 64,000.00\n | SITC Lop In-out Junction Box | \n | Supply Fitting fixing of IP 66 Thermoplastic Polycarbonate Junction Box which is dust proof, water tight, acid resistant, corrosion proof, insulated and shock proof & internally embedded gasket technology. Lid fasteners shall have captive type thermoplastic screws. The junction box shall fulfill the following standards IEC 60670-22: Particular requirements for connecting boxes and enclosures. IEC 60695 # 2 # 11: Flame # retardant & Self-extinguishing. Glow Wire tested at minimum 960 deg C. IEC 60525: IP 66 degree of protection. Weatherproof: UV resistant due to solar radiation, protected against rain water, temperature resistant. Halogen Free in accordance with IEC 60 754-2 Internal # 10 sq mm Terminal # 16 Nos 10 sq mm Earthing Terminal # 1 No | \n"
+}
